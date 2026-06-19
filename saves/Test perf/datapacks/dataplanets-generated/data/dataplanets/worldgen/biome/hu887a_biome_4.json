@@ -1,0 +1,40 @@
+{
+  "has_precipitation": true,
+  "temperature": 0.923937,
+  "downfall": 0.81,
+  "effects": {
+    "sky_color": 8117861,
+    "foliage_color": 7635090,
+    "grass_color": 8688034,
+    "fog_color": -926491137,
+    "water_color": 5850058,
+    "water_fog_color": 2892133
+  },
+  "carvers": {
+    "air": [
+      "minecraft:canyon",
+      "minecraft:cave",
+      "minecraft:cave_extra_underground"
+    ]
+  },
+  "features": [
+    [
+      "minecraft:large_dripstone",
+      "minecraft:dripstone_cluster",
+      "minecraft:pointed_dripstone",
+      "dataplanets:hu887a_biome_4_delta",
+      "dataplanets:hu887a_biome_4_lake"
+    ]
+  ],
+  "spawners": {
+    "monster": [],
+    "creature": [],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {}
+}

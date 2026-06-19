@@ -1,0 +1,285 @@
+{
+  "aquifers_enabled": true,
+  "ore_veins_enabled": true,
+  "legacy_random_source": false,
+  "spawn_target": [
+    {
+      "erosion": [
+        -1.0,
+        1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+        -1.0,
+        -0.16
+      ],
+      "offset": 0.0,
+      "temperature": [
+        -1.0,
+        1.0
+      ],
+      "humidity": [
+        -1.0,
+        1.0
+      ],
+      "continentalness": [
+        -0.11,
+        1.0
+      ]
+    },
+    {
+      "erosion": [
+        -1.0,
+        1.0
+      ],
+      "depth": 0.0,
+      "weirdness": [
+        0.16,
+        1.0
+      ],
+      "offset": 0.0,
+      "temperature": [
+        -1.0,
+        1.0
+      ],
+      "humidity": [
+        -1.0,
+        1.0
+      ],
+      "continentalness": [
+        -0.11,
+        1.0
+      ]
+    }
+  ],
+  "sea_level": 32,
+  "disable_mob_generation": false,
+  "default_fluid": {
+    "Properties": {
+      "level": "0"
+    },
+    "Name": "minecraft:water"
+  },
+  "noise_router": {
+    "final_density": {
+      "argument1": {
+        "from_y": -64,
+        "to_y": 320,
+        "from_value": 1.0,
+        "to_value": -1.0,
+        "type": "minecraft:y_clamped_gradient"
+      },
+      "argument2": {
+        "argument1": {
+          "argument1": {
+            "argument1": 0.22440000000000004,
+            "argument2": {
+              "noise": "minecraft:continentalness",
+              "xz_scale": 0.04000000000000001,
+              "y_scale": 0.020000000000000004,
+              "type": "minecraft:noise"
+            },
+            "type": "minecraft:mul"
+          },
+          "argument2": {
+            "argument1": 0.0,
+            "argument2": {
+              "argument1": {
+                "argument1": 0.08415,
+                "argument2": {
+                  "noise": "minecraft:gravel",
+                  "xz_scale": 0.2,
+                  "y_scale": 0.1,
+                  "type": "minecraft:noise"
+                },
+                "type": "minecraft:mul"
+              },
+              "argument2": {
+                "argument1": 0.37400000000000005,
+                "argument2": {
+                  "noise": "minecraft:continentalness",
+                  "xz_scale": 0.08,
+                  "y_scale": 0.04,
+                  "type": "minecraft:noise"
+                },
+                "type": "minecraft:mul"
+              },
+              "type": "minecraft:add"
+            },
+            "type": "minecraft:add"
+          },
+          "type": "minecraft:add"
+        },
+        "argument2": {
+          "argument1": -0.06144,
+          "argument2": {
+            "argument1": 0.11000000000000001,
+            "argument2": {
+              "noise": "minecraft:erosion",
+              "xz_scale": 0.15,
+              "y_scale": 0.08,
+              "type": "minecraft:noise"
+            },
+            "type": "minecraft:mul"
+          },
+          "type": "minecraft:add"
+        },
+        "type": "minecraft:add"
+      },
+      "type": "minecraft:add"
+    },
+    "vein_toggle": {
+      "noise": "minecraft:ore_veininess",
+      "xz_scale": 1.0,
+      "y_scale": 1.0,
+      "type": "minecraft:noise"
+    },
+    "vein_ridged": {
+      "noise": "minecraft:ore_vein_a",
+      "xz_scale": 1.0,
+      "y_scale": 1.0,
+      "type": "minecraft:noise"
+    },
+    "vein_gap": {
+      "noise": "minecraft:ore_gap",
+      "xz_scale": 1.0,
+      "y_scale": 1.0,
+      "type": "minecraft:noise"
+    },
+    "erosion": {
+      "argument1": 0.44000000000000006,
+      "argument2": {
+        "xz_scale": 0.25,
+        "y_scale": 0.0,
+        "noise": "minecraft:erosion",
+        "shift_x": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_a"
+        },
+        "shift_y": 0.0,
+        "shift_z": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_b"
+        },
+        "type": "minecraft:shifted_noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "depth": {
+      "argument1": 0.11000000000000001,
+      "argument2": {
+        "noise": "minecraft:erosion",
+        "xz_scale": 0.15,
+        "y_scale": 0.08,
+        "type": "minecraft:noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "ridges": {
+      "argument1": 0.048,
+      "argument2": {
+        "xz_scale": 0.25,
+        "y_scale": 0.0,
+        "noise": "minecraft:ridge",
+        "shift_x": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_a"
+        },
+        "shift_y": 0.0,
+        "shift_z": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_b"
+        },
+        "type": "minecraft:shifted_noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "initial_density_without_jaggedness": {
+      "argument1": 0.22440000000000004,
+      "argument2": {
+        "noise": "minecraft:continentalness",
+        "xz_scale": 0.04000000000000001,
+        "y_scale": 0.020000000000000004,
+        "type": "minecraft:noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "lava": -1.0,
+    "temperature": {
+      "argument1": 0.6335260115606938,
+      "argument2": {
+        "xz_scale": 0.25,
+        "y_scale": 0.0,
+        "noise": "minecraft:temperature",
+        "shift_x": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_a"
+        },
+        "shift_y": 0.0,
+        "shift_z": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_b"
+        },
+        "type": "minecraft:shifted_noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "vegetation": {
+      "argument1": 1.32,
+      "argument2": {
+        "xz_scale": 0.25,
+        "y_scale": 0.0,
+        "noise": "minecraft:vegetation",
+        "shift_x": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_a"
+        },
+        "shift_y": 0.0,
+        "shift_z": {
+          "argument": "minecraft:offset",
+          "type": "minecraft:shift_b"
+        },
+        "type": "minecraft:shifted_noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "continents": {
+      "argument1": 0.37400000000000005,
+      "argument2": {
+        "noise": "minecraft:continentalness",
+        "xz_scale": 0.08,
+        "y_scale": 0.04,
+        "type": "minecraft:noise"
+      },
+      "type": "minecraft:mul"
+    },
+    "barrier": 0.0,
+    "fluid_level_floodedness": {
+      "noise": "minecraft:aquifer_fluid_level_floodedness",
+      "xz_scale": 1.0,
+      "y_scale": 0.0,
+      "type": "minecraft:noise"
+    },
+    "fluid_level_spread": {
+      "noise": "minecraft:aquifer_fluid_level_spread",
+      "xz_scale": 1.0,
+      "y_scale": 0.0,
+      "type": "minecraft:noise"
+    }
+  },
+  "surface_rule": {
+    "result_state": {
+      "Name": "minecraft:dripstone_block"
+    },
+    "type": "minecraft:block"
+  },
+  "noise": {
+    "min_y": -64,
+    "height": 448,
+    "size_horizontal": 2,
+    "size_vertical": 2
+  },
+  "default_block": {
+    "Name": "minecraft:dripstone_block"
+  }
+}

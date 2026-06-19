@@ -1,0 +1,93 @@
+{
+  "type": "dataplanets:hu887b_dimension_type",
+  "generator": {
+    "biome_source": {
+      "biomes": [
+        {
+          "parameters": {
+            "erosion": [
+              -0.44,
+              0.16
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              -0.048,
+              0.552
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -0.6335,
+              -0.0335
+            ],
+            "humidity": [
+              -1.32,
+              -0.72
+            ],
+            "continentalness": [
+              -0.374,
+              0.226
+            ]
+          },
+          "biome": "dataplanets:hu887b_biome_0"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              -0.1466,
+              0.4533
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              -0.016,
+              0.584
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -0.2111,
+              0.3888
+            ],
+            "humidity": [
+              -0.44,
+              0.16
+            ],
+            "continentalness": [
+              -0.1246,
+              0.4753
+            ]
+          },
+          "biome": "dataplanets:hu887b_biome_1"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              0.1466,
+              0.7466
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              0.016,
+              0.616
+            ],
+            "offset": 0.0,
+            "temperature": [
+              0.2111,
+              0.8111
+            ],
+            "humidity": [
+              0.44,
+              1.04
+            ],
+            "continentalness": [
+              0.1246,
+              0.7246
+            ]
+          },
+          "biome": "dataplanets:hu887b_biome_2"
+        }
+      ],
+      "type": "minecraft:multi_noise"
+    },
+    "settings": "dataplanets:hu887b_noise_settings",
+    "type": "minecraft:noise"
+  }
+}

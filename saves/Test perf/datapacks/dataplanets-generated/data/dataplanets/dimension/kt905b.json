@@ -1,0 +1,93 @@
+{
+  "type": "dataplanets:kt905b_dimension_type",
+  "generator": {
+    "biome_source": {
+      "biomes": [
+        {
+          "parameters": {
+            "erosion": [
+              -0.52,
+              0.08
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              -0.92,
+              -0.32
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -1.8906,
+              -1.2906
+            ],
+            "humidity": [
+              -1.7,
+              -1.1
+            ],
+            "continentalness": [
+              -0.25,
+              0.35
+            ]
+          },
+          "biome": "dataplanets:kt905b_biome_0"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              -0.1733,
+              0.4266
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              -0.3066,
+              0.2933
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -0.6302,
+              -0.0302
+            ],
+            "humidity": [
+              -0.5666,
+              0.0333
+            ],
+            "continentalness": [
+              -0.0833,
+              0.5166
+            ]
+          },
+          "biome": "dataplanets:kt905b_biome_1"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              0.1733,
+              0.7733
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              0.3066,
+              0.9066
+            ],
+            "offset": 0.0,
+            "temperature": [
+              0.6302,
+              1.2302
+            ],
+            "humidity": [
+              0.5666,
+              1.1666
+            ],
+            "continentalness": [
+              0.0833,
+              0.6833
+            ]
+          },
+          "biome": "dataplanets:kt905b_biome_2"
+        }
+      ],
+      "type": "minecraft:multi_noise"
+    },
+    "settings": "dataplanets:kt905b_noise_settings",
+    "type": "minecraft:noise"
+  }
+}
