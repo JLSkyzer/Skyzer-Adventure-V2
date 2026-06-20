@@ -17,7 +17,7 @@
   },
   "detail_settings": {
     "sky": true,
-    "sun_moon": false,
+    "sun_moon": true,
     "stars": true,
     "rain_snow": true,
     "biome_colors": true,
@@ -28,9 +28,7 @@
     "fog_distance": 0,
     "fog_start": 100,
     "multi_dimension_fog_control": false,
-    "dimensionFogDistance": {
-      "minecraft:overworld": 0
-    },
+    "dimensionFogDistance": {},
     "light_updates": true,
     "item_frame": true,
     "armor_stand": true,
@@ -44,7 +42,7 @@
   "extra_settings": {
     "overlay_corner": "TOP_LEFT",
     "text_contrast": "NONE",
-    "show_fps": true,
+    "show_fps": false,
     "show_f_p_s_extended": true,
     "show_coords": false,
     "reduce_resolution_on_mac": false,

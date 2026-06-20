@@ -1,12 +1,15 @@
 {
+  "framedblocks": {
+    "framed_item_frame": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
     "harvest_tool.show_unbreakable": false,
     "animal_owner": true,
     "harvest_tool.effective_tool": true,
-    "item_storage.normal_amount": 9,
     "item_storage": true,
+    "item_storage.normal_amount": 9,
     "harvest_tool": true,
     "armor_stand": true,
     "fluid_storage.detailed": false,
@@ -51,6 +54,52 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
+  "tombstone": {
+    "decorative_graves": true,
+    "player_graves": true
+  },
+  "mekajadeupgrade": {
+    "upgrades": true
+  },
+  "jade": {
+    "coordinates.rel": false,
+    "distance": false,
+    "block_face": false,
+    "coordinates": false,
+    "registry_name": "OFF",
+    "mod_name": true
+  },
+  "apotheosis": {
+    "adventure": true,
+    "ench": true,
+    "spawner": true
+  },
+  "fossil": {
+    "feeder_status": true
+  },
+  "balm": {
+    "jade": true
+  },
+  "integrateddynamicscompat": {
+    "proxy": true,
+    "mechanical_squeezer": true,
+    "mechanical_drying_basin": true,
+    "drying_basin": true,
+    "part": true,
+    "squeezer": true
+  },
+  "jade_vs": {
+    "block_velocity.display_mode": "SPEED_ONLY",
+    "ship_angular_velocity.degrees_mode": true,
+    "ship_mass": true,
+    "ship_angular_velocity.display_mode": "SPEED_ONLY",
+    "ship_angular_velocity": true,
+    "block_velocity": true,
+    "block_mass": true
+  },
+  "modularrouters": {
+    "router": true
+  },
   "car": {
     "car": true,
     "generator": true,
@@ -71,43 +120,27 @@
     "energy": true,
     "tooltip_renderer": true
   },
-  "mekajadeupgrade": {
-    "upgrades": true
+  "mysticalagradditions": {
+    "infused_farmland": true
   },
-  "jade": {
-    "coordinates.rel": false,
-    "distance": false,
-    "block_face": false,
-    "coordinates": false,
-    "registry_name": "OFF",
-    "mod_name": true
+  "supplementaries": {
+    "hat_stand": true
   },
-  "apotheosis": {
-    "adventure": true,
-    "ench": true,
-    "spawner": true
+  "waystones": {
+    "waystone": true
   },
-  "integrateddynamicscompat": {
-    "proxy": true,
-    "mechanical_squeezer": true,
-    "mechanical_drying_basin": true,
-    "drying_basin": true,
-    "part": true,
-    "squeezer": true
+  "camera": {
+    "image_frame": true
+  },
+  "mysticalagriculture": {
+    "infused_farmland": true,
+    "crop": true,
+    "inferium_crop": true
   },
   "securitycraft": {
     "showowner": true,
     "showmodules": true,
     "info": true,
     "showcustomname": true
-  },
-  "jade_vs": {
-    "block_velocity.display_mode": "SPEED_ONLY",
-    "ship_angular_velocity.degrees_mode": true,
-    "ship_mass": true,
-    "ship_angular_velocity.display_mode": "SPEED_ONLY",
-    "ship_angular_velocity": true,
-    "block_velocity": true,
-    "block_mass": true
   }
 }

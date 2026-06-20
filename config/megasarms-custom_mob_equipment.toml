@@ -1,0 +1,910 @@
+#If false, custom mob armor spawn chances are disabled.
+enableCustomArmorSpawn = true
+#If false, custom mob weapon spawns are disabled.
+enableWeaponSpawn = true
+#Weight for Zombie wooden Cudgel spawn
+#Range: 0.0 ~ 1000.0
+Zombie_wooden_cudgel_spawn_weight = 20.0
+
+["Zombie Armor"]
+
+	["Zombie Armor".Helmet]
+		#Range: 0.0 ~ 1.0
+		chance = 0.05
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+	["Zombie Armor".Chestplate]
+		#Range: 0.0 ~ 1.0
+		chance = 0.08
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+	["Zombie Armor".Leggings]
+		#Range: 0.0 ~ 1.0
+		chance = 0.08
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+	["Zombie Armor".Boots]
+		#Range: 0.0 ~ 1.0
+		chance = 0.08
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+["Skeleton Armor"]
+
+	["Skeleton Armor".Helmet]
+		#Range: 0.0 ~ 1.0
+		chance = 0.04
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+	["Skeleton Armor".Chestplate]
+		#Range: 0.0 ~ 1.0
+		chance = 0.08
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+	["Skeleton Armor".Leggings]
+		#Range: 0.0 ~ 1.0
+		chance = 0.08
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+	["Skeleton Armor".Boots]
+		#Range: 0.0 ~ 1.0
+		chance = 0.08
+		#Range: 0.0 ~ 1000.0
+		weightSteel = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightIron = 10.0
+		#Range: 0.0 ~ 1000.0
+		weightChainmail = 40.0
+		#Range: 0.0 ~ 1000.0
+		weightGold = 5.0
+		#Range: 0.0 ~ 1000.0
+		weightLeather = 40.0
+		#List of custom mob armor spawn chances. Format: 'modid:item_id,weight'
+		customArmors = []
+
+[Vindicator]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.8
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Vindicator.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 60.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 40.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Vindicator.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 8.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 12.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 6.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 19.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 25.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 17.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 13.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 0.0
+
+[Piglin]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.6
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Piglin.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 100.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Piglin.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 15.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 13.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 15.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 11.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 25.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 7.0
+
+["Zombified Piglin"]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.6
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	["Zombified Piglin".Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 100.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	["Zombified Piglin".Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 15.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 13.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 15.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 11.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 25.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 7.0
+
+["Piglin Brute"]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.8
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	["Piglin Brute".Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 99.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 1.0
+
+	["Piglin Brute".Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 10.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 16.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 25.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 16.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 15.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 13.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 0.0
+
+[Zombie]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.2
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Zombie.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 25.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 30.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 20.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Zombie.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 6.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 8.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 3.5
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 5.5
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 0.0
+
+[Drowned]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.3
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Drowned.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 80.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 20.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Drowned.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 18.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 16.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 10.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 16.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 35.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 0.0
+
+[Husk]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.3
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Husk.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 35.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 45.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 20.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Husk.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 9.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 7.5
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 5.5
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 3.5
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 5.5
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 2.5
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 3.5
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 1.5
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 3.5
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 2.5
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 6.5
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 8.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 0.0
+
+[Skeleton]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.2
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Skeleton.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 30.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 35.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 25.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 10.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Skeleton.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 11.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 10.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 5.5
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 5.5
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 4.5
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 9.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 15.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 6.5
+
+[Stray]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.3
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	[Stray.Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 80.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 20.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 0.0
+
+	[Stray.Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 7.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 12.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 11.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 5.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 6.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 4.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 6.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 3.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 4.5
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 2.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 1.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 18.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 6.0
+
+["Wither Skeleton"]
+	#Chance (0.0 - 1.0) to spawn with a weapon
+	#Range: 0.0 ~ 1.0
+	spawnChance = 0.3
+	#List of custom mob weapon spawn chances. Format: 'modid:item_id,weight'
+	customWeapons = []
+
+	["Wither Skeleton".Materials]
+		#Range: 0.0 ~ 1000.0
+		wood_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		gold_weight = 99.0
+		#Range: 0.0 ~ 1000.0
+		copper_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		iron_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		steel_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		netherite_weight = 1.0
+
+	["Wither Skeleton".Weapons]
+		#Range: 0.0 ~ 1000.0
+		tanto_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		parrying_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rondel_dagger_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		xiphos_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		wakizashi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		falchion_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		katana_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		arming_sword_weight = 50.0
+		#Range: 0.0 ~ 1000.0
+		sabre_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		kriegsmesser_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		rapier_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		longsword_weight = 40.0
+		#Range: 0.0 ~ 1000.0
+		nodachi_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		zweihander_weight = 10.0
+		#Range: 0.0 ~ 1000.0
+		morningstar_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		bearded_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		flanged_mace_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		war_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		dane_axe_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		naginata_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		lucerne_hammer_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		guisarme_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		halberd_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		yari_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		spear_weight = 0.0
+		#Range: 0.0 ~ 1000.0
+		pike_weight = 0.0
+

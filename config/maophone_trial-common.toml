@@ -1,0 +1,21 @@
+#Does the phone display in-game time. If false, it will display the real-world time.
+displayInGameTime = false
+#The interval time (sec) for syncing the step ranking of Sports app.
+#Range: 1 ~ 3600
+sportAppSyncTime = 180
+#Cooldown time (sec) for players to send text messages.
+#Range: 0 ~ 3600
+msgSendCd = 5
+#Cooldown time (sec) for players to send photo messages.
+#Range: 0 ~ 3600
+photoSendCd = 5
+#Cooldown time (sec) for players to take and save photos.
+#Range: 0 ~ 3600
+photoSaveCd = 5
+#Cooldown time (sec) for players to make phone calls. If no answer, the cooldown will start after dialing; If answered, the cooldown will start after answered.
+#Range: 0 ~ 3600
+callCd = 10
+#The maximum duration (sec) of player call-waiting time. Call-waiting refers to the state where a phone call is dialed and then waiting to be answered.
+#Range: 10 ~ 3600
+callWaitingMaxDuration = 30
+
