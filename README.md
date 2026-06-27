@@ -1,2 +1,5 @@
-# Skyzer Adventure V2
-La V2
+<div align="center">
+
+![Skyzer: Adventures Beyond](banner.svg)
+
+</div>

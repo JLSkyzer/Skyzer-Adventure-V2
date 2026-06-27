@@ -1,0 +1,307 @@
+<svg viewBox="0 0 860 1717" width="860" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>Skyzer: Adventures Beyond — Minecraft 1.20.1 Modpack</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04040f"/>
+      <stop offset="100%" stop-color="#08082a"/>
+    </linearGradient>
+    <linearGradient id="titleG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="borderG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#a855f7"/>
+      <stop offset="75%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="minG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="recG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <clipPath id="titleClip">
+      <text x="430" y="132" font-size="82" font-weight="900" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" letter-spacing="12">SKYZER</text>
+    </clipPath>
+    <clipPath id="round">
+      <rect width="860" height="1717" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="860" height="1717" fill="url(#bg)"/>
+
+    <!-- Stars -->
+    <g fill="white">
+      <circle cx="23" cy="14" r="0.9" opacity="0.8"/><circle cx="67" cy="32" r="1.2" opacity="0.9"/>
+      <circle cx="112" cy="9" r="0.6" opacity="0.5"/><circle cx="145" cy="47" r="1.0" opacity="0.8"/>
+      <circle cx="189" cy="20" r="0.7" opacity="0.6"/><circle cx="234" cy="38" r="1.1" opacity="0.9"/>
+      <circle cx="278" cy="11" r="0.5" opacity="0.4"/><circle cx="312" cy="54" r="0.9" opacity="0.7"/>
+      <circle cx="356" cy="25" r="1.3" opacity="0.8"/><circle cx="401" cy="8" r="0.7" opacity="0.6"/>
+      <circle cx="445" cy="44" r="1.0" opacity="0.9"/><circle cx="489" cy="17" r="0.6" opacity="0.5"/>
+      <circle cx="534" cy="31" r="1.1" opacity="0.7"/><circle cx="578" cy="10" r="0.8" opacity="0.8"/>
+      <circle cx="623" cy="48" r="0.5" opacity="0.4"/><circle cx="667" cy="22" r="1.2" opacity="0.9"/>
+      <circle cx="712" cy="36" r="0.7" opacity="0.6"/><circle cx="756" cy="13" r="1.0" opacity="0.7"/>
+      <circle cx="801" cy="49" r="0.9" opacity="0.8"/><circle cx="840" cy="27" r="0.6" opacity="0.5"/>
+      <circle cx="34" cy="68" r="1.0" opacity="0.6"/><circle cx="78" cy="82" r="0.7" opacity="0.8"/>
+      <circle cx="123" cy="59" r="1.2" opacity="0.5"/><circle cx="167" cy="95" r="0.5" opacity="0.7"/>
+      <circle cx="211" cy="73" r="0.9" opacity="0.9"/><circle cx="256" cy="86" r="1.1" opacity="0.6"/>
+      <circle cx="300" cy="65" r="0.6" opacity="0.4"/><circle cx="344" cy="99" r="1.0" opacity="0.8"/>
+      <circle cx="389" cy="77" r="0.8" opacity="0.7"/><circle cx="433" cy="61" r="1.3" opacity="0.5"/>
+      <circle cx="478" cy="90" r="0.7" opacity="0.9"/><circle cx="522" cy="74" r="0.5" opacity="0.6"/>
+      <circle cx="567" cy="57" r="1.0" opacity="0.8"/><circle cx="611" cy="92" r="0.9" opacity="0.7"/>
+      <circle cx="656" cy="69" r="1.1" opacity="0.5"/><circle cx="700" cy="83" r="0.6" opacity="0.9"/>
+      <circle cx="745" cy="64" r="1.2" opacity="0.6"/><circle cx="789" cy="96" r="0.8" opacity="0.8"/>
+      <circle cx="834" cy="78" r="0.7" opacity="0.4"/>
+      <circle cx="15" cy="380" r="0.8" opacity="0.2"/><circle cx="847" cy="420" r="0.9" opacity="0.2"/>
+      <circle cx="20" cy="560" r="0.7" opacity="0.18"/><circle cx="843" cy="620" r="0.8" opacity="0.18"/>
+      <circle cx="12" cy="780" r="1.0" opacity="0.18"/><circle cx="850" cy="830" r="0.7" opacity="0.18"/>
+      <circle cx="18" cy="1020" r="0.8" opacity="0.15"/><circle cx="845" cy="1080" r="0.9" opacity="0.15"/>
+      <circle cx="22" cy="1260" r="0.7" opacity="0.15"/><circle cx="841" cy="1320" r="0.8" opacity="0.15"/>
+      <circle cx="16" cy="1490" r="0.8" opacity="0.2"/><circle cx="846" cy="1540" r="0.9" opacity="0.2"/>
+      <circle cx="21" cy="1650" r="0.7" opacity="0.2"/><circle cx="843" cy="1690" r="0.8" opacity="0.2"/>
+    </g>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="860" height="3" fill="url(#titleG)"/>
+
+    <!-- Header glow -->
+    <ellipse cx="430" cy="130" rx="300" ry="85" fill="#7c3aed" opacity="0.05"/>
+    <ellipse cx="430" cy="130" rx="180" ry="55" fill="#38bdf8" opacity="0.05"/>
+
+    <!-- SKYZER gradient title -->
+    <rect x="40" y="50" width="780" height="100" fill="url(#titleG)" clip-path="url(#titleClip)"/>
+
+    <text x="430" y="168" font-size="13" font-weight="600" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e" letter-spacing="7">ADVENTURES  BEYOND</text>
+    <rect x="180" y="184" width="500" height="1" fill="url(#borderG)" opacity="0.7"/>
+    <text x="430" y="208" font-size="12" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="2">A TECHNOLOGICAL &amp; MAGICAL ODYSSEY · MC 1.20.1 FORGE</text>
+
+    <!-- Badges -->
+    <rect x="192" y="224" width="116" height="26" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <circle cx="210" cy="237" r="4.5" fill="#a855f7"/>
+    <text x="220" y="241" font-size="11" font-family="'Segoe UI', Arial, sans-serif" fill="#a855f7" font-weight="700">300+</text>
+    <text x="247" y="241" font-size="11" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681"> mods</text>
+    <rect x="322" y="224" width="108" height="26" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <circle cx="340" cy="237" r="4.5" fill="#38bdf8"/>
+    <text x="350" y="241" font-size="11" font-family="'Segoe UI', Arial, sans-serif" fill="#38bdf8" font-weight="700">8-12</text>
+    <text x="374" y="241" font-size="11" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">GB RAM</text>
+    <rect x="444" y="224" width="118" height="26" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <circle cx="462" cy="237" r="4.5" fill="#fb923c"/>
+    <text x="472" y="241" font-size="11" font-family="'Segoe UI', Arial, sans-serif" fill="#fb923c" font-weight="700">Progressive</text>
+
+    <!-- SECTION: THE JOURNEY -->
+    <rect x="0" y="270" width="860" height="1" fill="#21262d"/>
+    <text x="430" y="299" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="4">&#10022;  THE JOURNEY  &#10022;</text>
+
+    <!-- ACT I -->
+    <rect x="40" y="314" width="780" height="148" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="314" width="4" height="148" rx="2" fill="#a855f7"/>
+    <rect x="40" y="314" width="780" height="148" rx="8" fill="#a855f7" opacity="0.025"/>
+    <text x="62" y="336" font-size="9" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#a855f7" letter-spacing="3">ACT  I</text>
+    <rect x="708" y="320" width="96" height="20" rx="10" fill="#4c1d95" opacity="0.6"/>
+    <text x="756" y="334" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#c4b5fd">EARLY GAME</text>
+    <text x="62" y="358" font-size="17" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">&#10022;  The Magical Awakening</text>
+    <text x="62" y="376" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Botania  ·  Mystical Agriculture  ·  Apotheosis  ·  Ancient Enchantments</text>
+    <line x1="62" y1="387" x2="800" y2="387" stroke="#21262d" stroke-width="0.5"/>
+    <text x="62" y="404" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Explore exotic biomes and discover the ruins of the lost civilization</text>
+    <text x="62" y="421" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Master natural magic — cultivate mystical flowers and magical essences</text>
+    <text x="62" y="438" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Establish the first foundations of a reborn civilization</text>
+
+    <!-- ACT II -->
+    <rect x="40" y="478" width="780" height="148" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="478" width="4" height="148" rx="2" fill="#f97316"/>
+    <rect x="40" y="478" width="780" height="148" rx="8" fill="#f97316" opacity="0.02"/>
+    <text x="62" y="500" font-size="9" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f97316" letter-spacing="3">ACT  II</text>
+    <rect x="704" y="484" width="100" height="20" rx="10" fill="#7c2d12" opacity="0.6"/>
+    <text x="754" y="498" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#fdba74">MID GAME</text>
+    <text x="62" y="522" font-size="17" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">&#9881;  The Technological Revolution</text>
+    <text x="62" y="540" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Create  ·  Mekanism  ·  Nuclear Science  ·  Voltaic  ·  Integrated Dynamics</text>
+    <line x1="62" y1="551" x2="800" y2="551" stroke="#21262d" stroke-width="0.5"/>
+    <text x="62" y="568" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Uncover ancient technology and build sprawling automated factories</text>
+    <text x="62" y="585" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Generate vast energy through reactors, generators and solar grids</text>
+    <text x="62" y="602" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Dominate resource production and industrial-scale logistics</text>
+
+    <!-- ACT III -->
+    <rect x="40" y="642" width="780" height="148" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="642" width="4" height="148" rx="2" fill="#38bdf8"/>
+    <rect x="40" y="642" width="780" height="148" rx="8" fill="#38bdf8" opacity="0.02"/>
+    <text x="62" y="664" font-size="9" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#38bdf8" letter-spacing="3">ACT  III</text>
+    <rect x="702" y="648" width="102" height="20" rx="10" fill="#1e3a5f" opacity="0.7"/>
+    <text x="753" y="662" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#7dd3fc">END GAME</text>
+    <text x="62" y="686" font-size="17" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">&#128640;  The Perfect Fusion</text>
+    <text x="62" y="704" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Ad Astra  ·  Dataplanets  ·  Cosmos  ·  Mekanism  +  Botania</text>
+    <line x1="62" y1="715" x2="800" y2="715" stroke="#21262d" stroke-width="0.5"/>
+    <text x="62" y="732" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Merge magic and technology into something far greater</text>
+    <text x="62" y="749" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Construct megastructures and conquer the known universe</text>
+    <text x="62" y="766" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif" fill="#8b949e">&#8250;  Explore space, colonize planets, achieve total mastery</text>
+
+    <!-- SECTION: SEVEN PILLARS -->
+    <rect x="0" y="810" width="860" height="1" fill="#21262d"/>
+    <text x="430" y="840" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="4">&#10022;  SEVEN PILLARS OF GAMEPLAY  &#10022;</text>
+
+    <rect x="40" y="856" width="185" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="62" y="876" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#38bdf8">&#127757;  Exploration</text>
+    <text x="62" y="893" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Biomes · Dimensions · Space</text>
+    <rect x="239" y="856" width="185" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="261" y="876" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#a855f7">&#128302;  Magic</text>
+    <text x="261" y="893" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Botania · Apotheosis</text>
+    <rect x="438" y="856" width="185" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="460" y="876" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f97316">&#9881;  Technology</text>
+    <text x="460" y="893" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Create · Mekanism</text>
+    <rect x="637" y="856" width="183" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="659" y="876" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#fbbf24">&#127959;  Building</text>
+    <text x="659" y="893" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Framed Blocks · MCW</text>
+    <rect x="40" y="922" width="185" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="62" y="942" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#34d399">&#129409;  Living World</text>
+    <text x="62" y="959" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Alex's Mobs · Animals</text>
+    <rect x="239" y="922" width="185" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="261" y="942" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#fb7185">&#128220;  Progression</text>
+    <text x="261" y="959" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">FTB Quests · Scaling</text>
+    <rect x="438" y="922" width="185" height="52" rx="7" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="460" y="942" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#94a3b8">&#9889;  Performance</text>
+    <text x="460" y="959" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Embeddium · JourneyMap</text>
+
+    <!-- SECTION: CORE MODS -->
+    <rect x="0" y="994" width="860" height="1" fill="#21262d"/>
+    <text x="430" y="1024" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="4">&#10022;  CORE MODS  &#10022;</text>
+
+    <rect x="40" y="1038" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="1038" width="3" height="40" rx="1" fill="#f97316"/>
+    <text x="55" y="1054" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Create</text>
+    <text x="55" y="1070" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Diesel · Cannons · Enchantment Industry · Liquid Fuel</text>
+    <rect x="40" y="1088" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="1088" width="3" height="40" rx="1" fill="#a855f7"/>
+    <text x="55" y="1104" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Botania</text>
+    <text x="55" y="1120" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Natural magic &amp; mana automation</text>
+    <rect x="40" y="1138" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="1138" width="3" height="40" rx="1" fill="#fb7185"/>
+    <text x="55" y="1154" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Apotheosis</text>
+    <text x="55" y="1170" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Enhanced enchanting, gems &amp; bosses</text>
+    <rect x="40" y="1188" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="1188" width="3" height="40" rx="1" fill="#fbbf24"/>
+    <text x="55" y="1204" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Dungeons Arise + Yung's</text>
+    <text x="55" y="1220" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Epic procedurally generated structures</text>
+    <rect x="40" y="1238" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="40" y="1238" width="3" height="40" rx="1" fill="#34d399"/>
+    <text x="55" y="1254" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Biomes o' Plenty + BWG</text>
+    <text x="55" y="1270" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Exotic world generation across continents</text>
+
+    <rect x="435" y="1038" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="435" y="1038" width="3" height="40" rx="1" fill="#38bdf8"/>
+    <text x="450" y="1054" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Mekanism</text>
+    <text x="450" y="1070" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Generators · Tools · Energy systems</text>
+    <rect x="435" y="1088" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="435" y="1088" width="3" height="40" rx="1" fill="#a855f7"/>
+    <text x="450" y="1104" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Mystical Agriculture</text>
+    <text x="450" y="1120" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Magical farming &amp; essence crafting</text>
+    <rect x="435" y="1138" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="435" y="1138" width="3" height="40" rx="1" fill="#38bdf8"/>
+    <text x="450" y="1154" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Ad Astra + Dataplanets</text>
+    <text x="450" y="1170" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Space exploration &amp; planet colonization</text>
+    <rect x="435" y="1188" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="435" y="1188" width="3" height="40" rx="1" fill="#34d399"/>
+    <text x="450" y="1204" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Alex's Mobs + Animal Garden</text>
+    <text x="450" y="1220" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Unique creatures &amp; wildlife diversity</text>
+    <rect x="435" y="1238" width="385" height="40" rx="6" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <rect x="435" y="1238" width="3" height="40" rx="1" fill="#fb7185"/>
+    <text x="450" y="1254" font-size="12" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Integrated Dynamics</text>
+    <text x="450" y="1270" font-size="10" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Advanced logistics &amp; automation</text>
+
+    <text x="430" y="1302" font-size="11" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">+ 200 more carefully curated mods for depth and variety</text>
+
+    <!-- STATS BAR -->
+    <rect x="0" y="1320" width="860" height="1" fill="#21262d"/>
+    <rect x="40" y="1340" width="182" height="72" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="131" y="1370" font-size="30" font-weight="900" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#a855f7">300+</text>
+    <text x="131" y="1390" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="2">MODS</text>
+    <rect x="236" y="1340" width="182" height="72" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="327" y="1370" font-size="30" font-weight="900" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#f97316">1.20.1</text>
+    <text x="327" y="1390" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="2">MINECRAFT FORGE</text>
+    <rect x="432" y="1340" width="182" height="72" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="523" y="1370" font-size="30" font-weight="900" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#38bdf8">8-12</text>
+    <text x="523" y="1390" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="2">GB RAM REQUIRED</text>
+    <rect x="628" y="1340" width="182" height="72" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <text x="719" y="1370" font-size="30" font-weight="900" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#34d399">v2.0</text>
+    <text x="719" y="1390" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="2">CURRENT VERSION</text>
+
+    <!-- ══ SECTION: SYSTEM REQUIREMENTS ══ -->
+    <rect x="0" y="1432" width="860" height="1" fill="#21262d"/>
+    <text x="430" y="1460" font-size="9.5" font-weight="700" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58" letter-spacing="4">&#10022;  SYSTEM REQUIREMENTS  &#10022;</text>
+
+    <!-- MINIMAL card -->
+    <rect x="40" y="1472" width="385" height="198" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <!-- Header bar -->
+    <rect x="40" y="1472" width="385" height="30" rx="8" fill="url(#minG)" opacity="0.15"/>
+    <rect x="40" y="1472" width="385" height="3" rx="2" fill="url(#minG)"/>
+    <text x="232" y="1492" font-size="11" font-weight="700" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#fbbf24" letter-spacing="2">&#9888;  MINIMAL</text>
+    <!-- Divider -->
+    <line x1="58" y1="1502" x2="407" y2="1502" stroke="#21262d" stroke-width="0.5"/>
+    <!-- Rows -->
+    <!-- RAM -->
+    <text x="60" y="1521" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">RAM</text>
+    <text x="160" y="1521" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">8 GB (Minecraft) · 12 GB système</text>
+    <line x1="58" y1="1529" x2="407" y2="1529" stroke="#21262d" stroke-width="0.4"/>
+    <!-- CPU -->
+    <text x="60" y="1548" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">CPU</text>
+    <text x="160" y="1548" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">i5-8600K · Ryzen 5 2600</text>
+    <line x1="58" y1="1556" x2="407" y2="1556" stroke="#21262d" stroke-width="0.4"/>
+    <!-- GPU -->
+    <text x="60" y="1575" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">GPU</text>
+    <text x="160" y="1575" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">GTX 1060 6GB · RX 580 8GB</text>
+    <line x1="58" y1="1583" x2="407" y2="1583" stroke="#21262d" stroke-width="0.4"/>
+    <!-- Storage -->
+    <text x="60" y="1602" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Disque</text>
+    <text x="160" y="1602" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">SSD, 10 GB libres</text>
+    <line x1="58" y1="1610" x2="407" y2="1610" stroke="#21262d" stroke-width="0.4"/>
+    <!-- Java -->
+    <text x="60" y="1629" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Java</text>
+    <text x="160" y="1629" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Java 17 (Adoptium Temurin)</text>
+    <!-- Note -->
+    <text x="232" y="1655" font-size="9.5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Performances réduites · FPS instables</text>
+
+    <!-- RECOMMANDÉE card -->
+    <rect x="435" y="1472" width="385" height="198" rx="8" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+    <!-- Header bar -->
+    <rect x="435" y="1472" width="385" height="30" rx="8" fill="url(#recG)" opacity="0.15"/>
+    <rect x="435" y="1472" width="385" height="3" rx="2" fill="url(#recG)"/>
+    <text x="627" y="1492" font-size="11" font-weight="700" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#34d399" letter-spacing="2">&#9733;  RECOMMAND&#201;E</text>
+    <!-- Divider -->
+    <line x1="453" y1="1502" x2="802" y2="1502" stroke="#21262d" stroke-width="0.5"/>
+    <!-- Rows -->
+    <!-- RAM -->
+    <text x="455" y="1521" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">RAM</text>
+    <text x="555" y="1521" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">12-16 GB (Minecraft) · 16+ GB système</text>
+    <line x1="453" y1="1529" x2="802" y2="1529" stroke="#21262d" stroke-width="0.4"/>
+    <!-- CPU -->
+    <text x="455" y="1548" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">CPU</text>
+    <text x="555" y="1548" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">i7-10700K · Ryzen 7 3700X</text>
+    <line x1="453" y1="1556" x2="802" y2="1556" stroke="#21262d" stroke-width="0.4"/>
+    <!-- GPU -->
+    <text x="455" y="1575" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">GPU</text>
+    <text x="555" y="1575" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">RTX 3060 · RX 6700</text>
+    <line x1="453" y1="1583" x2="802" y2="1583" stroke="#21262d" stroke-width="0.4"/>
+    <!-- Storage -->
+    <text x="455" y="1602" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Disque</text>
+    <text x="555" y="1602" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">NVMe SSD, 15 GB libres</text>
+    <line x1="453" y1="1610" x2="802" y2="1610" stroke="#21262d" stroke-width="0.4"/>
+    <!-- Java -->
+    <text x="455" y="1629" font-size="10" font-weight="700" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Java</text>
+    <text x="555" y="1629" font-size="10.5" font-family="'Segoe UI', Arial, sans-serif" fill="#f0f6fc">Java 17 (Adoptium Temurin)</text>
+    <!-- Note -->
+    <text x="627" y="1655" font-size="9.5" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">60+ FPS stable · Charge rapide</text>
+
+    <!-- FOOTER -->
+    <rect x="0" y="1678" width="860" height="1" fill="#21262d"/>
+    <text x="430" y="1698" font-size="11" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#6e7681">Built with &#9829; by JLSkyzer — Special thanks to all mod developers</text>
+    <text x="430" y="1714" font-size="10" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" fill="#484f58">Skyzer: Adventures Beyond  ·  Minecraft 1.20.1 Forge  ·  June 2026</text>
+
+    <!-- Bottom accent bar -->
+    <rect x="0" y="1714" width="860" height="3" fill="url(#titleG)"/>
+  </g>
+
+  <rect width="860" height="1717" rx="14" fill="none" stroke="#21262d" stroke-width="1"/>
+</svg>
