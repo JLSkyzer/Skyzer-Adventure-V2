@@ -1,0 +1,162 @@
+{
+	"ftbquests:aux_task_screen": {
+		"id": "ftbquests:aux_task_screen",
+		"display_name": "Task Screen",
+		"max_stack_size": null,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ftbquests:barrier": {
+		"id": "ftbquests:barrier",
+		"display_name": "Quest Barrier",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6000000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ftbquests:detector": {
+		"id": "ftbquests:detector",
+		"display_name": "Quest Detector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ftbquests:loot_crate_opener": {
+		"id": "ftbquests:loot_crate_opener",
+		"display_name": "Loot Crate Opener",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:needs_stone_tool",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ftbquests:screen_1": {
+		"id": "ftbquests:screen_1",
+		"display_name": "Task Screen (1x1)",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ftbquests:screen_3": {
+		"id": "ftbquests:screen_3",
+		"display_name": "Task Screen (3x3)",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ftbquests:screen_5": {
+		"id": "ftbquests:screen_5",
+		"display_name": "Task Screen (5x5)",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ftbquests:screen_7": {
+		"id": "ftbquests:screen_7",
+		"display_name": "Task Screen (7x7)",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ftbquests:stage_barrier": {
+		"id": "ftbquests:stage_barrier",
+		"display_name": "Stage Barrier",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6000000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

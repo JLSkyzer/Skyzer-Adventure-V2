@@ -1,0 +1,720 @@
+{
+	"modularrouters:activator_module": {
+		"id": "modularrouters:activator_module",
+		"display_name": "Activator Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:augment_core": {
+		"id": "modularrouters:augment_core",
+		"display_name": "Augment Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:blank_module": {
+		"id": "modularrouters:blank_module",
+		"display_name": "Blank Module",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:blank_upgrade": {
+		"id": "modularrouters:blank_upgrade",
+		"display_name": "Blank Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:blast_upgrade": {
+		"id": "modularrouters:blast_upgrade",
+		"display_name": "Blast Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:breaker_module": {
+		"id": "modularrouters:breaker_module",
+		"display_name": "Breaker Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:bulk_item_filter": {
+		"id": "modularrouters:bulk_item_filter",
+		"display_name": "Bulk Item Filter",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:filters"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:camouflage_upgrade": {
+		"id": "modularrouters:camouflage_upgrade",
+		"display_name": "Camouflage Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:creative_module": {
+		"id": "modularrouters:creative_module",
+		"display_name": "Creative Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"modularrouters:detector_module": {
+		"id": "modularrouters:detector_module",
+		"display_name": "Detector Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:distributor_module": {
+		"id": "modularrouters:distributor_module",
+		"display_name": "Distributor Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:dropper_module": {
+		"id": "modularrouters:dropper_module",
+		"display_name": "Dropper Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:energy_distributor_module": {
+		"id": "modularrouters:energy_distributor_module",
+		"display_name": "Energy Distributor Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:energy_output_module": {
+		"id": "modularrouters:energy_output_module",
+		"display_name": "Energy Output Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:energy_upgrade": {
+		"id": "modularrouters:energy_upgrade",
+		"display_name": "Energy Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:extruder_module_1": {
+		"id": "modularrouters:extruder_module_1",
+		"display_name": "Extruder Module Mk1",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:extruder_module_2": {
+		"id": "modularrouters:extruder_module_2",
+		"display_name": "Extruder Module Mk2",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:fast_pickup_augment": {
+		"id": "modularrouters:fast_pickup_augment",
+		"display_name": "Fast Pickup Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:filter_round_robin_augment": {
+		"id": "modularrouters:filter_round_robin_augment",
+		"display_name": "Filter Round Robin Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:flinger_module": {
+		"id": "modularrouters:flinger_module",
+		"display_name": "Flinger Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:fluid_module": {
+		"id": "modularrouters:fluid_module",
+		"display_name": "Fluid Module Mk1",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:fluid_module_2": {
+		"id": "modularrouters:fluid_module_2",
+		"display_name": "Fluid Module Mk2",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:fluid_upgrade": {
+		"id": "modularrouters:fluid_upgrade",
+		"display_name": "Fluid Transfer Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:inspection_filter": {
+		"id": "modularrouters:inspection_filter",
+		"display_name": "Inspection Filter",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:filters"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:mimic_augment": {
+		"id": "modularrouters:mimic_augment",
+		"display_name": "Mimic Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:mod_filter": {
+		"id": "modularrouters:mod_filter",
+		"display_name": "Mod Filter",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:filters"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:modular_router": {
+		"id": "modularrouters:modular_router",
+		"display_name": "Modular Router",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:muffler_upgrade": {
+		"id": "modularrouters:muffler_upgrade",
+		"display_name": "Muffler Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:override_card": {
+		"id": "modularrouters:override_card",
+		"display_name": "Security Override Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"modularrouters:pickup_delay_augment": {
+		"id": "modularrouters:pickup_delay_augment",
+		"display_name": "Pickup Delay Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:placer_module": {
+		"id": "modularrouters:placer_module",
+		"display_name": "Placer Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:player_module": {
+		"id": "modularrouters:player_module",
+		"display_name": "Player Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:puller_module_1": {
+		"id": "modularrouters:puller_module_1",
+		"display_name": "Puller Module Mk1",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:puller_module_2": {
+		"id": "modularrouters:puller_module_2",
+		"display_name": "Puller Module Mk2",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:pushing_augment": {
+		"id": "modularrouters:pushing_augment",
+		"display_name": "Pushing Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:range_down_augment": {
+		"id": "modularrouters:range_down_augment",
+		"display_name": "Range Down Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:range_up_augment": {
+		"id": "modularrouters:range_up_augment",
+		"display_name": "Range Up Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:redstone_augment": {
+		"id": "modularrouters:redstone_augment",
+		"display_name": "Redstone Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:regex_filter": {
+		"id": "modularrouters:regex_filter",
+		"display_name": "Regex Filter",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:filters"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:regulator_augment": {
+		"id": "modularrouters:regulator_augment",
+		"display_name": "Regulator Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:security_upgrade": {
+		"id": "modularrouters:security_upgrade",
+		"display_name": "Security Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:sender_module_1": {
+		"id": "modularrouters:sender_module_1",
+		"display_name": "Sender Module Mk1",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:sender_module_2": {
+		"id": "modularrouters:sender_module_2",
+		"display_name": "Sender Module Mk2",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:sender_module_3": {
+		"id": "modularrouters:sender_module_3",
+		"display_name": "Sender Module Mk3",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:speed_upgrade": {
+		"id": "modularrouters:speed_upgrade",
+		"display_name": "Speed Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:stack_augment": {
+		"id": "modularrouters:stack_augment",
+		"display_name": "Stack Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:stack_upgrade": {
+		"id": "modularrouters:stack_upgrade",
+		"display_name": "Stack Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:sync_upgrade": {
+		"id": "modularrouters:sync_upgrade",
+		"display_name": "Sync Upgrade",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:upgrades"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:tag_filter": {
+		"id": "modularrouters:tag_filter",
+		"display_name": "Tag Filter",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:filters"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:vacuum_module": {
+		"id": "modularrouters:vacuum_module",
+		"display_name": "Vacuum Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:void_module": {
+		"id": "modularrouters:void_module",
+		"display_name": "Void Module",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:modules"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"modularrouters:xp_vacuum_augment": {
+		"id": "modularrouters:xp_vacuum_augment",
+		"display_name": "XP Vacuum Augment",
+		"max_stack_size": 64,
+		"tags": [
+			"modularrouters:augments"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

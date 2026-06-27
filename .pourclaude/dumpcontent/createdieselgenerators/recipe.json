@@ -1,0 +1,2527 @@
+{
+	"createdieselgenerators:crushing/wood_chip_barrels": {
+		"id": "createdieselgenerators:crushing/wood_chip_barrels",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 55
+		},
+		"ingredients": [
+			{
+				"tag": "forge:barrels/wooden"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_slabs": {
+		"id": "createdieselgenerators:crushing/wood_chip_slabs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"type": "forge:difference",
+				"base": [
+					{
+						"tag": "minecraft:wooden_slabs"
+					},
+					{
+						"item": "minecraft:bamboo_mosaic_slab"
+					},
+					{
+						"item": "createdieselgenerators:chip_wood_block"
+					}
+				],
+				"subtracted": {
+					"item": "createdieselgenerators:chip_wood_slab"
+				}
+			}
+		]
+	},
+	"createdieselgenerators:crafting/engine_piston": {
+		"id": "createdieselgenerators:crafting/engine_piston",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:engine_piston",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			[],
+			[],
+			{
+				"tag": "forge:nuggets/zinc"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_chests": {
+		"id": "createdieselgenerators:crushing/wood_chip_chests",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 63
+		},
+		"ingredients": [
+			{
+				"tag": "forge:chests/wooden"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/chain": {
+		"id": "createdieselgenerators:compression_molding/chain",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:chain",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/aluminum_wire": {
+		"id": "createdieselgenerators:compat/immersiveengineering/aluminum_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/aluminum"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/distillation_controller": {
+		"id": "createdieselgenerators:crafting/distillation_controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:distillation_controller",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"item": "minecraft:clock"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_casings": {
+		"id": "createdieselgenerators:crushing/wood_chip_casings",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 31
+		},
+		"ingredients": [
+			[
+				{
+					"tag": "create:casing"
+				},
+				{
+					"item": "create:linear_chassis"
+				},
+				{
+					"item": "create:secondary_linear_chassis"
+				},
+				{
+					"item": "create:radial_chassis"
+				}
+			]
+		]
+	},
+	"createdieselgenerators:mixing/light_blue_concrete": {
+		"id": "createdieselgenerators:mixing/light_blue_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:light_blue_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:light_blue_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_sticks": {
+		"id": "createdieselgenerators:crushing/wood_chip_sticks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/wooden"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/chemical_turret": {
+		"id": "createdieselgenerators:crafting/chemical_turret",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chemical_turret",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "createdieselgenerators:chemical_sprayer"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:copper_casing"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/blaze_rod": {
+		"id": "createdieselgenerators:compression_molding/blaze_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:blaze_rod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/asphalt_slab": {
+		"id": "createdieselgenerators:crafting/asphalt_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:asphalt_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_signs": {
+		"id": "createdieselgenerators:crushing/wood_chip_signs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:signs"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_logs": {
+		"id": "createdieselgenerators:crushing/wood_chip_logs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 31
+		},
+		"ingredients": [
+			{
+				"type": "forge:difference",
+				"base": {
+					"tag": "minecraft:logs"
+				},
+				"subtracted": {
+					"item": "createdieselgenerators:chip_wood_beam"
+				}
+			}
+		]
+	},
+	"createdieselgenerators:crafting/huge_diesel_engine": {
+		"id": "createdieselgenerators:crafting/huge_diesel_engine",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:huge_diesel_engine",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:steam_engine"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"tag": "forge:storage_blocks/brass"
+			},
+			{
+				"item": "create:fluid_pipe"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/sheet_metal_panel": {
+		"id": "createdieselgenerators:compression_molding/sheet_metal_panel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:sheet_metal_panel",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/asphalt_stairs": {
+		"id": "createdieselgenerators:crafting/asphalt_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:asphalt_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			[],
+			[],
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			[],
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			},
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_planks": {
+		"id": "createdieselgenerators:crushing/wood_chip_planks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 7
+		},
+		"ingredients": [
+			{
+				"type": "forge:difference",
+				"base": [
+					{
+						"tag": "minecraft:planks"
+					},
+					{
+						"item": "minecraft:bamboo_mosaic"
+					}
+				],
+				"subtracted": {
+					"item": "createdieselgenerators:chip_wood_block"
+				}
+			}
+		]
+	},
+	"createdieselgenerators:mixing/brown_concrete": {
+		"id": "createdieselgenerators:mixing/brown_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:brown_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:brown_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:cutting/lines_mold": {
+		"id": "createdieselgenerators:cutting/lines_mold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:mold",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/magenta_concrete": {
+		"id": "createdieselgenerators:mixing/magenta_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:magenta_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:magenta_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/hammer": {
+		"id": "createdieselgenerators:crafting/hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/uranium_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/uranium_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_uranium",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/uranium"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_chest_boats": {
+		"id": "createdieselgenerators:crushing/wood_chip_chest_boats",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 64
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:chest_boats"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_buttons": {
+		"id": "createdieselgenerators:crushing/wood_chip_buttons",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 7
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_buttons"
+			}
+		]
+	},
+	"createdieselgenerators:distillation/crude_oil": {
+		"id": "createdieselgenerators:distillation/crude_oil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createdieselgenerators:hammering/iron_sheet": {
+		"id": "createdieselgenerators:hammering/iron_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:iron_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/gray_concrete": {
+		"id": "createdieselgenerators:mixing/gray_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:gray_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:gray_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/chip_wood_stairs": {
+		"id": "createdieselgenerators:crafting/chip_wood_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chip_wood_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			[],
+			[],
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			[],
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			}
+		]
+	},
+	"createdieselgenerators:casting/chocolate_bar": {
+		"id": "createdieselgenerators:casting/chocolate_bar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:bar_of_chocolate",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createdieselgenerators:mixing/black_concrete": {
+		"id": "createdieselgenerators:mixing/black_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:black_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:black_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/electrum_wire": {
+		"id": "createdieselgenerators:compat/createaddition/electrum_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_electrum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/electrum"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/basin_lid": {
+		"id": "createdieselgenerators:crafting/basin_lid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:basin_lid",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:clock"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/herbicide": {
+		"id": "createdieselgenerators:compat/immersiveengineering/herbicide",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:dusts/sulfur"
+			},
+			{
+				"tag": "forge:dusts/copper"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/electrum_sheet": {
+		"id": "createdieselgenerators:compat/createaddition/electrum_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_electrum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/electrum"
+			}
+		]
+	},
+	"createdieselgenerators:hammering/copper_sheet": {
+		"id": "createdieselgenerators:hammering/copper_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:copper_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/chip_wood_block": {
+		"id": "createdieselgenerators:crafting/chip_wood_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chip_wood_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			}
+		]
+	},
+	"createdieselgenerators:cutting/bowl_mold": {
+		"id": "createdieselgenerators:cutting/bowl_mold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:mold",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/light_gray_concrete": {
+		"id": "createdieselgenerators:mixing/light_gray_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:light_gray_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:light_gray_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/pumpjack_bearing": {
+		"id": "createdieselgenerators:crafting/pumpjack_bearing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:pumpjack_bearing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:mechanical_bearing"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/chemical_turret_lighter": {
+		"id": "createdieselgenerators:crafting/chemical_turret_lighter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chemical_turret",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "createdieselgenerators:chemical_sprayer_lighter"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:copper_casing"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/chip_wood_slab": {
+		"id": "createdieselgenerators:crafting/chip_wood_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chip_wood_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/pumpjack_hole": {
+		"id": "createdieselgenerators:crafting/pumpjack_hole",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:pumpjack_hole",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:fluid_pipe"
+			},
+			[],
+			{
+				"item": "minecraft:chain"
+			},
+			{
+				"item": "create:copper_casing"
+			},
+			{
+				"item": "minecraft:chain"
+			},
+			[],
+			{
+				"item": "create:fluid_pipe"
+			},
+			[]
+		]
+	},
+	"createdieselgenerators:crafting/diesel_engine": {
+		"id": "createdieselgenerators:crafting/diesel_engine",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:diesel_engine",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			[],
+			{
+				"item": "createdieselgenerators:engine_piston"
+			},
+			{
+				"tag": "forge:storage_blocks/brass"
+			},
+			{
+				"item": "createdieselgenerators:engine_piston"
+			},
+			{
+				"item": "minecraft:polished_blackstone_slab"
+			},
+			{
+				"item": "create:fluid_tank"
+			},
+			{
+				"item": "minecraft:polished_blackstone_slab"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/iron_rod": {
+		"id": "createdieselgenerators:compat/createaddition/iron_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:stick_iron",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/pumpjack_head": {
+		"id": "createdieselgenerators:crafting/pumpjack_head",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:pumpjack_head",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:basin_fermenting/fermented_spider_eye": {
+		"id": "createdieselgenerators:basin_fermenting/fermented_spider_eye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:fermented_spider_eye",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"item": "minecraft:sugar"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/bulk_fermenter": {
+		"id": "createdieselgenerators:crafting/bulk_fermenter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:bulk_fermenter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:barrels/wooden"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:basin_fermenting/golden_carrot": {
+		"id": "createdieselgenerators:basin_fermenting/golden_carrot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:golden_carrot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:carrot"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/orange_concrete": {
+		"id": "createdieselgenerators:mixing/orange_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:orange_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:orange_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:basin_fermenting/fermentable": {
+		"id": "createdieselgenerators:basin_fermenting/fermentable",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createdieselgenerators:fermentable"
+			},
+			{
+				"item": "minecraft:bone_meal"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/green_concrete": {
+		"id": "createdieselgenerators:mixing/green_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:green_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:green_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/electrum_rod": {
+		"id": "createdieselgenerators:compat/createaddition/electrum_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:electrum_rod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/electrum"
+			}
+		]
+	},
+	"createdieselgenerators:bulk_fermenting/magma_cream": {
+		"id": "createdieselgenerators:bulk_fermenting/magma_cream",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:magma_cream",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:slime_ball"
+			}
+		]
+	},
+	"createdieselgenerators:deploying/chemical_sprayer_lighter": {
+		"id": "createdieselgenerators:deploying/chemical_sprayer_lighter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chemical_sprayer_lighter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:chemical_sprayer"
+			},
+			{
+				"item": "createdieselgenerators:lighter"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/aluminum_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/aluminum_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/aluminum"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_pressure_plates": {
+		"id": "createdieselgenerators:crushing/wood_chip_pressure_plates",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 15
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_pressure_plates"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/yellow_concrete": {
+		"id": "createdieselgenerators:mixing/yellow_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:yellow_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:yellow_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/engine_piston_from_rods": {
+		"id": "createdieselgenerators:crafting/engine_piston_from_rods",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:engine_piston",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			[],
+			[],
+			{
+				"tag": "forge:rods/iron"
+			},
+			[],
+			[],
+			[],
+			{
+				"tag": "forge:nuggets/zinc"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_hanging_signs": {
+		"id": "createdieselgenerators:crushing/wood_chip_hanging_signs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 31
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:hanging_signs"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_ladders": {
+		"id": "createdieselgenerators:crushing/wood_chip_ladders",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ladder"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_doors": {
+		"id": "createdieselgenerators:crushing/wood_chip_doors",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 15
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_doors"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/gold_wire": {
+		"id": "createdieselgenerators:compat/createaddition/gold_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:gold_wire",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/gold"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/asphalt_block": {
+		"id": "createdieselgenerators:crafting/asphalt_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:asphalt_block",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sand"
+			},
+			{
+				"item": "minecraft:sand"
+			},
+			{
+				"item": "minecraft:sand"
+			},
+			{
+				"item": "minecraft:sand"
+			},
+			{
+				"item": "createdieselgenerators:crude_oil_bucket"
+			},
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:gravel"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/constantan_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/constantan_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_constantan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/constantan"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/large_diesel_engine": {
+		"id": "createdieselgenerators:crafting/large_diesel_engine",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:large_diesel_engine",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "createdieselgenerators:diesel_engine"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"item": "minecraft:polished_blackstone_slab"
+			},
+			[]
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_trapdoors": {
+		"id": "createdieselgenerators:crushing/wood_chip_trapdoors",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 23
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_trapdoors"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/red_concrete": {
+		"id": "createdieselgenerators:mixing/red_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:red_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:red_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/copper_rod": {
+		"id": "createdieselgenerators:compat/createaddition/copper_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:copper_rod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/oil_scanner": {
+		"id": "createdieselgenerators:crafting/oil_scanner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:oil_scanner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "minecraft:clock"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"createdieselgenerators:crafting/andesite_girder": {
+		"id": "createdieselgenerators:crafting/andesite_girder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:andesite_girder",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_fences": {
+		"id": "createdieselgenerators:crushing/wood_chip_fences",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 10
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_fences"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/minecart_coupling": {
+		"id": "createdieselgenerators:compression_molding/minecart_coupling",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:minecart_coupling",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/purple_concrete": {
+		"id": "createdieselgenerators:mixing/purple_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:purple_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:purple_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/zinc_sheet": {
+		"id": "createdieselgenerators:compat/createaddition/zinc_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:zinc_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_waterwheel": {
+		"id": "createdieselgenerators:crushing/wood_chip_waterwheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 63
+		},
+		"ingredients": [
+			{
+				"item": "create:water_wheel"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/track_layers_bag": {
+		"id": "createdieselgenerators:crafting/track_layers_bag",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:track_layers_bag",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:string"
+			},
+			[],
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[]
+		]
+	},
+	"createdieselgenerators:crafting/kelp_handle": {
+		"id": "createdieselgenerators:crafting/kelp_handle",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:kelp_handle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[],
+			[],
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/bucket": {
+		"id": "createdieselgenerators:compression_molding/bucket",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:bucket",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:basin_fermenting/magma_cream": {
+		"id": "createdieselgenerators:basin_fermenting/magma_cream",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:magma_cream",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:slime_ball"
+			}
+		]
+	},
+	"createdieselgenerators:wire_cutting/sticks": {
+		"id": "createdieselgenerators:wire_cutting/sticks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:stick",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"createdieselgenerators:bulk_fermenting/fermentable": {
+		"id": "createdieselgenerators:bulk_fermenting/fermentable",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createdieselgenerators:fermentable"
+			},
+			{
+				"item": "minecraft:bone_meal"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/engine_turbocharger": {
+		"id": "createdieselgenerators:crafting/engine_turbocharger",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:engine_turbocharger",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:propeller"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_chip_wood_stairs": {
+		"id": "createdieselgenerators:crushing/wood_chip_chip_wood_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:chip_wood_stairs"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/gold_rod": {
+		"id": "createdieselgenerators:compat/createaddition/gold_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:gold_rod",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/copper_wire": {
+		"id": "createdieselgenerators:compat/createaddition/copper_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createdieselgenerators:basin_fermenting/dough": {
+		"id": "createdieselgenerators:basin_fermenting/dough",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:dough",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:wheat_flour"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_boats": {
+		"id": "createdieselgenerators:crushing/wood_chip_boats",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 35
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:boats"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/silver_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/silver_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_silver",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/silver"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/biodiesel": {
+		"id": "createdieselgenerators:mixing/biodiesel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createdieselgenerators:bulk_fermenting/lava": {
+		"id": "createdieselgenerators:bulk_fermenting/lava",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:cobblestone"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/bowl": {
+		"id": "createdieselgenerators:compression_molding/bowl",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:bowl",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			}
+		]
+	},
+	"createdieselgenerators:cutting/wood_chips": {
+		"id": "createdieselgenerators:cutting/wood_chips",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"createdieselgenerators:mechanical_crafting/chemcial_sprayer": {
+		"id": "createdieselgenerators:mechanical_crafting/chemcial_sprayer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chemical_sprayer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:kelp_handle"
+			},
+			{
+				"item": "createdieselgenerators:kelp_handle"
+			},
+			[],
+			[],
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "create:fluid_pipe"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/engine_silencer": {
+		"id": "createdieselgenerators:crafting/engine_silencer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:engine_silencer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			[],
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/lighter": {
+		"id": "createdieselgenerators:crafting/lighter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:lighter",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/brass"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_fence_gates": {
+		"id": "createdieselgenerators:crushing/wood_chip_fence_gates",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 19
+		},
+		"ingredients": [
+			{
+				"tag": "forge:fence_gates/wooden"
+			}
+		]
+	},
+	"createdieselgenerators:wire_cutting/sticks_from_ladder": {
+		"id": "createdieselgenerators:wire_cutting/sticks_from_ladder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:stick",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ladder"
+			}
+		]
+	},
+	"createdieselgenerators:compacting/plant_oil": {
+		"id": "createdieselgenerators:compacting/plant_oil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:seeds"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/graphite_electrode": {
+		"id": "createdieselgenerators:compat/immersiveengineering/graphite_electrode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:graphite_electrode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/hop_graphite"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/burner": {
+		"id": "createdieselgenerators:crafting/burner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:burner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:empty_blaze_burner"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/cyan_concrete": {
+		"id": "createdieselgenerators:mixing/cyan_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:cyan_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cyan_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/nickel_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/nickel_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_nickel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/nickel"
+			}
+		]
+	},
+	"createdieselgenerators:basin_fermenting/golden_apple": {
+		"id": "createdieselgenerators:basin_fermenting/golden_apple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:golden_apple",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:apple"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/oil_barrel": {
+		"id": "createdieselgenerators:crafting/oil_barrel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:oil_barrel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:barrels/wooden"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_composter": {
+		"id": "createdieselgenerators:crushing/wood_chip_composter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 27
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:composter"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/redstone_acid": {
+		"id": "createdieselgenerators:compat/immersiveengineering/redstone_acid",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:dusts/redstone"
+			}
+		]
+	},
+	"createdieselgenerators:cutting/chain_mold": {
+		"id": "createdieselgenerators:cutting/chain_mold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:mold",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/steel_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/steel_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/canister": {
+		"id": "createdieselgenerators:crafting/canister",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:canister",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:barrels/wooden"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/steel_wire": {
+		"id": "createdieselgenerators:compat/immersiveengineering/steel_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"createdieselgenerators:crafting/chip_wood_beam": {
+		"id": "createdieselgenerators:crafting/chip_wood_beam",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:chip_wood_beam",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:chip_wood_block"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			}
+		]
+	},
+	"createdieselgenerators:crushing/wood_chip_stairs": {
+		"id": "createdieselgenerators:crushing/wood_chip_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wood_chip",
+			"count": 5
+		},
+		"ingredients": [
+			{
+				"type": "forge:difference",
+				"base": [
+					{
+						"tag": "minecraft:wooden_stairs"
+					},
+					{
+						"item": "minecraft:bamboo_mosaic_stairs"
+					},
+					{
+						"item": "createdieselgenerators:chip_wood_beam"
+					}
+				],
+				"subtracted": {
+					"item": "createdieselgenerators:chip_wood_stairs"
+				}
+			}
+		]
+	},
+	"createdieselgenerators:compat/immersiveengineering/duroplast_sheet": {
+		"id": "createdieselgenerators:compat/immersiveengineering/duroplast_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_duroplast",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createdieselgenerators:hammering/brass_sheet": {
+		"id": "createdieselgenerators:hammering/brass_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:brass_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/brass"
+			}
+		]
+	},
+	"createdieselgenerators:stonecutting/asphalt_slab": {
+		"id": "createdieselgenerators:stonecutting/asphalt_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:asphalt_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/asphalt_block": {
+		"id": "createdieselgenerators:mixing/asphalt_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:asphalt_block",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:sand"
+			}
+		]
+	},
+	"createdieselgenerators:distillation/superheated_crude_oil": {
+		"id": "createdieselgenerators:distillation/superheated_crude_oil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createdieselgenerators:crafting/wire_cutters": {
+		"id": "createdieselgenerators:crafting/wire_cutters",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:wire_cutters",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[]
+		]
+	},
+	"createdieselgenerators:crafting/entity_filter": {
+		"id": "createdieselgenerators:crafting/entity_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:entity_filter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			}
+		]
+	},
+	"createdieselgenerators:compat/createaddition/iron_wire": {
+		"id": "createdieselgenerators:compat/createaddition/iron_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:iron_wire",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/blue_concrete": {
+		"id": "createdieselgenerators:mixing/blue_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:blue_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blue_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:compression_molding/stick": {
+		"id": "createdieselgenerators:compression_molding/stick",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:stick",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			},
+			{
+				"item": "createdieselgenerators:wood_chip"
+			}
+		]
+	},
+	"createdieselgenerators:mechanical_crafting/pumpjack_crank": {
+		"id": "createdieselgenerators:mechanical_crafting/pumpjack_crank",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:pumpjack_crank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/pink_concrete": {
+		"id": "createdieselgenerators:mixing/pink_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:pink_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:pink_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:cutting/bar_mold": {
+		"id": "createdieselgenerators:cutting/bar_mold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:mold",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createdieselgenerators:bulk_fermenting/pulp": {
+		"id": "createdieselgenerators:bulk_fermenting/pulp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:pulp",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "create:pulpifiable"
+			},
+			{
+				"tag": "create:pulpifiable"
+			},
+			{
+				"tag": "create:pulpifiable"
+			},
+			{
+				"tag": "create:pulpifiable"
+			}
+		]
+	},
+	"createdieselgenerators:hammering/gold_sheet": {
+		"id": "createdieselgenerators:hammering/gold_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:golden_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"createdieselgenerators:stonecutting/asphalt_stairs": {
+		"id": "createdieselgenerators:stonecutting/asphalt_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createdieselgenerators:asphalt_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createdieselgenerators:asphalt_block"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/lime_concrete": {
+		"id": "createdieselgenerators:mixing/lime_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:lime_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:lime_concrete_powder"
+			}
+		]
+	},
+	"createdieselgenerators:mixing/white_concrete": {
+		"id": "createdieselgenerators:mixing/white_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:white_concrete_powder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:white_concrete_powder"
+			}
+		]
+	}
+}

@@ -1,0 +1,557 @@
+{
+	"ironfurnaces:allthemodium_furnace": {
+		"id": "ironfurnaces:allthemodium_furnace",
+		"display_name": "Allthemodium Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/allthemodium",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"ironfurnaces:augment_blasting": {
+		"id": "ironfurnaces:augment_blasting",
+		"display_name": "Augment: Blasting",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:augment_factory": {
+		"id": "ironfurnaces:augment_factory",
+		"display_name": "Augment: Factory",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:augment_fuel": {
+		"id": "ironfurnaces:augment_fuel",
+		"display_name": "Augment: Fuel Efficiency",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:augment_generator": {
+		"id": "ironfurnaces:augment_generator",
+		"display_name": "Augment: Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:augment_smoking": {
+		"id": "ironfurnaces:augment_smoking",
+		"display_name": "Augment: Smoking",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:augment_speed": {
+		"id": "ironfurnaces:augment_speed",
+		"display_name": "Augment: Speed",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:copper_furnace": {
+		"id": "ironfurnaces:copper_furnace",
+		"display_name": "Copper Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/copper",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:crystal_furnace": {
+		"id": "ironfurnaces:crystal_furnace",
+		"display_name": "Crystal Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/crystal",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:diamond_furnace": {
+		"id": "ironfurnaces:diamond_furnace",
+		"display_name": "Diamond Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/diamond",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:emerald_furnace": {
+		"id": "ironfurnaces:emerald_furnace",
+		"display_name": "Emerald Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/emerald",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:gold_furnace": {
+		"id": "ironfurnaces:gold_furnace",
+		"display_name": "Golden Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/gold",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:heater": {
+		"id": "ironfurnaces:heater",
+		"display_name": "Wireless Heat Transmitter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:iron_furnace": {
+		"id": "ironfurnaces:iron_furnace",
+		"display_name": "Iron Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces",
+			"forge:furnaces/iron"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:item_copy": {
+		"id": "ironfurnaces:item_copy",
+		"display_name": "Furnace Settings Linker",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:item_heater": {
+		"id": "ironfurnaces:item_heater",
+		"display_name": "Wireless Heat Receiver",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:item_spooky": {
+		"id": "ironfurnaces:item_spooky",
+		"display_name": "Furnace Spooka-lator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:item_xmas": {
+		"id": "ironfurnaces:item_xmas",
+		"display_name": "Furnace Wrapping Papers",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:million_furnace": {
+		"id": "ironfurnaces:million_furnace",
+		"display_name": "Rainbow Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces",
+			"forge:furnaces/rainbow"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:netherite_furnace": {
+		"id": "ironfurnaces:netherite_furnace",
+		"display_name": "Netherite Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/netherite",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:obsidian_furnace": {
+		"id": "ironfurnaces:obsidian_furnace",
+		"display_name": "Obsidian Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/obsidian",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:rainbow_coal": {
+		"id": "ironfurnaces:rainbow_coal",
+		"display_name": "Rainbow Coal",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"ironfurnaces:rainbow_core": {
+		"id": "ironfurnaces:rainbow_core",
+		"display_name": "Rainbow Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:rainbow_plating": {
+		"id": "ironfurnaces:rainbow_plating",
+		"display_name": "Rainbow Plating",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:silver_furnace": {
+		"id": "ironfurnaces:silver_furnace",
+		"display_name": "Silver Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/silver",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:unobtainium_furnace": {
+		"id": "ironfurnaces:unobtainium_furnace",
+		"display_name": "Unobtainium Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/unobtainium",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"ironfurnaces:upgrade_allthemodium": {
+		"id": "ironfurnaces:upgrade_allthemodium",
+		"display_name": "Netherite to Allthemodium Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"ironfurnaces:upgrade_copper": {
+		"id": "ironfurnaces:upgrade_copper",
+		"display_name": "Stone to Copper Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_crystal": {
+		"id": "ironfurnaces:upgrade_crystal",
+		"display_name": "Diamond to Crystal Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_diamond": {
+		"id": "ironfurnaces:upgrade_diamond",
+		"display_name": "Gold to Diamond Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_emerald": {
+		"id": "ironfurnaces:upgrade_emerald",
+		"display_name": "Diamond to Emerald Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_gold": {
+		"id": "ironfurnaces:upgrade_gold",
+		"display_name": "Iron to Gold Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_gold2": {
+		"id": "ironfurnaces:upgrade_gold2",
+		"display_name": "Silver to Gold Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_iron": {
+		"id": "ironfurnaces:upgrade_iron",
+		"display_name": "Stone to Iron Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_iron2": {
+		"id": "ironfurnaces:upgrade_iron2",
+		"display_name": "Copper to Iron Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_netherite": {
+		"id": "ironfurnaces:upgrade_netherite",
+		"display_name": "Obsidian to Netherite Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_obsidian": {
+		"id": "ironfurnaces:upgrade_obsidian",
+		"display_name": "Emerald to Obsidian Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_obsidian2": {
+		"id": "ironfurnaces:upgrade_obsidian2",
+		"display_name": "Crystal to Obsidian Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_silver": {
+		"id": "ironfurnaces:upgrade_silver",
+		"display_name": "Copper to Silver Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_silver2": {
+		"id": "ironfurnaces:upgrade_silver2",
+		"display_name": "Iron to Silver Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"ironfurnaces:upgrade_unobtainium": {
+		"id": "ironfurnaces:upgrade_unobtainium",
+		"display_name": "Vibranium to Unobtainium Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"ironfurnaces:upgrade_vibranium": {
+		"id": "ironfurnaces:upgrade_vibranium",
+		"display_name": "Allthemodium to Vibranium Furnace Upgrade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"ironfurnaces:vibranium_furnace": {
+		"id": "ironfurnaces:vibranium_furnace",
+		"display_name": "Vibranium Furnace",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:furnaces/vibranium",
+			"forge:furnaces"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	}
+}

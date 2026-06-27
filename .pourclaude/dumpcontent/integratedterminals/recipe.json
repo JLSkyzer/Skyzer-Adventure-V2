@@ -1,0 +1,132 @@
+{
+	"integratedterminals:mechanical_drying_basin/menril_glass": {
+		"id": "integratedterminals:mechanical_drying_basin/menril_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:menril_glass",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"integratedterminals:crafting/part_terminal_storage": {
+		"id": "integratedterminals:crafting/part_terminal_storage",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:part_terminal_storage",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			{
+				"item": "integratedterminals:menril_glass"
+			},
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			},
+			{
+				"item": "integrateddynamics:part_display_panel"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			},
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			[],
+			{
+				"tag": "forge:dusts/glowstone"
+			}
+		]
+	},
+	"integratedterminals:crafting/part_terminal_crafting_job": {
+		"id": "integratedterminals:crafting/part_terminal_crafting_job",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:part_terminal_crafting_job",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			{
+				"item": "integratedterminals:menril_glass"
+			},
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			[],
+			{
+				"item": "integrateddynamics:part_display_panel"
+			},
+			[],
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "forge:dusts/glowstone"
+			}
+		]
+	},
+	"integratedterminals:drying_basin/menril_glass": {
+		"id": "integratedterminals:drying_basin/menril_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:menril_glass",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"integratedterminals:drying_basin/chorus_glass": {
+		"id": "integratedterminals:drying_basin/chorus_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:chorus_glass",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"integratedterminals:mechanical_drying_basin/chorus_glass": {
+		"id": "integratedterminals:mechanical_drying_basin/chorus_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:chorus_glass",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"integratedterminals:crafting/terminal_storage_portable": {
+		"id": "integratedterminals:crafting/terminal_storage_portable",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedterminals:terminal_storage_portable",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integratedterminals:part_terminal_storage"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			}
+		]
+	}
+}

@@ -1,0 +1,1765 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "botania_debut"
+	group: "1002000000000000"
+	icon: "botania:lexicon"
+	id: "2008000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Botania is a magic mod centered around flowers and mana."
+				""
+				"The ancient civilization used this floral magic as its primary energy source."
+				""
+				"Start by finding a Mystical Flower — they grow naturally in most biomes."
+			]
+			id: "3008000000000001"
+			rewards: [
+				{
+					id: "5008000000000001"
+					item: "botania:lexicon"
+					type: "item"
+				}
+				{
+					id: "5008000000000002"
+					item: "botania:flower_bag"
+					type: "item"
+				}
+				{
+					id: "5008000000000003"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4008000000000001"
+				item: "botania:white_mystical_flower"
+				type: "item"
+			}]
+			title: "Welcome to Botania"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000010"
+			optional: true
+			rewards: [{
+				id: "5008000000000010"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000010"
+				item: "botania:white_mystical_flower"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000011"
+			optional: true
+			rewards: [{
+				id: "5008000000000011"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000011"
+				item: "botania:orange_mystical_flower"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000012"
+			optional: true
+			rewards: [{
+				id: "5008000000000012"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000012"
+				item: "botania:magenta_mystical_flower"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000013"
+			optional: true
+			rewards: [{
+				id: "5008000000000013"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000013"
+				item: "botania:light_blue_mystical_flower"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000014"
+			optional: true
+			rewards: [{
+				id: "5008000000000014"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000014"
+				item: "botania:yellow_mystical_flower"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000015"
+			optional: true
+			rewards: [{
+				id: "5008000000000015"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000015"
+				item: "botania:lime_mystical_flower"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000016"
+			optional: true
+			rewards: [{
+				id: "5008000000000016"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000016"
+				item: "botania:pink_mystical_flower"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000017"
+			optional: true
+			rewards: [{
+				id: "5008000000000017"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000017"
+				item: "botania:gray_mystical_flower"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000018"
+			optional: true
+			rewards: [{
+				id: "5008000000000018"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000018"
+				item: "botania:light_gray_mystical_flower"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000019"
+			optional: true
+			rewards: [{
+				id: "5008000000000019"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000019"
+				item: "botania:cyan_mystical_flower"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000001A"
+			optional: true
+			rewards: [{
+				id: "500800000000001A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000001A"
+				item: "botania:purple_mystical_flower"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000001B"
+			optional: true
+			rewards: [{
+				id: "500800000000001B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000001B"
+				item: "botania:blue_mystical_flower"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000001C"
+			optional: true
+			rewards: [{
+				id: "500800000000001C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000001C"
+				item: "botania:brown_mystical_flower"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000001D"
+			optional: true
+			rewards: [{
+				id: "500800000000001D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000001D"
+				item: "botania:red_mystical_flower"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000001E"
+			optional: true
+			rewards: [{
+				id: "500800000000001E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000001E"
+				item: "botania:green_mystical_flower"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000001F"
+			optional: true
+			rewards: [{
+				id: "500800000000001F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000001F"
+				item: "botania:black_mystical_flower"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3008000000000001"]
+			description: [
+				"The Petal Apothecary is Botania's crafting station for functional flowers."
+				""
+				"Fill it with water, then throw petals and other ingredients to craft flowers."
+				""
+				"Craft it from Cobblestone and any Mystical Flower petals."
+			]
+			id: "3008000000000020"
+			rewards: [{
+				id: "5008000000000020"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4D032850DE7DC390"
+				item: "botania:apothecary_default"
+				type: "item"
+			}]
+			title: "Petal Apothecary"
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000020"]
+			description: [
+				"The Pure Daisy transforms blocks placed adjacent to it over time."
+				""
+				"Stone → Livingrock | Wood → Livingwood"
+				""
+				"Craft it from 4 White Petals in the Petal Apothecary."
+			]
+			id: "3008000000000021"
+			rewards: [
+				{
+					id: "5008000000000021"
+					item: "botania:pure_daisy"
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					id: "5008000000000022"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "4008000000000021"
+				item: "botania:pure_daisy"
+				type: "item"
+			}]
+			title: "First Functional Flower"
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000021"]
+			description: [
+				"Place Stone blocks adjacent to a Pure Daisy."
+				""
+				"After a few seconds, it will transform into Livingrock."
+				""
+				"Livingrock is the primary building material for Botania."
+			]
+			id: "3008000000000022"
+			rewards: [
+				{
+					count: 8
+					id: "5008000000000023"
+					item: "botania:living_rock"
+					random_bonus: 8
+					type: "item"
+				}
+				{
+					id: "5008000000000024"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "41DCC3C03B7ABA8F"
+				item: { Count: 8, id: "botania:livingrock" }
+				type: "item"
+			}]
+			title: "Livingrock"
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3008000000000021"]
+			description: [
+				"Place Oak Logs adjacent to a Pure Daisy."
+				""
+				"It will transform them into Livingwood over time."
+				""
+				"Livingwood is used to craft the Mana Spreader and other Botania items."
+			]
+			id: "3008000000000023"
+			rewards: [
+				{
+					count: 4
+					id: "5008000000000025"
+					item: "minecraft:oak_log"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					id: "5008000000000026"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4008000000000023"
+				item: "botania:livingwood_log"
+				type: "item"
+			}]
+			title: "Livingwood"
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3008000000000022"]
+			description: [
+				"The Mana Pool is the central storage for Botania's energy: Mana."
+				""
+				"Place it near your flowers and spreaders."
+				""
+				"It holds up to 1,000,000 mana — use multiple pools for larger operations."
+			]
+			id: "3008000000000024"
+			min_width: 250
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5008000000000027"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "64D7494AA13A9DFD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [
+				{
+					id: "4008000000000024"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+				{
+					id: "4008000000000025"
+					item: "botania:endoflame"
+					type: "item"
+				}
+			]
+			title: "Mana Pool  Flowers"
+			x: 9.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["3008000000000023"]
+			description: [
+				"The Wand of the Forest is Botania's multi-tool."
+				""
+				"Use it to bind spreaders to pools, check mana levels, and configure flowers."
+				""
+				"Right-click to swap between Function Mode and Bind Mode."
+			]
+			id: "3008000000000025"
+			min_width: 250
+			rewards: [{
+				id: "5008000000000028"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "4008000000000026"
+				item: {
+					Count: 1
+					id: "botania:twig_wand"
+					tag: {
+						color1: 0
+						color2: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Wand of the Forest"
+			x: 9.0d
+			y: 3.2d
+		}
+		{
+			dependencies: ["3008000000000025"]
+			description: [
+				"The Mana Spreader fires a beam of mana toward a Mana Pool."
+				""
+				"Use the Wand of the Forest in Bind Mode to link it to a pool."
+				""
+				"Place it facing the Mana Pool for best efficiency."
+			]
+			id: "3008000000000026"
+			rewards: [{
+				id: "5008000000000029"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "4008000000000027"
+				item: "botania:mana_spreader"
+				type: "item"
+			}]
+			title: "Directing Mana"
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			description: [
+				"The Endoflame burns solid fuel (coal, wood) to produce mana 24/7."
+				""
+				"It's one of the most reliable early generators."
+				""
+				"Automate coal input with a Modular Router or Create funnel for constant production."
+			]
+			id: "3008000000000027"
+			rewards: [
+				{
+					id: "500800000000002A"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					id: "500800000000002B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "400800000000002A"
+				item: "botania:endoflame"
+				type: "item"
+			}]
+			title: "Burning Items"
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			description: [
+				"The Hydroangeas absorbs adjacent water source blocks to generate mana."
+				""
+				"Place it next to a water source — it will consume water and produce mana."
+				""
+				"Pair it with a sink to keep water flowing infinitely."
+			]
+			id: "3008000000000028"
+			rewards: [
+				{
+					id: "500800000000002C"
+					item: "botania:hydroangeas"
+					type: "item"
+				}
+				{
+					id: "500800000000002D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "400800000000002C"
+				item: "botania:hydroangeas"
+				type: "item"
+			}]
+			title: "Water Mana"
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			description: [
+				"The Gourmaryllis eats food dropped on top of it to generate mana."
+				""
+				"Higher-quality food = more mana. Feed it cooked meals for best results."
+				""
+				"Tip: alternating different food items prevents efficiency loss."
+			]
+			id: "3008000000000029"
+			optional: true
+			rewards: [{
+				id: "500800000000002E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000002E"
+				item: "botania:gourmaryllis"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000002A"
+			optional: true
+			rewards: [{
+				id: "500800000000002F"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000002F"
+				item: "botania:dandelifeon"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000002B"
+			optional: true
+			rewards: [{
+				id: "5008000000000030"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000030"
+				item: "botania:entropinnyum"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000002C"
+			optional: true
+			rewards: [{
+				id: "5008000000000031"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000031"
+				item: "botania:kekimurus"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000002D"
+			optional: true
+			rewards: [{
+				id: "5008000000000032"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000032"
+				item: "botania:munchdew"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000002E"
+			optional: true
+			rewards: [{
+				id: "5008000000000033"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000033"
+				item: "botania:narslimmus"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300800000000002F"
+			optional: true
+			rewards: [{
+				id: "5008000000000034"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000034"
+				item: "botania:rafflowsia"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000030"
+			optional: true
+			rewards: [{
+				id: "5008000000000035"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000035"
+				item: "botania:rosa_arcana"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000031"
+			optional: true
+			rewards: [{
+				id: "5008000000000036"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000036"
+				item: "botania:thermalily"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000032"
+			optional: true
+			rewards: [{
+				id: "5008000000000037"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000037"
+				item: "botania:manastar"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3008000000000024"]
+			description: [
+				"The Floral Fertilizer creates mystical flowers on the ground around it."
+				""
+				"Craft it from Bone Meal + petals in a crafting table."
+				""
+				"Useful for quickly populating an area with mystical flowers."
+			]
+			hide_until_deps_visible: false
+			id: "3008000000000033"
+			rewards: [{
+				id: "5008000000000038"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "4008000000000038"
+				item: "botania:fertilizer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"3008000000000026"
+				"3008000000000024"
+			]
+			description: [
+				"With mana flowing into your pool, you can begin Mana Infusion."
+				""
+				"Drop items into a Mana Pool with enough mana to transform them."
+				""
+				"Key materials: Manasteel, Mana Pearl, Mana Diamond, Mana String."
+			]
+			id: "3008000000000034"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5008000000000039"
+					table_id: 792633534417207298L
+					type: "random"
+				}
+				{
+					id: "123CAFA0AB50DECC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4008000000000039"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			title: "Creating Mana Resources"
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			description: [
+				"Manasteel is the first metal infused with mana."
+				""
+				"Drop Iron Ingots into a full Mana Pool to create Manasteel."
+				""
+				"It's the base material for Botania tools and armor."
+			]
+			id: "3008000000000035"
+			rewards: [
+				{
+					count: 4
+					id: "500800000000003A"
+					item: "botania:manasteel_ingot"
+					type: "item"
+				}
+				{
+					id: "500800000000003B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400800000000003A"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			title: "Manasteel"
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3008000000000035"]
+			id: "3008000000000036"
+			optional: true
+			rewards: [{
+				id: "500800000000003C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "400800000000003C"
+				item: {
+					Count: 1
+					id: "botania:manasteel_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3008000000000035"]
+			id: "3008000000000037"
+			optional: true
+			rewards: [{
+				id: "500800000000003D"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "400800000000003D"
+				item: {
+					Count: 1
+					id: "botania:manasteel_pick"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3008000000000035"]
+			id: "3008000000000038"
+			optional: true
+			rewards: [{
+				id: "500800000000003E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "400800000000003E"
+				item: {
+					Count: 1
+					id: "botania:manasteel_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3008000000000035"]
+			id: "3008000000000039"
+			optional: true
+			rewards: [{
+				id: "500800000000003F"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "400800000000003F"
+				item: {
+					Count: 1
+					id: "botania:manasteel_shovel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3008000000000035"]
+			id: "300800000000003A"
+			optional: true
+			rewards: [{
+				id: "5008000000000040"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4008000000000040"
+				item: {
+					Count: 1
+					id: "botania:manasteel_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3008000000000035"]
+			description: [
+				"Craft the full Manasteel armor set."
+				""
+				"Manasteel armor absorbs mana from your Mana Tablet to repair itself automatically."
+				""
+				"Keep your tablet full for self-repairing protection."
+			]
+			id: "300800000000003B"
+			rewards: [{
+				id: "5008000000000041"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					id: "4008000000000041"
+					item: {
+						Count: 1
+						id: "botania:manasteel_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4008000000000042"
+					item: {
+						Count: 1
+						id: "botania:manasteel_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4008000000000043"
+					item: {
+						Count: 1
+						id: "botania:manasteel_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4008000000000044"
+					item: {
+						Count: 1
+						id: "botania:manasteel_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Manasteel Armor"
+			x: 12.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			description: [
+				"The Mana Tablet stores mana in item form for portable use."
+				""
+				"Tools and armor draw mana from it automatically when in your inventory."
+				""
+				"Upgrade to a Band of Mana for wearable mana storage."
+			]
+			id: "300800000000003C"
+			rewards: [{
+				id: "5008000000000042"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4008000000000045"
+				item: "botania:mana_tablet"
+				type: "item"
+			}]
+			title: "Portable Mana"
+			x: 9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["300800000000003C"]
+			description: [
+				"The Band of Mana is worn in an accessory slot and stores mana."
+				""
+				"It automatically keeps your tools and armor topped up."
+				""
+				"Upgrade to Greater Band of Mana for much more capacity."
+			]
+			id: "300800000000003D"
+			rewards: [{
+				id: "5008000000000043"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4008000000000046"
+				item: "botania:mana_ring"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300800000000003D"]
+			id: "300800000000003E"
+			rewards: [{
+				id: "5008000000000044"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4008000000000047"
+				item: "botania:mana_ring_greater"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			description: [
+				"Functional flowers use mana to perform tasks — they don't generate it."
+				""
+				"The Hopperhock automatically collects items in its range into adjacent chests."
+				""
+				"Great for automated collection from farms and machines."
+			]
+			id: "300800000000003F"
+			optional: true
+			rewards: [{
+				id: "5008000000000045"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000048"
+				item: "botania:hopperhock"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000040"
+			optional: true
+			rewards: [{
+				id: "5008000000000046"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4008000000000049"
+				item: "botania:rannuncarpus"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000041"
+			optional: true
+			rewards: [{
+				id: "5008000000000047"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000004A"
+				item: "botania:orechid"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000042"
+			optional: true
+			rewards: [{
+				id: "5008000000000048"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000004B"
+				item: "botania:bellethorn"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000043"
+			optional: true
+			rewards: [{
+				id: "5008000000000049"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000004C"
+				item: "botania:agricarnation"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000044"
+			optional: true
+			rewards: [{
+				id: "500800000000004A"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000004D"
+				item: "botania:jaded_amaranthus"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3008000000000034"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3008000000000045"
+			optional: true
+			rewards: [{
+				id: "500800000000004B"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			tasks: [{
+				id: "400800000000004E"
+				item: "botania:pollidisiac"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3008000000000026"]
+			description: [
+				"The Runic Altar converts Livingrock and other materials into Runes."
+				""
+				"Runes are the foundation of all advanced Botania crafting."
+				""
+				"Start with the 4 Elemental Runes: Fire, Water, Earth, Air."
+			]
+			id: "3008000000000046"
+			min_width: 300
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500800000000004C"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "51044E0EE5BB9605"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "400800000000004F"
+					item: "botania:runic_altar"
+					type: "item"
+				}
+				{
+					id: "4008000000000050"
+					item: "botania:rune_water"
+					type: "item"
+				}
+			]
+			title: "Creating Runes"
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3008000000000046"]
+			description: [
+				"Craft all 4 Elemental Runes: Fire, Water, Earth, and Air."
+				""
+				"These are the prerequisites for all higher-tier runes and crafting."
+			]
+			id: "3008000000000047"
+			rewards: [{
+				id: "5008000000000051"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "4008000000000051"
+					item: "botania:rune_fire"
+					type: "item"
+				}
+				{
+					id: "4008000000000052"
+					item: "botania:rune_water"
+					type: "item"
+				}
+				{
+					id: "4008000000000053"
+					item: "botania:rune_earth"
+					type: "item"
+				}
+				{
+					id: "4008000000000054"
+					item: "botania:rune_air"
+					type: "item"
+				}
+			]
+			title: "The 4 Elements"
+			x: 14.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3008000000000047"]
+			description: [
+				"Craft all 4 Season Runes: Spring, Summer, Autumn, Winter."
+				""
+				"They require the Elemental Runes and advanced materials."
+				""
+				"Season Runes are needed for Terrasteel and the Elven Gateway."
+			]
+			id: "3008000000000048"
+			rewards: [{
+				id: "5008000000000052"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "4008000000000055"
+					item: "botania:rune_spring"
+					type: "item"
+				}
+				{
+					id: "4008000000000056"
+					item: "botania:rune_summer"
+					type: "item"
+				}
+				{
+					id: "4008000000000057"
+					item: "botania:rune_autumn"
+					type: "item"
+				}
+				{
+					id: "4008000000000058"
+					item: "botania:rune_winter"
+					type: "item"
+				}
+			]
+			title: "The 4 Seasons"
+			x: 16.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3008000000000048"]
+			description: [
+				"Terrasteel is the pinnacle metal of Botania."
+				""
+				"Combine Manasteel + Mana Diamond + Mana Pearl on a Terrestrial Agglomeration Plate."
+				""
+				"A full Mana Pool + the Season Runes placed on Livingrock around the plate are required."
+			]
+			icon: "botania:terrasteel_ingot"
+			id: "3008000000000049"
+			min_width: 350
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5008000000000053"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "5008000000000054"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+				{
+					id: "5008000000000055"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4008000000000059"
+					item: "botania:terra_plate"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "400800000000005A"
+					item: "botania:terrasteel_ingot"
+					type: "item"
+				}
+			]
+			title: "Terrasteel"
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3008000000000049"]
+			description: [
+				"The Terrasteel armor set is the best Botania can offer."
+				""
+				"Each piece provides set bonuses when fully equipped."
+				""
+				"The full set grants you the Aura of Terrestrial — a healing aura."
+			]
+			id: "300800000000004A"
+			rewards: [{
+				id: "500800000000005B"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "400800000000005B"
+					item: {
+						Count: 1
+						id: "botania:terrasteel_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400800000000005C"
+					item: {
+						Count: 1
+						id: "botania:terrasteel_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400800000000005D"
+					item: {
+						Count: 1
+						id: "botania:terrasteel_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400800000000005E"
+					item: {
+						Count: 1
+						id: "botania:terrasteel_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Terrasteel Armor"
+			x: 18.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3008000000000049"]
+			description: [
+				"The Terra Shatterer is a super-pickaxe powered by mana."
+				""
+				"It mines in a 3x3 area when fully charged — upgradeable to 5x5 and 7x7."
+				""
+				"Keep your Mana Tablet full to mine entire mountains instantly."
+			]
+			id: "300800000000004B"
+			min_width: 300
+			rewards: [{
+				id: "500800000000005C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400800000000005F"
+				item: {
+					Count: 1
+					id: "botania:terra_pick"
+					tag: {
+						Damage: 0
+						mana: 9999
+					}
+				}
+				type: "item"
+			}]
+			title: "Terra Shatterer"
+			x: 20.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3008000000000049"]
+			description: [
+				"The Terra Blade is the ultimate sword of Botania."
+				""
+				"It fires projectiles of condensed mana that deal massive damage."
+				""
+				"Craft it from Manasteel Sword + Terra Shatterer + Elementium Sword."
+			]
+			id: "300800000000004C"
+			rewards: [{
+				id: "500800000000005D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4008000000000060"
+				item: {
+					Count: 1
+					id: "botania:terra_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Terra Blade"
+			x: 18.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3008000000000049"]
+			description: [
+				"The Elven Gateway Core opens a portal to Alfheim."
+				""
+				"Once activated, trade resources with the Elves to receive unique materials."
+				""
+				"Start trading: throw Manasteel and Mana Diamond into the portal."
+			]
+			id: "300800000000004D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500800000000005E"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "2BFCF996E213B6C8"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "4008000000000061"
+				item: "botania:alfheim_portal"
+				type: "item"
+			}]
+			title: "Gateway to Alfheim"
+			x: 22.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["300800000000004D"]
+			description: [
+				"Dragonstone is the rarest material in Botania."
+				""
+				"It's only obtainable by trading with the Elves through the Gateway."
+				""
+				"Send them valuable resources and receive Dragonstone in return."
+			]
+			id: "300800000000004E"
+			rewards: [
+				{
+					count: 2
+					id: "500800000000005F"
+					item: "botania:dragonstone"
+					type: "item"
+				}
+				{
+					id: "5008000000000060"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "4008000000000062"
+				item: "botania:dragonstone"
+				type: "item"
+			}]
+			title: "Elven Trade"
+			x: 24.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"300800000000004E"
+				"300800000000004B"
+				"300800000000004C"
+			]
+			description: [
+				"You have mastered the floral magic of Botania!"
+				""
+				"Mana flows through your fields, Terrasteel fills your forge,"
+				"and the Elves recognize your mastery."
+				""
+				"The ancient civilization's first pillar has been restored."
+			]
+			icon: "botania:terrasteel_ingot"
+			id: "300800000000004F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5008000000000061"
+					table_id: 720575940379279365L
+					type: "random"
+				}
+				{
+					id: "5008000000000062"
+					item: "botania:gaia_head"
+					type: "item"
+				}
+				{
+					id: "5008000000000063"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			size: 2.5d
+			tasks: [{
+				id: "4008000000000063"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			title: "Grand Mage of Nature"
+			x: 26.5d
+			y: 1.0d
+		}
+	]
+	title: "§d✦ Botania"
+}

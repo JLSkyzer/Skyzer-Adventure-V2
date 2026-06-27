@@ -1,0 +1,2138 @@
+{
+	"born_in_chaos_v1:argillite_lamp": {
+		"id": "born_in_chaos_v1:argillite_lamp",
+		"display_name": "Argillite Lamp",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite": {
+		"id": "born_in_chaos_v1:black_argillite",
+		"display_name": "Black Argillite",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick": {
+		"id": "born_in_chaos_v1:black_argillite_brick",
+		"display_name": "Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_n": {
+		"id": "born_in_chaos_v1:black_argillite_brick_n",
+		"display_name": "§4Cursed Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_slab": {
+		"id": "born_in_chaos_v1:black_argillite_brick_slab",
+		"display_name": "Black Argillite Brick Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_slab_n": {
+		"id": "born_in_chaos_v1:black_argillite_brick_slab_n",
+		"display_name": "§4Cursed Black Argillite Brick Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_stairs": {
+		"id": "born_in_chaos_v1:black_argillite_brick_stairs",
+		"display_name": "Black Argillite Brick Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_stairs_n": {
+		"id": "born_in_chaos_v1:black_argillite_brick_stairs_n",
+		"display_name": "§4Cursed Black Argillite Brick Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_wall": {
+		"id": "born_in_chaos_v1:black_argillite_brick_wall",
+		"display_name": "Black Argillite Brick Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_brick_wall_n": {
+		"id": "born_in_chaos_v1:black_argillite_brick_wall_n",
+		"display_name": "§4Cursed Black Argillite Brick Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_button": {
+		"id": "born_in_chaos_v1:black_argillite_button",
+		"display_name": "Black Argillite Button",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_column": {
+		"id": "born_in_chaos_v1:black_argillite_column",
+		"display_name": "Black Argillite Column",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_column_n": {
+		"id": "born_in_chaos_v1:black_argillite_column_n",
+		"display_name": "§4Cursed Black Argillite Column",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_column_slab": {
+		"id": "born_in_chaos_v1:black_argillite_column_slab",
+		"display_name": "Black Argillite Column Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_column_slab_n": {
+		"id": "born_in_chaos_v1:black_argillite_column_slab_n",
+		"display_name": "§4Cursed Black Argillite Column Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_n": {
+		"id": "born_in_chaos_v1:black_argillite_n",
+		"display_name": "§4Cursed Black Argillite",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_slab": {
+		"id": "born_in_chaos_v1:black_argillite_slab",
+		"display_name": "Black Argillite Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_slab_n": {
+		"id": "born_in_chaos_v1:black_argillite_slab_n",
+		"display_name": "§4Cursed Black Argillite Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_stairs": {
+		"id": "born_in_chaos_v1:black_argillite_stairs",
+		"display_name": "Black Argillite Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_stairs_n": {
+		"id": "born_in_chaos_v1:black_argillite_stairs_n",
+		"display_name": "§4Cursed Black Argillite Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_wall": {
+		"id": "born_in_chaos_v1:black_argillite_wall",
+		"display_name": "Black Argillite Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillite_wall_n": {
+		"id": "born_in_chaos_v1:black_argillite_wall_n",
+		"display_name": "§4Cursed Black Argillite Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:black_argillitepressureplate": {
+		"id": "born_in_chaos_v1:black_argillitepressureplate",
+		"display_name": "Black Argillite Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:bundle_of_bones": {
+		"id": "born_in_chaos_v1:bundle_of_bones",
+		"display_name": "Bundle of Bones",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:c_black_argillite_brick_n": {
+		"id": "born_in_chaos_v1:c_black_argillite_brick_n",
+		"display_name": "§4Cursed Cracked Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:carved_black_argillite": {
+		"id": "born_in_chaos_v1:carved_black_argillite",
+		"display_name": "Carved Black Argillite",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:carved_black_argillite_n": {
+		"id": "born_in_chaos_v1:carved_black_argillite_n",
+		"display_name": "§4Cursed Carved Black Argillite",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:chipped_black_argillite_brick": {
+		"id": "born_in_chaos_v1:chipped_black_argillite_brick",
+		"display_name": "Cracked Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:closed_hound_trap": {
+		"id": "born_in_chaos_v1:closed_hound_trap",
+		"display_name": "§6Closed Hound Trap",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 14.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:cobweb_cover": {
+		"id": "born_in_chaos_v1:cobweb_cover",
+		"display_name": "Cobweb Cover",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:creepy_nutcracker": {
+		"id": "born_in_chaos_v1:creepy_nutcracker",
+		"display_name": "Creepy Nutcracker",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:cultivated_pumpkin": {
+		"id": "born_in_chaos_v1:cultivated_pumpkin",
+		"display_name": "Cultivated Pumpkin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:cursed_scarlet_ornate_glass_pane": {
+		"id": "born_in_chaos_v1:cursed_scarlet_ornate_glass_pane",
+		"display_name": "§4Cursed Scarlet Ornate Glass Pane",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:dark_grid": {
+		"id": "born_in_chaos_v1:dark_grid",
+		"display_name": "Dark Grid",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:dark_ice": {
+		"id": "born_in_chaos_v1:dark_ice",
+		"display_name": "Dark Ice",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:dark_metal_block": {
+		"id": "born_in_chaos_v1:dark_metal_block",
+		"display_name": "Dark Metal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:dark_metal_deposit": {
+		"id": "born_in_chaos_v1:dark_metal_deposit",
+		"display_name": "Dark Metal Deposit",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:dark_stained_glass": {
+		"id": "born_in_chaos_v1:dark_stained_glass",
+		"display_name": "Ornate Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:dark_stained_glass_panel": {
+		"id": "born_in_chaos_v1:dark_stained_glass_panel",
+		"display_name": "Ornate Glass Pane",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:evil_carved_pumpkin": {
+		"id": "born_in_chaos_v1:evil_carved_pumpkin",
+		"display_name": "Evil Carved Pumpkin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:fel_soil": {
+		"id": "born_in_chaos_v1:fel_soil",
+		"display_name": "§aFel Soil",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:fel_soil_destructible": {
+		"id": "born_in_chaos_v1:fel_soil_destructible",
+		"display_name": "§aFel Soil",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:fired_black_argillite": {
+		"id": "born_in_chaos_v1:fired_black_argillite",
+		"display_name": "Fired Black Argillite",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:fired_black_argillite_n": {
+		"id": "born_in_chaos_v1:fired_black_argillite_n",
+		"display_name": "§4Cursed Fired Black Argillite",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:flaming_evil_pumpkin": {
+		"id": "born_in_chaos_v1:flaming_evil_pumpkin",
+		"display_name": "Flaming Evil Pumpkin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:fragile_scorched_boards": {
+		"id": "born_in_chaos_v1:fragile_scorched_boards",
+		"display_name": "Fragile Scorched Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:gnawed_bones": {
+		"id": "born_in_chaos_v1:gnawed_bones",
+		"display_name": "Gnawed Bones",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:green_stained_glass": {
+		"id": "born_in_chaos_v1:green_stained_glass",
+		"display_name": "Green Ornate Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:green_stained_glass_panel": {
+		"id": "born_in_chaos_v1:green_stained_glass_panel",
+		"display_name": "Green Ornate Glass Pane",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:hound_trap": {
+		"id": "born_in_chaos_v1:hound_trap",
+		"display_name": "§6Hound Trap",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 14.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:infected_deepslate_diamond_ore": {
+		"id": "born_in_chaos_v1:infected_deepslate_diamond_ore",
+		"display_name": "§3Infected Diamond Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:infected_diamond_ore": {
+		"id": "born_in_chaos_v1:infected_diamond_ore",
+		"display_name": "§3Infected Diamond Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:infernal_evil_pumpkin": {
+		"id": "born_in_chaos_v1:infernal_evil_pumpkin",
+		"display_name": "Infernal Evil Pumpkin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:infernal_evil_pumpkin_s": {
+		"id": "born_in_chaos_v1:infernal_evil_pumpkin_s",
+		"display_name": "§aInfernal Evil Pumpkin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:lifestealer_skull": {
+		"id": "born_in_chaos_v1:lifestealer_skull",
+		"display_name": "Lifestealer Skull",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 80.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:marigolds": {
+		"id": "born_in_chaos_v1:marigolds",
+		"display_name": "Marigolds",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flowers",
+			"minecraft:sword_efficient",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:small_flowers",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:enderman_holdable",
+			"fossil:mood_bonus",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:mesh_door": {
+		"id": "born_in_chaos_v1:mesh_door",
+		"display_name": "Mesh Door",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:mossy_black_argillite_brick": {
+		"id": "born_in_chaos_v1:mossy_black_argillite_brick",
+		"display_name": "Mossy Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:mossy_black_argillite_brick_n": {
+		"id": "born_in_chaos_v1:mossy_black_argillite_brick_n",
+		"display_name": "§4Cursed Mossy Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:nightmare_stalker_skull": {
+		"id": "born_in_chaos_v1:nightmare_stalker_skull",
+		"display_name": "Nightmare Stalker Skull",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:orange_stained_glass": {
+		"id": "born_in_chaos_v1:orange_stained_glass",
+		"display_name": "Orange Ornate Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:orange_stained_glass_panel": {
+		"id": "born_in_chaos_v1:orange_stained_glass_panel",
+		"display_name": "Orange Ornate Glass Pane",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:pile_of_skulls": {
+		"id": "born_in_chaos_v1:pile_of_skulls",
+		"display_name": "Pile of Skulls",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:puddleof_stimulation": {
+		"id": "born_in_chaos_v1:puddleof_stimulation",
+		"display_name": "Puddle of stimulation",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:puddleofintoxication": {
+		"id": "born_in_chaos_v1:puddleofintoxication",
+		"display_name": "Puddle of intoxication",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:purple_stained_glass": {
+		"id": "born_in_chaos_v1:purple_stained_glass",
+		"display_name": "Purple Ornate Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:purple_stained_glass_panel": {
+		"id": "born_in_chaos_v1:purple_stained_glass_panel",
+		"display_name": "Purple Ornate Glass Pane",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:river_mint": {
+		"id": "born_in_chaos_v1:river_mint",
+		"display_name": "River Mint",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flowers",
+			"minecraft:sword_efficient",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:small_flowers",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:enderman_holdable",
+			"fossil:mood_bonus",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:rotten_infernal_pumpkin": {
+		"id": "born_in_chaos_v1:rotten_infernal_pumpkin",
+		"display_name": "Rotten Infernal Pumpkin",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:rotten_soil": {
+		"id": "born_in_chaos_v1:rotten_soil",
+		"display_name": "Rotten Soil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scarlet_stained_glass": {
+		"id": "born_in_chaos_v1:scarlet_stained_glass",
+		"display_name": "Scarlet Ornate Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scarlet_stained_glass_panel": {
+		"id": "born_in_chaos_v1:scarlet_stained_glass_panel",
+		"display_name": "Scarlet Ornate Glass Pane",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_log": {
+		"id": "born_in_chaos_v1:scorched_log",
+		"display_name": "Scorched Log",
+		"max_stack_size": 64,
+		"tags": [
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"alexsmobs:soul_vulture_spawns",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:potoo_perches",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:logs",
+			"cucumber:mineable/paxel",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:hummingbird_spawns",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:capuchin_monkey_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks": {
+		"id": "born_in_chaos_v1:scorched_planks",
+		"display_name": "Scorched Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_button": {
+		"id": "born_in_chaos_v1:scorched_planks_button",
+		"display_name": "Scorched Button",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_door": {
+		"id": "born_in_chaos_v1:scorched_planks_door",
+		"display_name": "Scorched Planks Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_fence": {
+		"id": "born_in_chaos_v1:scorched_planks_fence",
+		"display_name": "Scorched Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_fence_gate": {
+		"id": "born_in_chaos_v1:scorched_planks_fence_gate",
+		"display_name": "Scorched Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_pressure_plates": {
+		"id": "born_in_chaos_v1:scorched_planks_pressure_plates",
+		"display_name": "Scorched Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_slab": {
+		"id": "born_in_chaos_v1:scorched_planks_slab",
+		"display_name": "Scorched Planks Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid",
+			"minecraft:slabs",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_stairs": {
+		"id": "born_in_chaos_v1:scorched_planks_stairs",
+		"display_name": "Scorched Planks Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_planks_trapdoor": {
+		"id": "born_in_chaos_v1:scorched_planks_trapdoor",
+		"display_name": "Scorched Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:scorched_wood": {
+		"id": "born_in_chaos_v1:scorched_wood",
+		"display_name": "Scorched Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"alexsmobs:soul_vulture_spawns",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:potoo_perches",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:logs",
+			"cucumber:mineable/paxel",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:hummingbird_spawns",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:capuchin_monkey_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:smoldering_scorched_log": {
+		"id": "born_in_chaos_v1:smoldering_scorched_log",
+		"display_name": "Smoldering Scorched Log",
+		"max_stack_size": 64,
+		"tags": [
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"alexsmobs:soul_vulture_spawns",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:potoo_perches",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:logs",
+			"cucumber:mineable/paxel",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:hummingbird_spawns",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:capuchin_monkey_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:smoldering_scorched_wood": {
+		"id": "born_in_chaos_v1:smoldering_scorched_wood",
+		"display_name": "Smoldering Scorched Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"alexsmobs:soul_vulture_spawns",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:potoo_perches",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:logs",
+			"cucumber:mineable/paxel",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:hummingbird_spawns",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:capuchin_monkey_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:spiny_shell_trap": {
+		"id": "born_in_chaos_v1:spiny_shell_trap",
+		"display_name": "§6Spiny Shell Trap",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:spooky_snowman_head": {
+		"id": "born_in_chaos_v1:spooky_snowman_head",
+		"display_name": "Creepy Snowman Head",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:stained_black_argillite_brick": {
+		"id": "born_in_chaos_v1:stained_black_argillite_brick",
+		"display_name": "Stained Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:stained_black_argillite_brick_n": {
+		"id": "born_in_chaos_v1:stained_black_argillite_brick_n",
+		"display_name": "§4Cursed Stained Black Argillite Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:stripped_scorched_log": {
+		"id": "born_in_chaos_v1:stripped_scorched_log",
+		"display_name": "Stripped Scorched Log",
+		"max_stack_size": 64,
+		"tags": [
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"alexsmobs:soul_vulture_spawns",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:potoo_perches",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:logs",
+			"cucumber:mineable/paxel",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:hummingbird_spawns",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:capuchin_monkey_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:stripped_scorched_wood": {
+		"id": "born_in_chaos_v1:stripped_scorched_wood",
+		"display_name": "Stripped Scorched Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"alexsmobs:soul_vulture_spawns",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:potoo_perches",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:logs",
+			"cucumber:mineable/paxel",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:hummingbird_spawns",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:capuchin_monkey_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_2003wise": {
+		"id": "born_in_chaos_v1:tombstone_2003wise",
+		"display_name": "§bTombstone: 2003wise",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_2_dling": {
+		"id": "born_in_chaos_v1:tombstone_2_dling",
+		"display_name": "§bTombstone: 2D_ling",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_carrion": {
+		"id": "born_in_chaos_v1:tombstone_carrion",
+		"display_name": "§cTombstone: Carrion.exe",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_d_4rkdevilx": {
+		"id": "born_in_chaos_v1:tombstone_d_4rkdevilx",
+		"display_name": "§cTombstone: D4rkDevilX",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_dark_titan_066": {
+		"id": "born_in_chaos_v1:tombstone_dark_titan_066",
+		"display_name": "§cTombstone: DarkTitan066",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_derivas": {
+		"id": "born_in_chaos_v1:tombstone_derivas",
+		"display_name": "§dTombstone: Derivas",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_euthymia": {
+		"id": "born_in_chaos_v1:tombstone_euthymia",
+		"display_name": "§7Tombstone: Euthymia_",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_feral": {
+		"id": "born_in_chaos_v1:tombstone_feral",
+		"display_name": "§bTombstone: Feral",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_fubuki_banzai": {
+		"id": "born_in_chaos_v1:tombstone_fubuki_banzai",
+		"display_name": "§bTombstone: Fubuki Banzai",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_memesus": {
+		"id": "born_in_chaos_v1:tombstone_memesus",
+		"display_name": "§6Tombstone: Memesus",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_mike_rory": {
+		"id": "born_in_chaos_v1:tombstone_mike_rory",
+		"display_name": "§bTombstone: Mike & Rory",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_nino_4416": {
+		"id": "born_in_chaos_v1:tombstone_nino_4416",
+		"display_name": "§bTombstone: Nino4416",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_orion": {
+		"id": "born_in_chaos_v1:tombstone_orion",
+		"display_name": "§6Tombstone: Orion",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_petasi": {
+		"id": "born_in_chaos_v1:tombstone_petasi",
+		"display_name": "§6Tombstone: Petasi",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_plug": {
+		"id": "born_in_chaos_v1:tombstone_plug",
+		"display_name": "§4Tombstone: Plug",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_rotborne": {
+		"id": "born_in_chaos_v1:tombstone_rotborne",
+		"display_name": "§bTombstone: Rotborne",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_somfunambulist": {
+		"id": "born_in_chaos_v1:tombstone_somfunambulist",
+		"display_name": "§7Tombstone: Somfunambulist",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_tem_187": {
+		"id": "born_in_chaos_v1:tombstone_tem_187",
+		"display_name": "§6Tombstone: TEM187",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:tombstone_the_gentleman_frog": {
+		"id": "born_in_chaos_v1:tombstone_the_gentleman_frog",
+		"display_name": "§aTombstone: The Gentleman Frog",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 40.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"born_in_chaos_v1:webbed_cobblestone": {
+		"id": "born_in_chaos_v1:webbed_cobblestone",
+		"display_name": "Webbed Stone",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

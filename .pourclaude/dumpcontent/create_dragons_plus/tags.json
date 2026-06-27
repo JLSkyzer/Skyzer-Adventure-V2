@@ -1,0 +1,14 @@
+{
+	"blocks": {
+		"create_dragons_plus:fan_processing_catalysts/sanding": [
+			"create_connected:fan_sanding_catalyst"
+		],
+		"create_dragons_plus:fan_processing_catalysts/ending": [
+			"create_connected:fan_ending_catalyst_dragons_breath",
+			"create_connected:fan_ending_catalyst_dragon_head"
+		],
+		"create_dragons_plus:passive_block_freezers": [
+			"create_connected:fan_freezing_catalyst"
+		]
+	}
+}

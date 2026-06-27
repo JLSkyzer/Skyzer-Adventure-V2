@@ -1,0 +1,1174 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "alexsmobs_debut"
+	group: "1007000000000000"
+	icon: "alexsmobs:animal_dictionary"
+	id: "2027000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Alex's Mobs adds extraordinary creatures to every biome."
+				""
+				"From giant squids to komodo dragons, condors to hammerhead sharks..."
+				""
+				"The world is alive with diverse, interactive, and dangerous wildlife!"
+			]
+			icon: "alexsmobs:animal_dictionary"
+			id: "3027000000000001"
+			rewards: [
+				{
+					id: "5027000000000001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5027000000000002"
+					item: "alexsmobs:animal_dictionary"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4027000000000001"
+				item: "alexsmobs:animal_dictionary"
+				type: "item"
+			}]
+			title: "§2✦ Alex's Mobs: Wildlife"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"Green Tree Pythons are venomous snakes hiding in jungle grass."
+				""
+				"They strike fast and inject venom — watch where you step in jungles!"
+				"They drop Snake Scales useful in alchemical recipes."
+			]
+			id: "3027000000000002"
+			rewards: [{
+				id: "5027000000000003"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "alexsmobs:green_tree_python"
+				id: "4027000000000002"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Venomous Snake"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Rattlesnake is a desert venomous snake that warns before striking."
+				""
+				"It shakes its rattle when a player approaches — a warning to back away."
+				"Provoke it and it lunges with a venomous bite that inflicts Poison."
+				""
+				"Kill one for Rattle material used in some potion recipes."
+			]
+			id: "3027000000000011"
+			rewards: [
+				{
+					id: "5027000000000030"
+					item: "alexsmobs:rattle"
+					type: "item"
+				}
+				{
+					id: "5027000000000031"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:rattlesnake"
+				id: "4027000000000011"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Rattlesnake"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Strix is a large nocturnal owl that hunts at night."
+				""
+				"It can carry small items in its talons. Tame one with a Rat as a gift."
+				"A tamed Strix serves as a messenger — set a target and it delivers items!"
+			]
+			id: "3027000000000003"
+			rewards: [{
+				id: "5027000000000004"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:bird"
+				id: "4027000000000003"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Owl Messenger"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Roadrunner is a fast-running ground bird found in deserts and savannas."
+				""
+				"It sprints at high speed and can dodge most attacks by running."
+				"Tame it by feeding it raw meat — a tamed Roadrunner moves almost as fast as sprinting."
+				""
+				"It's a unique companion that reveals hidden desert temples by running toward them."
+			]
+			id: "3027000000000012"
+			optional: true
+			rewards: [{
+				id: "5027000000000032"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "alexsmobs:roadrunner"
+				id: "4027000000000012"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Roadrunner"
+			x: 4.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Giant Squid lurks in deep oceans."
+				""
+				"It's aggressive and can grab boats with its tentacles!"
+				"It drops Squid Ink — used for special potions of night vision."
+			]
+			id: "3027000000000004"
+			rewards: [{
+				id: "5027000000000005"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexsmobs:giant_squid"
+				id: "4027000000000004"
+				type: "kill"
+				value: 1L
+			}]
+			title: "From the Deep"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3027000000000004"]
+			description: [
+				"The Hammerhead Shark is an aggressive predator in warm oceans."
+				""
+				"It attacks players in the water and has very high health."
+				"Its Shark Tooth can be crafted into a powerful early-game sword."
+			]
+			id: "3027000000000009"
+			rewards: [
+				{
+					id: "500270000000000C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "500270000000000D"
+					item: "alexsmobs:shark_tooth"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:hammerhead_shark"
+				id: "4027000000000009"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Shark Hunter"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3027000000000004"]
+			description: [
+				"The Mantis Shrimp is a colorful and powerful ocean creature."
+				""
+				"Despite its small size, its strike is one of the fastest and most powerful in nature."
+				"It punches with enough force to stun players briefly."
+				""
+				"Its claws drop a material used in crafting a unique Mantis Shrimp item."
+			]
+			id: "3027000000000013"
+			rewards: [
+				{
+					id: "5027000000000033"
+					item: "alexsmobs:mantis_shrimp_claw"
+					type: "item"
+				}
+				{
+					id: "5027000000000034"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:mantis_shrimp"
+				id: "4027000000000013"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Mantis Shrimp"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3027000000000004"]
+			description: [
+				"The Lobster is a bottom-dwelling crustacean in warm ocean floors."
+				""
+				"It's passive unless stepped on, then clamps with powerful claws."
+				"Cook a Lobster in a furnace for a high-saturation food item."
+				""
+				"Lobster Claws are a material for a unique item."
+			]
+			id: "3027000000000014"
+			optional: true
+			rewards: [
+				{
+					id: "5027000000000035"
+					item: "alexsmobs:lobster_claw"
+					type: "item"
+				}
+				{
+					id: "5027000000000036"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:lobster"
+				id: "4027000000000014"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Lobster"
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3027000000000004"]
+			description: [
+				"The Blobfish is a rare, sad-looking fish from the deepest oceans."
+				""
+				"It's passive and just bobs around at extreme depth."
+				"It's one of the rarest creatures in Alex's Mobs — finding one is a feat."
+				""
+				"The Blobfish can be placed in a bucket and kept as an aquarium pet."
+			]
+			id: "3027000000000015"
+			optional: true
+			rewards: [{
+				id: "5027000000000037"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexsmobs:blobfish"
+				id: "4027000000000015"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Blobfish"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"Crocodiles are territorial reptiles lurking in swamp and river biomes."
+				""
+				"They death-roll their prey and are much faster in water than land."
+				"Their drops include Crocodile Scutes — used in heavy armor recipes."
+			]
+			id: "3027000000000005"
+			rewards: [{
+				id: "5027000000000006"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:crocodile"
+				id: "4027000000000005"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Swamp Predator"
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3027000000000005"]
+			description: [
+				"The Shoebill is a massive wading bird found in tropical swamps."
+				""
+				"It stands perfectly still for long periods, waiting to strike fish."
+				"Approach too close and it'll snap at you with a powerful bill."
+				""
+				"A passive shoebill can be led with a fish — taming it gives you a fish-catching companion."
+			]
+			id: "3027000000000016"
+			optional: true
+			rewards: [{
+				id: "5027000000000038"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:shoebill"
+				id: "4027000000000016"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Shoebill"
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Catfish is a large freshwater predator lurking in rivers."
+				""
+				"It's passive unless provoked, using its barbels to detect prey."
+				"It's a good food source — Catfish fillets provide excellent saturation."
+				""
+				"Large Catfish can be harder to catch than regular fish."
+			]
+			id: "3027000000000017"
+			optional: true
+			rewards: [{
+				id: "5027000000000039"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "alexsmobs:flying_fish"
+				id: "4027000000000017"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Catfish"
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3027000000000002"]
+			description: [
+				"The Tarantula Hawk Wasp is a massive desert insect that hunts spiders."
+				""
+				"It launches paralyzing stingers and is very durable."
+				"Its drops include Silk Thread — useful for crafting cables and ropes."
+			]
+			id: "3027000000000006"
+			rewards: [
+				{
+					id: "5027000000000007"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "5027000000000008"
+					item: "alexsmobs:silk_bundle"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:tarantula_hawk"
+				id: "4027000000000006"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Desert Wasp"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3027000000000002"]
+			description: [
+				"The Komodo Dragon is an apex predator found in savanna and jungle biomes."
+				""
+				"Its bite inflicts a stacking poison, and it can track you for a long time."
+				"It drops Dragon Scales — lightweight yet tough armor material."
+			]
+			id: "3027000000000007"
+			rewards: [
+				{
+					id: "5027000000000009"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "500270000000000A"
+					item: "alexsmobs:komodo_dragon_scale"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:komodo_dragon"
+				id: "4027000000000007"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Komodo Dragon"
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Raccoon is a clever nocturnal mammal that appears in forests and villages."
+				""
+				"It steals items from chests and eats from your crops at night."
+				"Tame it with a Berry to make it your sneaky companion."
+				""
+				"A tamed Raccoon will bring you random items it finds — useful and amusing."
+			]
+			id: "3027000000000018"
+			optional: true
+			rewards: [{
+				id: "500270000000003A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "alexsmobs:raccoon"
+				id: "4027000000000018"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Raccoon"
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Capuchin Monkey is a small primate found in jungle biomes."
+				""
+				"It steals items from players, especially food and tools!"
+				"Tame it with seeds or a banana — a tamed Capuchin throws items at your enemies."
+				""
+				"Capuchin Monkeys are excellent companions for distracting hostile mobs."
+			]
+			id: "3027000000000019"
+			optional: true
+			rewards: [{
+				id: "500270000000003B"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:capuchin_monkey"
+				id: "4027000000000019"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Capuchin Monkey"
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3027000000000003"]
+			description: [
+				"The Condor is a massive raptor found soaring above mountain peaks."
+				""
+				"Tame one by feeding it raw meat when it lands — then mount it to fly!"
+				"It's one of the best early mounts before you reach the space age."
+			]
+			id: "3027000000000008"
+			rewards: [{
+				id: "500270000000000B"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "alexsmobs:emu"
+				id: "4027000000000008"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Lord of the Skies"
+			x: 8.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["3027000000000004"]
+			description: [
+				"The Blue Whale is the largest creature in Skyzer."
+				""
+				"It lives in deep oceans and is passive unless provoked."
+				"Observe it from a distance — it's a spectacular sight and marks a rare biome."
+			]
+			id: "300270000000000A"
+			rewards: [{
+				id: "500270000000000E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexsmobs:cachalot_whale"
+				id: "400270000000000A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Great Whale"
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3027000000000009"]
+			description: [
+				"The Sea Serpent is Alex's Mobs' ocean boss — a massive serpentine creature."
+				""
+				"It hunts in deep ocean and coils around ships to drag them down."
+				"A fully grown Sea Serpent has enormous health and a crushing grip attack."
+				""
+				"Kill one to prove mastery of the seas in Skyzer."
+			]
+			id: "302700000000001A"
+			rewards: [
+				{
+					id: "500270000000003C"
+					type: "xp"
+					xp: 750
+				}
+				{
+					id: "500270000000003D"
+					item: "alexsmobs:sea_serpent_fang"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:sea_serpent"
+				id: "402700000000001A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sea Serpent!"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3027000000000005"]
+			description: [
+				"Gorillas are powerful primates that live in jungle biomes."
+				""
+				"They protect their territory ferociously and attack in groups."
+				"Approach carefully — a pack of gorillas can overwhelm even well-armed players."
+			]
+			id: "300270000000000B"
+			rewards: [{
+				id: "500270000000000F"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "alexsmobs:gorilla"
+				id: "400270000000000B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Jungle Lord"
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["300270000000000B"]
+			description: [
+				"The Elephant is a massive and intelligent mammal in savanna biomes."
+				""
+				"It's peaceful unless provoked — but enraged elephants charge and deal massive damage."
+				"Tame one with a sugar cane and saddle it — then ride the largest land mount in Skyzer."
+				""
+				"An Elephant mount lets you carry items on its back using a chest."
+			]
+			id: "302700000000001B"
+			rewards: [{
+				id: "500270000000003E"
+				type: "xp"
+				xp: 350
+			}]
+			tasks: [{
+				entity: "alexsmobs:elephant"
+				id: "402700000000001B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Elephant Rider"
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"3027000000000006"
+				"3027000000000008"
+			]
+			description: [
+				"The Lion is the apex predator of the savanna biome."
+				""
+				"It hunts other animals and can call its pride for backup."
+				"Kill one to claim its magnificent mane — a rare trophy."
+			]
+			id: "300270000000000C"
+			rewards: [
+				{
+					id: "5027000000000010"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "5027000000000011"
+					item: "alexsmobs:lion_mane"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:lion"
+				id: "400270000000000C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "King of the Savanna"
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300270000000000C"]
+			description: [
+				"The Froststalker is Alex's Mobs' snowy biome boss."
+				""
+				"It's a massive white predator that ambushes players in snowstorms."
+				"It can inflict Slowness and Freezing, and is nearly invisible in blizzard conditions."
+				""
+				"Defeat it to obtain Froststalker material for cold-biome armor."
+			]
+			id: "302700000000001C"
+			rewards: [{
+				id: "500270000000003F"
+				type: "xp"
+				xp: 800
+			}]
+			tasks: [{
+				entity: "alexsmobs:froststalker"
+				id: "402700000000001C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Froststalker!"
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["302700000000001C"]
+			description: [
+				"The Warped Toad lives in Warped Forest biomes of the Nether."
+				""
+				"It's passive but will jump onto players if startled, inflicting Nausea."
+				"Tame one with a Warped Wart to ride it — it can jump over 3 blocks high."
+				""
+				"The Warped Toad is a unique Nether mount before you build Mekanism's Jetpack."
+			]
+			id: "302700000000001D"
+			optional: true
+			rewards: [{
+				id: "5027000000000040"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexsmobs:warped_toad"
+				id: "402700000000001D"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Warped Toad"
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["302700000000001C"]
+			description: [
+				"The Straddler is a Nether mob that rides atop Stradpoles."
+				""
+				"It fires hot lava balls at players and is resistant to fire."
+				"Its Straddler Gelatin drops can be used in special brewing recipes."
+				""
+				"Be careful — Straddlers move unpredictably and have decent health."
+			]
+			id: "302700000000001E"
+			rewards: [
+				{
+					id: "5027000000000041"
+					item: "alexsmobs:straddler_gelatin"
+					type: "item"
+				}
+				{
+					id: "5027000000000042"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:straddler"
+				id: "402700000000001E"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Straddler"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["302700000000001E"]
+			description: [
+				"The Endergrade is a slime-like creature that lives in the End."
+				""
+				"It absorbs Ender Pearl fragments and regrows from damage."
+				"Killing one quickly before it regenerates requires burst damage or Sharpness enchants."
+				""
+				"Endergrade drops are used in End-tier crafting recipes."
+			]
+			id: "302700000000001F"
+			optional: true
+			rewards: [{
+				id: "5027000000000043"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "alexsmobs:endergrade"
+				id: "402700000000001F"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Endergrade"
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"300270000000000A"
+				"300270000000000B"
+			]
+			description: [
+				"Animal Garden adds even more realistic animals to the world."
+				""
+				"Sea Otters, Red Pandas, Rhinoceroses, Pelicans and more share the biomes."
+				"Observe them in their natural habitats — each one is unique and beautiful."
+			]
+			id: "300270000000000D"
+			rewards: [{
+				id: "5027000000000012"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "minecraft:cow"
+				id: "400270000000000D"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Animal Garden"
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300270000000000D"]
+			description: [
+				"Sea Otters are adorable marine mammals floating in cold ocean biomes."
+				""
+				"They float on their backs, cracking shellfish on their chests."
+				"They're passive and curious — they'll swim toward you to investigate."
+				""
+				"Sea Otters can be fed clams to tame and keep as companions."
+			]
+			id: "3027000000000020"
+			optional: true
+			rewards: [{
+				id: "5027000000000044"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:sea_lamprey"
+				id: "4027000000000020"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sea Otter"
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300270000000000D"]
+			description: [
+				"The Red Panda is a small, fluffy mammal found in bamboo forest biomes."
+				""
+				"It's one of the cutest creatures in Skyzer — entirely passive and playful."
+				"Feed it bamboo to tame it as a companion."
+				""
+				"A tamed Red Panda follows you around and occasionally sits in amusing poses."
+			]
+			id: "3027000000000021"
+			optional: true
+			rewards: [{
+				id: "5027000000000045"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "minecraft:panda"
+				id: "4027000000000021"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Red Panda"
+			x: 16.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["300270000000000D"]
+			description: [
+				"The Rhinoceros is a massive herbivore found in savanna biomes."
+				""
+				"Passive until provoked, but a charging rhino knocks you flying."
+				"Saddle a tamed Rhino to ride it — its charge attack can destroy mob clusters."
+				""
+				"A Rhino mount is a powerful combat vehicle for clearing dungeons."
+			]
+			id: "3027000000000022"
+			rewards: [{
+				id: "5027000000000046"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "alexsmobs:rhinoceros"
+				id: "4027000000000022"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Rhinoceros"
+			x: 20.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300270000000000D"]
+			description: [
+				"The Platypus is a peculiar semi-aquatic mammal in riverine biomes."
+				""
+				"It swims with a duck-like motion and uses echolocation to navigate."
+				"The Platypus is venomous when provoked — its bill inflicts Slowness."
+				""
+				"It's one of Animal Garden's most unique creatures — a real-world oddity recreated."
+			]
+			id: "3027000000000023"
+			optional: true
+			rewards: [{
+				id: "5027000000000047"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:platypus"
+				id: "4027000000000023"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Platypus"
+			x: 16.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["300270000000000C"]
+			description: [
+				"The Maned Wolf is a large South American canine found in savanna."
+				""
+				"Tame it with a piece of sugar cane (it prefers fruit!) to make it your companion."
+				"A tamed Maned Wolf will fight alongside you and guard your base."
+			]
+			id: "300270000000000E"
+			optional: true
+			rewards: [{
+				id: "5027000000000013"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "alexsmobs:maned_wolf"
+				id: "400270000000000E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Maned Wolf"
+			x: 16.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["300270000000000C"]
+			description: [
+				"The Grizzly Bear is one of the most powerful land animals in Alex's Mobs."
+				""
+				"It's passive when not provoked, but enraged bears deal enormous damage."
+				"It drops Bear Fur — excellent insulation material for cold biome armor."
+			]
+			id: "300270000000000F"
+			optional: true
+			rewards: [
+				{
+					id: "5027000000000014"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 4
+					id: "5027000000000015"
+					item: "alexsmobs:bear_fur"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:grizzly_bear"
+				id: "400270000000000F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Grizzly Bear"
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300270000000000C"]
+			description: [
+				"The Crocodile lurks in swamps and shallow rivers — a patient ambush predator."
+				""
+				"It can hold its breath for minutes, hiding just under the surface."
+				"Getting too close triggers a deadly death roll that inflicts heavy damage and Slowness."
+				""
+				"Crocodile Scutes drop from harvesting or defeating one — useful in armor crafting."
+			]
+			id: "3027000000000024"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5027000000000048"
+					item: "alexsmobs:crocodile_scute"
+					type: "item"
+				}
+				{
+					id: "5027000000000049"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:crocodile"
+				id: "4027000000000024"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Crocodile"
+			x: 24.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Hammerhead Shark is the ocean's apex predator in Alex's Mobs."
+				""
+				"It patrols warm ocean biomes and aggressively attacks players on sight."
+				"Its distinctive T-shaped head lets it detect prey from great distances."
+				""
+				"Defeat one for a rare trophy — hammerhead fin soup is also on the menu."
+			]
+			id: "3027000000000025"
+			optional: true
+			rewards: [{
+				id: "500270000000004A"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "alexsmobs:hammerhead_shark"
+				id: "4027000000000025"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Hammerhead Shark"
+			x: 24.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Tarantula Hawk is a large wasp found in hot, arid biomes."
+				""
+				"It's passive normally but will sting if provoked — the sting inflicts Wither briefly."
+				"Tarantula Hawks hunt Tarantulas, which also spawn in the same biomes."
+				""
+				"Its venom is used in specific Alex's Mobs alchemy recipes."
+			]
+			id: "3027000000000026"
+			optional: true
+			rewards: [{
+				id: "500270000000004B"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "alexsmobs:tarantula_hawk"
+				id: "4027000000000026"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Tarantula Hawk"
+			x: 20.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3027000000000001"]
+			description: [
+				"The Emu is a large flightless bird native to Australian-style grassland biomes."
+				""
+				"It's initially passive but will become aggressive if approached too quickly."
+				"An enraged Emu uses powerful kicks that knock players back significantly."
+				""
+				"Emu Feathers drop from them — useful in decorative and light crafting recipes."
+			]
+			id: "3027000000000027"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500270000000004C"
+					item: "alexsmobs:emu_feather"
+					type: "item"
+				}
+				{
+					id: "500270000000004D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:emu"
+				id: "4027000000000027"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Emu"
+			x: 20.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3027000000000002"]
+			description: [
+				"The Komodo Dragon is the largest lizard in Alex's Mobs."
+				""
+				"It prowls hot savannas and jungles, inflicting Poison with every bite."
+				"Even after you escape, the venom continues to deal damage over time."
+				""
+				"Its Dragon Tongue drops are used in specific Alex's Mobs brewing recipes."
+			]
+			id: "3027000000000028"
+			optional: true
+			rewards: [
+				{
+					id: "500270000000004E"
+					item: "alexsmobs:komodo_dragon_tongue"
+					type: "item"
+				}
+				{
+					id: "500270000000004F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				entity: "alexsmobs:komodo_dragon"
+				id: "4027000000000028"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Komodo Dragon"
+			x: 16.0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"300270000000000D"
+				"302700000000001A"
+				"302700000000001C"
+			]
+			description: [
+				"You have explored the rich fauna of Skyzer and mastered its creatures."
+				""
+				"From the depths of the ocean to the peaks of mountains,"
+				"life fills every corner of this world."
+				""
+				"The ancient civilization lived in harmony with these creatures — so should you."
+			]
+			icon: "alexsmobs:animal_dictionary"
+			id: "3027000000000010"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5027000000000016"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5027000000000017"
+					item: "alexsmobs:animal_dictionary"
+					type: "item"
+				}
+				{
+					id: "5027000000000018"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4027000000000010"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "§2Naturalist"
+			x: 24.0d
+			y: 3.5d
+		}
+	]
+	title: "§2✦ Alex's Mobs: Wildlife"
+}

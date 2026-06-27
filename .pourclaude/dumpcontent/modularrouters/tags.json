@@ -1,0 +1,66 @@
+{
+	"items": {
+		"modularrouters:filters": [
+			"modularrouters:bulk_item_filter",
+			"modularrouters:inspection_filter",
+			"modularrouters:mod_filter",
+			"modularrouters:regex_filter",
+			"modularrouters:tag_filter"
+		],
+		"modularrouters:modules": [
+			"modularrouters:activator_module",
+			"modularrouters:breaker_module",
+			"modularrouters:creative_module",
+			"modularrouters:detector_module",
+			"modularrouters:distributor_module",
+			"modularrouters:dropper_module",
+			"modularrouters:energy_distributor_module",
+			"modularrouters:energy_output_module",
+			"modularrouters:extruder_module_1",
+			"modularrouters:extruder_module_2",
+			"modularrouters:flinger_module",
+			"modularrouters:fluid_module",
+			"modularrouters:fluid_module_2",
+			"modularrouters:placer_module",
+			"modularrouters:player_module",
+			"modularrouters:puller_module_1",
+			"modularrouters:puller_module_2",
+			"modularrouters:sender_module_1",
+			"modularrouters:sender_module_2",
+			"modularrouters:sender_module_3",
+			"modularrouters:vacuum_module",
+			"modularrouters:void_module"
+		],
+		"modularrouters:augments": [
+			"modularrouters:fast_pickup_augment",
+			"modularrouters:filter_round_robin_augment",
+			"modularrouters:mimic_augment",
+			"modularrouters:pickup_delay_augment",
+			"modularrouters:pushing_augment",
+			"modularrouters:range_down_augment",
+			"modularrouters:range_up_augment",
+			"modularrouters:redstone_augment",
+			"modularrouters:regulator_augment",
+			"modularrouters:stack_augment",
+			"modularrouters:xp_vacuum_augment"
+		],
+		"modularrouters:upgrades": [
+			"modularrouters:blast_upgrade",
+			"modularrouters:camouflage_upgrade",
+			"modularrouters:energy_upgrade",
+			"modularrouters:fluid_upgrade",
+			"modularrouters:muffler_upgrade",
+			"modularrouters:security_upgrade",
+			"modularrouters:speed_upgrade",
+			"modularrouters:stack_upgrade",
+			"modularrouters:sync_upgrade"
+		]
+	},
+	"entity_types": {
+		"modularrouters:activator_interact_blacklist": [
+			"minecraft:villager",
+			"minecraft:wandering_trader"
+		],
+		"modularrouters:activator_attack_blacklist": []
+	}
+}

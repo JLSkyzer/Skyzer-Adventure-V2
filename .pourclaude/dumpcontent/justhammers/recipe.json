@@ -1,0 +1,954 @@
+{
+	"justhammers:iron_hammer": {
+		"id": "justhammers:iron_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:iron_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:netherite_hammer": {
+		"id": "justhammers:netherite_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:netherite_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/netherite"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:diamond_impact_hammer": {
+		"id": "justhammers:diamond_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:diamond_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "justhammers:impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:netherite_impact_hammer": {
+		"id": "justhammers:netherite_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:netherite_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			{
+				"item": "justhammers:impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:diamond_reinforced_hammer": {
+		"id": "justhammers:diamond_reinforced_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:diamond_reinforced_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "justhammers:reinforced_core"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:gold_impact_hammer": {
+		"id": "justhammers:gold_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:gold_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "justhammers:impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:reinforced_impact_core": {
+		"id": "justhammers:reinforced_impact_core",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:reinforced_impact_core",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "justhammers:reinforced_core"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			}
+		]
+	},
+	"justhammers:gold_reinforced_hammer": {
+		"id": "justhammers:gold_reinforced_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:gold_reinforced_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "justhammers:reinforced_core"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:stone_impact_hammer": {
+		"id": "justhammers:stone_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:stone_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "justhammers:impact_core"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:diamond_destructor_hammer": {
+		"id": "justhammers:diamond_destructor_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:diamond_destructor_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "justhammers:destructor_core"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:diamond_reinforced_impact_hammer": {
+		"id": "justhammers:diamond_reinforced_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:diamond_reinforced_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "justhammers:reinforced_impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:gold_destructor_hammer": {
+		"id": "justhammers:gold_destructor_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:gold_destructor_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "justhammers:destructor_core"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:iron_reinforced_hammer": {
+		"id": "justhammers:iron_reinforced_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:iron_reinforced_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "justhammers:reinforced_core"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:stone_reinforced_impact_hammer": {
+		"id": "justhammers:stone_reinforced_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:stone_reinforced_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "justhammers:reinforced_impact_core"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:iron_destructor_hammer": {
+		"id": "justhammers:iron_destructor_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:iron_destructor_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "justhammers:destructor_core"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:netherite_reinforced_hammer": {
+		"id": "justhammers:netherite_reinforced_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:netherite_reinforced_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			{
+				"item": "justhammers:reinforced_core"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:netherite_reinforced_impact_hammer": {
+		"id": "justhammers:netherite_reinforced_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:netherite_reinforced_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			{
+				"item": "justhammers:reinforced_impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:gold_hammer": {
+		"id": "justhammers:gold_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:gold_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:stone_destructor_hammer": {
+		"id": "justhammers:stone_destructor_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:stone_destructor_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "justhammers:destructor_core"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:reinforced_core": {
+		"id": "justhammers:reinforced_core",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:reinforced_core",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "justhammers:impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			}
+		]
+	},
+	"justhammers:iron_reinforced_impact_hammer": {
+		"id": "justhammers:iron_reinforced_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:iron_reinforced_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "justhammers:reinforced_impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:iron_impact_hammer": {
+		"id": "justhammers:iron_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:iron_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "justhammers:impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:netherite_destructor_hammer": {
+		"id": "justhammers:netherite_destructor_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:netherite_destructor_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			{
+				"item": "justhammers:destructor_core"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/netherite"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:diamond_hammer": {
+		"id": "justhammers:diamond_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:diamond_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:stone_hammer": {
+		"id": "justhammers:stone_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:stone_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:impact_core": {
+		"id": "justhammers:impact_core",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:impact_core",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "justhammers:netherite_hammer"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"justhammers:stone_reinforced_hammer": {
+		"id": "justhammers:stone_reinforced_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:stone_reinforced_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "justhammers:reinforced_core"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	},
+	"justhammers:destructor_core": {
+		"id": "justhammers:destructor_core",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:destructor_core",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "justhammers:reinforced_impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			}
+		]
+	},
+	"justhammers:gold_reinforced_impact_hammer": {
+		"id": "justhammers:gold_reinforced_impact_hammer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "justhammers:gold_reinforced_impact_hammer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "justhammers:reinforced_impact_core"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			},
+			[]
+		]
+	}
+}

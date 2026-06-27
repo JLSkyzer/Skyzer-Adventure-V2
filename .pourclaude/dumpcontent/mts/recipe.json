@@ -1,0 +1,740 @@
+{
+	"mts:vehiclebench": {
+		"id": "mts:vehiclebench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.vehiclebench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:lectern"
+			},
+			{
+				"item": "minecraft:writable_book"
+			},
+			{
+				"tag": "forge:fences/wooden"
+			},
+			[],
+			{
+				"tag": "forge:fences/wooden"
+			}
+		]
+	},
+	"mts:charger": {
+		"id": "mts:charger",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.charger",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mts:mts.jumpercable"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:storage_blocks/redstone"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mts:custombench": {
+		"id": "mts:custombench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.custombench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"mts:fuelpump": {
+		"id": "mts:fuelpump",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.fuelpump",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			{
+				"item": "minecraft:red_dye"
+			},
+			{
+				"item": "minecraft:bucket"
+			},
+			{
+				"item": "mts:mts.fuelhose"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:bucket"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mts:gunbench": {
+		"id": "mts:gunbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.gunbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:smooth_stone"
+			},
+			{
+				"item": "minecraft:smooth_stone"
+			},
+			{
+				"item": "minecraft:smooth_stone"
+			}
+		]
+	},
+	"mts:partscanner": {
+		"id": "mts:partscanner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.partscanner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:repeater"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:stone_button"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mts:decorbench": {
+		"id": "mts:decorbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.decorbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:heavy_weighted_pressure_plate"
+			},
+			{
+				"item": "minecraft:heavy_weighted_pressure_plate"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mts:seatbench": {
+		"id": "mts:seatbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.seatbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stonecutter"
+			},
+			{
+				"item": "minecraft:heavy_weighted_pressure_plate"
+			},
+			{
+				"item": "minecraft:heavy_weighted_pressure_plate"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mts:wrench": {
+		"id": "mts:wrench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.wrench",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			[]
+		]
+	},
+	"mts:fuelhose": {
+		"id": "mts:fuelhose",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.fuelhose",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:black_dye"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:black_dye"
+			},
+			[]
+		]
+	},
+	"mts:handbook_plane": {
+		"id": "mts:handbook_plane",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.handbook_plane",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:book"
+			},
+			{
+				"item": "mts:mts.ticket"
+			}
+		]
+	},
+	"mts:key_reset": {
+		"id": "mts:key_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.key",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mts:mts.key"
+			}
+		]
+	},
+	"mts:jerrycan": {
+		"id": "mts:jerrycan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.jerrycan",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:bucket"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mts:propellerbench": {
+		"id": "mts:propellerbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.propellerbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:anvil"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			}
+		]
+	},
+	"mts:instrumentbench": {
+		"id": "mts:instrumentbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.instrumentbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:lantern"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:clock"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:fences/wooden"
+			},
+			[],
+			{
+				"tag": "forge:fences/wooden"
+			}
+		]
+	},
+	"mts:itembench": {
+		"id": "mts:itembench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.itembench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"mts:enginebench": {
+		"id": "mts:enginebench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.enginebench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:chain"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mts:mts.wrench"
+			},
+			{
+				"item": "minecraft:heavy_weighted_pressure_plate"
+			},
+			{
+				"item": "minecraft:heavy_weighted_pressure_plate"
+			}
+		]
+	},
+	"mts:jumperpack": {
+		"id": "mts:jumperpack",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.jumperpack",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mts:mts.jumpercable"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:yellow_dye"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"mts:paintgun": {
+		"id": "mts:paintgun",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.paintgun",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:bucket"
+			},
+			[],
+			{
+				"item": "minecraft:dispenser"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"mts:wheelbench": {
+		"id": "mts:wheelbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.wheelbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:grindstone"
+			},
+			{
+				"tag": "minecraft:wooden_fences"
+			},
+			{
+				"tag": "minecraft:wooden_fences"
+			}
+		]
+	},
+	"mts:ticket": {
+		"id": "mts:ticket",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.ticket",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:yellow_dye"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:black_dye"
+			}
+		]
+	},
+	"mts:handbook_car": {
+		"id": "mts:handbook_car",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.handbook_car",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:book"
+			},
+			{
+				"item": "mts:mts.key"
+			}
+		]
+	},
+	"mts:key": {
+		"id": "mts:key",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.key",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			}
+		]
+	},
+	"mts:jumpercable": {
+		"id": "mts:jumpercable",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mts.jumpercable",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:shears"
+			},
+			[],
+			{
+				"item": "minecraft:shears"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	}
+}

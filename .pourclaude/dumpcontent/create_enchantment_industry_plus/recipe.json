@@ -1,0 +1,86 @@
+{
+	"create_enchantment_industry_plus:crushed_cut_leather_empty_ink_sac": {
+		"id": "create_enchantment_industry_plus:crushed_cut_leather_empty_ink_sac",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry_plus:empty_ink_sac",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry_plus:crushed_cut_leather"
+			}
+		]
+	},
+	"create_enchantment_industry_plus:ink_sac_empty_ink_sac": {
+		"id": "create_enchantment_industry_plus:ink_sac_empty_ink_sac",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry_plus:empty_ink_sac",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ink_sac"
+			}
+		]
+	},
+	"create_enchantment_industry_plus:empty_ink_sac_ink_sac": {
+		"id": "create_enchantment_industry_plus:empty_ink_sac_ink_sac",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:ink_sac",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry_plus:empty_ink_sac"
+			}
+		]
+	},
+	"create_enchantment_industry_plus:leather_cut_leather": {
+		"id": "create_enchantment_industry_plus:leather_cut_leather",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry_plus:cut_leather",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:leather"
+			}
+		]
+	},
+	"create_enchantment_industry_plus:leather_stone_cut_cut_leather": {
+		"id": "create_enchantment_industry_plus:leather_stone_cut_cut_leather",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry_plus:cut_leather",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:leather"
+			}
+		]
+	},
+	"create_enchantment_industry_plus:cut_leather_crushed_cut_leather": {
+		"id": "create_enchantment_industry_plus:cut_leather_crushed_cut_leather",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry_plus:crushed_cut_leather",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry_plus:cut_leather"
+			}
+		]
+	}
+}

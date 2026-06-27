@@ -1,0 +1,144 @@
+{
+	"integratedmekanism:crafting/part_importer_world_chemical": {
+		"id": "integratedmekanism:crafting/part_importer_world_chemical",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_importer_world_chemical",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedmekanism:part_importer_chemical"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedmekanism:crafting/part_interface_chemical": {
+		"id": "integratedmekanism:crafting/part_interface_chemical",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_interface_chemical",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "mekanism:basic_chemical_tank"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			}
+		]
+	},
+	"integratedmekanism:crafting/part_importer_chemical": {
+		"id": "integratedmekanism:crafting/part_importer_chemical",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_importer_chemical",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedmekanism:part_interface_chemical"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			}
+		]
+	},
+	"integratedmekanism:crafting/part_exporter_world_chemical": {
+		"id": "integratedmekanism:crafting/part_exporter_world_chemical",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_exporter_world_chemical",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedmekanism:part_exporter_chemical"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedmekanism:crafting/part_exporter_chemical": {
+		"id": "integratedmekanism:crafting/part_exporter_chemical",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_exporter_chemical",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedmekanism:part_interface_chemical"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			}
+		]
+	},
+	"integratedmekanism:crafting/part_chemical_reader": {
+		"id": "integratedmekanism:crafting/part_chemical_reader",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_chemical_reader",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mekanism:basic_chemical_tank"
+			},
+			[],
+			{
+				"item": "mekanism:basic_chemical_tank"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			},
+			{
+				"item": "mekanism:basic_chemical_tank"
+			}
+		]
+	},
+	"integratedmekanism:crafting/part_interface_filter_chemical": {
+		"id": "integratedmekanism:crafting/part_interface_filter_chemical",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedmekanism:part_interface_filter_chemical",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedmekanism:part_interface_chemical"
+			},
+			{
+				"item": "integratedmekanism:part_interface_chemical"
+			},
+			{
+				"item": "minecraft:hopper"
+			}
+		]
+	}
+}

@@ -1,0 +1,787 @@
+{
+	"tombstone:abandoned_grave": {
+		"id": "tombstone:abandoned_grave",
+		"display_name": "Abandoned Grave",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:blue_marble": {
+		"id": "tombstone:blue_marble",
+		"display_name": "Blue Marble",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"tombstone:grave_marbles",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:blue_marble_slab": {
+		"id": "tombstone:blue_marble_slab",
+		"display_name": "Blue Marble Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid",
+			"cucumber:mineable/paxel",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:blue_marble_stairs": {
+		"id": "tombstone:blue_marble_stairs",
+		"display_name": "Blue Marble Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:blue_marble_wall": {
+		"id": "tombstone:blue_marble_wall",
+		"display_name": "Blue Marble Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:carmin_marble": {
+		"id": "tombstone:carmin_marble",
+		"display_name": "Carmin Marble",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"tombstone:grave_marbles",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:carmin_marble_slab": {
+		"id": "tombstone:carmin_marble_slab",
+		"display_name": "Carmin Marble Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid",
+			"cucumber:mineable/paxel",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:carmin_marble_stairs": {
+		"id": "tombstone:carmin_marble_stairs",
+		"display_name": "Carmin Marble Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:carmin_marble_wall": {
+		"id": "tombstone:carmin_marble_wall",
+		"display_name": "Carmin Marble Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:dark_marble": {
+		"id": "tombstone:dark_marble",
+		"display_name": "Dark Marble",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"tombstone:grave_marbles",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:dark_marble_slab": {
+		"id": "tombstone:dark_marble_slab",
+		"display_name": "Dark Marble Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid",
+			"cucumber:mineable/paxel",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:dark_marble_stairs": {
+		"id": "tombstone:dark_marble_stairs",
+		"display_name": "Dark Marble Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:dark_marble_wall": {
+		"id": "tombstone:dark_marble_wall",
+		"display_name": "Dark Marble Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:decorative_grave_cross": {
+		"id": "tombstone:decorative_grave_cross",
+		"display_name": "Cross Grave",
+		"max_stack_size": 1,
+		"tags": [
+			"capsule:excluded",
+			"ftbchunks:interact_whitelist",
+			"forge:mineable/paxel",
+			"minecraft:wither_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"tombstone:graves",
+			"minecraft:soul_speed_blocks",
+			"artifacts:mineable/digging_claws",
+			"tombstone:decorative_graves",
+			"twilightforest:antibuilder_ignores",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:decorative_grave_normal": {
+		"id": "tombstone:decorative_grave_normal",
+		"display_name": "Normal Grave",
+		"max_stack_size": 1,
+		"tags": [
+			"capsule:excluded",
+			"ftbchunks:interact_whitelist",
+			"forge:mineable/paxel",
+			"minecraft:wither_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"tombstone:graves",
+			"minecraft:soul_speed_blocks",
+			"artifacts:mineable/digging_claws",
+			"tombstone:decorative_graves",
+			"twilightforest:antibuilder_ignores",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:decorative_grave_original": {
+		"id": "tombstone:decorative_grave_original",
+		"display_name": "Original Grave",
+		"max_stack_size": 1,
+		"tags": [
+			"capsule:excluded",
+			"ftbchunks:interact_whitelist",
+			"forge:mineable/paxel",
+			"minecraft:wither_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"tombstone:graves",
+			"minecraft:soul_speed_blocks",
+			"artifacts:mineable/digging_claws",
+			"tombstone:decorative_graves",
+			"twilightforest:antibuilder_ignores",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:decorative_grave_simple": {
+		"id": "tombstone:decorative_grave_simple",
+		"display_name": "Simple Grave",
+		"max_stack_size": 1,
+		"tags": [
+			"capsule:excluded",
+			"ftbchunks:interact_whitelist",
+			"forge:mineable/paxel",
+			"minecraft:wither_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"tombstone:graves",
+			"minecraft:soul_speed_blocks",
+			"artifacts:mineable/digging_claws",
+			"tombstone:decorative_graves",
+			"twilightforest:antibuilder_ignores",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:decorative_subaraki_grave": {
+		"id": "tombstone:decorative_subaraki_grave",
+		"display_name": "Subaraki's Grave",
+		"max_stack_size": 1,
+		"tags": [
+			"capsule:excluded",
+			"ftbchunks:interact_whitelist",
+			"forge:mineable/paxel",
+			"minecraft:wither_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"tombstone:graves",
+			"minecraft:soul_speed_blocks",
+			"artifacts:mineable/digging_claws",
+			"tombstone:decorative_graves",
+			"twilightforest:antibuilder_ignores",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:decorative_tombstone": {
+		"id": "tombstone:decorative_tombstone",
+		"display_name": "Tombstone",
+		"max_stack_size": 1,
+		"tags": [
+			"capsule:excluded",
+			"ftbchunks:interact_whitelist",
+			"forge:mineable/paxel",
+			"minecraft:wither_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"tombstone:graves",
+			"minecraft:soul_speed_blocks",
+			"artifacts:mineable/digging_claws",
+			"tombstone:decorative_graves",
+			"twilightforest:antibuilder_ignores",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:grave_cross": {
+		"id": "tombstone:grave_cross",
+		"display_name": "Cross Grave",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"capsule:excluded",
+			"tombstone:player_graves",
+			"minecolonies:protectionexception",
+			"minecraft:soul_speed_blocks",
+			"ftbchunks:interact_whitelist",
+			"minecraft:wither_immune",
+			"twilightforest:antibuilder_ignores",
+			"carryon:block_blacklist",
+			"tombstone:graves"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:grave_normal": {
+		"id": "tombstone:grave_normal",
+		"display_name": "Normal Grave",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"capsule:excluded",
+			"tombstone:player_graves",
+			"minecolonies:protectionexception",
+			"minecraft:soul_speed_blocks",
+			"ftbchunks:interact_whitelist",
+			"minecraft:wither_immune",
+			"twilightforest:antibuilder_ignores",
+			"carryon:block_blacklist",
+			"tombstone:graves"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:grave_original": {
+		"id": "tombstone:grave_original",
+		"display_name": "Original Grave",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"capsule:excluded",
+			"tombstone:player_graves",
+			"minecolonies:protectionexception",
+			"minecraft:soul_speed_blocks",
+			"ftbchunks:interact_whitelist",
+			"minecraft:wither_immune",
+			"twilightforest:antibuilder_ignores",
+			"carryon:block_blacklist",
+			"tombstone:graves"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:grave_simple": {
+		"id": "tombstone:grave_simple",
+		"display_name": "Simple Grave",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"capsule:excluded",
+			"tombstone:player_graves",
+			"minecolonies:protectionexception",
+			"minecraft:soul_speed_blocks",
+			"ftbchunks:interact_whitelist",
+			"minecraft:wither_immune",
+			"twilightforest:antibuilder_ignores",
+			"carryon:block_blacklist",
+			"tombstone:graves"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:green_marble": {
+		"id": "tombstone:green_marble",
+		"display_name": "Green Marble",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"tombstone:grave_marbles",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:green_marble_slab": {
+		"id": "tombstone:green_marble_slab",
+		"display_name": "Green Marble Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid",
+			"cucumber:mineable/paxel",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:green_marble_stairs": {
+		"id": "tombstone:green_marble_stairs",
+		"display_name": "Green Marble Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:green_marble_wall": {
+		"id": "tombstone:green_marble_wall",
+		"display_name": "Green Marble Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:subaraki_grave": {
+		"id": "tombstone:subaraki_grave",
+		"display_name": "Subaraki's Grave",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"capsule:excluded",
+			"tombstone:player_graves",
+			"minecolonies:protectionexception",
+			"minecraft:soul_speed_blocks",
+			"ftbchunks:interact_whitelist",
+			"minecraft:wither_immune",
+			"twilightforest:antibuilder_ignores",
+			"carryon:block_blacklist",
+			"tombstone:graves"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:thornveil": {
+		"id": "tombstone:thornveil",
+		"display_name": "Thorn Veil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:tombstone": {
+		"id": "tombstone:tombstone",
+		"display_name": "Tombstone",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"capsule:excluded",
+			"tombstone:player_graves",
+			"minecolonies:protectionexception",
+			"minecraft:soul_speed_blocks",
+			"ftbchunks:interact_whitelist",
+			"minecraft:wither_immune",
+			"twilightforest:antibuilder_ignores",
+			"carryon:block_blacklist",
+			"tombstone:graves"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tombstone:white_marble": {
+		"id": "tombstone:white_marble",
+		"display_name": "White Marble",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"tombstone:grave_marbles",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:white_marble_slab": {
+		"id": "tombstone:white_marble_slab",
+		"display_name": "White Marble Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid",
+			"cucumber:mineable/paxel",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:white_marble_stairs": {
+		"id": "tombstone:white_marble_stairs",
+		"display_name": "White Marble Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tombstone:white_marble_wall": {
+		"id": "tombstone:white_marble_wall",
+		"display_name": "White Marble Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"minecraft:soul_speed_blocks",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8E7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

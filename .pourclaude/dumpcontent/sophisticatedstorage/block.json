@@ -1,0 +1,1147 @@
+{
+	"sophisticatedstorage:acacia_storage_connector": {
+		"id": "sophisticatedstorage:acacia_storage_connector",
+		"display_name": "block.sophisticatedstorage.acacia_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:bamboo_storage_connector": {
+		"id": "sophisticatedstorage:bamboo_storage_connector",
+		"display_name": "block.sophisticatedstorage.bamboo_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:barrel": {
+		"id": "sophisticatedstorage:barrel",
+		"display_name": "Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"forge:barrels",
+			"cucumber:mineable/paxel",
+			"create:single_block_inventories",
+			"artifacts:mineable/digging_claws",
+			"forge:barrels/wooden",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:birch_storage_connector": {
+		"id": "sophisticatedstorage:birch_storage_connector",
+		"display_name": "block.sophisticatedstorage.birch_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:cherry_storage_connector": {
+		"id": "sophisticatedstorage:cherry_storage_connector",
+		"display_name": "block.sophisticatedstorage.cherry_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:chest": {
+		"id": "sophisticatedstorage:chest",
+		"display_name": "Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune",
+			"forge:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:controller": {
+		"id": "sophisticatedstorage:controller",
+		"display_name": "Storage Controller",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:copper_barrel": {
+		"id": "sophisticatedstorage:copper_barrel",
+		"display_name": "Copper Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"create:single_block_inventories",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"forge:barrels",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:copper_chest": {
+		"id": "sophisticatedstorage:copper_chest",
+		"display_name": "Copper Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune",
+			"forge:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:copper_shulker_box": {
+		"id": "sophisticatedstorage:copper_shulker_box",
+		"display_name": "Copper Shulker Box",
+		"max_stack_size": 1,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:crimson_storage_connector": {
+		"id": "sophisticatedstorage:crimson_storage_connector",
+		"display_name": "block.sophisticatedstorage.crimson_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:dark_oak_storage_connector": {
+		"id": "sophisticatedstorage:dark_oak_storage_connector",
+		"display_name": "block.sophisticatedstorage.dark_oak_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:decoration_table": {
+		"id": "sophisticatedstorage:decoration_table",
+		"display_name": "Decoration Table",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:diamond_barrel": {
+		"id": "sophisticatedstorage:diamond_barrel",
+		"display_name": "Diamond Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"create:single_block_inventories",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"forge:barrels",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:diamond_chest": {
+		"id": "sophisticatedstorage:diamond_chest",
+		"display_name": "Diamond Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune",
+			"forge:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:diamond_shulker_box": {
+		"id": "sophisticatedstorage:diamond_shulker_box",
+		"display_name": "Diamond Shulker Box",
+		"max_stack_size": 1,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:gold_barrel": {
+		"id": "sophisticatedstorage:gold_barrel",
+		"display_name": "Gold Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"create:single_block_inventories",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"forge:barrels",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:gold_chest": {
+		"id": "sophisticatedstorage:gold_chest",
+		"display_name": "Gold Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune",
+			"forge:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:gold_shulker_box": {
+		"id": "sophisticatedstorage:gold_shulker_box",
+		"display_name": "Gold Shulker Box",
+		"max_stack_size": 1,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:iron_barrel": {
+		"id": "sophisticatedstorage:iron_barrel",
+		"display_name": "Iron Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"create:single_block_inventories",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"forge:barrels",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:iron_chest": {
+		"id": "sophisticatedstorage:iron_chest",
+		"display_name": "Iron Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune",
+			"forge:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:iron_shulker_box": {
+		"id": "sophisticatedstorage:iron_shulker_box",
+		"display_name": "Iron Shulker Box",
+		"max_stack_size": 1,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:jungle_storage_connector": {
+		"id": "sophisticatedstorage:jungle_storage_connector",
+		"display_name": "block.sophisticatedstorage.jungle_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_barrel_1": {
+		"id": "sophisticatedstorage:limited_barrel_1",
+		"display_name": "Limited Barrel I",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_barrel_2": {
+		"id": "sophisticatedstorage:limited_barrel_2",
+		"display_name": "Limited Barrel II",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_barrel_3": {
+		"id": "sophisticatedstorage:limited_barrel_3",
+		"display_name": "Limited Barrel III",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_barrel_4": {
+		"id": "sophisticatedstorage:limited_barrel_4",
+		"display_name": "Limited Barrel IV",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_copper_barrel_1": {
+		"id": "sophisticatedstorage:limited_copper_barrel_1",
+		"display_name": "Limited Copper Barrel I",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_copper_barrel_2": {
+		"id": "sophisticatedstorage:limited_copper_barrel_2",
+		"display_name": "Limited Copper Barrel II",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_copper_barrel_3": {
+		"id": "sophisticatedstorage:limited_copper_barrel_3",
+		"display_name": "Limited Copper Barrel III",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_copper_barrel_4": {
+		"id": "sophisticatedstorage:limited_copper_barrel_4",
+		"display_name": "Limited Copper Barrel IV",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_diamond_barrel_1": {
+		"id": "sophisticatedstorage:limited_diamond_barrel_1",
+		"display_name": "Limited Diamond Barrel I",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_diamond_barrel_2": {
+		"id": "sophisticatedstorage:limited_diamond_barrel_2",
+		"display_name": "Limited Diamond Barrel II",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_diamond_barrel_3": {
+		"id": "sophisticatedstorage:limited_diamond_barrel_3",
+		"display_name": "Limited Diamond Barrel III",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_diamond_barrel_4": {
+		"id": "sophisticatedstorage:limited_diamond_barrel_4",
+		"display_name": "Limited Diamond Barrel IV",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_gold_barrel_1": {
+		"id": "sophisticatedstorage:limited_gold_barrel_1",
+		"display_name": "Limited Gold Barrel I",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_gold_barrel_2": {
+		"id": "sophisticatedstorage:limited_gold_barrel_2",
+		"display_name": "Limited Gold Barrel II",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_gold_barrel_3": {
+		"id": "sophisticatedstorage:limited_gold_barrel_3",
+		"display_name": "Limited Gold Barrel III",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_gold_barrel_4": {
+		"id": "sophisticatedstorage:limited_gold_barrel_4",
+		"display_name": "Limited Gold Barrel IV",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_iron_barrel_1": {
+		"id": "sophisticatedstorage:limited_iron_barrel_1",
+		"display_name": "Limited Iron Barrel I",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_iron_barrel_2": {
+		"id": "sophisticatedstorage:limited_iron_barrel_2",
+		"display_name": "Limited Iron Barrel II",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_iron_barrel_3": {
+		"id": "sophisticatedstorage:limited_iron_barrel_3",
+		"display_name": "Limited Iron Barrel III",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_iron_barrel_4": {
+		"id": "sophisticatedstorage:limited_iron_barrel_4",
+		"display_name": "Limited Iron Barrel IV",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_netherite_barrel_1": {
+		"id": "sophisticatedstorage:limited_netherite_barrel_1",
+		"display_name": "Limited Netherite Barrel I",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_netherite_barrel_2": {
+		"id": "sophisticatedstorage:limited_netherite_barrel_2",
+		"display_name": "Limited Netherite Barrel II",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_netherite_barrel_3": {
+		"id": "sophisticatedstorage:limited_netherite_barrel_3",
+		"display_name": "Limited Netherite Barrel III",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:limited_netherite_barrel_4": {
+		"id": "sophisticatedstorage:limited_netherite_barrel_4",
+		"display_name": "Limited Netherite Barrel IV",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:mangrove_storage_connector": {
+		"id": "sophisticatedstorage:mangrove_storage_connector",
+		"display_name": "block.sophisticatedstorage.mangrove_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:netherite_barrel": {
+		"id": "sophisticatedstorage:netherite_barrel",
+		"display_name": "Netherite Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"create:single_block_inventories",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"forge:barrels",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:netherite_chest": {
+		"id": "sophisticatedstorage:netherite_chest",
+		"display_name": "Netherite Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:guarded_by_piglins",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune",
+			"forge:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:netherite_shulker_box": {
+		"id": "sophisticatedstorage:netherite_shulker_box",
+		"display_name": "Netherite Shulker Box",
+		"max_stack_size": 1,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:oak_storage_connector": {
+		"id": "sophisticatedstorage:oak_storage_connector",
+		"display_name": "block.sophisticatedstorage.oak_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:shulker_box": {
+		"id": "sophisticatedstorage:shulker_box",
+		"display_name": "Shulker Box",
+		"max_stack_size": 1,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:spruce_storage_connector": {
+		"id": "sophisticatedstorage:spruce_storage_connector",
+		"display_name": "block.sophisticatedstorage.spruce_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:storage_input": {
+		"id": "sophisticatedstorage:storage_input",
+		"display_name": "Storage Input",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:storage_io": {
+		"id": "sophisticatedstorage:storage_io",
+		"display_name": "Storage I/O",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:storage_link": {
+		"id": "sophisticatedstorage:storage_link",
+		"display_name": "Storage Link",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:storage_output": {
+		"id": "sophisticatedstorage:storage_output",
+		"display_name": "Storage Output",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"sophisticatedstorage:warped_storage_connector": {
+		"id": "sophisticatedstorage:warped_storage_connector",
+		"display_name": "block.sophisticatedstorage.warped_storage_connector",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

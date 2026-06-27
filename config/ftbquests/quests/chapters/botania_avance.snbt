@@ -1,0 +1,1202 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "botania_avance"
+	group: "1002000000000000"
+	icon: "botania:elementium_ingot"
+	id: "2009000000000000"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"You've opened the Gateway to Alfheim — now begins the Elven chapter."
+				""
+				"The Elves trade with you, giving unique materials in exchange for Manasteel, Mana Diamonds, and more."
+				""
+				"Throw resources into the portal to receive Elven materials in return."
+			]
+			id: "3009000000000001"
+			rewards: [
+				{
+					count: 4
+					id: "5009000000000001"
+					item: "botania:elementium_ingot"
+					type: "item"
+				}
+				{
+					id: "5009000000000002"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "4009000000000001"
+				item: "botania:elementium_ingot"
+				type: "item"
+			}]
+			title: "§d✦ Elven Materials"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3009000000000001"]
+			description: [
+				"Elementium is the metal forged by the Elves."
+				""
+				"It's lighter but magically enhanced — tools made of it are faster and stronger."
+				""
+				"Craft a full set of Elementium tools to unlock further Alfheim crafting."
+			]
+			id: "3009000000000002"
+			rewards: [{
+				id: "5009000000000003"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [{
+				count: 4L
+				id: "4009000000000002"
+				item: {
+					Count: 1
+					id: "botania:elementium_ingot"
+					tag: { }
+				}
+				title: "4 Elementium Ingots"
+				type: "item"
+			}]
+			title: "Elven Metalwork"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3009000000000002"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000003"
+			optional: true
+			rewards: [{
+				id: "5009000000000004"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4009000000000003"
+				item: {
+					Count: 1
+					id: "botania:elementium_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Elementium Sword"
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3009000000000002"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000004"
+			optional: true
+			rewards: [{
+				id: "5009000000000005"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4009000000000004"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"ebwizardry:imbuement_enchant": { }
+					}
+					id: "botania:elementium_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Elementium Pickaxe"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3009000000000002"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000005"
+			optional: true
+			rewards: [{
+				id: "5009000000000006"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4009000000000005"
+				item: {
+					Count: 1
+					id: "botania:elementium_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Elementium Axe"
+			x: 5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3009000000000002"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000006"
+			optional: true
+			rewards: [{
+				id: "5009000000000007"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4009000000000006"
+				item: {
+					Count: 1
+					id: "botania:elementium_shovel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Elementium Shovel"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3009000000000002"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000007"
+			optional: true
+			rewards: [{
+				id: "5009000000000008"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4009000000000007"
+				item: {
+					Count: 1
+					id: "botania:elementium_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Elementium Hoe"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3009000000000002"]
+			description: [
+				"The Elementium armor set has a special ability — when you're hit to low health,"
+				"nearby Pixies will attack your assailant."
+				""
+				"A full set also activates set bonuses from Botania's armor system."
+			]
+			id: "3009000000000008"
+			rewards: [{
+				id: "5009000000000009"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "4009000000000008"
+					item: {
+						Count: 1
+						id: "botania:elementium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4009000000000009"
+					item: {
+						Count: 1
+						id: "botania:elementium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400900000000000A"
+					item: {
+						Count: 1
+						id: "botania:elementium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400900000000000B"
+					item: {
+						Count: 1
+						id: "botania:elementium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Elementium Armor"
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3009000000000001"]
+			description: [
+				"Pixie Dust is a rare trading material from the Elves."
+				""
+				"It's a key ingredient for several Botania accessories."
+				""
+				"Keep trading through the portal to accumulate a stockpile."
+			]
+			id: "3009000000000009"
+			rewards: [
+				{
+					count: 4
+					id: "500900000000000A"
+					item: "botania:pixie_dust"
+					type: "item"
+				}
+				{
+					id: "500900000000000B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400900000000000C"
+				item: "botania:pixie_dust"
+				type: "item"
+			}]
+			title: "Pixie Dust"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3009000000000001"]
+			description: [
+				"The Alchemy Catalyst placed below a Mana Pool enables Botania Alchemy."
+				""
+				"Drop items onto the catalyst-equipped pool to transform them:"
+				"Stone → Netherrack | Netherrack → Nether Brick | etc."
+				""
+				"Great for converting surplus materials into useful resources."
+			]
+			id: "300900000000000A"
+			rewards: [{
+				id: "500900000000000C"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "400900000000000D"
+				item: "botania:alchemy_catalyst"
+				type: "item"
+			}]
+			title: "Mana Alchemy"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3009000000000001"]
+			description: [
+				"The Conjuration Catalyst enables Botania Conjuration on a Mana Pool."
+				""
+				"Drop items to duplicate them:"
+				"Snowball → 2 Snowballs | Slimeball → 2 Slimeballs | etc."
+				""
+				"Automate with a Modular Router to create infinite resources."
+			]
+			id: "300900000000000B"
+			rewards: [{
+				id: "500900000000000D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "400900000000000E"
+				item: "botania:conjuration_catalyst"
+				type: "item"
+			}]
+			title: "Mana Conjuration"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["300900000000000B"]
+			description: [
+				"The Mana Void is a functional flower that absorbs excess mana from overfull pools."
+				""
+				"When a Mana Pool fills to capacity, mana input stops and generating flowers waste production."
+				"The Mana Void prevents overflow by consuming surplus mana silently."
+				""
+				"Place one near any pool that receives more mana than your machines can use."
+			]
+			id: "300900000000001E"
+			optional: true
+			rewards: [{
+				id: "5009000000000026"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400900000000001C"
+				item: "botania:mana_void"
+				type: "item"
+			}]
+			title: "Mana Void"
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3009000000000009"]
+			description: [
+				"Advanced lenses change how Mana Spreaders work."
+				""
+				"The Warp Lens lets a spreader target mana pools not directly in line of sight."
+				"The Drum Lens fires AOE bursts to multiple targets at once."
+				""
+				"Optimize your mana network with the right lenses."
+			]
+			id: "300900000000000C"
+			rewards: [{
+				id: "500900000000000E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400900000000000F"
+				item: "botania:lens_mine"
+				type: "item"
+			}]
+			title: "Advanced Lenses"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300900000000000C"]
+			description: [
+				"The Elven Spreader is Botania's most powerful spreader."
+				""
+				"It was engineered by the Elves of Alfheim and fires mana farther and faster than any other."
+				"Build one to handle the mana demands of a large multi-pool network."
+			]
+			id: "300900000000000D"
+			rewards: [
+				{
+					id: "500900000000000F"
+					item: "botania:elven_spreader"
+					type: "item"
+				}
+				{
+					id: "5009000000000010"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4009000000000010"
+				item: "botania:elven_spreader"
+				type: "item"
+			}]
+			title: "Elven Spreader"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300900000000000C"]
+			description: [
+				"Sparks allow direct, wireless mana transfer between Mana Pools."
+				""
+				"Place a Spark on top of each Mana Pool — they synchronize mana across all linked pools."
+				"The Augment Spark (Dominant, Recessive, Dispersive) controls transfer priority."
+				""
+				"A Spark network replaces all Spreaders and Lenses for a cleaner mana distribution system."
+			]
+			id: "300900000000001F"
+			rewards: [
+				{
+					count: 4
+					id: "5009000000000027"
+					item: "botania:spark"
+					type: "item"
+				}
+				{
+					id: "5009000000000028"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400900000000001E"
+				item: "botania:spark"
+				type: "item"
+			}]
+			title: "Spark Mana Network"
+			x: 12.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3009000000000009"]
+			description: [
+				"The Shulk Me Not is a generating flower that uses Shulker bullets."
+				""
+				"It's extremely mana-efficient when surrounded by Shulkers but tricky to set up."
+				"An alternative to Entropinnyum for late-game mana generation."
+			]
+			id: "300900000000000E"
+			optional: true
+			rewards: [{
+				id: "5009000000000011"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4009000000000011"
+				item: "botania:shulk_me_not"
+				type: "item"
+			}]
+			title: "Shulk Me Not"
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3009000000000009"]
+			description: [
+				"The Spectrolus generates mana by having wool of alternating colors thrown onto it."
+				""
+				"Automate colored wool production (via shearing dyed sheep) to generate tremendous mana."
+				"Pair with a Hopperhock to manage the wool input."
+			]
+			id: "300900000000000F"
+			optional: true
+			rewards: [{
+				id: "5009000000000012"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4009000000000012"
+				item: "botania:spectrolus"
+				type: "item"
+			}]
+			title: "Spectrolus"
+			x: 11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3009000000000009"]
+			description: [
+				"The Gourmaryllis is a generating flower that converts food into mana."
+				""
+				"Feed it alternating different food items — the higher the saturation, the more mana."
+				"A cooked Porkchop + Cake cycle generates more mana than most other early flowers."
+				""
+				"Automate a food farm and a Modular Router to feed it non-stop."
+			]
+			id: "3009000000000020"
+			optional: true
+			rewards: [{
+				id: "5009000000000029"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4009000000000021"
+				item: "botania:gourmaryllis"
+				type: "item"
+			}]
+			title: "Gourmaryllis"
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3009000000000009"]
+			description: [
+				"The Rosa Arcana converts XP into Mana."
+				""
+				"Stand near it while it absorbs your accumulated XP levels — the more XP, the more mana."
+				"In the end-game, XP farms become a secondary mana source entirely."
+				""
+				"Combine with a Create Enchantment Industry XP line for fully automated mana from XP."
+			]
+			id: "3009000000000021"
+			optional: true
+			rewards: [{
+				id: "500900000000002A"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4009000000000022"
+				item: "botania:rosa_arcana"
+				type: "item"
+			}]
+			title: "Rosa Arcana"
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300900000000000B"]
+			description: [
+				"The Loki Ring is a building tool that lets you place blocks in multiple locations simultaneously."
+				""
+				"Hold it in your offhand, then use your main hand to place blocks."
+				"The ring mirrors every placement in a pattern you define with Shift+click."
+			]
+			id: "3009000000000010"
+			rewards: [{
+				id: "5009000000000013"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "4009000000000013"
+				item: "botania:loki_ring"
+				type: "item"
+			}]
+			title: "Loki Ring"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3009000000000010"]
+			description: [
+				"The Ring of the Mantle lets you mine the block directly in front of you"
+				"by just walking into it while sneaking."
+				""
+				"Combine it with Terra Shatterer for effortless bulk excavation."
+			]
+			id: "3009000000000011"
+			optional: true
+			rewards: [{
+				id: "5009000000000014"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4009000000000014"
+				item: "botania:mining_ring"
+				type: "item"
+			}]
+			title: "Ring of the Mantle"
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3009000000000010"]
+			description: [
+				"The Sojourner's Sash gives you a permanent speed boost and extended reach."
+				""
+				"Wear it in a Curios slot to get the effect passively."
+				"One of the best quality-of-life Botania accessories."
+			]
+			id: "3009000000000012"
+			optional: true
+			rewards: [{
+				id: "5009000000000015"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4009000000000015"
+				item: "botania:super_travel_belt"
+				type: "item"
+			}]
+			title: "Sojourner's Sash"
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3009000000000012"]
+			description: [
+				"The Fruit of Grisaia grants you a permanent passive regeneration."
+				""
+				"Eating it gives you a long-duration Regeneration II effect."
+				"Required for the Gaia Guardian fight and late-game survivability."
+			]
+			id: "3009000000000013"
+			optional: true
+			rewards: [{
+				id: "5009000000000016"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4009000000000016"
+				item: "botania:infinite_fruit"
+				type: "item"
+			}]
+			title: "Fruit of Grisaia"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3009000000000008"]
+			description: [
+				"The Terra Truncator is an axe that fells entire trees in one swing."
+				""
+				"Enchant it with Efficiency for near-instant complete tree harvesting."
+				"It's one of Botania's most practically useful tools for resource gathering."
+				""
+				"Craft the Terrasteel version for the highest tier Terra Truncator."
+			]
+			id: "3009000000000022"
+			optional: true
+			rewards: [
+				{
+					id: "500900000000002B"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"ebwizardry:imbuement_enchant": { }
+						}
+						id: "botania:terra_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "500900000000002C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4009000000000023"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"ebwizardry:imbuement_enchant": { }
+					}
+					id: "botania:terra_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Terra Truncator"
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3009000000000008"]
+			description: [
+				"The Mana Tablet stores portable mana for use with Botania tools and accessories."
+				""
+				"Charge it by holding it in a Mana Pool while the pool fills."
+				"A fully charged Mana Tablet can restore the mana of a Terra Shatterer or Terrablade."
+				""
+				"Always carry a Mana Tablet — it's Botania's portable power bank."
+			]
+			id: "3009000000000023"
+			rewards: [
+				{
+					id: "500900000000002D"
+					item: "botania:mana_tablet"
+					type: "item"
+				}
+				{
+					id: "500900000000002E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4009000000000024"
+				item: "botania:mana_tablet"
+				type: "item"
+			}]
+			title: "Mana Tablet"
+			x: 7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3009000000000023"]
+			description: [
+				"The Terrablade is a magical sword that fires projectiles made of mana."
+				""
+				"Right-clicking fires Terrablade swords as projectiles — each one costs mana."
+				"It's one of the most powerful weapons in Botania and requires Gaia Spirits to craft."
+				""
+				"The Terrablade is the weapon the ancient civilization's warriors carried."
+			]
+			id: "3009000000000024"
+			rewards: [{
+				id: "5009000000000030"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "4009000000000025"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"ebwizardry:imbuement_enchant": { }
+					}
+					id: "botania:terra_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Terrablade"
+			x: 9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"300900000000000D"
+				"3009000000000008"
+			]
+			description: [
+				"The Gaia Altar is the final structure of Botania."
+				""
+				"Build it from Livingrock, Manasteel, Terrasteel, and Gaia Spirits."
+				"Once built, you can summon and fight the Gaia Guardian — Botania's true final boss."
+			]
+			id: "3009000000000014"
+			min_width: 300
+			rewards: [{
+				id: "5009000000000017"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "4009000000000017"
+				item: "botania:gaia_head"
+				type: "item"
+			}]
+			title: "Gaia Altar"
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3009000000000014"]
+			description: [
+				"The Gaia Guardian is Botania's most powerful boss."
+				""
+				"Summon it by placing a Gaia Spirit on a completed Gaia Altar."
+				"Phase 1: It calls hordes of mobs. Phase 2 (II): Pixies and debuffs. Be ready."
+			]
+			id: "3009000000000015"
+			rewards: [
+				{
+					id: "5009000000000018"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "5009000000000019"
+					item: "botania:gaia_head"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				entity: "botania:gaia_guardian"
+				id: "4009000000000018"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Defeat the Gaia Guardian"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3009000000000015"]
+			description: [
+				"The Gaia Guardian II is an even more powerful form, summoned with a higher-tier Gaia Spirit."
+				""
+				"It fires Terrablade projectiles, inflicts Wither, and constantly spawns Gaia Guardians I."
+				"Prepare with Terrasteel armor, a full Mana Tablet, and powerful enchantments."
+			]
+			id: "3009000000000016"
+			optional: true
+			rewards: [
+				{
+					id: "500900000000001A"
+					type: "xp"
+					xp: 5000
+				}
+				{
+					count: 8
+					id: "500900000000001B"
+					item: "botania:mana_diamond"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				entity: "botania:gaia_guardian_2"
+				id: "4009000000000019"
+				type: "kill"
+				value: 5L
+			}]
+			title: "True Gaia Guardian"
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3009000000000015"]
+			description: [
+				"Gaia Spirits are the rarest drops from the Gaia Guardian."
+				""
+				"They're needed to craft the most powerful Botania accessories."
+				"Fight the Gaia Guardian repeatedly to stock up."
+			]
+			id: "3009000000000017"
+			rewards: [
+				{
+					count: 4
+					id: "500900000000001C"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+				{
+					id: "500900000000001D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400900000000001A"
+				item: "botania:gaia_ingot"
+				type: "item"
+			}]
+			title: "Gaia Spirit"
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000018"
+			optional: true
+			rewards: [{
+				id: "500900000000001E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400900000000001B"
+				item: "botania:holy_cloak"
+				type: "item"
+			}]
+			title: "Holy Cloak"
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000019"
+			optional: true
+			rewards: [{
+				id: "500900000000001F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5188CD4C360B2755"
+				item: "botania:unholy_cloak"
+				type: "item"
+			}]
+			title: "Unholy Cloak"
+			x: 17.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300900000000001A"
+			optional: true
+			rewards: [{
+				id: "5009000000000020"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400900000000001D"
+				item: "botania:balance_cloak"
+				type: "item"
+			}]
+			title: "Ultra Cloak"
+			x: 19.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300900000000001B"
+			optional: true
+			rewards: [{
+				id: "5009000000000021"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400900000000001F"
+				item: "botania:black_lotus"
+				type: "item"
+			}]
+			title: "Black Lotus"
+			x: 19.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300900000000001C"
+			optional: true
+			rewards: [{
+				id: "5009000000000022"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "6D5383A4B84D24C9"
+				item: "botania:dice"
+				type: "item"
+			}]
+			title: "Dice of Fate"
+			x: 20.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			description: [
+				"Thor's Ring gives you the power of lightning when wearing it."
+				""
+				"Right-click to call a lightning strike — it stuns mobs in a wide radius."
+				"Craft it from Gaia Spirit + Thor's Ring components after defeating the Guardian."
+				""
+				"One of Botania's most spectacular combat accessories."
+			]
+			id: "3009000000000025"
+			optional: true
+			rewards: [
+				{
+					id: "5009000000000031"
+					item: "botania:thor_ring"
+					type: "item"
+				}
+				{
+					id: "5009000000000032"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4009000000000026"
+				item: "botania:thor_ring"
+				type: "item"
+			}]
+			title: "Thor's Ring"
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			description: [
+				"Odin's Ring grants immortality for a brief moment when you take lethal damage."
+				""
+				"Like a Totem of Undying, it saves you from death once before needing a recharge."
+				"Recharge it by absorbing mana from a Mana Pool."
+				""
+				"The ultimate last resort protection in Skyzer's hardest boss fights."
+			]
+			id: "3009000000000026"
+			optional: true
+			rewards: [
+				{
+					id: "5009000000000033"
+					item: "botania:odin_ring"
+					type: "item"
+				}
+				{
+					id: "5009000000000034"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "4009000000000027"
+				item: "botania:odin_ring"
+				type: "item"
+			}]
+			title: "Odin's Ring"
+			x: 21.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"3009000000000025"
+				"3009000000000026"
+			]
+			description: [
+				"Loki's Ring is the third of the three Gaia Guardian rings."
+				""
+				"It lets you place blocks at a distance — right-click to activate placement mode."
+				"All three god rings together represent the pinnacle of Botania's trinket system."
+				""
+				"Thor, Odin, and Loki — collect them all to master the Gaia Guardian's power."
+			]
+			id: "3009000000000027"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5009000000000035"
+					item: "botania:gaia_ingot"
+					type: "item"
+				}
+				{
+					id: "5009000000000036"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				id: "4009000000000028"
+				item: "botania:loki_ring"
+				type: "item"
+			}]
+			title: "Loki's Ring"
+			x: 22.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3009000000000017"]
+			description: [
+				"Gaia Spirit is the material dropped by the Gaia Guardian when defeated."
+				""
+				"It can be crafted into Gaia Spirit Ingots, used for the most powerful Botania accessories."
+				"Thor's Ring, Odin's Ring, and the Ring of the Aesir all require Gaia Spirits."
+				""
+				"Collect several — you'll need them to craft multiple powerful rings and trinkets."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3009000000000028"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5009000000000037"
+					item: "botania:life_essence"
+					type: "item"
+				}
+				{
+					id: "5009000000000038"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4009000000000029"
+				item: "botania:life_essence"
+				type: "item"
+			}]
+			title: "Gaia Spirit"
+			x: 24.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"3009000000000016"
+				"300900000000001C"
+			]
+			description: [
+				"You have completely mastered the floral arts of Botania."
+				""
+				"The Gaia Guardian has fallen before you. The Elves of Alfheim recognize you as a master."
+				"The ancient civilization's magical legacy lives again in your hands."
+			]
+			icon: "botania:gaia_head"
+			id: "300900000000001D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5009000000000023"
+					table_id: 720575940379279365L
+					type: "random"
+				}
+				{
+					id: "5009000000000024"
+					item: "botania:terra_blade"
+					type: "item"
+				}
+				{
+					id: "5009000000000025"
+					type: "xp"
+					xp: 8000
+				}
+			]
+			shape: "diamond"
+			size: 2.5d
+			tasks: [{
+				id: "4009000000000020"
+				item: "botania:terrasteel_ingot"
+				type: "item"
+			}]
+			title: "§dGrand High Botanist"
+			x: 26.0d
+			y: 1.5d
+		}
+	]
+	title: "§d✦ Botania: Alfheim  Gaia"
+}

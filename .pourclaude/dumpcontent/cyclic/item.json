@@ -1,0 +1,4406 @@
+{
+	"cyclic:altar_destruction": {
+		"id": "cyclic:altar_destruction",
+		"display_name": "Altar of Destruction",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:amethyst_axe": {
+		"id": "cyclic:amethyst_axe",
+		"display_name": "Amethyst Axe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 255,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:amethyst_hoe": {
+		"id": "cyclic:amethyst_hoe",
+		"display_name": "Amethyst Hoe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:hoes",
+			"minecraft:breaks_decorated_pots",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 255,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:amethyst_pickaxe": {
+		"id": "cyclic:amethyst_pickaxe",
+		"display_name": "Amethyst Pickaxe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"minecraft:cluster_max_harvestables",
+			"minecraft:tools",
+			"minecraft:pickaxes",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"immersiveengineering:toolbox/tools",
+			"tombstone:lootable/tool",
+			"forge:tools"
+		],
+		"properties": {
+			"max_damage": 255,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:amethyst_shovel": {
+		"id": "cyclic:amethyst_shovel",
+		"display_name": "Amethyst Shovel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:breaks_decorated_pots",
+			"minecraft:shovels",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 255,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:amethyst_sword": {
+		"id": "cyclic:amethyst_sword",
+		"display_name": "Amethyst Sword",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"bibliocraft:sword_pedestal_swords",
+			"minecraft:swords",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools",
+			"bibliocraft:tool_rack_tools",
+			"guardvillagers:convertible_guard_items"
+		],
+		"properties": {
+			"max_damage": 255,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:anti_beacon": {
+		"id": "cyclic:anti_beacon",
+		"display_name": "Artemis Beacon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:antigravity": {
+		"id": "cyclic:antigravity",
+		"display_name": "Anti-Gravity Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"curios:ring",
+			"curios:bracelet"
+		],
+		"properties": {
+			"max_damage": 4096,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:antimatter_wand": {
+		"id": "cyclic:antimatter_wand",
+		"display_name": "Antimatter Evaporator",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:anvil": {
+		"id": "cyclic:anvil",
+		"display_name": "Powered Diamond Anvil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:anvil_magma": {
+		"id": "cyclic:anvil_magma",
+		"display_name": "Magma Anvil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:anvil_void": {
+		"id": "cyclic:anvil_void",
+		"display_name": "Void Anvil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_bone": {
+		"id": "cyclic:apple_bone",
+		"display_name": "Bone Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_chocolate": {
+		"id": "cyclic:apple_chocolate",
+		"display_name": "Chocolate Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_chorus": {
+		"id": "cyclic:apple_chorus",
+		"display_name": "Chorus Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_diamond": {
+		"id": "cyclic:apple_diamond",
+		"display_name": "Diamond Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 1.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": true
+			}
+		},
+		"has_recipe": false
+	},
+	"cyclic:apple_emerald": {
+		"id": "cyclic:apple_emerald",
+		"display_name": "Emerald Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"cyclic:apple_ender": {
+		"id": "cyclic:apple_ender",
+		"display_name": "Ender Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 0.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_honey": {
+		"id": "cyclic:apple_honey",
+		"display_name": "Honey Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 16,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_iron": {
+		"id": "cyclic:apple_iron",
+		"display_name": "Iron Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": true
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_lapis": {
+		"id": "cyclic:apple_lapis",
+		"display_name": "Lapis Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": true
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_lofty_stature": {
+		"id": "cyclic:apple_lofty_stature",
+		"display_name": "Apple of Lofty Stature",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 0.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_prismarine": {
+		"id": "cyclic:apple_prismarine",
+		"display_name": "Prismarine Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_sprout": {
+		"id": "cyclic:apple_sprout",
+		"display_name": "Apple Sprout",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_sprout_diamond": {
+		"id": "cyclic:apple_sprout_diamond",
+		"display_name": "Diamond Apple Sprout",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:apple_sprout_emerald": {
+		"id": "cyclic:apple_sprout_emerald",
+		"display_name": "Emerald Apple Sprout",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:battery": {
+		"id": "cyclic:battery",
+		"display_name": "Battery",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:battery_clay": {
+		"id": "cyclic:battery_clay",
+		"display_name": "Claystone Battery",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:battery_infinite": {
+		"id": "cyclic:battery_infinite",
+		"display_name": "Infinite Battery",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:beacon": {
+		"id": "cyclic:beacon",
+		"display_name": "Pharos Beacon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:beacon_redstone": {
+		"id": "cyclic:beacon_redstone",
+		"display_name": "Empty Beacon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:biomass": {
+		"id": "cyclic:biomass",
+		"display_name": "Biomass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:biomass_bucket": {
+		"id": "cyclic:biomass_bucket",
+		"display_name": "Biomass Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:blockstate_data": {
+		"id": "cyclic:blockstate_data",
+		"display_name": "BlockState Data Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:boomerang_carry": {
+		"id": "cyclic:boomerang_carry",
+		"display_name": "Boomerang",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:boomerang_damage": {
+		"id": "cyclic:boomerang_damage",
+		"display_name": "Sharpened Boomerang",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:boomerang_stun": {
+		"id": "cyclic:boomerang_stun",
+		"display_name": "Magic Boomerang",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:breaker": {
+		"id": "cyclic:breaker",
+		"display_name": "Block Breaker",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:build_scepter": {
+		"id": "cyclic:build_scepter",
+		"display_name": "Building Scepter (fill)",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 4096,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:button_basalt": {
+		"id": "cyclic:button_basalt",
+		"display_name": "Basalt Button",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:button_blackstone": {
+		"id": "cyclic:button_blackstone",
+		"display_name": "Blackstone Button",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:cable_wrench": {
+		"id": "cyclic:cable_wrench",
+		"display_name": "Wrench",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools/wrench",
+			"framedblocks:disable_intangible",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"create:chain_rideable",
+			"mekanism:configurators",
+			"immersiveengineering:toolbox/tools"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:carbon_paper": {
+		"id": "cyclic:carbon_paper",
+		"display_name": "Carbon Paper",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:carrot_ender": {
+		"id": "cyclic:carrot_ender",
+		"display_name": "Ender Carrot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:cask": {
+		"id": "cyclic:cask",
+		"display_name": "Cask",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_antidote": {
+		"id": "cyclic:charm_antidote",
+		"display_name": "Antidote Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_antipotion": {
+		"id": "cyclic:charm_antipotion",
+		"display_name": "Alchemical Veil",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:head",
+			"curios:necklace"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_attack_speed": {
+		"id": "cyclic:charm_attack_speed",
+		"display_name": "Windforce Gauntlets",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:hands"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_boostpotion": {
+		"id": "cyclic:charm_boostpotion",
+		"display_name": "Incomplete Phylactery",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:head",
+			"curios:necklace"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_creeper": {
+		"id": "cyclic:charm_creeper",
+		"display_name": "Dormant Creeper Spore",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"curios:bracelet"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_crit": {
+		"id": "cyclic:charm_crit",
+		"display_name": "Bracers of the Titans",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:bracelet"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_fire": {
+		"id": "cyclic:charm_fire",
+		"display_name": "Fire Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_home": {
+		"id": "cyclic:charm_home",
+		"display_name": "Ender Wing Prime",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_invisible": {
+		"id": "cyclic:charm_invisible",
+		"display_name": "Cloak of Invisibility",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:back"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_knockback_resistance": {
+		"id": "cyclic:charm_knockback_resistance",
+		"display_name": "Steelrend Armlet of Resistance",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:bracelet"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_longfall": {
+		"id": "cyclic:charm_longfall",
+		"display_name": "Silkweave Slippers",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:feet"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_luck": {
+		"id": "cyclic:charm_luck",
+		"display_name": "Harlequin Ring of Luck",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:ring"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_magicdefense": {
+		"id": "cyclic:charm_magicdefense",
+		"display_name": "Arcane Relic",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"curios:back"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_speed": {
+		"id": "cyclic:charm_speed",
+		"display_name": "Speed Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_starvation": {
+		"id": "cyclic:charm_starvation",
+		"display_name": "Everlasting Rock Candy",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:hands",
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 65536,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_stealthpotion": {
+		"id": "cyclic:charm_stealthpotion",
+		"display_name": "Runic Signet of Alchemy",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_stone": {
+		"id": "cyclic:charm_stone",
+		"display_name": "Ethereal Circlet",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:head",
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_torch": {
+		"id": "cyclic:charm_torch",
+		"display_name": "Torch Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"cyclic:anvil_immune",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_torch_cave": {
+		"id": "cyclic:charm_torch_cave",
+		"display_name": "Caving Torch Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"cyclic:anvil_immune",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_ultimate": {
+		"id": "cyclic:charm_ultimate",
+		"display_name": "Charm Talisman",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"curios:necklace",
+			"curios:belt",
+			"curios:ring"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_venom": {
+		"id": "cyclic:charm_venom",
+		"display_name": "Spiderfang Amulet",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:necklace"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_void": {
+		"id": "cyclic:charm_void",
+		"display_name": "Void Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_water": {
+		"id": "cyclic:charm_water",
+		"display_name": "Waterbreathing Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_wing": {
+		"id": "cyclic:charm_wing",
+		"display_name": "Parachute Pauldrons",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm",
+			"curios:back"
+		],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_wither": {
+		"id": "cyclic:charm_wither",
+		"display_name": "Wither Charm",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_world": {
+		"id": "cyclic:charm_world",
+		"display_name": "Ender Wing",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_xp_blocker": {
+		"id": "cyclic:charm_xp_blocker",
+		"display_name": "Cursed Ring of Experience",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:ring"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:charm_xp_speed": {
+		"id": "cyclic:charm_xp_speed",
+		"display_name": "Ring of Experience",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:ring"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:chorus_flight": {
+		"id": "cyclic:chorus_flight",
+		"display_name": "Glistering Chorus Fruit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:chorus_spectral": {
+		"id": "cyclic:chorus_spectral",
+		"display_name": "Corrupted Chorus Fruit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:clock": {
+		"id": "cyclic:clock",
+		"display_name": "Redstone Clock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:cloud": {
+		"id": "cyclic:cloud",
+		"display_name": "Cloud Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:cloud_membrane": {
+		"id": "cyclic:cloud_membrane",
+		"display_name": "Phantom Cloud Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:collector": {
+		"id": "cyclic:collector",
+		"display_name": "Item Collector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:collector_fluid": {
+		"id": "cyclic:collector_fluid",
+		"display_name": "Fluid Collector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:compressed_cobblestone": {
+		"id": "cyclic:compressed_cobblestone",
+		"display_name": "Compressed Cobblestone",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/cobblestone"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:computer_shape": {
+		"id": "cyclic:computer_shape",
+		"display_name": "Shape Computer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:conveyor": {
+		"id": "cyclic:conveyor",
+		"display_name": "Conveyor Belt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_axe": {
+		"id": "cyclic:copper_axe",
+		"display_name": "Copper Axe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 190,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_bars": {
+		"id": "cyclic:copper_bars",
+		"display_name": "Copper Bars",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_chain": {
+		"id": "cyclic:copper_chain",
+		"display_name": "Copper Chain",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_hoe": {
+		"id": "cyclic:copper_hoe",
+		"display_name": "Copper Hoe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:hoes",
+			"minecraft:breaks_decorated_pots",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 190,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_lantern": {
+		"id": "cyclic:copper_lantern",
+		"display_name": "Copper Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_nugget": {
+		"id": "cyclic:copper_nugget",
+		"display_name": "Copper Nugget",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets",
+			"balm:nuggets",
+			"forge:nuggets/copper"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:copper_pickaxe": {
+		"id": "cyclic:copper_pickaxe",
+		"display_name": "Copper Pickaxe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"minecraft:cluster_max_harvestables",
+			"minecraft:tools",
+			"minecraft:pickaxes",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"immersiveengineering:toolbox/tools",
+			"tombstone:lootable/tool",
+			"forge:tools"
+		],
+		"properties": {
+			"max_damage": 190,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_pressure_plate": {
+		"id": "cyclic:copper_pressure_plate",
+		"display_name": "Copper Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_shovel": {
+		"id": "cyclic:copper_shovel",
+		"display_name": "Copper Shovel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:breaks_decorated_pots",
+			"minecraft:shovels",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 190,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_soul_lantern": {
+		"id": "cyclic:copper_soul_lantern",
+		"display_name": "Copper Soul Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:copper_sword": {
+		"id": "cyclic:copper_sword",
+		"display_name": "Copper Sword",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"bibliocraft:sword_pedestal_swords",
+			"minecraft:swords",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools",
+			"bibliocraft:tool_rack_tools",
+			"guardvillagers:convertible_guard_items"
+		],
+		"properties": {
+			"max_damage": 190,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crafter": {
+		"id": "cyclic:crafter",
+		"display_name": "Crafting Machine",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crafting_bag": {
+		"id": "cyclic:crafting_bag",
+		"display_name": "Advanced Crafting Stick",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crafting_stick": {
+		"id": "cyclic:crafting_stick",
+		"display_name": "Crafting Stick",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crate": {
+		"id": "cyclic:crate",
+		"display_name": "Crate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crate_mini": {
+		"id": "cyclic:crate_mini",
+		"display_name": "Mini-Crate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crusher": {
+		"id": "cyclic:crusher",
+		"display_name": "Crushing Macerator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_axe": {
+		"id": "cyclic:crystal_axe",
+		"display_name": "Crystal Axe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 6244,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_boots": {
+		"id": "cyclic:crystal_boots",
+		"display_name": "Crystallized Obsidian Boots",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1716,
+			"armor_points": 7,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_chestplate": {
+		"id": "cyclic:crystal_chestplate",
+		"display_name": "Crystallized Obsidian Chestplate",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 2112,
+			"armor_points": 11,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_helmet": {
+		"id": "cyclic:crystal_helmet",
+		"display_name": "Crystallized Obsidian Helmet",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1452,
+			"armor_points": 7,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_hoe": {
+		"id": "cyclic:crystal_hoe",
+		"display_name": "Crystal Hoe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:hoes",
+			"minecraft:breaks_decorated_pots",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 6244,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_leggings": {
+		"id": "cyclic:crystal_leggings",
+		"display_name": "Crystallized Obsidian Leggings",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1980,
+			"armor_points": 10,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_pickaxe": {
+		"id": "cyclic:crystal_pickaxe",
+		"display_name": "Crystal Pickaxe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"minecraft:cluster_max_harvestables",
+			"minecraft:tools",
+			"minecraft:pickaxes",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"immersiveengineering:toolbox/tools",
+			"tombstone:lootable/tool",
+			"forge:tools"
+		],
+		"properties": {
+			"max_damage": 6244,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_shovel": {
+		"id": "cyclic:crystal_shovel",
+		"display_name": "Crystal Shovel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:breaks_decorated_pots",
+			"minecraft:shovels",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 6244,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:crystal_sword": {
+		"id": "cyclic:crystal_sword",
+		"display_name": "Crystal Sword",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"bibliocraft:sword_pedestal_swords",
+			"minecraft:swords",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools",
+			"bibliocraft:tool_rack_tools",
+			"guardvillagers:convertible_guard_items"
+		],
+		"properties": {
+			"max_damage": 6244,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:dark_glass": {
+		"id": "cyclic:dark_glass",
+		"display_name": "Tempered Dark Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:glass/dark"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:dark_glass_connected": {
+		"id": "cyclic:dark_glass_connected",
+		"display_name": "Dark Connected Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:glass/dark"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:detector_entity": {
+		"id": "cyclic:detector_entity",
+		"display_name": "Entity Detector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:detector_item": {
+		"id": "cyclic:detector_item",
+		"display_name": "Item Detector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:detector_moon": {
+		"id": "cyclic:detector_moon",
+		"display_name": "Moon Phase Detector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:detector_weather": {
+		"id": "cyclic:detector_weather",
+		"display_name": "Weather Detector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:diamond_carrot_health": {
+		"id": "cyclic:diamond_carrot_health",
+		"display_name": "Diamond Carrot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:dice": {
+		"id": "cyclic:dice",
+		"display_name": "Dice",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:disenchanter": {
+		"id": "cyclic:disenchanter",
+		"display_name": "Disenchanter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:doorbell": {
+		"id": "cyclic:doorbell",
+		"display_name": "Doorbell",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:dropper": {
+		"id": "cyclic:dropper",
+		"display_name": "Precise Dropper",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:elevation_wand": {
+		"id": "cyclic:elevation_wand",
+		"display_name": "Rod of Elevation",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_axe": {
+		"id": "cyclic:emerald_axe",
+		"display_name": "Emerald Axe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 1593,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_boots": {
+		"id": "cyclic:emerald_boots",
+		"display_name": "Emerald Boots",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 455,
+			"armor_points": 4,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_carrot_jump": {
+		"id": "cyclic:emerald_carrot_jump",
+		"display_name": "Emerald Carrot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_chestplate": {
+		"id": "cyclic:emerald_chestplate",
+		"display_name": "Emerald Chestplate",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 560,
+			"armor_points": 9,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_helmet": {
+		"id": "cyclic:emerald_helmet",
+		"display_name": "Emerald Helmet",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 385,
+			"armor_points": 4,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_hoe": {
+		"id": "cyclic:emerald_hoe",
+		"display_name": "Emerald Hoe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:hoes",
+			"minecraft:breaks_decorated_pots",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 1593,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_leggings": {
+		"id": "cyclic:emerald_leggings",
+		"display_name": "Emerald Leggings",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 525,
+			"armor_points": 7,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_pickaxe": {
+		"id": "cyclic:emerald_pickaxe",
+		"display_name": "Emerald Pickaxe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"minecraft:cluster_max_harvestables",
+			"minecraft:tools",
+			"minecraft:pickaxes",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"immersiveengineering:toolbox/tools",
+			"tombstone:lootable/tool",
+			"forge:tools"
+		],
+		"properties": {
+			"max_damage": 1593,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_shovel": {
+		"id": "cyclic:emerald_shovel",
+		"display_name": "Emerald Shovel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:breaks_decorated_pots",
+			"minecraft:shovels",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 1593,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:emerald_sword": {
+		"id": "cyclic:emerald_sword",
+		"display_name": "Emerald Sword",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"bibliocraft:sword_pedestal_swords",
+			"minecraft:swords",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools",
+			"bibliocraft:tool_rack_tools",
+			"guardvillagers:convertible_guard_items"
+		],
+		"properties": {
+			"max_damage": 1593,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_bag": {
+		"id": "cyclic:ender_bag",
+		"display_name": "Ender Sack",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_book": {
+		"id": "cyclic:ender_book",
+		"display_name": "Ender Book",
+		"max_stack_size": 1,
+		"tags": [
+			"bookshelf:books",
+			"cyclic:anvil_immune",
+			"forge:books"
+		],
+		"properties": {
+			"max_damage": 8,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_controller": {
+		"id": "cyclic:ender_controller",
+		"display_name": "Ender Shelf Controller",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_eye_reuse": {
+		"id": "cyclic:ender_eye_reuse",
+		"display_name": "Solid Ender Eye",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_fishing": {
+		"id": "cyclic:ender_fishing",
+		"display_name": "Alluring Fishhook",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_item_shelf": {
+		"id": "cyclic:ender_item_shelf",
+		"display_name": "Item Shelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_pearl_mounted": {
+		"id": "cyclic:ender_pearl_mounted",
+		"display_name": "Ender Orb Translocator",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_pearl_reuse": {
+		"id": "cyclic:ender_pearl_reuse",
+		"display_name": "Ender Orb",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_shelf": {
+		"id": "cyclic:ender_shelf",
+		"display_name": "Ender Shelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ender_torch": {
+		"id": "cyclic:ender_torch",
+		"display_name": "Throwing Torch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:energy_pipe": {
+		"id": "cyclic:energy_pipe",
+		"display_name": "Energy Cable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:entity_data": {
+		"id": "cyclic:entity_data",
+		"display_name": "Entity Data Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:evoker_fang": {
+		"id": "cyclic:evoker_fang",
+		"display_name": "Evoker Fang",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:experience_food": {
+		"id": "cyclic:experience_food",
+		"display_name": "Experience Confection",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:experience_pylon": {
+		"id": "cyclic:experience_pylon",
+		"display_name": "Experience Pylon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:eye_redstone": {
+		"id": "cyclic:eye_redstone",
+		"display_name": "Ender Eye Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/ender_eye"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:eye_teleport": {
+		"id": "cyclic:eye_teleport",
+		"display_name": "Ender Pearl Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/ender_pearl"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fan": {
+		"id": "cyclic:fan",
+		"display_name": "Fan",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fan_slab": {
+		"id": "cyclic:fan_slab",
+		"display_name": "Fan Slab",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:filter_data": {
+		"id": "cyclic:filter_data",
+		"display_name": "Filter Data Card",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fire_killer": {
+		"id": "cyclic:fire_killer",
+		"display_name": "Fire Extinguisher",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 4096,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fire_scepter": {
+		"id": "cyclic:fire_scepter",
+		"display_name": "Duskflame Hex",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fireball": {
+		"id": "cyclic:fireball",
+		"display_name": "Fireball",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fireball_dark": {
+		"id": "cyclic:fireball_dark",
+		"display_name": "Dark Fireball",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fireplace": {
+		"id": "cyclic:fireplace",
+		"display_name": "Fireplace",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:fisher": {
+		"id": "cyclic:fisher",
+		"display_name": "Fishing Net",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:flint_block": {
+		"id": "cyclic:flint_block",
+		"display_name": "Flint Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/flint"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:flippers": {
+		"id": "cyclic:flippers",
+		"display_name": "Flippers",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:feet"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:flower_absalon_tulip": {
+		"id": "cyclic:flower_absalon_tulip",
+		"display_name": "Absalon Tulip",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:hummingbird_breedables",
+			"alexsmobs:tarantula_hawk_foodstuffs",
+			"supplementaries:flower_box_plantable",
+			"minecraft:flowers",
+			"minecraft:small_flowers",
+			"ad_astra:destroyed_in_space"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:flower_cyan": {
+		"id": "cyclic:flower_cyan",
+		"display_name": "Cyan Rose",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:hummingbird_breedables",
+			"alexsmobs:tarantula_hawk_foodstuffs",
+			"supplementaries:flower_box_plantable",
+			"minecraft:flowers",
+			"minecraft:small_flowers",
+			"ad_astra:destroyed_in_space"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:flower_lime_carnation": {
+		"id": "cyclic:flower_lime_carnation",
+		"display_name": "Lime Carnation",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:hummingbird_breedables",
+			"alexsmobs:tarantula_hawk_foodstuffs",
+			"supplementaries:flower_box_plantable",
+			"minecraft:flowers",
+			"minecraft:small_flowers",
+			"ad_astra:destroyed_in_space"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:flower_purple_tulip": {
+		"id": "cyclic:flower_purple_tulip",
+		"display_name": "Purple Tulip",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:hummingbird_breedables",
+			"alexsmobs:tarantula_hawk_foodstuffs",
+			"supplementaries:flower_box_plantable",
+			"minecraft:flowers",
+			"minecraft:small_flowers",
+			"ad_astra:destroyed_in_space"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:fluid_pipe": {
+		"id": "cyclic:fluid_pipe",
+		"display_name": "Fluid Cable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:flute_summoning": {
+		"id": "cyclic:flute_summoning",
+		"display_name": "Summoning Flute",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:forester": {
+		"id": "cyclic:forester",
+		"display_name": "Forester",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:gem_amber": {
+		"id": "cyclic:gem_amber",
+		"display_name": "Crystallized Amber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:gem_obsidian": {
+		"id": "cyclic:gem_obsidian",
+		"display_name": "Crystallized Obsidian",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:generator_fluid": {
+		"id": "cyclic:generator_fluid",
+		"display_name": "Evaporation Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:generator_food": {
+		"id": "cyclic:generator_food",
+		"display_name": "Devouring Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:generator_fuel": {
+		"id": "cyclic:generator_fuel",
+		"display_name": "Combustion Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:generator_item": {
+		"id": "cyclic:generator_item",
+		"display_name": "Material Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:generator_solar": {
+		"id": "cyclic:generator_solar",
+		"display_name": "Solar Panel Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ghost": {
+		"id": "cyclic:ghost",
+		"display_name": "Ghost Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ghost_phantom": {
+		"id": "cyclic:ghost_phantom",
+		"display_name": "Phantom Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:glass_connected": {
+		"id": "cyclic:glass_connected",
+		"display_name": "Smooth Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:glass",
+			"forge:glass",
+			"forge:glass/colorless"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:glove_climb": {
+		"id": "cyclic:glove_climb",
+		"display_name": "Climbing Gloves",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:hands"
+		],
+		"properties": {
+			"max_damage": 2048,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:glowing_helmet": {
+		"id": "cyclic:glowing_helmet",
+		"display_name": "Vision Helmet",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:head"
+		],
+		"properties": {
+			"max_damage": 165,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:gold_bars": {
+		"id": "cyclic:gold_bars",
+		"display_name": "Gold Bars",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:gold_chain": {
+		"id": "cyclic:gold_chain",
+		"display_name": "Gold Chain",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:gold_lantern": {
+		"id": "cyclic:gold_lantern",
+		"display_name": "Gold Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:gold_soul_lantern": {
+		"id": "cyclic:gold_soul_lantern",
+		"display_name": "Gold Soul Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:harvester": {
+		"id": "cyclic:harvester",
+		"display_name": "Harvester",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:heart": {
+		"id": "cyclic:heart",
+		"display_name": "Heart Container",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:heart_empty": {
+		"id": "cyclic:heart_empty",
+		"display_name": "Empty Heart Container",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:honey_bucket": {
+		"id": "cyclic:honey_bucket",
+		"display_name": "Honey Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:hopper": {
+		"id": "cyclic:hopper",
+		"display_name": "Wooden Hopper",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:hopper_fluid": {
+		"id": "cyclic:hopper_fluid",
+		"display_name": "Fluid Hopper",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:hopper_gold": {
+		"id": "cyclic:hopper_gold",
+		"display_name": "Golden Hopper",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:ice_scepter": {
+		"id": "cyclic:ice_scepter",
+		"display_name": "Frost Bringer",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:inventory_cake": {
+		"id": "cyclic:inventory_cake",
+		"display_name": "Ender Inventory Cake",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 10.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:item_infinite": {
+		"id": "cyclic:item_infinite",
+		"display_name": "Infinite Item-ator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:item_pipe": {
+		"id": "cyclic:item_pipe",
+		"display_name": "Item Cable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:lamp": {
+		"id": "cyclic:lamp",
+		"display_name": "Waxed Lamp",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:lapis_carrot_variant": {
+		"id": "cyclic:lapis_carrot_variant",
+		"display_name": "Lapis Carrot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:laser": {
+		"id": "cyclic:laser",
+		"display_name": "Laser Cell",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:laser_cannon": {
+		"id": "cyclic:laser_cannon",
+		"display_name": "Rainbow Cannon",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:lever_remote": {
+		"id": "cyclic:lever_remote",
+		"display_name": "Remote Lever",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:light_camo": {
+		"id": "cyclic:light_camo",
+		"display_name": "Glowstone Facade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:lightning_scepter": {
+		"id": "cyclic:lightning_scepter",
+		"display_name": "Engraved Thunder",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:location_data": {
+		"id": "cyclic:location_data",
+		"display_name": "GPS Data Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:lunchbox": {
+		"id": "cyclic:lunchbox",
+		"display_name": "Lunchbox",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:magic_net": {
+		"id": "cyclic:magic_net",
+		"display_name": "Monster Ball",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:magma_bucket": {
+		"id": "cyclic:magma_bucket",
+		"display_name": "Magma Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:magnet_block": {
+		"id": "cyclic:magnet_block",
+		"display_name": "Magnet Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:mattock": {
+		"id": "cyclic:mattock",
+		"display_name": "Obsidian Mattock",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 9000,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:mattock_nether": {
+		"id": "cyclic:mattock_nether",
+		"display_name": "Netherite Mattock",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 9001,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:mattock_stone": {
+		"id": "cyclic:mattock_stone",
+		"display_name": "Stone Mattock",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:melter": {
+		"id": "cyclic:melter",
+		"display_name": "Melting Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:membrane": {
+		"id": "cyclic:membrane",
+		"display_name": "Membrane Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:milk_bottle": {
+		"id": "cyclic:milk_bottle",
+		"display_name": "Milk Bottle",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:milk"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 0,
+				"saturation_modifier": 0.0,
+				"is_meat": false,
+				"can_always_eat": true,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"cyclic:miner": {
+		"id": "cyclic:miner",
+		"display_name": "Miner",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:mob_container": {
+		"id": "cyclic:mob_container",
+		"display_name": "Monster Capsule",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:netherbrick_axe": {
+		"id": "cyclic:netherbrick_axe",
+		"display_name": "Nether Axe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 141,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherbrick_hoe": {
+		"id": "cyclic:netherbrick_hoe",
+		"display_name": "Nether Hoe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:hoes",
+			"minecraft:breaks_decorated_pots",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 141,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherbrick_pickaxe": {
+		"id": "cyclic:netherbrick_pickaxe",
+		"display_name": "Nether Pickaxe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"minecraft:cluster_max_harvestables",
+			"minecraft:tools",
+			"minecraft:pickaxes",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"immersiveengineering:toolbox/tools",
+			"tombstone:lootable/tool",
+			"forge:tools"
+		],
+		"properties": {
+			"max_damage": 141,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherbrick_shovel": {
+		"id": "cyclic:netherbrick_shovel",
+		"display_name": "Nether Shovel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:breaks_decorated_pots",
+			"minecraft:shovels",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 141,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherbrick_sword": {
+		"id": "cyclic:netherbrick_sword",
+		"display_name": "Nether Sword",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"bibliocraft:sword_pedestal_swords",
+			"minecraft:swords",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools",
+			"bibliocraft:tool_rack_tools",
+			"guardvillagers:convertible_guard_items"
+		],
+		"properties": {
+			"max_damage": 141,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherite_bars": {
+		"id": "cyclic:netherite_bars",
+		"display_name": "Netherite Bars",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherite_chain": {
+		"id": "cyclic:netherite_chain",
+		"display_name": "Netherite Chain",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherite_lantern": {
+		"id": "cyclic:netherite_lantern",
+		"display_name": "Netherite Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherite_nugget": {
+		"id": "cyclic:netherite_nugget",
+		"display_name": "Netherite Nugget",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets/netherite"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:netherite_pressure_plate": {
+		"id": "cyclic:netherite_pressure_plate",
+		"display_name": "Netherite Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:no_soliciting": {
+		"id": "cyclic:no_soliciting",
+		"display_name": "No Soliciting Altar",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:obsidian_pressure_plate": {
+		"id": "cyclic:obsidian_pressure_plate",
+		"display_name": "Obsidian Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:offset_scepter": {
+		"id": "cyclic:offset_scepter",
+		"display_name": "Building Scepter (place)",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 4096,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:packager": {
+		"id": "cyclic:packager",
+		"display_name": "Packager",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:peace_candle": {
+		"id": "cyclic:peace_candle",
+		"display_name": "Peace Candle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:peat_baked": {
+		"id": "cyclic:peat_baked",
+		"display_name": "Saturated Peat Deposit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:peat_farm": {
+		"id": "cyclic:peat_farm",
+		"display_name": "Peat Farm",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:peat_fuel": {
+		"id": "cyclic:peat_fuel",
+		"display_name": "Peat",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:peat_fuel_enriched": {
+		"id": "cyclic:peat_fuel_enriched",
+		"display_name": "Enriched Peat",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:peat_unbaked": {
+		"id": "cyclic:peat_unbaked",
+		"display_name": "Dry Peat Bog",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:placer": {
+		"id": "cyclic:placer",
+		"display_name": "Block Placer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:placer_fluid": {
+		"id": "cyclic:placer_fluid",
+		"display_name": "Fluid Placer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:plate_launch": {
+		"id": "cyclic:plate_launch",
+		"display_name": "Bounce Plate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:plate_launch_redstone": {
+		"id": "cyclic:plate_launch_redstone",
+		"display_name": "Redstone Bounce Plate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:prospector": {
+		"id": "cyclic:prospector",
+		"display_name": "Ore Prospector",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:quiver_damage": {
+		"id": "cyclic:quiver_damage",
+		"display_name": "Crusader's Quiver",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:quiver"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:quiver_lightning": {
+		"id": "cyclic:quiver_lightning",
+		"display_name": "Paladin's Quiver",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:quiver"
+		],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:randomize_scepter": {
+		"id": "cyclic:randomize_scepter",
+		"display_name": "Block Randomizer",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 4096,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:redstone_carrot_speed": {
+		"id": "cyclic:redstone_carrot_speed",
+		"display_name": "Redstone Carrot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:replace_scepter": {
+		"id": "cyclic:replace_scepter",
+		"display_name": "Building Scepter (exchange)",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 4096,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:rotation_wand": {
+		"id": "cyclic:rotation_wand",
+		"display_name": "Block Rotator",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:rotator": {
+		"id": "cyclic:rotator",
+		"display_name": "Block Rotator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sandstone_axe": {
+		"id": "cyclic:sandstone_axe",
+		"display_name": "Sandstone Axe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 151,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sandstone_hoe": {
+		"id": "cyclic:sandstone_hoe",
+		"display_name": "Sandstone Hoe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:hoes",
+			"minecraft:breaks_decorated_pots",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 151,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sandstone_pickaxe": {
+		"id": "cyclic:sandstone_pickaxe",
+		"display_name": "Sandstone Pickaxe",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"minecraft:cluster_max_harvestables",
+			"minecraft:tools",
+			"minecraft:pickaxes",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"immersiveengineering:toolbox/tools",
+			"tombstone:lootable/tool",
+			"forge:tools"
+		],
+		"properties": {
+			"max_damage": 151,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sandstone_shovel": {
+		"id": "cyclic:sandstone_shovel",
+		"display_name": "Sandstone Shovel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:breaks_decorated_pots",
+			"minecraft:shovels",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools"
+		],
+		"properties": {
+			"max_damage": 151,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sandstone_sword": {
+		"id": "cyclic:sandstone_sword",
+		"display_name": "Sandstone Sword",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon",
+			"bibliocraft:sword_pedestal_swords",
+			"minecraft:swords",
+			"tombstone:lootable/tool",
+			"immersiveengineering:toolbox/tools",
+			"minecraft:tools",
+			"bibliocraft:tool_rack_tools",
+			"guardvillagers:convertible_guard_items"
+		],
+		"properties": {
+			"max_damage": 151,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scaffold_fragile": {
+		"id": "cyclic:scaffold_fragile",
+		"display_name": "Fragile Scaffolding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scaffold_replace": {
+		"id": "cyclic:scaffold_replace",
+		"display_name": "Replaceable Scaffolding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scaffold_responsive": {
+		"id": "cyclic:scaffold_responsive",
+		"display_name": "Responsive Scaffolding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:screen": {
+		"id": "cyclic:screen",
+		"display_name": "Text Projector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scythe_brush": {
+		"id": "cyclic:scythe_brush",
+		"display_name": "Brush Scythe",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scythe_forage": {
+		"id": "cyclic:scythe_forage",
+		"display_name": "Scythe of Foraging",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scythe_harvest": {
+		"id": "cyclic:scythe_harvest",
+		"display_name": "Garden Scythe",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 1024,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:scythe_leaves": {
+		"id": "cyclic:scythe_leaves",
+		"display_name": "Tree Scythe",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:settings_data": {
+		"id": "cyclic:settings_data",
+		"display_name": "Settings Data Card",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shape_data": {
+		"id": "cyclic:shape_data",
+		"display_name": "Shape Data Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shearing": {
+		"id": "cyclic:shearing",
+		"display_name": "Shearing Station",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shears_flint": {
+		"id": "cyclic:shears_flint",
+		"display_name": "Flint Shears",
+		"max_stack_size": 1,
+		"tags": [
+			"bookshelf:shears",
+			"biomeswevegone:shears",
+			"forge:shears"
+		],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shears_obsidian": {
+		"id": "cyclic:shears_obsidian",
+		"display_name": "Obsidian Shears",
+		"max_stack_size": 1,
+		"tags": [
+			"bookshelf:shears",
+			"biomeswevegone:shears",
+			"forge:shears"
+		],
+		"properties": {
+			"max_damage": 1048576,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shield_bone": {
+		"id": "cyclic:shield_bone",
+		"display_name": "Bone Shield",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:shields",
+			"bookshelf:shields"
+		],
+		"properties": {
+			"max_damage": 252,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shield_flint": {
+		"id": "cyclic:shield_flint",
+		"display_name": "Flint Shield",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:shields",
+			"bookshelf:shields"
+		],
+		"properties": {
+			"max_damage": 252,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shield_leather": {
+		"id": "cyclic:shield_leather",
+		"display_name": "Leather Shield",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:shields",
+			"bookshelf:shields"
+		],
+		"properties": {
+			"max_damage": 168,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shield_obsidian": {
+		"id": "cyclic:shield_obsidian",
+		"display_name": "Obsidian Shield",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:shields",
+			"bookshelf:shields"
+		],
+		"properties": {
+			"max_damage": 1344,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:shield_wood": {
+		"id": "cyclic:shield_wood",
+		"display_name": "Wooden Shield",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:shields",
+			"bookshelf:shields"
+		],
+		"properties": {
+			"max_damage": 84,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sleeping_mat": {
+		"id": "cyclic:sleeping_mat",
+		"display_name": "Sleeping Mat",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:slime_bucket": {
+		"id": "cyclic:slime_bucket",
+		"display_name": "Slime Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:slingshot": {
+		"id": "cyclic:slingshot",
+		"display_name": "Slingshot",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:soil": {
+		"id": "cyclic:soil",
+		"display_name": "Rich Soil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:solidifier": {
+		"id": "cyclic:solidifier",
+		"display_name": "Solidification Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:soulstone": {
+		"id": "cyclic:soulstone",
+		"display_name": "Soulstone",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 8,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sound_data": {
+		"id": "cyclic:sound_data",
+		"display_name": "Sound Data Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sound_player": {
+		"id": "cyclic:sound_player",
+		"display_name": "Sound Player",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sound_recorder": {
+		"id": "cyclic:sound_recorder",
+		"display_name": "Sound Recorder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:soundproofing": {
+		"id": "cyclic:soundproofing",
+		"display_name": "Soundproofing",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:soundproofing_ghost": {
+		"id": "cyclic:soundproofing_ghost",
+		"display_name": "Soundproofing Facade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spark": {
+		"id": "cyclic:spark",
+		"display_name": "Spark",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spawn_inspector": {
+		"id": "cyclic:spawn_inspector",
+		"display_name": "Spawn Detector",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spawner_seeker": {
+		"id": "cyclic:spawner_seeker",
+		"display_name": "Spawner Seeker",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spell_ice": {
+		"id": "cyclic:spell_ice",
+		"display_name": "Scepter: Ice Infusion",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spell_water": {
+		"id": "cyclic:spell_water",
+		"display_name": "Scepter: Water Infusion",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spelunker": {
+		"id": "cyclic:spelunker",
+		"display_name": "Cave-finder",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 10,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spikes_curse": {
+		"id": "cyclic:spikes_curse",
+		"display_name": "Cursed Spikes",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spikes_diamond": {
+		"id": "cyclic:spikes_diamond",
+		"display_name": "Diamond Spikes",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spikes_fire": {
+		"id": "cyclic:spikes_fire",
+		"display_name": "Flame Spikes",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:spikes_iron": {
+		"id": "cyclic:spikes_iron",
+		"display_name": "Iron Spikes",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sponge_lava": {
+		"id": "cyclic:sponge_lava",
+		"display_name": "Lava Sponge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sponge_milk": {
+		"id": "cyclic:sponge_milk",
+		"display_name": "Potion Sponge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:sprinkler": {
+		"id": "cyclic:sprinkler",
+		"display_name": "Sprinkler",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:stirrups": {
+		"id": "cyclic:stirrups",
+		"display_name": "Stirrups",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:stirrups_reverse": {
+		"id": "cyclic:stirrups_reverse",
+		"display_name": "Inverted Stirrups",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:storage_bag": {
+		"id": "cyclic:storage_bag",
+		"display_name": "Storage Bag",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:structure": {
+		"id": "cyclic:structure",
+		"display_name": "Shape Builder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:tank": {
+		"id": "cyclic:tank",
+		"display_name": "Fluid Storage Tank",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:teleport": {
+		"id": "cyclic:teleport",
+		"display_name": "Teleportation Platform",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:teleport_wand": {
+		"id": "cyclic:teleport_wand",
+		"display_name": "Ender Scepter",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:terra_glass": {
+		"id": "cyclic:terra_glass",
+		"display_name": "Terra Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:terra_preta": {
+		"id": "cyclic:terra_preta",
+		"display_name": "Terra Preta",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:tile_transporter": {
+		"id": "cyclic:tile_transporter",
+		"display_name": "Sack of Holding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:tile_transporter_empty": {
+		"id": "cyclic:tile_transporter_empty",
+		"display_name": "Empty Sack of Holding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:torch_launcher": {
+		"id": "cyclic:torch_launcher",
+		"display_name": "Torch Launcher",
+		"max_stack_size": 1,
+		"tags": [
+			"cyclic:anvil_immune"
+		],
+		"properties": {
+			"max_damage": 256,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:toxic_carrot": {
+		"id": "cyclic:toxic_carrot",
+		"display_name": "Toxic Carrot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:trash": {
+		"id": "cyclic:trash",
+		"display_name": "Trash Void",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:unbreakable_block": {
+		"id": "cyclic:unbreakable_block",
+		"display_name": "Stable Quantum Bedrock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:unbreakable_reactive": {
+		"id": "cyclic:unbreakable_reactive",
+		"display_name": "Reactive Quantum Bedrock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:uncrafter": {
+		"id": "cyclic:uncrafter",
+		"display_name": "Uncrafting Grinder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:user": {
+		"id": "cyclic:user",
+		"display_name": "Item User",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wand_hypno": {
+		"id": "cyclic:wand_hypno",
+		"display_name": "Chaos Reaper",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wand_missile": {
+		"id": "cyclic:wand_missile",
+		"display_name": "Spirit Seeker",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:water_candle": {
+		"id": "cyclic:water_candle",
+		"display_name": "Water Candle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wax_bucket": {
+		"id": "cyclic:wax_bucket",
+		"display_name": "Wax Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"cyclic:waxed_redstone": {
+		"id": "cyclic:waxed_redstone",
+		"display_name": "Waxed Redstone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wireless_energy": {
+		"id": "cyclic:wireless_energy",
+		"display_name": "Energy Transfer Node",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wireless_fluid": {
+		"id": "cyclic:wireless_fluid",
+		"display_name": "Fluid Transfer Node",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wireless_item": {
+		"id": "cyclic:wireless_item",
+		"display_name": "Item Transfer Node",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wireless_receiver": {
+		"id": "cyclic:wireless_receiver",
+		"display_name": "Wireless Redstone Receiver",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:wireless_transmitter": {
+		"id": "cyclic:wireless_transmitter",
+		"display_name": "Wireless Redstone Transmitter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:workbench": {
+		"id": "cyclic:workbench",
+		"display_name": "Workbench",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:workbench"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"cyclic:xpjuice_bucket": {
+		"id": "cyclic:xpjuice_bucket",
+		"display_name": "Experience Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	}
+}

@@ -1,0 +1,2865 @@
+{
+	"createbigcannons:ap_shell": {
+		"id": "createbigcannons:ap_shell",
+		"display_name": "Armor Piercing (AP) Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:ap_shot": {
+		"id": "createbigcannons:ap_shot",
+		"display_name": "Armor Piercing (AP) Shot",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:autocannon_ammo_container": {
+		"id": "createbigcannons:autocannon_ammo_container",
+		"display_name": "Autocannon Ammo Container",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:autocannon_barrel_cast_mould": {
+		"id": "createbigcannons:autocannon_barrel_cast_mould",
+		"display_name": "Autocannon Barrel Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:autocannon_breech_cast_mould": {
+		"id": "createbigcannons:autocannon_breech_cast_mould",
+		"display_name": "Autocannon Breech Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:autocannon_recoil_spring_cast_mould": {
+		"id": "createbigcannons:autocannon_recoil_spring_cast_mould",
+		"display_name": "Autocannon Recoil Spring Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:bag_of_grapeshot": {
+		"id": "createbigcannons:bag_of_grapeshot",
+		"display_name": "Bag of Grapeshot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:basin_foundry_lid": {
+		"id": "createbigcannons:basin_foundry_lid",
+		"display_name": "Basin Foundry Lid",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:big_cartridge": {
+		"id": "createbigcannons:big_cartridge",
+		"display_name": "Big Cartridge",
+		"max_stack_size": 64,
+		"tags": [
+			"create:safe_nbt"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_autocannon_barrel": {
+		"id": "createbigcannons:bronze_autocannon_barrel",
+		"display_name": "Bronze Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_autocannon_breech": {
+		"id": "createbigcannons:bronze_autocannon_breech",
+		"display_name": "Bronze Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_autocannon_recoil_spring": {
+		"id": "createbigcannons:bronze_autocannon_recoil_spring",
+		"display_name": "Bronze Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_block": {
+		"id": "createbigcannons:bronze_block",
+		"display_name": "Block of Bronze",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:needs_iron_tool",
+			"c:storage_blocks/bronze",
+			"c:bronze_blocks",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"c:storage_blocks",
+			"minecraft:dragon_immune",
+			"forge:storage_blocks/bronze",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_cannon_barrel": {
+		"id": "createbigcannons:bronze_cannon_barrel",
+		"display_name": "Bronze Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:reduces_spread",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_cannon_chamber": {
+		"id": "createbigcannons:bronze_cannon_chamber",
+		"display_name": "Bronze Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"minecraft:needs_iron_tool",
+			"createbigcannons:reduces_spread",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_cannon_end": {
+		"id": "createbigcannons:bronze_cannon_end",
+		"display_name": "Bronze Cannon End",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_quickfiring_breech": {
+		"id": "createbigcannons:bronze_quickfiring_breech",
+		"display_name": "Bronze Quick-Firing Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:bronze_sliding_breech": {
+		"id": "createbigcannons:bronze_sliding_breech",
+		"display_name": "Bronze Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:built_up_cannon": {
+		"id": "createbigcannons:built_up_cannon",
+		"display_name": "Built Up Cannon",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:built_up_nethersteel_cannon_barrel": {
+		"id": "createbigcannons:built_up_nethersteel_cannon_barrel",
+		"display_name": "Built-Up Nethersteel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:reduces_spread",
+			"cucumber:mineable/paxel",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:built_up_nethersteel_cannon_chamber": {
+		"id": "createbigcannons:built_up_nethersteel_cannon_chamber",
+		"display_name": "Built-Up Nethersteel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"createbigcannons:reduces_spread",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:built_up_steel_cannon_barrel": {
+		"id": "createbigcannons:built_up_steel_cannon_barrel",
+		"display_name": "Built-Up Steel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:reduces_spread",
+			"cucumber:mineable/paxel",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:built_up_steel_cannon_chamber": {
+		"id": "createbigcannons:built_up_steel_cannon_chamber",
+		"display_name": "Built-Up Steel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"createbigcannons:reduces_spread",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_builder": {
+		"id": "createbigcannons:cannon_builder",
+		"display_name": "Cannon Builder",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_builder_head": {
+		"id": "createbigcannons:cannon_builder_head",
+		"display_name": "Cannon Builder Head",
+		"max_stack_size": null,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_carriage": {
+		"id": "createbigcannons:cannon_carriage",
+		"display_name": "Cannon Carriage",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"create:safe_nbt",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_cast": {
+		"id": "createbigcannons:cannon_cast",
+		"display_name": "Cannon Cast",
+		"max_stack_size": null,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_drill": {
+		"id": "createbigcannons:cannon_drill",
+		"display_name": "Cannon Drill",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_drill_bit": {
+		"id": "createbigcannons:cannon_drill_bit",
+		"display_name": "Cannon Drill Bit",
+		"max_stack_size": null,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_end_cast_mould": {
+		"id": "createbigcannons:cannon_end_cast_mould",
+		"display_name": "Cannon End Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_loader": {
+		"id": "createbigcannons:cannon_loader",
+		"display_name": "Cannon Loader",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_mount": {
+		"id": "createbigcannons:cannon_mount",
+		"display_name": "Cannon Mount",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"create:safe_nbt",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cannon_mount_extension": {
+		"id": "createbigcannons:cannon_mount_extension",
+		"display_name": "Cannon Mount Extension",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"create:safe_nbt",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_autocannon_barrel": {
+		"id": "createbigcannons:cast_iron_autocannon_barrel",
+		"display_name": "Cast Iron Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_autocannon_breech": {
+		"id": "createbigcannons:cast_iron_autocannon_breech",
+		"display_name": "Cast Iron Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_autocannon_recoil_spring": {
+		"id": "createbigcannons:cast_iron_autocannon_recoil_spring",
+		"display_name": "Cast Iron Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_block": {
+		"id": "createbigcannons:cast_iron_block",
+		"display_name": "Block of Cast Iron",
+		"max_stack_size": 64,
+		"tags": [
+			"c:cast_iron_blocks",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"forge:storage_blocks/cast_iron",
+			"minecraft:mineable/mattock",
+			"c:storage_blocks",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"c:storage_blocks/cast_iron",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_cannon_barrel": {
+		"id": "createbigcannons:cast_iron_cannon_barrel",
+		"display_name": "Cast Iron Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:reduces_spread",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_cannon_chamber": {
+		"id": "createbigcannons:cast_iron_cannon_chamber",
+		"display_name": "Cast Iron Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"minecraft:needs_iron_tool",
+			"createbigcannons:reduces_spread",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_cannon_end": {
+		"id": "createbigcannons:cast_iron_cannon_end",
+		"display_name": "Cast Iron Cannon End",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_quickfiring_breech": {
+		"id": "createbigcannons:cast_iron_quickfiring_breech",
+		"display_name": "Cast Iron Quick-Firing Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:cast_iron_sliding_breech": {
+		"id": "createbigcannons:cast_iron_sliding_breech",
+		"display_name": "Cast Iron Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:casting_sand": {
+		"id": "createbigcannons:casting_sand",
+		"display_name": "Casting Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:creative_autocannon_ammo_container": {
+		"id": "createbigcannons:creative_autocannon_ammo_container",
+		"display_name": "Creative Autocannon Ammo Container",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:drop_mortar_shell": {
+		"id": "createbigcannons:drop_mortar_shell",
+		"display_name": "Drop Mortar Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:finished_cannon_cast": {
+		"id": "createbigcannons:finished_cannon_cast",
+		"display_name": "Finished Cannon Cast",
+		"max_stack_size": null,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:fixed_cannon_mount": {
+		"id": "createbigcannons:fixed_cannon_mount",
+		"display_name": "Fixed Cannon Mount",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"create:safe_nbt",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:fluid_shell": {
+		"id": "createbigcannons:fluid_shell",
+		"display_name": "Fluid Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:he_shell": {
+		"id": "createbigcannons:he_shell",
+		"display_name": "High Explosive (HE) Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_bronze_autocannon_breech": {
+		"id": "createbigcannons:incomplete_bronze_autocannon_breech",
+		"display_name": "Incomplete Bronze Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_bronze_autocannon_recoil_spring": {
+		"id": "createbigcannons:incomplete_bronze_autocannon_recoil_spring",
+		"display_name": "Incomplete Bronze Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_bronze_sliding_breech": {
+		"id": "createbigcannons:incomplete_bronze_sliding_breech",
+		"display_name": "Incomplete Bronze Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_cast_iron_autocannon_breech": {
+		"id": "createbigcannons:incomplete_cast_iron_autocannon_breech",
+		"display_name": "Incomplete Cast Iron Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_cast_iron_autocannon_recoil_spring": {
+		"id": "createbigcannons:incomplete_cast_iron_autocannon_recoil_spring",
+		"display_name": "Incomplete Cast Iron Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_cast_iron_sliding_breech": {
+		"id": "createbigcannons:incomplete_cast_iron_sliding_breech",
+		"display_name": "Incomplete Cast Iron Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_nethersteel_screw_breech": {
+		"id": "createbigcannons:incomplete_nethersteel_screw_breech",
+		"display_name": "Incomplete Nethersteel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_steel_autocannon_breech": {
+		"id": "createbigcannons:incomplete_steel_autocannon_breech",
+		"display_name": "Incomplete Steel Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_steel_autocannon_recoil_spring": {
+		"id": "createbigcannons:incomplete_steel_autocannon_recoil_spring",
+		"display_name": "Incomplete Steel Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_steel_screw_breech": {
+		"id": "createbigcannons:incomplete_steel_screw_breech",
+		"display_name": "Incomplete Steel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:incomplete_steel_sliding_breech": {
+		"id": "createbigcannons:incomplete_steel_sliding_breech",
+		"display_name": "Incomplete Steel Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:large_cast_mould": {
+		"id": "createbigcannons:large_cast_mould",
+		"display_name": "Large Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:large_nethersteel_cannon_layer",
+		"display_name": "Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:large_steel_cannon_layer": {
+		"id": "createbigcannons:large_steel_cannon_layer",
+		"display_name": "Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:log_cannon_chamber": {
+		"id": "createbigcannons:log_cannon_chamber",
+		"display_name": "Log Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"createbigcannons:reduces_spread",
+			"minecraft:dragon_immune",
+			"createbigcannons:thick_tubing",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:drill_can_pass_through"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:log_cannon_end": {
+		"id": "createbigcannons:log_cannon_end",
+		"display_name": "Log Cannon End",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:medium_cast_mould": {
+		"id": "createbigcannons:medium_cast_mould",
+		"display_name": "Medium Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:medium_nethersteel_cannon_layer": {
+		"id": "createbigcannons:medium_nethersteel_cannon_layer",
+		"display_name": "Medium Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:medium_steel_cannon_layer": {
+		"id": "createbigcannons:medium_steel_cannon_layer",
+		"display_name": "Medium Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:molten_bronze": {
+		"id": "createbigcannons:molten_bronze",
+		"display_name": "Molten Bronze",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:molten_cast_iron": {
+		"id": "createbigcannons:molten_cast_iron",
+		"display_name": "Molten Cast Iron",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:molten_nethersteel": {
+		"id": "createbigcannons:molten_nethersteel",
+		"display_name": "Molten Nethersteel",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:molten_steel": {
+		"id": "createbigcannons:molten_steel",
+		"display_name": "Molten Steel",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:mortar_stone": {
+		"id": "createbigcannons:mortar_stone",
+		"display_name": "Mortar Stone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:mortar_stone_projectile": {
+		"id": "createbigcannons:mortar_stone_projectile",
+		"display_name": "Mortar Stone Projectile",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:nethersteel_block": {
+		"id": "createbigcannons:nethersteel_block",
+		"display_name": "Block of Nethersteel",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/nethersteel",
+			"minecraft:needs_diamond_tool",
+			"c:nethersteel_blocks",
+			"minecraft:mineable/pickaxe",
+			"c:storage_blocks",
+			"minecraft:mineable/mattock",
+			"c:storage_blocks/nethersteel",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:nethersteel_cannon_barrel": {
+		"id": "createbigcannons:nethersteel_cannon_barrel",
+		"display_name": "Nethersteel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:reduces_spread",
+			"cucumber:mineable/paxel",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:nethersteel_cannon_chamber": {
+		"id": "createbigcannons:nethersteel_cannon_chamber",
+		"display_name": "Nethersteel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"createbigcannons:reduces_spread",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:nethersteel_screw_breech": {
+		"id": "createbigcannons:nethersteel_screw_breech",
+		"display_name": "Nethersteel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:powder_charge": {
+		"id": "createbigcannons:powder_charge",
+		"display_name": "Powder Charge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:ram_head": {
+		"id": "createbigcannons:ram_head",
+		"display_name": "Ram Head",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:screw_breech_cast_mould": {
+		"id": "createbigcannons:screw_breech_cast_mould",
+		"display_name": "Screw Breech Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:shrapnel_shell": {
+		"id": "createbigcannons:shrapnel_shell",
+		"display_name": "Shrapnel Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:sliding_breech_cast_mould": {
+		"id": "createbigcannons:sliding_breech_cast_mould",
+		"display_name": "Sliding Breech Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:small_cast_mould": {
+		"id": "createbigcannons:small_cast_mould",
+		"display_name": "Small Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:small_nethersteel_cannon_layer",
+		"display_name": "Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:small_steel_cannon_layer": {
+		"id": "createbigcannons:small_steel_cannon_layer",
+		"display_name": "Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:smoke_shell": {
+		"id": "createbigcannons:smoke_shell",
+		"display_name": "Smoke Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:solid_shot": {
+		"id": "createbigcannons:solid_shot",
+		"display_name": "Solid Shot",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_autocannon_barrel": {
+		"id": "createbigcannons:steel_autocannon_barrel",
+		"display_name": "Steel Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_autocannon_breech": {
+		"id": "createbigcannons:steel_autocannon_breech",
+		"display_name": "Steel Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_autocannon_recoil_spring": {
+		"id": "createbigcannons:steel_autocannon_recoil_spring",
+		"display_name": "Steel Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_block": {
+		"id": "createbigcannons:steel_block",
+		"display_name": "Block of Steel",
+		"max_stack_size": 64,
+		"tags": [
+			"c:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk",
+			"cucumber:mineable/paxel",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"ad_astra:steel_blocks",
+			"minecraft:needs_iron_tool",
+			"forge:storage_blocks/steel",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/drill"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_cannon_barrel": {
+		"id": "createbigcannons:steel_cannon_barrel",
+		"display_name": "Steel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:reduces_spread",
+			"cucumber:mineable/paxel",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_cannon_chamber": {
+		"id": "createbigcannons:steel_cannon_chamber",
+		"display_name": "Steel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"createbigcannons:reduces_spread",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_quickfiring_breech": {
+		"id": "createbigcannons:steel_quickfiring_breech",
+		"display_name": "Steel Quick-Firing Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_screw_breech": {
+		"id": "createbigcannons:steel_screw_breech",
+		"display_name": "Steel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:steel_sliding_breech": {
+		"id": "createbigcannons:steel_sliding_breech",
+		"display_name": "Steel Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:thick_nethersteel_cannon_chamber": {
+		"id": "createbigcannons:thick_nethersteel_cannon_chamber",
+		"display_name": "Thick Nethersteel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"createbigcannons:reduces_spread",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:thick_steel_cannon_chamber": {
+		"id": "createbigcannons:thick_steel_cannon_chamber",
+		"display_name": "Thick Steel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"createbigcannons:reduces_spread",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:traffic_cone": {
+		"id": "createbigcannons:traffic_cone",
+		"display_name": "Traffic Cone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_bronze_autocannon_barrel": {
+		"id": "createbigcannons:unbored_bronze_autocannon_barrel",
+		"display_name": "Unbored Bronze Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_bronze_autocannon_breech": {
+		"id": "createbigcannons:unbored_bronze_autocannon_breech",
+		"display_name": "Unbored Bronze Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_bronze_autocannon_recoil_spring": {
+		"id": "createbigcannons:unbored_bronze_autocannon_recoil_spring",
+		"display_name": "Unbored Bronze Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_bronze_cannon_barrel": {
+		"id": "createbigcannons:unbored_bronze_cannon_barrel",
+		"display_name": "Unbored Bronze Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_bronze_cannon_chamber": {
+		"id": "createbigcannons:unbored_bronze_cannon_chamber",
+		"display_name": "Unbored Bronze Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_bronze_sliding_breech": {
+		"id": "createbigcannons:unbored_bronze_sliding_breech",
+		"display_name": "Unbored Bronze Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_cast_iron_autocannon_barrel": {
+		"id": "createbigcannons:unbored_cast_iron_autocannon_barrel",
+		"display_name": "Unbored Cast Iron Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_cast_iron_autocannon_breech": {
+		"id": "createbigcannons:unbored_cast_iron_autocannon_breech",
+		"display_name": "Unbored Cast Iron Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_cast_iron_autocannon_recoil_spring": {
+		"id": "createbigcannons:unbored_cast_iron_autocannon_recoil_spring",
+		"display_name": "Unbored Cast Iron Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_cast_iron_cannon_barrel": {
+		"id": "createbigcannons:unbored_cast_iron_cannon_barrel",
+		"display_name": "Unbored Cast Iron Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_cast_iron_cannon_chamber": {
+		"id": "createbigcannons:unbored_cast_iron_cannon_chamber",
+		"display_name": "Unbored Cast Iron Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_cast_iron_sliding_breech": {
+		"id": "createbigcannons:unbored_cast_iron_sliding_breech",
+		"display_name": "Unbored Cast Iron Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_large_nethersteel_cannon_layer",
+		"display_name": "Unbored Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_large_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_large_steel_cannon_layer",
+		"display_name": "Unbored Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_medium_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_medium_nethersteel_cannon_layer",
+		"display_name": "Unbored Medium Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_medium_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_medium_steel_cannon_layer",
+		"display_name": "Unbored Medium Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_nethersteel_screw_breech": {
+		"id": "createbigcannons:unbored_nethersteel_screw_breech",
+		"display_name": "Unbored Nethersteel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_small_nethersteel_cannon_layer",
+		"display_name": "Unbored Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_small_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_small_steel_cannon_layer",
+		"display_name": "Unbored Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_steel_autocannon_barrel": {
+		"id": "createbigcannons:unbored_steel_autocannon_barrel",
+		"display_name": "Unbored Steel Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_steel_autocannon_breech": {
+		"id": "createbigcannons:unbored_steel_autocannon_breech",
+		"display_name": "Unbored Steel Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_steel_autocannon_recoil_spring": {
+		"id": "createbigcannons:unbored_steel_autocannon_recoil_spring",
+		"display_name": "Unbored Steel Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_steel_screw_breech": {
+		"id": "createbigcannons:unbored_steel_screw_breech",
+		"display_name": "Unbored Steel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_steel_sliding_breech": {
+		"id": "createbigcannons:unbored_steel_sliding_breech",
+		"display_name": "Unbored Steel Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_very_large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_large_nethersteel_cannon_layer",
+		"display_name": "Unbored Very Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_very_large_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_large_steel_cannon_layer",
+		"display_name": "Unbored Very Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_very_small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_small_nethersteel_cannon_layer",
+		"display_name": "Unbored Very Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:unbored_very_small_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_small_steel_cannon_layer",
+		"display_name": "Unbored Very Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:very_large_cast_mould": {
+		"id": "createbigcannons:very_large_cast_mould",
+		"display_name": "Very Large Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:very_large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:very_large_nethersteel_cannon_layer",
+		"display_name": "Very Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:very_large_steel_cannon_layer": {
+		"id": "createbigcannons:very_large_steel_cannon_layer",
+		"display_name": "Very Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:very_small_cast_mould": {
+		"id": "createbigcannons:very_small_cast_mould",
+		"display_name": "Very Small Cast Mould",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:very_small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:very_small_nethersteel_cannon_layer",
+		"display_name": "Very Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:very_small_steel_cannon_layer": {
+		"id": "createbigcannons:very_small_steel_cannon_layer",
+		"display_name": "Very Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"createbigcannons:drill_can_pass_through",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"createbigcannons:worm_head": {
+		"id": "createbigcannons:worm_head",
+		"display_name": "Worm Head",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:wrought_iron_cannon_chamber": {
+		"id": "createbigcannons:wrought_iron_cannon_chamber",
+		"display_name": "Wrought Iron Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:drill_can_pass_through",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"createbigcannons:thick_tubing",
+			"minecraft:needs_iron_tool",
+			"createbigcannons:reduces_spread",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:wrought_iron_cannon_end": {
+		"id": "createbigcannons:wrought_iron_cannon_end",
+		"display_name": "Wrought Iron Cannon End",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:wrought_iron_drop_mortar_end": {
+		"id": "createbigcannons:wrought_iron_drop_mortar_end",
+		"display_name": "Wrought Iron Drop Mortar End",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"createbigcannons:yaw_controller": {
+		"id": "createbigcannons:yaw_controller",
+		"display_name": "Yaw Controller",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"create:safe_nbt",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

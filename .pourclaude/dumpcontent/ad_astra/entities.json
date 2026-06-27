@@ -1,0 +1,222 @@
+{
+	"ad_astra:air_vortex": {
+		"id": "ad_astra:air_vortex",
+		"display_name": "Air Vortex",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/air_vortex",
+		"tags": []
+	},
+	"ad_astra:corrupted_lunarian": {
+		"id": "ad_astra:corrupted_lunarian",
+		"display_name": "Corrupted Lunarian",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.3,
+		"loot_table": "ad_astra:entities/corrupted_lunarian",
+		"tags": [
+			"ad_astra:can_survive_extreme_cold",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"ad_astra:glacian_ram": {
+		"id": "ad_astra:glacian_ram",
+		"display_name": "Glacian Ram",
+		"classification": "CREATURE",
+		"base_health": 16.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "ad_astra:entities/glacian_ram",
+		"tags": []
+	},
+	"ad_astra:ice_spit": {
+		"id": "ad_astra:ice_spit",
+		"display_name": "Ice Spit",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/ice_spit",
+		"tags": []
+	},
+	"ad_astra:lander": {
+		"id": "ad_astra:lander",
+		"display_name": "Lander",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/lander",
+		"tags": [
+			"ad_astra:can_survive_in_acid_rain"
+		]
+	},
+	"ad_astra:lunarian": {
+		"id": "ad_astra:lunarian",
+		"display_name": "Lunarian",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.5,
+		"loot_table": "ad_astra:entities/lunarian",
+		"tags": [
+			"ad_astra:can_survive_extreme_cold",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"ad_astra:lunarian_wandering_trader": {
+		"id": "ad_astra:lunarian_wandering_trader",
+		"display_name": "Lunarian Wandering Trader",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.5,
+		"loot_table": "ad_astra:entities/lunarian_wandering_trader",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"ad_astra:martian_raptor": {
+		"id": "ad_astra:martian_raptor",
+		"display_name": "Martian Raptor",
+		"classification": "MONSTER",
+		"base_health": 26.0,
+		"base_speed": 0.3,
+		"loot_table": "ad_astra:entities/martian_raptor",
+		"tags": [
+			"ad_astra:can_survive_extreme_cold",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"ad_astra:mogler": {
+		"id": "ad_astra:mogler",
+		"display_name": "Mogler",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.4000000059604645,
+		"loot_table": "ad_astra:entities/mogler",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"ad_astra:pygro": {
+		"id": "ad_astra:pygro",
+		"display_name": "Pygro",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.45,
+		"loot_table": "ad_astra:entities/pygro",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"ad_astra:pygro_brute": {
+		"id": "ad_astra:pygro_brute",
+		"display_name": "Pygro Brute",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.45,
+		"loot_table": "ad_astra:entities/pygro_brute",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"ad_astra:star_crawler": {
+		"id": "ad_astra:star_crawler",
+		"display_name": "Star Crawler",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.4,
+		"loot_table": "ad_astra:entities/star_crawler",
+		"tags": [
+			"ad_astra:can_survive_extreme_cold",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"ad_astra:sulfur_creeper": {
+		"id": "ad_astra:sulfur_creeper",
+		"display_name": "Sulfur Creeper",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.35,
+		"loot_table": "ad_astra:entities/sulfur_creeper",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"ad_astra:tier_1_rocket": {
+		"id": "ad_astra:tier_1_rocket",
+		"display_name": "Tier 1 Rocket",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/tier_1_rocket",
+		"tags": [
+			"carryon:entity_blacklist",
+			"ad_astra:can_survive_in_acid_rain"
+		]
+	},
+	"ad_astra:tier_1_rover": {
+		"id": "ad_astra:tier_1_rover",
+		"display_name": "Tier 1 Rover",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/tier_1_rover",
+		"tags": []
+	},
+	"ad_astra:tier_2_rocket": {
+		"id": "ad_astra:tier_2_rocket",
+		"display_name": "Tier 2 Rocket",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/tier_2_rocket",
+		"tags": [
+			"carryon:entity_blacklist",
+			"ad_astra:can_survive_in_acid_rain"
+		]
+	},
+	"ad_astra:tier_3_rocket": {
+		"id": "ad_astra:tier_3_rocket",
+		"display_name": "Tier 3 Rocket",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/tier_3_rocket",
+		"tags": [
+			"carryon:entity_blacklist",
+			"ad_astra:can_survive_in_acid_rain"
+		]
+	},
+	"ad_astra:tier_4_rocket": {
+		"id": "ad_astra:tier_4_rocket",
+		"display_name": "Tier 4 Rocket",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "ad_astra:entities/tier_4_rocket",
+		"tags": [
+			"carryon:entity_blacklist",
+			"ad_astra:can_survive_in_acid_rain"
+		]
+	},
+	"ad_astra:zombified_mogler": {
+		"id": "ad_astra:zombified_mogler",
+		"display_name": "Zombified Mogler",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "ad_astra:entities/zombified_mogler",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"ad_astra:zombified_pygro": {
+		"id": "ad_astra:zombified_pygro",
+		"display_name": "Zombified Pygro",
+		"classification": "MONSTER",
+		"base_health": 28.0,
+		"base_speed": 0.25999999046325684,
+		"loot_table": "ad_astra:entities/zombified_pygro",
+		"tags": [
+			"ad_astra:can_survive_in_space"
+		]
+	}
+}

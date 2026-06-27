@@ -1,0 +1,6 @@
+#What happens when a Redstone Converter is connected to an energized Step-Up Transformer.
+#EXPLODE: destroys the converter with an explosion
+#DESTROY: removes the converter and emits smoke particles (default)
+#Allowed Values: EXPLODE, DESTROY
+ConverterOverpowerBehavior = "DESTROY"
+

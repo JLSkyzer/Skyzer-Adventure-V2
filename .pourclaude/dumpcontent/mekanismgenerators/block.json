@@ -1,0 +1,566 @@
+{
+	"mekanismgenerators:advanced_solar_generator": {
+		"id": "mekanismgenerators:advanced_solar_generator",
+		"display_name": "Advanced Solar Generator",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"forge:relocation_not_supported",
+			"cucumber:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:bio_generator": {
+		"id": "mekanismgenerators:bio_generator",
+		"display_name": "Bio-Generator",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:bioethanol": {
+		"id": "mekanismgenerators:bioethanol",
+		"display_name": "Bioethanol",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mekanismgenerators:control_rod_assembly": {
+		"id": "mekanismgenerators:control_rod_assembly",
+		"display_name": "Control Rod Assembly",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:deuterium": {
+		"id": "mekanismgenerators:deuterium",
+		"display_name": "Liquid Deuterium",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mekanismgenerators:electromagnetic_coil": {
+		"id": "mekanismgenerators:electromagnetic_coil",
+		"display_name": "Electromagnetic Coil",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fission_fuel_assembly": {
+		"id": "mekanismgenerators:fission_fuel_assembly",
+		"display_name": "Fission Fuel Assembly",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fission_reactor_casing": {
+		"id": "mekanismgenerators:fission_reactor_casing",
+		"display_name": "Fission Reactor Casing",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fission_reactor_logic_adapter": {
+		"id": "mekanismgenerators:fission_reactor_logic_adapter",
+		"display_name": "Fission Reactor Logic Adapter",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fission_reactor_port": {
+		"id": "mekanismgenerators:fission_reactor_port",
+		"display_name": "Fission Reactor Port",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fusion_fuel": {
+		"id": "mekanismgenerators:fusion_fuel",
+		"display_name": "Liquid D-T Fuel",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fusion_reactor_controller": {
+		"id": "mekanismgenerators:fusion_reactor_controller",
+		"display_name": "Fusion Reactor Controller",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fusion_reactor_frame": {
+		"id": "mekanismgenerators:fusion_reactor_frame",
+		"display_name": "Fusion Reactor Frame",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fusion_reactor_logic_adapter": {
+		"id": "mekanismgenerators:fusion_reactor_logic_adapter",
+		"display_name": "Fusion Reactor Logic Adapter",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:fusion_reactor_port": {
+		"id": "mekanismgenerators:fusion_reactor_port",
+		"display_name": "Fusion Reactor Port",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:gas_burning_generator": {
+		"id": "mekanismgenerators:gas_burning_generator",
+		"display_name": "Gas-Burning Generator",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:heat_generator": {
+		"id": "mekanismgenerators:heat_generator",
+		"display_name": "Heat Generator",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:laser_focus_matrix": {
+		"id": "mekanismgenerators:laser_focus_matrix",
+		"display_name": "Laser Focus Matrix",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:reactor_glass": {
+		"id": "mekanismgenerators:reactor_glass",
+		"display_name": "Reactor Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"stellarity:glass",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"minecraft:impermeable",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.6
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:rotational_complex": {
+		"id": "mekanismgenerators:rotational_complex",
+		"display_name": "Rotational Complex",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:saturating_condenser": {
+		"id": "mekanismgenerators:saturating_condenser",
+		"display_name": "Saturating Condenser",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:solar_generator": {
+		"id": "mekanismgenerators:solar_generator",
+		"display_name": "Solar Generator",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:tritium": {
+		"id": "mekanismgenerators:tritium",
+		"display_name": "Liquid Tritium",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mekanismgenerators:turbine_casing": {
+		"id": "mekanismgenerators:turbine_casing",
+		"display_name": "Turbine Casing",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:turbine_rotor": {
+		"id": "mekanismgenerators:turbine_rotor",
+		"display_name": "Turbine Rotor",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:turbine_valve": {
+		"id": "mekanismgenerators:turbine_valve",
+		"display_name": "Turbine Valve",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:turbine_vent": {
+		"id": "mekanismgenerators:turbine_vent",
+		"display_name": "Turbine Vent",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:enderman_place_on_blacklist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mekanismgenerators:wind_generator": {
+		"id": "mekanismgenerators:wind_generator",
+		"display_name": "Wind Generator",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"forge:relocation_not_supported",
+			"cucumber:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 16.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

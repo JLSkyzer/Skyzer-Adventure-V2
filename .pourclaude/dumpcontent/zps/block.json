@@ -1,0 +1,2795 @@
+{
+	"zps:agate_space_plating": {
+		"id": "zps:agate_space_plating",
+		"display_name": "Agate Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:agate_space_plating_slab": {
+		"id": "zps:agate_space_plating_slab",
+		"display_name": "Agate Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:agate_space_plating_stairs": {
+		"id": "zps:agate_space_plating_stairs",
+		"display_name": "Agate Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:agate_space_plating_wall": {
+		"id": "zps:agate_space_plating_wall",
+		"display_name": "Agate Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:aluminum_block": {
+		"id": "zps:aluminum_block",
+		"display_name": "Aluminum Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:storage_blocks",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:storage_blocks/aluminum",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"zps:aluminum_plating": {
+		"id": "zps:aluminum_plating",
+		"display_name": "Aluminum Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:aluminum_plating_slab": {
+		"id": "zps:aluminum_plating_slab",
+		"display_name": "Aluminum Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:aluminum_plating_stairs": {
+		"id": "zps:aluminum_plating_stairs",
+		"display_name": "Aluminum Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:aluminum_plating_wall": {
+		"id": "zps:aluminum_plating_wall",
+		"display_name": "Aluminum Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:bauxite": {
+		"id": "zps:bauxite",
+		"display_name": "Bauxite",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:lush_ground_replaceable",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:moss_replaceable",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"zps:black_space_plating": {
+		"id": "zps:black_space_plating",
+		"display_name": "Black Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:black_space_plating_slab": {
+		"id": "zps:black_space_plating_slab",
+		"display_name": "Black Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:black_space_plating_stairs": {
+		"id": "zps:black_space_plating_stairs",
+		"display_name": "Black Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:black_space_plating_wall": {
+		"id": "zps:black_space_plating_wall",
+		"display_name": "Black Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:blue_space_plating": {
+		"id": "zps:blue_space_plating",
+		"display_name": "Blue Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:blue_space_plating_slab": {
+		"id": "zps:blue_space_plating_slab",
+		"display_name": "Blue Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:blue_space_plating_stairs": {
+		"id": "zps:blue_space_plating_stairs",
+		"display_name": "Blue Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:blue_space_plating_wall": {
+		"id": "zps:blue_space_plating_wall",
+		"display_name": "Blue Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:brown_space_plating": {
+		"id": "zps:brown_space_plating",
+		"display_name": "Brown Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:brown_space_plating_slab": {
+		"id": "zps:brown_space_plating_slab",
+		"display_name": "Brown Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:brown_space_plating_stairs": {
+		"id": "zps:brown_space_plating_stairs",
+		"display_name": "Brown Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:brown_space_plating_wall": {
+		"id": "zps:brown_space_plating_wall",
+		"display_name": "Brown Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:cable": {
+		"id": "zps:cable",
+		"display_name": "Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:cable_insulation": {
+		"id": "zps:cable_insulation",
+		"display_name": "Cable Insulation",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:catwalk": {
+		"id": "zps:catwalk",
+		"display_name": "Catwalk",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:catwalk_stairs": {
+		"id": "zps:catwalk_stairs",
+		"display_name": "Catwalk Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:caution_block": {
+		"id": "zps:caution_block",
+		"display_name": "Caution Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:chrome_space_plating": {
+		"id": "zps:chrome_space_plating",
+		"display_name": "Chrome Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:chrome_space_plating_slab": {
+		"id": "zps:chrome_space_plating_slab",
+		"display_name": "Chrome Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:chrome_space_plating_stairs": {
+		"id": "zps:chrome_space_plating_stairs",
+		"display_name": "Chrome Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:chrome_space_plating_wall": {
+		"id": "zps:chrome_space_plating_wall",
+		"display_name": "Chrome Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:cyan_space_plating": {
+		"id": "zps:cyan_space_plating",
+		"display_name": "Cyan Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:cyan_space_plating_slab": {
+		"id": "zps:cyan_space_plating_slab",
+		"display_name": "Cyan Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:cyan_space_plating_stairs": {
+		"id": "zps:cyan_space_plating_stairs",
+		"display_name": "Cyan Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:cyan_space_plating_wall": {
+		"id": "zps:cyan_space_plating_wall",
+		"display_name": "Cyan Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:data_combinator": {
+		"id": "zps:data_combinator",
+		"display_name": "Data Combinator",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:data_comparator": {
+		"id": "zps:data_comparator",
+		"display_name": "Data Comparator",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:data_lectern": {
+		"id": "zps:data_lectern",
+		"display_name": "Data Lectern",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:data_transcriber": {
+		"id": "zps:data_transcriber",
+		"display_name": "Data Transcriber",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:deepslate_lithium_ore": {
+		"id": "zps:deepslate_lithium_ore",
+		"display_name": "Deepslate Lithium Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"forge:mineable/paxel",
+			"mekanism:atomic_disassembler_ore",
+			"forge:ores/lithium",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"mowziesmobs:geomancy_tunnelable",
+			"mowziesmobs:can_grottol_dig",
+			"immersiveengineering:mineable/rockcutter",
+			"forge:ores_in_ground/deepslate",
+			"mowziesmobs:geomancy_useable",
+			"forge:ore_rates/singular",
+			"forge:ores",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"zps:dense_cable_separator": {
+		"id": "zps:dense_cable_separator",
+		"display_name": "Dense Cable Separator",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:dense_cables": {
+		"id": "zps:dense_cables",
+		"display_name": "Dense Cables",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:dodeca_controller": {
+		"id": "zps:dodeca_controller",
+		"display_name": "Dodeca-Controller",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:graduated_lever": {
+		"id": "zps:graduated_lever",
+		"display_name": "Graduated Lever",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:gray_space_plating": {
+		"id": "zps:gray_space_plating",
+		"display_name": "Gray Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:gray_space_plating_slab": {
+		"id": "zps:gray_space_plating_slab",
+		"display_name": "Gray Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:gray_space_plating_stairs": {
+		"id": "zps:gray_space_plating_stairs",
+		"display_name": "Gray Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:gray_space_plating_wall": {
+		"id": "zps:gray_space_plating_wall",
+		"display_name": "Gray Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:green_space_plating": {
+		"id": "zps:green_space_plating",
+		"display_name": "Green Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:green_space_plating_slab": {
+		"id": "zps:green_space_plating_slab",
+		"display_name": "Green Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:green_space_plating_stairs": {
+		"id": "zps:green_space_plating_stairs",
+		"display_name": "Green Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:green_space_plating_wall": {
+		"id": "zps:green_space_plating_wall",
+		"display_name": "Green Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:industrial_light": {
+		"id": "zps:industrial_light",
+		"display_name": "Industrial Light",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:large_industrial_light": {
+		"id": "zps:large_industrial_light",
+		"display_name": "Large Industrial Light",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_blue_space_plating": {
+		"id": "zps:light_blue_space_plating",
+		"display_name": "Light Blue Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_blue_space_plating_slab": {
+		"id": "zps:light_blue_space_plating_slab",
+		"display_name": "Light Blue Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_blue_space_plating_stairs": {
+		"id": "zps:light_blue_space_plating_stairs",
+		"display_name": "Light Blue Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_blue_space_plating_wall": {
+		"id": "zps:light_blue_space_plating_wall",
+		"display_name": "Light Blue Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_gray_space_plating": {
+		"id": "zps:light_gray_space_plating",
+		"display_name": "Light Gray Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_gray_space_plating_slab": {
+		"id": "zps:light_gray_space_plating_slab",
+		"display_name": "Light Gray Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_gray_space_plating_stairs": {
+		"id": "zps:light_gray_space_plating_stairs",
+		"display_name": "Light Gray Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_gray_space_plating_wall": {
+		"id": "zps:light_gray_space_plating_wall",
+		"display_name": "Light Gray Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:light_pipe_cable": {
+		"id": "zps:light_pipe_cable",
+		"display_name": "Light-Pipe Data Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:lime_space_plating": {
+		"id": "zps:lime_space_plating",
+		"display_name": "Lime Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:lime_space_plating_slab": {
+		"id": "zps:lime_space_plating_slab",
+		"display_name": "Lime Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:lime_space_plating_stairs": {
+		"id": "zps:lime_space_plating_stairs",
+		"display_name": "Lime Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:lime_space_plating_wall": {
+		"id": "zps:lime_space_plating_wall",
+		"display_name": "Lime Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:lithium_block": {
+		"id": "zps:lithium_block",
+		"display_name": "Lithium Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:storage_blocks",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:storage_blocks/lithium",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:lithium_ore": {
+		"id": "zps:lithium_ore",
+		"display_name": "Lithium Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"forge:mineable/paxel",
+			"mekanism:atomic_disassembler_ore",
+			"forge:ores/lithium",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"mowziesmobs:geomancy_tunnelable",
+			"forge:ores_in_ground/stone",
+			"mowziesmobs:can_grottol_dig",
+			"immersiveengineering:mineable/rockcutter",
+			"mowziesmobs:geomancy_useable",
+			"forge:ore_rates/singular",
+			"forge:ores",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"zps:loudspeaker": {
+		"id": "zps:loudspeaker",
+		"display_name": "Loudspeaker",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:magenta_space_plating": {
+		"id": "zps:magenta_space_plating",
+		"display_name": "Magenta Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:magenta_space_plating_slab": {
+		"id": "zps:magenta_space_plating_slab",
+		"display_name": "Magenta Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:magenta_space_plating_stairs": {
+		"id": "zps:magenta_space_plating_stairs",
+		"display_name": "Magenta Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:magenta_space_plating_wall": {
+		"id": "zps:magenta_space_plating_wall",
+		"display_name": "Magenta Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:octo_controller": {
+		"id": "zps:octo_controller",
+		"display_name": "Octo-Controller",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:orange_space_plating": {
+		"id": "zps:orange_space_plating",
+		"display_name": "Orange Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:orange_space_plating_slab": {
+		"id": "zps:orange_space_plating_slab",
+		"display_name": "Orange Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:orange_space_plating_stairs": {
+		"id": "zps:orange_space_plating_stairs",
+		"display_name": "Orange Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:orange_space_plating_wall": {
+		"id": "zps:orange_space_plating_wall",
+		"display_name": "Orange Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:pink_space_plating": {
+		"id": "zps:pink_space_plating",
+		"display_name": "Pink Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:pink_space_plating_slab": {
+		"id": "zps:pink_space_plating_slab",
+		"display_name": "Pink Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:pink_space_plating_stairs": {
+		"id": "zps:pink_space_plating_stairs",
+		"display_name": "Pink Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:pink_space_plating_wall": {
+		"id": "zps:pink_space_plating_wall",
+		"display_name": "Pink Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:purple_space_plating": {
+		"id": "zps:purple_space_plating",
+		"display_name": "Purple Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:purple_space_plating_slab": {
+		"id": "zps:purple_space_plating_slab",
+		"display_name": "Purple Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:purple_space_plating_stairs": {
+		"id": "zps:purple_space_plating_stairs",
+		"display_name": "Purple Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:purple_space_plating_wall": {
+		"id": "zps:purple_space_plating_wall",
+		"display_name": "Purple Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:radiation_caution_block": {
+		"id": "zps:radiation_caution_block",
+		"display_name": "Radiation Caution Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:radio_antenna": {
+		"id": "zps:radio_antenna",
+		"display_name": "Radio Antenna",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool",
+			"create:wrench_pickup",
+			"zps:antennae"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:radio_receiver": {
+		"id": "zps:radio_receiver",
+		"display_name": "Radio Receiver",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool",
+			"create:wrench_pickup",
+			"create:safe_nbt"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:radio_transmitter": {
+		"id": "zps:radio_transmitter",
+		"display_name": "Radio Transmitter",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool",
+			"create:wrench_pickup",
+			"create:safe_nbt"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:raw_lithium_block": {
+		"id": "zps:raw_lithium_block",
+		"display_name": "Block of Raw Lithium",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:storage_blocks",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"forge:storage_blocks/raw_lithium",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:red_space_plating": {
+		"id": "zps:red_space_plating",
+		"display_name": "Red Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:red_space_plating_slab": {
+		"id": "zps:red_space_plating_slab",
+		"display_name": "Red Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:red_space_plating_stairs": {
+		"id": "zps:red_space_plating_stairs",
+		"display_name": "Red Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:red_space_plating_wall": {
+		"id": "zps:red_space_plating_wall",
+		"display_name": "Red Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:redstone_converter": {
+		"id": "zps:redstone_converter",
+		"display_name": "Redstone Converter",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:riveted_space_plating": {
+		"id": "zps:riveted_space_plating",
+		"display_name": "Riveted Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:riveted_space_plating_slab": {
+		"id": "zps:riveted_space_plating_slab",
+		"display_name": "Riveted Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:riveted_space_plating_stairs": {
+		"id": "zps:riveted_space_plating_stairs",
+		"display_name": "Riveted Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:riveted_space_plating_wall": {
+		"id": "zps:riveted_space_plating_wall",
+		"display_name": "Riveted Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:script_terminal": {
+		"id": "zps:script_terminal",
+		"display_name": "Script Terminal",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool",
+			"create:wrench_pickup",
+			"create:safe_nbt"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:serial_bus": {
+		"id": "zps:serial_bus",
+		"display_name": "Serial Bus",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:small_industrial_light": {
+		"id": "zps:small_industrial_light",
+		"display_name": "Small Industrial Light",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_grating_block": {
+		"id": "zps:space_grating_block",
+		"display_name": "Space Grating Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_mesh_block": {
+		"id": "zps:space_mesh_block",
+		"display_name": "Space Mesh Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_plating": {
+		"id": "zps:space_plating",
+		"display_name": "Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_plating_slab": {
+		"id": "zps:space_plating_slab",
+		"display_name": "Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_plating_stairs": {
+		"id": "zps:space_plating_stairs",
+		"display_name": "Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_plating_wall": {
+		"id": "zps:space_plating_wall",
+		"display_name": "Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_scaffold": {
+		"id": "zps:space_scaffold",
+		"display_name": "Space Scaffold",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:space_truss": {
+		"id": "zps:space_truss",
+		"display_name": "Space Truss",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:stepdown_transformer": {
+		"id": "zps:stepdown_transformer",
+		"display_name": "Step-Down Transformer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:stepup_transformer": {
+		"id": "zps:stepup_transformer",
+		"display_name": "Step-Up Transformer",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:switch_panel": {
+		"id": "zps:switch_panel",
+		"display_name": "Switch Panel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:text_display": {
+		"id": "zps:text_display",
+		"display_name": "Text Display",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"create:wrench_pickup",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:void_caution_block": {
+		"id": "zps:void_caution_block",
+		"display_name": "Void Caution Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:yellow_space_plating": {
+		"id": "zps:yellow_space_plating",
+		"display_name": "Yellow Space Plating",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune",
+			"zps:space_plating"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:yellow_space_plating_slab": {
+		"id": "zps:yellow_space_plating_slab",
+		"display_name": "Yellow Space Plating Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:slabs",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:yellow_space_plating_stairs": {
+		"id": "zps:yellow_space_plating_stairs",
+		"display_name": "Yellow Space Plating Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"zps:yellow_space_plating_wall": {
+		"id": "zps:yellow_space_plating_wall",
+		"display_name": "Yellow Space Plating Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"zps:space_plating",
+			"forge:mineable/paxel",
+			"minecraft:walls",
+			"supplementaries:walls",
+			"immersiveengineering:mineable/drill",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

@@ -1,0 +1,20 @@
+{
+	"blocks": {
+		"create_henry:fan_processing_catalysts/seething": [
+			"create_connected:fan_seething_catalyst"
+		],
+		"create_henry:fan_processing_catalysts/sanding": [
+			"create_connected:fan_sanding_catalyst"
+		],
+		"create_henry:fan_processing_catalysts/freezing": [
+			"create_connected:fan_freezing_catalyst"
+		],
+		"create_henry:fan_processing_catalysts/withering": [
+			"create_connected:fan_withering_catalyst"
+		],
+		"create_henry:fan_processing_catalysts/dragon_breathing": [
+			"create_connected:fan_ending_catalyst_dragon_head",
+			"create_connected:fan_ending_catalyst_dragons_breath"
+		]
+	}
+}

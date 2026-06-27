@@ -1,0 +1,1372 @@
+{
+	"mob_grinding_utils:gm_chicken_feed": {
+		"id": "mob_grinding_utils:gm_chicken_feed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:gm_chicken_feed",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:seeds"
+			},
+			{
+				"item": "mob_grinding_utils:mob_swab_used"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_xp_block_uncraft": {
+		"id": "mob_grinding_utils:recipe_xp_block_uncraft",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:solid_xp_baby",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:solid_xp_block"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_dragon_muffler": {
+		"id": "mob_grinding_utils:recipe_dragon_muffler",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:dragon_muffler",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "minecraft:dragon_egg"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"mob_grinding_utils:beheading/skeleton": {
+		"id": "mob_grinding_utils:beheading/skeleton",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:skeleton_skull",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mob_grinding_utils:recipe_fan": {
+		"id": "mob_grinding_utils:recipe_fan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:fan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone_slab"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:stone_slab"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:storage_blocks/redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:stone_slab"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:stone_slab"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_spawner_upgrade_width": {
+		"id": "mob_grinding_utils:recipe_spawner_upgrade_width",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:spawner_upgrade_width",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:egg"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_mould_baby_upgrade": {
+		"id": "mob_grinding_utils:recipe_mould_baby_upgrade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:solid_xp_mould_baby",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:solid_xp_mould_blank"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_mould_blank": {
+		"id": "mob_grinding_utils:recipe_mould_blank",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:solid_xp_mould_blank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_saw": {
+		"id": "mob_grinding_utils:recipe_saw",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"item": "mob_grinding_utils:spikes"
+			},
+			{
+				"tag": "forge:storage_blocks/redstone"
+			},
+			{
+				"item": "mob_grinding_utils:spikes"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_mob_swab": {
+		"id": "mob_grinding_utils:recipe_mob_swab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:mob_swab",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "minecraft:wool"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "minecraft:wool"
+			},
+			[],
+			[]
+		]
+	},
+	"mob_grinding_utils:recipe_saw_upgrade_fire": {
+		"id": "mob_grinding_utils:recipe_saw_upgrade_fire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw_upgrade_fire",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_saw_upgrade_smite": {
+		"id": "mob_grinding_utils:recipe_saw_upgrade_smite",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw_upgrade_smite",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:rotten_flesh"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:rotten_flesh"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:rotten_flesh"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:rotten_flesh"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_tank_sink": {
+		"id": "mob_grinding_utils:recipe_tank_sink",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:tank_sink",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:iron_bars"
+			},
+			[],
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			[],
+			{
+				"item": "mob_grinding_utils:tank"
+			},
+			[]
+		]
+	},
+	"mob_grinding_utils:recipe_xp_block": {
+		"id": "mob_grinding_utils:recipe_xp_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:solid_xp_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_baby"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_saw_upgrade_sharpness": {
+		"id": "mob_grinding_utils:recipe_saw_upgrade_sharpness",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw_upgrade_sharpness",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_xpsolidifier_upgrade": {
+		"id": "mob_grinding_utils:recipe_xpsolidifier_upgrade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:xp_solidifier_upgrade",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:sugar"
+			}
+		]
+	},
+	"mob_grinding_utils:beheading/dragon": {
+		"id": "mob_grinding_utils:beheading/dragon",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:dragon_head",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mob_grinding_utils:recipe_fan_upgrade_width": {
+		"id": "mob_grinding_utils:recipe_fan_upgrade_width",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:fan_upgrade_width",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_ender_inhibitor": {
+		"id": "mob_grinding_utils:recipe_ender_inhibitor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:ender_inhibitor_on",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			[]
+		]
+	},
+	"mob_grinding_utils:recipe_absorbtion_upgrade": {
+		"id": "mob_grinding_utils:recipe_absorbtion_upgrade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:absorption_upgrade",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ender_pearls"
+			},
+			[],
+			{
+				"tag": "forge:ender_pearls"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ender_pearls"
+			},
+			{
+				"tag": "forge:obsidian"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"tag": "forge:obsidian"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_saw_upgrade_looting": {
+		"id": "mob_grinding_utils:recipe_saw_upgrade_looting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw_upgrade_looting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:dyes/blue"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:dyes/blue"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:dyes/blue"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:dyes/blue"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_jumbo_tank_reset": {
+		"id": "mob_grinding_utils:recipe_jumbo_tank_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:jumbo_tank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:jumbo_tank"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_spikes": {
+		"id": "mob_grinding_utils:recipe_spikes",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:spikes",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:iron_sword"
+			},
+			[],
+			{
+				"item": "minecraft:iron_sword"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "minecraft:iron_sword"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_cursed_feed": {
+		"id": "mob_grinding_utils:recipe_cursed_feed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:gm_chicken_feed_cursed",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:rotten_flesh"
+			},
+			{
+				"tag": "forge:seeds"
+			},
+			{
+				"tag": "forge:bones"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"tag": "forge:gunpowder"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_tank": {
+		"id": "mob_grinding_utils:recipe_tank",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:tank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_fan_upgrade_height": {
+		"id": "mob_grinding_utils:recipe_fan_upgrade_height",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:fan_upgrade_height",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:feathers"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_entity_spawner": {
+		"id": "mob_grinding_utils:recipe_entity_spawner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:entity_spawner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_block"
+			},
+			{
+				"tag": "forge:storage_blocks/redstone"
+			},
+			{
+				"item": "mob_grinding_utils:solid_xp_block"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			}
+		]
+	},
+	"mob_grinding_utils:beheading/creeper": {
+		"id": "mob_grinding_utils:beheading/creeper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:creeper_head",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mob_grinding_utils:recipe_tank_sink_reset": {
+		"id": "mob_grinding_utils:recipe_tank_sink_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:tank_sink",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:tank_sink"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_saw_upgrade_beheading": {
+		"id": "mob_grinding_utils:recipe_saw_upgrade_beheading",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw_upgrade_beheading",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:golden_helmet"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:iron_helmet"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:iron_helmet"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:golden_helmet"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_jumbotank": {
+		"id": "mob_grinding_utils:recipe_jumbotank",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:jumbo_tank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mob_grinding_utils:tank"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mob_grinding_utils:tank"
+			},
+			[],
+			{
+				"item": "mob_grinding_utils:tank"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mob_grinding_utils:tank"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mob_grinding_utils:beheading/zombie": {
+		"id": "mob_grinding_utils:beheading/zombie",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:zombie_head",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mob_grinding_utils:recipe_spawner_upgrade_height": {
+		"id": "mob_grinding_utils:recipe_spawner_upgrade_height",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:spawner_upgrade_height",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:egg"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:egg"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_tank_reset": {
+		"id": "mob_grinding_utils:recipe_tank_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:tank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:tank"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_nutritious_feed": {
+		"id": "mob_grinding_utils:recipe_nutritious_feed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:nutritious_chicken_feed",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:carrot"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:potato"
+			},
+			{
+				"tag": "forge:seeds"
+			},
+			{
+				"item": "minecraft:beetroot"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			},
+			{
+				"item": "minecraft:wheat"
+			},
+			{
+				"type": "mob_grinding_utils:fluid",
+				"advanced": false,
+				"tag": "forge:experience"
+			}
+		]
+	},
+	"mob_grinding_utils:solidify/jelly_baby": {
+		"id": "mob_grinding_utils:solidify/jelly_baby",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:solid_xp_baby",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mob_grinding_utils:recipe_wither_muffler": {
+		"id": "mob_grinding_utils:recipe_wither_muffler",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:wither_muffler",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "minecraft:wither_skeleton_skull"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"mob_grinding_utils:beheading/wither_skeleton": {
+		"id": "mob_grinding_utils:beheading/wither_skeleton",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:wither_skeleton_skull",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mob_grinding_utils:recipe_tintedglass": {
+		"id": "mob_grinding_utils:recipe_tintedglass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:tinted_glass",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "minecraft:coals"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_saw_upgrade_arthropod": {
+		"id": "mob_grinding_utils:recipe_saw_upgrade_arthropod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:saw_upgrade_arthropod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"item": "minecraft:spider_eye"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_mould_reset": {
+		"id": "mob_grinding_utils:recipe_mould_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:solid_xp_mould_blank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:solid_xp_mould_baby"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_solidifier": {
+		"id": "mob_grinding_utils:recipe_solidifier",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:xpsolidifier",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			[],
+			{
+				"item": "mob_grinding_utils:entity_conveyor"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"item": "mob_grinding_utils:entity_conveyor"
+			},
+			[],
+			{
+				"item": "mob_grinding_utils:tank"
+			},
+			[]
+		]
+	},
+	"mob_grinding_utils:recipe_xp_tap": {
+		"id": "mob_grinding_utils:recipe_xp_tap",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:xp_tap",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:obsidian"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"mob_grinding_utils:recipe_fan_upgrade_speed": {
+		"id": "mob_grinding_utils:recipe_fan_upgrade_speed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:fan_upgrade_speed",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:feathers"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_absorbtion_hopper": {
+		"id": "mob_grinding_utils:recipe_absorbtion_hopper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:absorption_hopper",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:ender_eye"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:obsidian"
+			},
+			[],
+			{
+				"tag": "forge:obsidian"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"tag": "forge:obsidian"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_entity_conveyor": {
+		"id": "mob_grinding_utils:recipe_entity_conveyor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:entity_conveyor",
+			"count": 6
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:slimeballs"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:slimeballs"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mob_grinding_utils:recipe_solidifier_reset": {
+		"id": "mob_grinding_utils:recipe_solidifier_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mob_grinding_utils:xpsolidifier",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mob_grinding_utils:xpsolidifier"
+			}
+		]
+	}
+}

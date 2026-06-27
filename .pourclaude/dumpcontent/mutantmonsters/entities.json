@@ -1,0 +1,137 @@
+{
+	"mutantmonsters:body_part": {
+		"id": "mutantmonsters:body_part",
+		"display_name": "Body Part",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mutantmonsters:entities/body_part",
+		"tags": []
+	},
+	"mutantmonsters:creeper_minion": {
+		"id": "mutantmonsters:creeper_minion",
+		"display_name": "Creeper Minion",
+		"classification": "MISC",
+		"base_health": 4.0,
+		"base_speed": 0.25,
+		"loot_table": "mutantmonsters:entities/creeper_minion",
+		"tags": []
+	},
+	"mutantmonsters:creeper_minion_egg": {
+		"id": "mutantmonsters:creeper_minion_egg",
+		"display_name": "Creeper Minion Egg",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mutantmonsters:entities/creeper_minion_egg",
+		"tags": []
+	},
+	"mutantmonsters:endersoul_clone": {
+		"id": "mutantmonsters:endersoul_clone",
+		"display_name": "Endersoul Clone",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "mutantmonsters:entities/endersoul_clone",
+		"tags": []
+	},
+	"mutantmonsters:endersoul_fragment": {
+		"id": "mutantmonsters:endersoul_fragment",
+		"display_name": "Endersoul Fragment",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mutantmonsters:entities/endersoul_fragment",
+		"tags": []
+	},
+	"mutantmonsters:mutant_arrow": {
+		"id": "mutantmonsters:mutant_arrow",
+		"display_name": "Mutant Arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mutantmonsters:entities/mutant_arrow",
+		"tags": []
+	},
+	"mutantmonsters:mutant_creeper": {
+		"id": "mutantmonsters:mutant_creeper",
+		"display_name": "Mutant Creeper",
+		"classification": "MONSTER",
+		"base_health": 120.0,
+		"base_speed": 0.26,
+		"loot_table": "mutantmonsters:entities/mutant_creeper",
+		"tags": []
+	},
+	"mutantmonsters:mutant_enderman": {
+		"id": "mutantmonsters:mutant_enderman",
+		"display_name": "Mutant Enderman",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.3,
+		"loot_table": "mutantmonsters:entities/mutant_enderman",
+		"tags": []
+	},
+	"mutantmonsters:mutant_skeleton": {
+		"id": "mutantmonsters:mutant_skeleton",
+		"display_name": "Mutant Skeleton",
+		"classification": "MONSTER",
+		"base_health": 150.0,
+		"base_speed": 0.27,
+		"loot_table": "mutantmonsters:entities/mutant_skeleton",
+		"tags": [
+			"minecraft:skeletons",
+			"ad_astra:lives_without_oxygen",
+			"alexsmobs:sunbird_scorch_targets"
+		]
+	},
+	"mutantmonsters:mutant_snow_golem": {
+		"id": "mutantmonsters:mutant_snow_golem",
+		"display_name": "Mutant Snow Golem",
+		"classification": "MISC",
+		"base_health": 80.0,
+		"base_speed": 0.26,
+		"loot_table": "mutantmonsters:entities/mutant_snow_golem",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"ad_astra:can_survive_extreme_cold"
+		]
+	},
+	"mutantmonsters:mutant_zombie": {
+		"id": "mutantmonsters:mutant_zombie",
+		"display_name": "Mutant Zombie",
+		"classification": "MONSTER",
+		"base_health": 150.0,
+		"base_speed": 0.26,
+		"loot_table": "mutantmonsters:entities/mutant_zombie",
+		"tags": []
+	},
+	"mutantmonsters:skull_spirit": {
+		"id": "mutantmonsters:skull_spirit",
+		"display_name": "Skull Spirit",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mutantmonsters:entities/skull_spirit",
+		"tags": []
+	},
+	"mutantmonsters:spider_pig": {
+		"id": "mutantmonsters:spider_pig",
+		"display_name": "Spider-Pig",
+		"classification": "CREATURE",
+		"base_health": 40.0,
+		"base_speed": 0.25,
+		"loot_table": "mutantmonsters:entities/spider_pig",
+		"tags": []
+	},
+	"mutantmonsters:throwable_block": {
+		"id": "mutantmonsters:throwable_block",
+		"display_name": "Throwable Block",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mutantmonsters:entities/throwable_block",
+		"tags": [
+			"minecraft:impact_projectiles"
+		]
+	}
+}

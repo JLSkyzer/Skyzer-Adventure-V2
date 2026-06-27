@@ -1,0 +1,1029 @@
+{
+	"littlelogistics:fluid_hopper": {
+		"id": "littlelogistics:fluid_hopper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:fluid_hopper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			[]
+		]
+	},
+	"littlelogistics:vessel_charger": {
+		"id": "littlelogistics:vessel_charger",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:vessel_charger",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			}
+		]
+	},
+	"littlelogistics:barrel_car": {
+		"id": "littlelogistics:barrel_car",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:barrel_car",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:barrel"
+			},
+			{
+				"item": "littlelogistics:seater_car"
+			}
+		]
+	},
+	"littlelogistics:tug_route": {
+		"id": "littlelogistics:tug_route",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:tug_route",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "littlelogistics:transmitter_component"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[]
+		]
+	},
+	"littlelogistics:car_dock_rail": {
+		"id": "littlelogistics:car_dock_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:car_dock_rail",
+			"count": 3
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			[],
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			[]
+		]
+	},
+	"littlelogistics:switch_rail": {
+		"id": "littlelogistics:switch_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:switch_rail",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:rail"
+			},
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			[]
+		]
+	},
+	"littlelogistics:chest_car": {
+		"id": "littlelogistics:chest_car",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:chest_car",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:chest"
+			},
+			{
+				"item": "littlelogistics:seater_car"
+			}
+		]
+	},
+	"littlelogistics:guide_rail_tug": {
+		"id": "littlelogistics:guide_rail_tug",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:guide_rail_tug",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"item": "minecraft:powered_rail"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"littlelogistics:receiver_component": {
+		"id": "littlelogistics:receiver_component",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:receiver_component",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:stone_slab"
+			}
+		]
+	},
+	"littlelogistics:vacuum_barge": {
+		"id": "littlelogistics:vacuum_barge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:vacuum_barge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:barge_dock": {
+		"id": "littlelogistics:barge_dock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:barge_dock",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:loco_route_copy": {
+		"id": "littlelogistics:loco_route_copy",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"littlelogistics:tee_junction_rail": {
+		"id": "littlelogistics:tee_junction_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:tee_junction_rail",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			[]
+		]
+	},
+	"littlelogistics:steam_locomotive": {
+		"id": "littlelogistics:steam_locomotive",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:steam_locomotive",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"item": "minecraft:furnace"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "littlelogistics:seater_car"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:tug": {
+		"id": "littlelogistics:tug",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:tug",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"item": "minecraft:furnace"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:seater_barge": {
+		"id": "littlelogistics:seater_barge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:seater_barge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:signs"
+			},
+			{
+				"tag": "minecraft:wooden_stairs"
+			},
+			{
+				"tag": "minecraft:signs"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:seater_car": {
+		"id": "littlelogistics:seater_car",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:seater_car",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:transmitter_component": {
+		"id": "littlelogistics:transmitter_component",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:transmitter_component",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:glowstone_dust"
+			},
+			{
+				"item": "minecraft:stone_slab"
+			}
+		]
+	},
+	"littlelogistics:conductors_wrench": {
+		"id": "littlelogistics:conductors_wrench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:conductors_wrench",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"item": "littlelogistics:spring"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:red_dye"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			[]
+		]
+	},
+	"littlelogistics:tug_route_copy": {
+		"id": "littlelogistics:tug_route_copy",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"littlelogistics:tug_dock": {
+		"id": "littlelogistics:tug_dock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:tug_dock",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:automatic_switch_rail": {
+		"id": "littlelogistics:automatic_switch_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:automatic_switch_rail",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "littlelogistics:switch_rail"
+			},
+			{
+				"item": "littlelogistics:receiver_component"
+			}
+		]
+	},
+	"littlelogistics:rapid_hopper": {
+		"id": "littlelogistics:rapid_hopper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:rapid_hopper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:hopper"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "minecraft:redstone_block"
+			},
+			[]
+		]
+	},
+	"littlelogistics:patchouli_guide": {
+		"id": "littlelogistics:patchouli_guide",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "patchouli:guide_book",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:chest"
+			},
+			{
+				"item": "minecraft:compass"
+			},
+			{
+				"item": "minecraft:book"
+			}
+		]
+	},
+	"littlelogistics:junction_rail": {
+		"id": "littlelogistics:junction_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:junction_rail",
+			"count": 5
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			[],
+			{
+				"item": "minecraft:rail"
+			},
+			[]
+		]
+	},
+	"littlelogistics:fluid_barge": {
+		"id": "littlelogistics:fluid_barge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:fluid_barge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:locomotive_route": {
+		"id": "littlelogistics:locomotive_route",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:locomotive_route",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "littlelogistics:transmitter_component"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[]
+		]
+	},
+	"littlelogistics:automatic_tee_junction_rail": {
+		"id": "littlelogistics:automatic_tee_junction_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:automatic_tee_junction_rail",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "littlelogistics:tee_junction_rail"
+			},
+			{
+				"item": "littlelogistics:receiver_component"
+			}
+		]
+	},
+	"littlelogistics:energy_locomotive": {
+		"id": "littlelogistics:energy_locomotive",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:energy_locomotive",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"item": "littlelogistics:vessel_charger"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "littlelogistics:seater_car"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:guide_rail_corner": {
+		"id": "littlelogistics:guide_rail_corner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:guide_rail_corner",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "minecraft:powered_rail"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"littlelogistics:barge": {
+		"id": "littlelogistics:barge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:barge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:chest"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:locomotive_dock_rail": {
+		"id": "littlelogistics:locomotive_dock_rail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:locomotive_dock_rail",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"item": "minecraft:rail"
+			},
+			{
+				"item": "minecraft:rail"
+			}
+		]
+	},
+	"littlelogistics:energy_tug": {
+		"id": "littlelogistics:energy_tug",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:energy_tug",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"item": "littlelogistics:vessel_charger"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:fluid_car": {
+		"id": "littlelogistics:fluid_car",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:fluid_car",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			[],
+			{
+				"item": "littlelogistics:seater_car"
+			},
+			[]
+		]
+	},
+	"littlelogistics:barrel_barge": {
+		"id": "littlelogistics:barrel_barge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:barrel_barge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:barrel"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"littlelogistics:spring": {
+		"id": "littlelogistics:spring",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:spring",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"littlelogistics:vessel_detector": {
+		"id": "littlelogistics:vessel_detector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:vessel_detector",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "littlelogistics:spring"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"littlelogistics:fishing_barge": {
+		"id": "littlelogistics:fishing_barge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "littlelogistics:fishing_barge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:fishing_rod"
+			},
+			{
+				"item": "minecraft:fishing_rod"
+			},
+			{
+				"item": "minecraft:fishing_rod"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	}
+}

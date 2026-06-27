@@ -1,0 +1,13 @@
+{
+	"artifacts:mimic": {
+		"id": "artifacts:mimic",
+		"display_name": "Mimic",
+		"classification": "MISC",
+		"base_health": 60.0,
+		"base_speed": 0.8,
+		"loot_table": "artifacts:entities/mimic",
+		"tags": [
+			"industrialforegoing:mob_duplicator_blacklist"
+		]
+	}
+}

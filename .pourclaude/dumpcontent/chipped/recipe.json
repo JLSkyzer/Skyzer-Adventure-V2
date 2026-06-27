@@ -1,0 +1,299 @@
+{
+	"chipped:glassblower": {
+		"id": "chipped:glassblower",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chipped:benches/glassblower": {
+		"id": "chipped:benches/glassblower",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:glassblower",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:blast_furnace"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:bricks"
+			},
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"chipped:benches/mason_table": {
+		"id": "chipped:benches/mason_table",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:mason_table",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:brick"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"chipped:benches/carpenters_table": {
+		"id": "chipped:benches/carpenters_table",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:carpenters_table",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:wooden_axe"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"chipped:benches/alchemy_bench": {
+		"id": "chipped:benches/alchemy_bench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:alchemy_bench",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:brewing_stand"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:enchanting_table"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"chipped:botanist_workbench": {
+		"id": "chipped:botanist_workbench",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chipped:benches/mechanist_workbench": {
+		"id": "chipped:benches/mechanist_workbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:tinkering_table",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone_torch"
+			},
+			[],
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:tnt"
+			},
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"chipped:alchemy_bench": {
+		"id": "chipped:alchemy_bench",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chipped:loom_table": {
+		"id": "chipped:loom_table",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chipped:mason_table": {
+		"id": "chipped:mason_table",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chipped:benches/loom_table": {
+		"id": "chipped:benches/loom_table",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:loom_table",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"chipped:benches/botanist_workbench": {
+		"id": "chipped:benches/botanist_workbench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chipped:botanist_workbench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:flower_pot"
+			},
+			{
+				"item": "minecraft:flower_pot"
+			},
+			{
+				"item": "minecraft:flower_pot"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"chipped:carpenters_table": {
+		"id": "chipped:carpenters_table",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chipped:tinkering_table": {
+		"id": "chipped:tinkering_table",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	}
+}

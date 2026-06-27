@@ -1,0 +1,1034 @@
+{
+	"mekanismgenerators:fission_reactor/logic_adapter": {
+		"id": "mekanismgenerators:fission_reactor/logic_adapter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fission_reactor_logic_adapter",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "mekanismgenerators:fission_reactor_casing"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:turbine/blade": {
+		"id": "mekanismgenerators:turbine/blade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:turbine_blade",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:reactor/port": {
+		"id": "mekanismgenerators:reactor/port",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fusion_reactor_port",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:electromagnetic_coil": {
+		"id": "mekanismgenerators:electromagnetic_coil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:electromagnetic_coil",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "mekanism:energy_tablet"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mekanismgenerators:fission_reactor/port": {
+		"id": "mekanismgenerators:fission_reactor/port",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fission_reactor_port",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mekanismgenerators:fission_reactor_casing"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:fission_reactor_casing"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"item": "mekanismgenerators:fission_reactor_casing"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:fission_reactor_casing"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:fission_reactor/control_rod_assembly": {
+		"id": "mekanismgenerators:fission_reactor/control_rod_assembly",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:control_rod_assembly",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mekanismgenerators:reactor/controller": {
+		"id": "mekanismgenerators:reactor/controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fusion_reactor_controller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			{
+				"item": "mekanism:basic_chemical_tank"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			}
+		]
+	},
+	"mekanismgenerators:rotational_complex": {
+		"id": "mekanismgenerators:rotational_complex",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:rotational_complex",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mekanismgenerators:reactor/frame": {
+		"id": "mekanismgenerators:reactor/frame",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fusion_reactor_frame",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:alloys/ultimate"
+			},
+			{
+				"tag": "forge:pellets/polonium"
+			},
+			{
+				"tag": "forge:alloys/ultimate"
+			},
+			{
+				"tag": "forge:pellets/polonium"
+			},
+			{
+				"item": "mekanism:steel_casing"
+			},
+			{
+				"tag": "forge:pellets/polonium"
+			},
+			{
+				"tag": "forge:alloys/ultimate"
+			},
+			{
+				"tag": "forge:pellets/polonium"
+			},
+			{
+				"tag": "forge:alloys/ultimate"
+			}
+		]
+	},
+	"mekanismgenerators:module_geothermal_generator_unit": {
+		"id": "mekanismgenerators:module_geothermal_generator_unit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:module_geothermal_generator_unit",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"item": "mekanismgenerators:heat_generator"
+			},
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"item": "mekanism:module_base"
+			},
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"item": "mekanism:pellet_polonium"
+			},
+			{
+				"item": "mekanism:pellet_polonium"
+			},
+			{
+				"item": "mekanism:pellet_polonium"
+			}
+		]
+	},
+	"mekanismgenerators:hohlraum": {
+		"id": "mekanismgenerators:hohlraum",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:hohlraum",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"mekanismgenerators:fission_reactor/casing": {
+		"id": "mekanismgenerators:fission_reactor/casing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fission_reactor_casing",
+			"count": 4
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/lead"
+			},
+			[],
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "mekanism:steel_casing"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			[],
+			{
+				"tag": "forge:ingots/lead"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:turbine/valve": {
+		"id": "mekanismgenerators:turbine/valve",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:turbine_valve",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:generator/gas_burning": {
+		"id": "mekanismgenerators:generator/gas_burning",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:gas_burning_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"item": "mekanism:steel_casing"
+			},
+			{
+				"item": "mekanism:electrolytic_core"
+			},
+			{
+				"item": "mekanism:steel_casing"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			}
+		]
+	},
+	"mekanismgenerators:generator/advanced_solar": {
+		"id": "mekanismgenerators:generator/advanced_solar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:advanced_solar_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mekanismgenerators:solar_generator"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"item": "mekanismgenerators:solar_generator"
+			},
+			{
+				"item": "mekanismgenerators:solar_generator"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"item": "mekanismgenerators:solar_generator"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mekanismgenerators:rotary/fusion_fuel": {
+		"id": "mekanismgenerators:rotary/fusion_fuel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"mekanismgenerators:generator/solar": {
+		"id": "mekanismgenerators:generator/solar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:solar_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mekanismgenerators:solar_panel"
+			},
+			{
+				"item": "mekanismgenerators:solar_panel"
+			},
+			{
+				"item": "mekanismgenerators:solar_panel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"item": "mekanism:energy_tablet"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			}
+		]
+	},
+	"mekanismgenerators:reactor/logic_adapter": {
+		"id": "mekanismgenerators:reactor/logic_adapter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fusion_reactor_logic_adapter",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "mekanismgenerators:fusion_reactor_frame"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:module_solar_recharging_unit": {
+		"id": "mekanismgenerators:module_solar_recharging_unit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:module_solar_recharging_unit",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"item": "mekanismgenerators:advanced_solar_generator"
+			},
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"item": "mekanism:module_base"
+			},
+			{
+				"tag": "forge:alloys/elite"
+			},
+			{
+				"item": "mekanism:pellet_polonium"
+			},
+			{
+				"item": "mekanism:pellet_polonium"
+			},
+			{
+				"item": "mekanism:pellet_polonium"
+			}
+		]
+	},
+	"mekanismgenerators:turbine/casing": {
+		"id": "mekanismgenerators:turbine/casing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:turbine_casing",
+			"count": 4
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:generator/wind": {
+		"id": "mekanismgenerators:generator/wind",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:wind_generator",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			[],
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"item": "mekanism:energy_tablet"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"item": "mekanism:energy_tablet"
+			}
+		]
+	},
+	"mekanismgenerators:chemical_infusing/fusion_fuel": {
+		"id": "mekanismgenerators:chemical_infusing/fusion_fuel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"mekanismgenerators:reactor/glass": {
+		"id": "mekanismgenerators:reactor/glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:reactor_glass",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "mekanism:enriched_iron"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "mekanism:enriched_iron"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:glass/silica"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "mekanism:enriched_iron"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "mekanism:enriched_iron"
+			}
+		]
+	},
+	"mekanismgenerators:generator/bio": {
+		"id": "mekanismgenerators:generator/bio",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:bio_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:fuels/bio"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"tag": "forge:fuels/bio"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mekanismgenerators:generator/heat": {
+		"id": "mekanismgenerators:generator/heat",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:heat_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:furnace"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"mekanismgenerators:activating/tritium": {
+		"id": "mekanismgenerators:activating/tritium",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"mekanismgenerators:separator/heavy_water": {
+		"id": "mekanismgenerators:separator/heavy_water",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"mekanismgenerators:laser_focus_matrix": {
+		"id": "mekanismgenerators:laser_focus_matrix",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:laser_focus_matrix",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mekanismgenerators:reactor_glass"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:reactor_glass"
+			},
+			{
+				"tag": "forge:storage_blocks/redstone"
+			},
+			{
+				"item": "mekanismgenerators:reactor_glass"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:reactor_glass"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:rotary/deuterium": {
+		"id": "mekanismgenerators:rotary/deuterium",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"mekanismgenerators:fission_reactor/fuel_assembly": {
+		"id": "mekanismgenerators:fission_reactor/fuel_assembly",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:fission_fuel_assembly",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "mekanism:basic_chemical_tank"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			}
+		]
+	},
+	"mekanismgenerators:solar_panel": {
+		"id": "mekanismgenerators:solar_panel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:solar_panel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			},
+			{
+				"tag": "forge:ingots/osmium"
+			}
+		]
+	},
+	"mekanismgenerators:turbine/rotor": {
+		"id": "mekanismgenerators:turbine/rotor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:turbine_rotor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "mekanism:alloys/infused"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mekanismgenerators:rotary/tritium": {
+		"id": "mekanismgenerators:rotary/tritium",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"mekanismgenerators:turbine/vent": {
+		"id": "mekanismgenerators:turbine/vent",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:turbine_vent",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			[],
+			{
+				"item": "mekanismgenerators:turbine_casing"
+			},
+			[]
+		]
+	},
+	"mekanismgenerators:saturating_condenser": {
+		"id": "mekanismgenerators:saturating_condenser",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanismgenerators:saturating_condenser",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"item": "minecraft:bucket"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	}
+}

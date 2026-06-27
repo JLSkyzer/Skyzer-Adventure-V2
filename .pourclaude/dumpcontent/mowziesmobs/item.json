@@ -1,0 +1,747 @@
+{
+	"mowziesmobs:blowgun": {
+		"id": "mowziesmobs:blowgun",
+		"display_name": "Blowgun",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 300,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:bluff_rod": {
+		"id": "mowziesmobs:bluff_rod",
+		"display_name": "Bluff Rod",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:bluff_spawn_egg": {
+		"id": "mowziesmobs:bluff_spawn_egg",
+		"display_name": "Bluff Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:captured_grottol": {
+		"id": "mowziesmobs:captured_grottol",
+		"display_name": "Captured Grottol",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:clawed_log": {
+		"id": "mowziesmobs:clawed_log",
+		"display_name": "Clawed Log",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:dart": {
+		"id": "mowziesmobs:dart",
+		"display_name": "Dart",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:earthrend_gauntlet": {
+		"id": "mowziesmobs:earthrend_gauntlet",
+		"display_name": "Earthrend Gauntlet",
+		"max_stack_size": 1,
+		"tags": [
+			"mowziesmobs:hand_weapons"
+		],
+		"properties": {
+			"max_damage": 131,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_howler_spawn_egg": {
+		"id": "mowziesmobs:elokosa_howler_spawn_egg",
+		"display_name": "Elokosa Howler Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_paw_crescent": {
+		"id": "mowziesmobs:elokosa_paw_crescent",
+		"display_name": "Paw of the Crescent Moon",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 3,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_paw_full": {
+		"id": "mowziesmobs:elokosa_paw_full",
+		"display_name": "Paw of the Full Moon",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 3,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_paw_gibbous": {
+		"id": "mowziesmobs:elokosa_paw_gibbous",
+		"display_name": "Paw of the Gibbous Moon",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 3,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_paw_half": {
+		"id": "mowziesmobs:elokosa_paw_half",
+		"display_name": "Paw of the Half Moon",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 3,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_paw_new": {
+		"id": "mowziesmobs:elokosa_paw_new",
+		"display_name": "Paw of the New Moon",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 3,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:elokosa_spawn_egg": {
+		"id": "mowziesmobs:elokosa_spawn_egg",
+		"display_name": "Elokosa Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:foliaath_seed": {
+		"id": "mowziesmobs:foliaath_seed",
+		"display_name": "Foliaath Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"alexsmobs:blue_jay_alert_foods",
+			"alexsmobs:blue_jay_foodstuffs",
+			"quark:seed_pouch_holdable"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:foliaath_spawn_egg": {
+		"id": "mowziesmobs:foliaath_spawn_egg",
+		"display_name": "Foliaath Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:frostmaw_spawn_egg": {
+		"id": "mowziesmobs:frostmaw_spawn_egg",
+		"display_name": "Frostmaw Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:geomancer_beads": {
+		"id": "mowziesmobs:geomancer_beads",
+		"display_name": "Geomancer Beads",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 363,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:geomancer_belt": {
+		"id": "mowziesmobs:geomancer_belt",
+		"display_name": "Geomancer Belt",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:leg_armor"
+		],
+		"properties": {
+			"max_damage": 495,
+			"armor_points": 6,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:geomancer_robe": {
+		"id": "mowziesmobs:geomancer_robe",
+		"display_name": "Geomancer Robe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:chest_armor"
+		],
+		"properties": {
+			"max_damage": 528,
+			"armor_points": 7,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:geomancer_sandals": {
+		"id": "mowziesmobs:geomancer_sandals",
+		"display_name": "Geomancer Sandals",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:foot_armor"
+		],
+		"properties": {
+			"max_damage": 429,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:glowing_jelly": {
+		"id": "mowziesmobs:glowing_jelly",
+		"display_name": "Luminous Jelly",
+		"max_stack_size": 64,
+		"tags": [
+			"botania:lens_glue",
+			"forge:slimeballs",
+			"bookshelf:slime_balls"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:gong": {
+		"id": "mowziesmobs:gong",
+		"display_name": "Gong",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:grant_suns_blessing": {
+		"id": "mowziesmobs:grant_suns_blessing",
+		"display_name": "Receive Sun's Blessing",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:grottol_spawn_egg": {
+		"id": "mowziesmobs:grottol_spawn_egg",
+		"display_name": "Grottol Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:ice_crystal": {
+		"id": "mowziesmobs:ice_crystal",
+		"display_name": "Ice Crystal",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:lantern_spawn_egg": {
+		"id": "mowziesmobs:lantern_spawn_egg",
+		"display_name": "Lantern Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:logo": {
+		"id": "mowziesmobs:logo",
+		"display_name": "item.mowziesmobs.logo",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:mob_remover": {
+		"id": "mowziesmobs:mob_remover",
+		"display_name": "Mob Remover",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:music_disc_petiole": {
+		"id": "mowziesmobs:music_disc_petiole",
+		"display_name": "Music Disc",
+		"max_stack_size": 1,
+		"tags": [
+			"botania:loonium_blacklist",
+			"minecraft:music_discs"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:naga_fang": {
+		"id": "mowziesmobs:naga_fang",
+		"display_name": "Naga Fang",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:naga_fang_dagger": {
+		"id": "mowziesmobs:naga_fang_dagger",
+		"display_name": "Naga Fang Dagger",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 131,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:naga_spawn_egg": {
+		"id": "mowziesmobs:naga_spawn_egg",
+		"display_name": "Naga Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:painted_acacia": {
+		"id": "mowziesmobs:painted_acacia",
+		"display_name": "Painted Acacia Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:tool_materials/wood",
+			"minecraft:planks",
+			"oc2r:tool_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:painted_acacia_slab": {
+		"id": "mowziesmobs:painted_acacia_slab",
+		"display_name": "Painted Acacia Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:raked_sand": {
+		"id": "mowziesmobs:raked_sand",
+		"display_name": "Raked Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:sand/colorless",
+			"forge:sand",
+			"supplementaries:hourglass_sands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:red_raked_sand": {
+		"id": "mowziesmobs:red_raked_sand",
+		"display_name": "Red Raked Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:sand",
+			"forge:sand/red",
+			"supplementaries:hourglass_sands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:sand_rake": {
+		"id": "mowziesmobs:sand_rake",
+		"display_name": "Sand Rake",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:sculptor_spawn_egg": {
+		"id": "mowziesmobs:sculptor_spawn_egg",
+		"display_name": "Tongbi, the Sculptor Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:sculptor_staff": {
+		"id": "mowziesmobs:sculptor_staff",
+		"display_name": "Geomancer Staff",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 200,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:sol_visage": {
+		"id": "mowziesmobs:sol_visage",
+		"display_name": "Sol Visage",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:piglin_loved",
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 77,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:spear": {
+		"id": "mowziesmobs:spear",
+		"display_name": "Spear",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 131,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:thatch_block": {
+		"id": "mowziesmobs:thatch_block",
+		"display_name": "Thatch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"mowziesmobs:umvuthana_crane_spawn_egg": {
+		"id": "mowziesmobs:umvuthana_crane_spawn_egg",
+		"display_name": "Umvuthana Crane Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_mask_bliss": {
+		"id": "mowziesmobs:umvuthana_mask_bliss",
+		"display_name": "Mask of Bliss",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 55,
+			"armor_points": 1,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_mask_faith": {
+		"id": "mowziesmobs:umvuthana_mask_faith",
+		"display_name": "Mask of Faith",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 55,
+			"armor_points": 1,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_mask_fear": {
+		"id": "mowziesmobs:umvuthana_mask_fear",
+		"display_name": "Mask of Fear",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 55,
+			"armor_points": 1,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_mask_fury": {
+		"id": "mowziesmobs:umvuthana_mask_fury",
+		"display_name": "Mask of Fury",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 55,
+			"armor_points": 1,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_mask_misery": {
+		"id": "mowziesmobs:umvuthana_mask_misery",
+		"display_name": "Mask of Misery",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 55,
+			"armor_points": 1,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_mask_rage": {
+		"id": "mowziesmobs:umvuthana_mask_rage",
+		"display_name": "Mask of Rage",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 55,
+			"armor_points": 1,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_raptor_spawn_egg": {
+		"id": "mowziesmobs:umvuthana_raptor_spawn_egg",
+		"display_name": "Umvuthana Raptor Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthana_spawn_egg": {
+		"id": "mowziesmobs:umvuthana_spawn_egg",
+		"display_name": "Umvuthana Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:umvuthi_spawn_egg": {
+		"id": "mowziesmobs:umvuthi_spawn_egg",
+		"display_name": "Umvuthi, the Sunbird Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:wrought_axe": {
+		"id": "mowziesmobs:wrought_axe",
+		"display_name": "Axe of a Thousand Metals",
+		"max_stack_size": 1,
+		"tags": [
+			"bibliocraft:tool_rack_tools",
+			"tombstone:lootable/tool",
+			"minecraft:tools",
+			"minecraft:axes",
+			"immersiveengineering:toolbox/tools",
+			"forge:tools",
+			"minecraft:breaks_decorated_pots",
+			"tombstone:lootable/weapon"
+		],
+		"properties": {
+			"max_damage": 250,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:wrought_helmet": {
+		"id": "mowziesmobs:wrought_helmet",
+		"display_name": "Wrought Helm",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:head_armor"
+		],
+		"properties": {
+			"max_damage": 165,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"mowziesmobs:wroughtnaut_spawn_egg": {
+		"id": "mowziesmobs:wroughtnaut_spawn_egg",
+		"display_name": "Ferrous Wroughtnaut Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	}
+}

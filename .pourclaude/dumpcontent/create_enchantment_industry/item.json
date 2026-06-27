@@ -1,0 +1,76 @@
+{
+	"create_enchantment_industry:disenchanter": {
+		"id": "create_enchantment_industry:disenchanter",
+		"display_name": "Disenchanter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"create_enchantment_industry:enchanting_guide": {
+		"id": "create_enchantment_industry:enchanting_guide",
+		"display_name": "Enchanting Guide",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"create_enchantment_industry:experience_rotor": {
+		"id": "create_enchantment_industry:experience_rotor",
+		"display_name": "Experience Rotor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"create_enchantment_industry:hyper_experience_bottle": {
+		"id": "create_enchantment_industry:hyper_experience_bottle",
+		"display_name": "Bottle O' Hyper Enchanting",
+		"max_stack_size": 64,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"create_enchantment_industry:ink_bucket": {
+		"id": "create_enchantment_industry:ink_bucket",
+		"display_name": "Ink Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"create_enchantment_industry:printer": {
+		"id": "create_enchantment_industry:printer",
+		"display_name": "Printer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

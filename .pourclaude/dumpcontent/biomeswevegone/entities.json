@@ -1,0 +1,56 @@
+{
+	"biomeswevegone:boat": {
+		"id": "biomeswevegone:boat",
+		"display_name": "Boat",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "biomeswevegone:entities/boat",
+		"tags": []
+	},
+	"biomeswevegone:chest_boat": {
+		"id": "biomeswevegone:chest_boat",
+		"display_name": "Boat with Chest",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "biomeswevegone:entities/chest_boat",
+		"tags": []
+	},
+	"biomeswevegone:man_o_war": {
+		"id": "biomeswevegone:man_o_war",
+		"display_name": "Man O' War",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 1.2000000476837158,
+		"loot_table": "biomeswevegone:entities/man_o_war",
+		"tags": []
+	},
+	"biomeswevegone:oddion": {
+		"id": "biomeswevegone:oddion",
+		"display_name": "Oddion",
+		"classification": "CREATURE",
+		"base_health": 4.0,
+		"base_speed": 0.4,
+		"loot_table": "biomeswevegone:entities/oddion",
+		"tags": []
+	},
+	"biomeswevegone:pumpkin_warden": {
+		"id": "biomeswevegone:pumpkin_warden",
+		"display_name": "Pumpkin Warden",
+		"classification": "MISC",
+		"base_health": 10.0,
+		"base_speed": 0.4,
+		"loot_table": "biomeswevegone:entities/pumpkin_warden",
+		"tags": []
+	},
+	"biomeswevegone:wreath": {
+		"id": "biomeswevegone:wreath",
+		"display_name": "entity.biomeswevegone.wreath",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "biomeswevegone:entities/wreath",
+		"tags": []
+	}
+}

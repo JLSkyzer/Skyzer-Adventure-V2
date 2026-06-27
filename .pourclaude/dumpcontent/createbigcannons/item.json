@@ -1,0 +1,2460 @@
+{
+	"createbigcannons:ap_autocannon_round": {
+		"id": "createbigcannons:ap_autocannon_round",
+		"display_name": "Armor Piercing (AP) Autocannon Round",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:autocannon_rounds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:ap_shell": {
+		"id": "createbigcannons:ap_shell",
+		"display_name": "Armor Piercing (AP) Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:ap_shot": {
+		"id": "createbigcannons:ap_shot",
+		"display_name": "Armor Piercing (AP) Shot",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:autocannon_ammo_container": {
+		"id": "createbigcannons:autocannon_ammo_container",
+		"display_name": "Autocannon Ammo Container",
+		"max_stack_size": 1,
+		"tags": [
+			"createbigcannons:autocannon_ammo_containers"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:autocannon_barrel_cast_mould": {
+		"id": "createbigcannons:autocannon_barrel_cast_mould",
+		"display_name": "Autocannon Barrel Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:autocannon_breech_cast_mould": {
+		"id": "createbigcannons:autocannon_breech_cast_mould",
+		"display_name": "Autocannon Breech Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:autocannon_cartridge": {
+		"id": "createbigcannons:autocannon_cartridge",
+		"display_name": "Autocannon Cartridge",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:autocannon_cartridges"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:autocannon_cartridge_sheet": {
+		"id": "createbigcannons:autocannon_cartridge_sheet",
+		"display_name": "Autocannon Cartridge Sheet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:autocannon_recoil_spring_cast_mould": {
+		"id": "createbigcannons:autocannon_recoil_spring_cast_mould",
+		"display_name": "Autocannon Recoil Spring Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:bag_of_grapeshot": {
+		"id": "createbigcannons:bag_of_grapeshot",
+		"display_name": "Bag of Grapeshot",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:basin_foundry_lid": {
+		"id": "createbigcannons:basin_foundry_lid",
+		"display_name": "Basin Foundry Lid",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:big_cartridge": {
+		"id": "createbigcannons:big_cartridge",
+		"display_name": "Big Cartridge",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_cartridges",
+			"createbigcannons:big_cannon_propellant"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:big_cartridge_sheet": {
+		"id": "createbigcannons:big_cartridge_sheet",
+		"display_name": "Big Cartridge Sheet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:block_armor_inspection_tool": {
+		"id": "createbigcannons:block_armor_inspection_tool",
+		"display_name": "Block Armor Inspection Tool",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:bronze_autocannon_barrel": {
+		"id": "createbigcannons:bronze_autocannon_barrel",
+		"display_name": "Bronze Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_autocannon_breech": {
+		"id": "createbigcannons:bronze_autocannon_breech",
+		"display_name": "Bronze Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_autocannon_breech_extractor": {
+		"id": "createbigcannons:bronze_autocannon_breech_extractor",
+		"display_name": "Bronze Autocannon Breech Extractor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:bronze_autocannon_recoil_spring": {
+		"id": "createbigcannons:bronze_autocannon_recoil_spring",
+		"display_name": "Bronze Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_block": {
+		"id": "createbigcannons:bronze_block",
+		"display_name": "Block of Bronze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:block_bronze",
+			"forge:storage_blocks/bronze",
+			"c:storage_blocks/bronze",
+			"forge:storage_blocks"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_cannon_barrel": {
+		"id": "createbigcannons:bronze_cannon_barrel",
+		"display_name": "Bronze Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_cannon_chamber": {
+		"id": "createbigcannons:bronze_cannon_chamber",
+		"display_name": "Bronze Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_cannon_end": {
+		"id": "createbigcannons:bronze_cannon_end",
+		"display_name": "Bronze Cannon End",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_ingot": {
+		"id": "createbigcannons:bronze_ingot",
+		"display_name": "Bronze Ingot",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:ingots/bronze",
+			"createbigcannons:ingot_bronze",
+			"c:bronze_ingots",
+			"c:ingots/bronze",
+			"forge:ingots",
+			"balm:ingots"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_quickfiring_breech": {
+		"id": "createbigcannons:bronze_quickfiring_breech",
+		"display_name": "Bronze Quick-Firing Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_scrap": {
+		"id": "createbigcannons:bronze_scrap",
+		"display_name": "Bronze Scrap",
+		"max_stack_size": 64,
+		"tags": [
+			"c:bronze_nuggets",
+			"c:nuggets/bronze",
+			"createbigcannons:nugget_bronze",
+			"forge:nuggets",
+			"forge:nuggets/bronze",
+			"balm:nuggets"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_sliding_breech": {
+		"id": "createbigcannons:bronze_sliding_breech",
+		"display_name": "Bronze Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:bronze_sliding_breechblock": {
+		"id": "createbigcannons:bronze_sliding_breechblock",
+		"display_name": "Bronze Sliding Breechblock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:built_up_nethersteel_cannon_barrel": {
+		"id": "createbigcannons:built_up_nethersteel_cannon_barrel",
+		"display_name": "Built-Up Nethersteel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:built_up_nethersteel_cannon_chamber": {
+		"id": "createbigcannons:built_up_nethersteel_cannon_chamber",
+		"display_name": "Built-Up Nethersteel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:built_up_steel_cannon_barrel": {
+		"id": "createbigcannons:built_up_steel_cannon_barrel",
+		"display_name": "Built-Up Steel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:built_up_steel_cannon_chamber": {
+		"id": "createbigcannons:built_up_steel_cannon_chamber",
+		"display_name": "Built-Up Steel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cannon_builder": {
+		"id": "createbigcannons:cannon_builder",
+		"display_name": "Cannon Builder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_carriage": {
+		"id": "createbigcannons:cannon_carriage",
+		"display_name": "Cannon Carriage",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_crafting_wand": {
+		"id": "createbigcannons:cannon_crafting_wand",
+		"display_name": "Cannon Crafting Wand",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cannon_drill": {
+		"id": "createbigcannons:cannon_drill",
+		"display_name": "Cannon Drill",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_end_cast_mould": {
+		"id": "createbigcannons:cannon_end_cast_mould",
+		"display_name": "Cannon End Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_loader": {
+		"id": "createbigcannons:cannon_loader",
+		"display_name": "Cannon Loader",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_mount": {
+		"id": "createbigcannons:cannon_mount",
+		"display_name": "Cannon Mount",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_mount_extension": {
+		"id": "createbigcannons:cannon_mount_extension",
+		"display_name": "Cannon Mount Extension",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cannon_welder": {
+		"id": "createbigcannons:cannon_welder",
+		"display_name": "Cannon Welder",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 64,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cast_iron_autocannon_barrel": {
+		"id": "createbigcannons:cast_iron_autocannon_barrel",
+		"display_name": "Cast Iron Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_autocannon_breech": {
+		"id": "createbigcannons:cast_iron_autocannon_breech",
+		"display_name": "Cast Iron Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_autocannon_breech_extractor": {
+		"id": "createbigcannons:cast_iron_autocannon_breech_extractor",
+		"display_name": "Cast Iron Autocannon Breech Extractor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cast_iron_autocannon_recoil_spring": {
+		"id": "createbigcannons:cast_iron_autocannon_recoil_spring",
+		"display_name": "Cast Iron Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_block": {
+		"id": "createbigcannons:cast_iron_block",
+		"display_name": "Block of Cast Iron",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/cast_iron",
+			"createbigcannons:block_cast_iron",
+			"c:storage_blocks/cast_iron"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cast_iron_cannon_barrel": {
+		"id": "createbigcannons:cast_iron_cannon_barrel",
+		"display_name": "Cast Iron Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_cannon_chamber": {
+		"id": "createbigcannons:cast_iron_cannon_chamber",
+		"display_name": "Cast Iron Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_cannon_end": {
+		"id": "createbigcannons:cast_iron_cannon_end",
+		"display_name": "Cast Iron Cannon End",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_ingot": {
+		"id": "createbigcannons:cast_iron_ingot",
+		"display_name": "Cast Iron Ingot",
+		"max_stack_size": 64,
+		"tags": [
+			"c:ingots/cast_iron",
+			"c:cast_iron_ingots",
+			"createbigcannons:ingot_cast_iron",
+			"forge:ingots/cast_iron"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cast_iron_nugget": {
+		"id": "createbigcannons:cast_iron_nugget",
+		"display_name": "Cast Iron Nugget",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets/cast_iron",
+			"createbigcannons:nugget_cast_iron",
+			"c:nuggets/cast_iron",
+			"c:cast_iron_nuggets"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:cast_iron_quickfiring_breech": {
+		"id": "createbigcannons:cast_iron_quickfiring_breech",
+		"display_name": "Cast Iron Quick-Firing Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_sliding_breech": {
+		"id": "createbigcannons:cast_iron_sliding_breech",
+		"display_name": "Cast Iron Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:cast_iron_sliding_breechblock": {
+		"id": "createbigcannons:cast_iron_sliding_breechblock",
+		"display_name": "Cast Iron Sliding Breechblock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:casting_sand": {
+		"id": "createbigcannons:casting_sand",
+		"display_name": "Casting Sand",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:congealed_nitro": {
+		"id": "createbigcannons:congealed_nitro",
+		"display_name": "Congealed Nitro",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:creative_autocannon_ammo_container": {
+		"id": "createbigcannons:creative_autocannon_ammo_container",
+		"display_name": "Creative Autocannon Ammo Container",
+		"max_stack_size": 1,
+		"tags": [
+			"createbigcannons:autocannon_ammo_containers"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:delayed_impact_fuze": {
+		"id": "createbigcannons:delayed_impact_fuze",
+		"display_name": "Delayed Impact Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:delayed_inertia_fuze": {
+		"id": "createbigcannons:delayed_inertia_fuze",
+		"display_name": "Delayed Inertia Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:drop_mortar_shell": {
+		"id": "createbigcannons:drop_mortar_shell",
+		"display_name": "Drop Mortar Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:empty_autocannon_cartridge": {
+		"id": "createbigcannons:empty_autocannon_cartridge",
+		"display_name": "Empty Autocannon Cartridge",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:spent_autocannon_casings"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:empty_machine_gun_round": {
+		"id": "createbigcannons:empty_machine_gun_round",
+		"display_name": "Empty Machine Gun Round",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:spent_autocannon_casings"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:empty_powder_charge": {
+		"id": "createbigcannons:empty_powder_charge",
+		"display_name": "Empty Powder Charge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:filled_autocannon_cartridge": {
+		"id": "createbigcannons:filled_autocannon_cartridge",
+		"display_name": "Filled Autocannon Cartridge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:fixed_cannon_mount": {
+		"id": "createbigcannons:fixed_cannon_mount",
+		"display_name": "Fixed Cannon Mount",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:flak_autocannon_round": {
+		"id": "createbigcannons:flak_autocannon_round",
+		"display_name": "Flak Autocannon Round",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:autocannon_rounds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:fluid_shell": {
+		"id": "createbigcannons:fluid_shell",
+		"display_name": "Fluid Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:gas_mask": {
+		"id": "createbigcannons:gas_mask",
+		"display_name": "Gas Mask",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:head",
+			"createbigcannons:gas_masks"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:guncotton": {
+		"id": "createbigcannons:guncotton",
+		"display_name": "Guncotton",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:guncotton"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:gunpowder_pinch": {
+		"id": "createbigcannons:gunpowder_pinch",
+		"display_name": "Pinch of Gunpowder",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:gunpowder_pinch"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:hardened_nitro": {
+		"id": "createbigcannons:hardened_nitro",
+		"display_name": "Hardened Nitro",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:he_shell": {
+		"id": "createbigcannons:he_shell",
+		"display_name": "High Explosive (HE) Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:impact_fuze": {
+		"id": "createbigcannons:impact_fuze",
+		"display_name": "Impact Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:incomplete_bronze_autocannon_breech": {
+		"id": "createbigcannons:incomplete_bronze_autocannon_breech",
+		"display_name": "Incomplete Bronze Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_bronze_autocannon_recoil_spring": {
+		"id": "createbigcannons:incomplete_bronze_autocannon_recoil_spring",
+		"display_name": "Incomplete Bronze Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_bronze_sliding_breech": {
+		"id": "createbigcannons:incomplete_bronze_sliding_breech",
+		"display_name": "Incomplete Bronze Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_cast_iron_autocannon_breech": {
+		"id": "createbigcannons:incomplete_cast_iron_autocannon_breech",
+		"display_name": "Incomplete Cast Iron Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_cast_iron_autocannon_recoil_spring": {
+		"id": "createbigcannons:incomplete_cast_iron_autocannon_recoil_spring",
+		"display_name": "Incomplete Cast Iron Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_cast_iron_sliding_breech": {
+		"id": "createbigcannons:incomplete_cast_iron_sliding_breech",
+		"display_name": "Incomplete Cast Iron Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_nethersteel_screw_breech": {
+		"id": "createbigcannons:incomplete_nethersteel_screw_breech",
+		"display_name": "Incomplete Nethersteel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_steel_autocannon_breech": {
+		"id": "createbigcannons:incomplete_steel_autocannon_breech",
+		"display_name": "Incomplete Steel Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_steel_autocannon_recoil_spring": {
+		"id": "createbigcannons:incomplete_steel_autocannon_recoil_spring",
+		"display_name": "Incomplete Steel Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_steel_screw_breech": {
+		"id": "createbigcannons:incomplete_steel_screw_breech",
+		"display_name": "Incomplete Steel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:incomplete_steel_sliding_breech": {
+		"id": "createbigcannons:incomplete_steel_sliding_breech",
+		"display_name": "Incomplete Steel Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:inertia_fuze": {
+		"id": "createbigcannons:inertia_fuze",
+		"display_name": "Inertia Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:large_cast_mould": {
+		"id": "createbigcannons:large_cast_mould",
+		"display_name": "Large Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:large_nethersteel_cannon_layer",
+		"display_name": "Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:large_steel_cannon_layer": {
+		"id": "createbigcannons:large_steel_cannon_layer",
+		"display_name": "Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:log_cannon_chamber": {
+		"id": "createbigcannons:log_cannon_chamber",
+		"display_name": "Log Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:log_cannon_end": {
+		"id": "createbigcannons:log_cannon_end",
+		"display_name": "Log Cannon End",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:machine_gun_round": {
+		"id": "createbigcannons:machine_gun_round",
+		"display_name": "Machine Gun Round",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:autocannon_cartridges"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:medium_cast_mould": {
+		"id": "createbigcannons:medium_cast_mould",
+		"display_name": "Medium Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:medium_nethersteel_cannon_layer": {
+		"id": "createbigcannons:medium_nethersteel_cannon_layer",
+		"display_name": "Medium Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:medium_steel_cannon_layer": {
+		"id": "createbigcannons:medium_steel_cannon_layer",
+		"display_name": "Medium Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:molten_bronze_bucket": {
+		"id": "createbigcannons:molten_bronze_bucket",
+		"display_name": "Molten Bronze Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:molten_cast_iron_bucket": {
+		"id": "createbigcannons:molten_cast_iron_bucket",
+		"display_name": "Molten Cast Iron Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:molten_nethersteel_bucket": {
+		"id": "createbigcannons:molten_nethersteel_bucket",
+		"display_name": "Molten Nethersteel Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:molten_steel_bucket": {
+		"id": "createbigcannons:molten_steel_bucket",
+		"display_name": "Molten Steel Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:mortar_stone": {
+		"id": "createbigcannons:mortar_stone",
+		"display_name": "Mortar Stone",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:mortar_stone_projectile": {
+		"id": "createbigcannons:mortar_stone_projectile",
+		"display_name": "Mortar Stone Projectile",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:nethersteel_block": {
+		"id": "createbigcannons:nethersteel_block",
+		"display_name": "Block of Nethersteel",
+		"max_stack_size": 64,
+		"tags": [
+			"c:storage_blocks/nethersteel",
+			"forge:storage_blocks/nethersteel",
+			"createbigcannons:block_nethersteel"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:nethersteel_cannon_barrel": {
+		"id": "createbigcannons:nethersteel_cannon_barrel",
+		"display_name": "Nethersteel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:nethersteel_cannon_chamber": {
+		"id": "createbigcannons:nethersteel_cannon_chamber",
+		"display_name": "Nethersteel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:nethersteel_ingot": {
+		"id": "createbigcannons:nethersteel_ingot",
+		"display_name": "Nethersteel Ingot",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:ingots/nethersteel",
+			"createbigcannons:ingot_nethersteel",
+			"c:nethersteel_ingots",
+			"c:ingots/nethersteel"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:nethersteel_nugget": {
+		"id": "createbigcannons:nethersteel_nugget",
+		"display_name": "Nethersteel Nugget",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets/nethersteel",
+			"createbigcannons:nugget_nethersteel",
+			"c:nuggets/nethersteel",
+			"c:nethersteel_nuggets"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:nethersteel_screw_breech": {
+		"id": "createbigcannons:nethersteel_screw_breech",
+		"display_name": "Nethersteel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:nethersteel_screw_lock": {
+		"id": "createbigcannons:nethersteel_screw_lock",
+		"display_name": "Nethersteel Screw Lock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:nitropowder": {
+		"id": "createbigcannons:nitropowder",
+		"display_name": "Nitropowder",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:nitropowder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:packed_guncotton": {
+		"id": "createbigcannons:packed_guncotton",
+		"display_name": "Packed Guncotton",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:high_explosive_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:packed_gunpowder": {
+		"id": "createbigcannons:packed_gunpowder",
+		"display_name": "Packed Gunpowder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:pair_of_cannon_wheels": {
+		"id": "createbigcannons:pair_of_cannon_wheels",
+		"display_name": "Pair of Cannon Wheels",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:partial_bronze_autocannon_breech_extractor": {
+		"id": "createbigcannons:partial_bronze_autocannon_breech_extractor",
+		"display_name": "Partial Bronze Autocannon Breech Extractor",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partial_cast_iron_autocannon_breech_extractor": {
+		"id": "createbigcannons:partial_cast_iron_autocannon_breech_extractor",
+		"display_name": "Partial Cast Iron Autocannon Breech Extractor",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partial_recoil_spring": {
+		"id": "createbigcannons:partial_recoil_spring",
+		"display_name": "Partial Recoil Spring",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partial_steel_autocannon_breech_extractor": {
+		"id": "createbigcannons:partial_steel_autocannon_breech_extractor",
+		"display_name": "Partial Steel Autocannon Breech Extractor",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partially_assembled_machine_gun_round": {
+		"id": "createbigcannons:partially_assembled_machine_gun_round",
+		"display_name": "Partially Assembled Machine Gun Round",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partially_filled_autocannon_cartridge": {
+		"id": "createbigcannons:partially_filled_autocannon_cartridge",
+		"display_name": "Partially Filled Autocannon Cartridge",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partially_formed_autocannon_cartridge": {
+		"id": "createbigcannons:partially_formed_autocannon_cartridge",
+		"display_name": "Partially Formed Autocannon Cartridge",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:partially_formed_big_cartridge": {
+		"id": "createbigcannons:partially_formed_big_cartridge",
+		"display_name": "Partially Formed Big Cartridge",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:powder_charge": {
+		"id": "createbigcannons:powder_charge",
+		"display_name": "Powder Charge",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_propellant_bags",
+			"createbigcannons:big_cannon_propellant"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:proximity_fuze": {
+		"id": "createbigcannons:proximity_fuze",
+		"display_name": "Proximity Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:quickfiring_mechanism": {
+		"id": "createbigcannons:quickfiring_mechanism",
+		"display_name": "Quick-Firing Mechanism",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:ram_head": {
+		"id": "createbigcannons:ram_head",
+		"display_name": "Ram Head",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:ram_rod": {
+		"id": "createbigcannons:ram_rod",
+		"display_name": "Ram Rod",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:recoil_spring": {
+		"id": "createbigcannons:recoil_spring",
+		"display_name": "Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:screw_breech_cast_mould": {
+		"id": "createbigcannons:screw_breech_cast_mould",
+		"display_name": "Screw Breech Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:shot_balls": {
+		"id": "createbigcannons:shot_balls",
+		"display_name": "Shot Balls",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:shrapnel_shell": {
+		"id": "createbigcannons:shrapnel_shell",
+		"display_name": "Shrapnel Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:sliding_breech_cast_mould": {
+		"id": "createbigcannons:sliding_breech_cast_mould",
+		"display_name": "Sliding Breech Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:small_cast_mould": {
+		"id": "createbigcannons:small_cast_mould",
+		"display_name": "Small Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:small_nethersteel_cannon_layer",
+		"display_name": "Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:small_steel_cannon_layer": {
+		"id": "createbigcannons:small_steel_cannon_layer",
+		"display_name": "Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:smoke_shell": {
+		"id": "createbigcannons:smoke_shell",
+		"display_name": "Smoke Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:solid_shot": {
+		"id": "createbigcannons:solid_shot",
+		"display_name": "Solid Shot",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:spring_wire": {
+		"id": "createbigcannons:spring_wire",
+		"display_name": "Spring Wire",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:steel_autocannon_barrel": {
+		"id": "createbigcannons:steel_autocannon_barrel",
+		"display_name": "Steel Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_autocannon_breech": {
+		"id": "createbigcannons:steel_autocannon_breech",
+		"display_name": "Steel Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_autocannon_breech_extractor": {
+		"id": "createbigcannons:steel_autocannon_breech_extractor",
+		"display_name": "Steel Autocannon Breech Extractor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:steel_autocannon_recoil_spring": {
+		"id": "createbigcannons:steel_autocannon_recoil_spring",
+		"display_name": "Steel Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_block": {
+		"id": "createbigcannons:steel_block",
+		"display_name": "Block of Steel",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/steel",
+			"forge:storage_blocks",
+			"ad_astra:steel_blocks"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_cannon_barrel": {
+		"id": "createbigcannons:steel_cannon_barrel",
+		"display_name": "Steel Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_cannon_chamber": {
+		"id": "createbigcannons:steel_cannon_chamber",
+		"display_name": "Steel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_ingot": {
+		"id": "createbigcannons:steel_ingot",
+		"display_name": "Steel Ingot",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:ingots/steel",
+			"forge:ingots",
+			"balm:ingots",
+			"ad_astra:steel_ingots"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_quickfiring_breech": {
+		"id": "createbigcannons:steel_quickfiring_breech",
+		"display_name": "Steel Quick-Firing Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_scrap": {
+		"id": "createbigcannons:steel_scrap",
+		"display_name": "Steel Scrap",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets/steel",
+			"forge:nuggets",
+			"balm:nuggets",
+			"ad_astra:steel_nuggets"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_screw_breech": {
+		"id": "createbigcannons:steel_screw_breech",
+		"display_name": "Steel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_screw_lock": {
+		"id": "createbigcannons:steel_screw_lock",
+		"display_name": "Steel Screw Lock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:steel_sliding_breech": {
+		"id": "createbigcannons:steel_sliding_breech",
+		"display_name": "Steel Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:steel_sliding_breechblock": {
+		"id": "createbigcannons:steel_sliding_breechblock",
+		"display_name": "Steel Sliding Breechblock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:thick_nethersteel_cannon_chamber": {
+		"id": "createbigcannons:thick_nethersteel_cannon_chamber",
+		"display_name": "Thick Nethersteel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:thick_steel_cannon_chamber": {
+		"id": "createbigcannons:thick_steel_cannon_chamber",
+		"display_name": "Thick Steel Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:timed_fuze": {
+		"id": "createbigcannons:timed_fuze",
+		"display_name": "Timed Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:tracer_tip": {
+		"id": "createbigcannons:tracer_tip",
+		"display_name": "Tracer Tip",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:traffic_cone": {
+		"id": "createbigcannons:traffic_cone",
+		"display_name": "Traffic Cone",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:big_cannon_projectiles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_bronze_autocannon_barrel": {
+		"id": "createbigcannons:unbored_bronze_autocannon_barrel",
+		"display_name": "Unbored Bronze Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_bronze_autocannon_breech": {
+		"id": "createbigcannons:unbored_bronze_autocannon_breech",
+		"display_name": "Unbored Bronze Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_bronze_autocannon_recoil_spring": {
+		"id": "createbigcannons:unbored_bronze_autocannon_recoil_spring",
+		"display_name": "Unbored Bronze Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_bronze_cannon_barrel": {
+		"id": "createbigcannons:unbored_bronze_cannon_barrel",
+		"display_name": "Unbored Bronze Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_bronze_cannon_chamber": {
+		"id": "createbigcannons:unbored_bronze_cannon_chamber",
+		"display_name": "Unbored Bronze Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_bronze_sliding_breech": {
+		"id": "createbigcannons:unbored_bronze_sliding_breech",
+		"display_name": "Unbored Bronze Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_cast_iron_autocannon_barrel": {
+		"id": "createbigcannons:unbored_cast_iron_autocannon_barrel",
+		"display_name": "Unbored Cast Iron Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_cast_iron_autocannon_breech": {
+		"id": "createbigcannons:unbored_cast_iron_autocannon_breech",
+		"display_name": "Unbored Cast Iron Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_cast_iron_autocannon_recoil_spring": {
+		"id": "createbigcannons:unbored_cast_iron_autocannon_recoil_spring",
+		"display_name": "Unbored Cast Iron Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_cast_iron_cannon_barrel": {
+		"id": "createbigcannons:unbored_cast_iron_cannon_barrel",
+		"display_name": "Unbored Cast Iron Cannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_cast_iron_cannon_chamber": {
+		"id": "createbigcannons:unbored_cast_iron_cannon_chamber",
+		"display_name": "Unbored Cast Iron Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_cast_iron_sliding_breech": {
+		"id": "createbigcannons:unbored_cast_iron_sliding_breech",
+		"display_name": "Unbored Cast Iron Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_large_nethersteel_cannon_layer",
+		"display_name": "Unbored Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_large_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_large_steel_cannon_layer",
+		"display_name": "Unbored Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_medium_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_medium_nethersteel_cannon_layer",
+		"display_name": "Unbored Medium Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_medium_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_medium_steel_cannon_layer",
+		"display_name": "Unbored Medium Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_nethersteel_screw_breech": {
+		"id": "createbigcannons:unbored_nethersteel_screw_breech",
+		"display_name": "Unbored Nethersteel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_small_nethersteel_cannon_layer",
+		"display_name": "Unbored Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_small_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_small_steel_cannon_layer",
+		"display_name": "Unbored Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_steel_autocannon_barrel": {
+		"id": "createbigcannons:unbored_steel_autocannon_barrel",
+		"display_name": "Unbored Steel Autocannon Barrel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_steel_autocannon_breech": {
+		"id": "createbigcannons:unbored_steel_autocannon_breech",
+		"display_name": "Unbored Steel Autocannon Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_steel_autocannon_recoil_spring": {
+		"id": "createbigcannons:unbored_steel_autocannon_recoil_spring",
+		"display_name": "Unbored Steel Autocannon Recoil Spring",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_steel_screw_breech": {
+		"id": "createbigcannons:unbored_steel_screw_breech",
+		"display_name": "Unbored Steel Screw Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_steel_sliding_breech": {
+		"id": "createbigcannons:unbored_steel_sliding_breech",
+		"display_name": "Unbored Steel Sliding Breech",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_very_large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_large_nethersteel_cannon_layer",
+		"display_name": "Unbored Very Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_very_large_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_large_steel_cannon_layer",
+		"display_name": "Unbored Very Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_very_small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_small_nethersteel_cannon_layer",
+		"display_name": "Unbored Very Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:unbored_very_small_steel_cannon_layer": {
+		"id": "createbigcannons:unbored_very_small_steel_cannon_layer",
+		"display_name": "Unbored Very Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:very_large_cast_mould": {
+		"id": "createbigcannons:very_large_cast_mould",
+		"display_name": "Very Large Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:very_large_nethersteel_cannon_layer": {
+		"id": "createbigcannons:very_large_nethersteel_cannon_layer",
+		"display_name": "Very Large Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:very_large_steel_cannon_layer": {
+		"id": "createbigcannons:very_large_steel_cannon_layer",
+		"display_name": "Very Large Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:very_small_cast_mould": {
+		"id": "createbigcannons:very_small_cast_mould",
+		"display_name": "Very Small Cast Mould",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:very_small_nethersteel_cannon_layer": {
+		"id": "createbigcannons:very_small_nethersteel_cannon_layer",
+		"display_name": "Very Small Nethersteel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:very_small_steel_cannon_layer": {
+		"id": "createbigcannons:very_small_steel_cannon_layer",
+		"display_name": "Very Small Steel Cannon Layer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createbigcannons:wired_fuze": {
+		"id": "createbigcannons:wired_fuze",
+		"display_name": "Wired Fuze",
+		"max_stack_size": 64,
+		"tags": [
+			"createbigcannons:fuzes"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:worm": {
+		"id": "createbigcannons:worm",
+		"display_name": "Worm",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:worm_head": {
+		"id": "createbigcannons:worm_head",
+		"display_name": "Worm Head",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:wrought_iron_cannon_chamber": {
+		"id": "createbigcannons:wrought_iron_cannon_chamber",
+		"display_name": "Wrought Iron Cannon Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:wrought_iron_cannon_end": {
+		"id": "createbigcannons:wrought_iron_cannon_end",
+		"display_name": "Wrought Iron Cannon End",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:wrought_iron_drop_mortar_end": {
+		"id": "createbigcannons:wrought_iron_drop_mortar_end",
+		"display_name": "Wrought Iron Drop Mortar End",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createbigcannons:yaw_controller": {
+		"id": "createbigcannons:yaw_controller",
+		"display_name": "Yaw Controller",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	}
+}

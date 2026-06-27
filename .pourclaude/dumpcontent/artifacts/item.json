@@ -1,0 +1,737 @@
+{
+	"artifacts:anglers_hat": {
+		"id": "artifacts:anglers_hat",
+		"display_name": "Angler's Hat",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:antidote_vessel": {
+		"id": "artifacts:antidote_vessel",
+		"display_name": "Antidote Vessel",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:piglin_loved",
+			"artifacts:artifacts",
+			"curios:belt",
+			"artifacts:slot/belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:aqua_dashers": {
+		"id": "artifacts:aqua_dashers",
+		"display_name": "Aqua-Dashers",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:bunny_hoppers": {
+		"id": "artifacts:bunny_hoppers",
+		"display_name": "Bunny Hoppers",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:charm_of_sinking": {
+		"id": "artifacts:charm_of_sinking",
+		"display_name": "Charm of Sinking",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:chorus_totem": {
+		"id": "artifacts:chorus_totem",
+		"display_name": "Chorus Totem",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"artifacts:slot/belt",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:cloud_in_a_bottle": {
+		"id": "artifacts:cloud_in_a_bottle",
+		"display_name": "Cloud in a Bottle",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"artifacts:slot/belt",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:cowboy_hat": {
+		"id": "artifacts:cowboy_hat",
+		"display_name": "Cowboy Hat",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:cross_necklace": {
+		"id": "artifacts:cross_necklace",
+		"display_name": "Cross Necklace",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:necklace",
+			"minecraft:piglin_loved",
+			"artifacts:artifacts",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:crystal_heart": {
+		"id": "artifacts:crystal_heart",
+		"display_name": "Crystal Heart",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"artifacts:slot/belt",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:digging_claws": {
+		"id": "artifacts:digging_claws",
+		"display_name": "Digging Claws",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:eternal_steak": {
+		"id": "artifacts:eternal_steak",
+		"display_name": "Eternal Steak",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"origins:meat"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 0.8,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"artifacts:everlasting_beef": {
+		"id": "artifacts:everlasting_beef",
+		"display_name": "Everlasting Beef",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"origins:meat"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"artifacts:feral_claws": {
+		"id": "artifacts:feral_claws",
+		"display_name": "Feral Claws",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:fire_gauntlet": {
+		"id": "artifacts:fire_gauntlet",
+		"display_name": "Fire Gauntlet",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:flame_pendant": {
+		"id": "artifacts:flame_pendant",
+		"display_name": "Flame Pendant",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:flippers": {
+		"id": "artifacts:flippers",
+		"display_name": "Flippers",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:golden_hook": {
+		"id": "artifacts:golden_hook",
+		"display_name": "Golden Hook",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:slot/hands",
+			"minecraft:piglin_loved",
+			"artifacts:artifacts",
+			"curios:hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:helium_flamingo": {
+		"id": "artifacts:helium_flamingo",
+		"display_name": "Helium Flamingo",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"artifacts:slot/belt",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:kitty_slippers": {
+		"id": "artifacts:kitty_slippers",
+		"display_name": "Kitty Slippers",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:lucky_scarf": {
+		"id": "artifacts:lucky_scarf",
+		"display_name": "Lucky Scarf",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:mimic_spawn_egg": {
+		"id": "artifacts:mimic_spawn_egg",
+		"display_name": "Mimic Spawn Egg",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:night_vision_goggles": {
+		"id": "artifacts:night_vision_goggles",
+		"display_name": "Night Vision Goggles",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:novelty_drinking_hat": {
+		"id": "artifacts:novelty_drinking_hat",
+		"display_name": "Novelty Drinking Hat",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:obsidian_skull": {
+		"id": "artifacts:obsidian_skull",
+		"display_name": "Obsidian Skull",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"artifacts:slot/belt",
+			"curios:belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:onion_ring": {
+		"id": "artifacts:onion_ring",
+		"display_name": "Onion Ring",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.0,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"artifacts:panic_necklace": {
+		"id": "artifacts:panic_necklace",
+		"display_name": "Panic Necklace",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:pickaxe_heater": {
+		"id": "artifacts:pickaxe_heater",
+		"display_name": "Pickaxe Heater",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:plastic_drinking_hat": {
+		"id": "artifacts:plastic_drinking_hat",
+		"display_name": "Plastic Drinking Hat",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:pocket_piston": {
+		"id": "artifacts:pocket_piston",
+		"display_name": "Pocket Piston",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:power_glove": {
+		"id": "artifacts:power_glove",
+		"display_name": "Power Glove",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:rooted_boots": {
+		"id": "artifacts:rooted_boots",
+		"display_name": "Rooted Boots",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:running_shoes": {
+		"id": "artifacts:running_shoes",
+		"display_name": "Running Shoes",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:scarf_of_invisibility": {
+		"id": "artifacts:scarf_of_invisibility",
+		"display_name": "Scarf of Invisibility",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:shock_pendant": {
+		"id": "artifacts:shock_pendant",
+		"display_name": "Shock Pendant",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:snorkel": {
+		"id": "artifacts:snorkel",
+		"display_name": "Snorkel",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:snowshoes": {
+		"id": "artifacts:snowshoes",
+		"display_name": "Snowshoes",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:steadfast_spikes": {
+		"id": "artifacts:steadfast_spikes",
+		"display_name": "Steadfast Spikes",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:feet",
+			"artifacts:slot/feet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:superstitious_hat": {
+		"id": "artifacts:superstitious_hat",
+		"display_name": "Superstitious Hat",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:thorn_pendant": {
+		"id": "artifacts:thorn_pendant",
+		"display_name": "Thorn Pendant",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:necklace",
+			"artifacts:slot/necklace"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:umbrella": {
+		"id": "artifacts:umbrella",
+		"display_name": "Umbrella",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"origins:shields"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:universal_attractor": {
+		"id": "artifacts:universal_attractor",
+		"display_name": "Universal Attractor",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:piglin_loved",
+			"artifacts:artifacts",
+			"curios:belt",
+			"artifacts:slot/belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:vampiric_glove": {
+		"id": "artifacts:vampiric_glove",
+		"display_name": "Vampiric Glove",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:hands",
+			"artifacts:slot/hands"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:villager_hat": {
+		"id": "artifacts:villager_hat",
+		"display_name": "Villager Hat",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"curios:head",
+			"artifacts:slot/head"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"artifacts:whoopee_cushion": {
+		"id": "artifacts:whoopee_cushion",
+		"display_name": "Whoopee Cushion",
+		"max_stack_size": 1,
+		"tags": [
+			"artifacts:artifacts",
+			"artifacts:slot/all",
+			"curios:curio"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	}
+}

@@ -1,0 +1,27 @@
+{
+	"mekanism:flame": {
+		"id": "mekanism:flame",
+		"display_name": "Flamethrower Flame",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "mekanism:entities/flame",
+		"tags": [
+			"minecraft:impact_projectiles"
+		]
+	},
+	"mekanism:robit": {
+		"id": "mekanism:robit",
+		"display_name": "Robit",
+		"classification": "MISC",
+		"base_health": 1.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "mekanism:entities/robit",
+		"tags": [
+			"per-viam-invenire:replace_vanilla_navigator",
+			"ad_astra:can_survive_extreme_cold",
+			"minecraft:freeze_immune_entity_types",
+			"minecraft:powder_snow_walkable_mobs"
+		]
+	}
+}

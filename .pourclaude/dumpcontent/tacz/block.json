@@ -1,0 +1,84 @@
+{
+	"tacz:gun_smith_table": {
+		"id": "tacz:gun_smith_table",
+		"display_name": "Gun Smith Table",
+		"max_stack_size": 1,
+		"tags": [
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tacz:statue": {
+		"id": "tacz:statue",
+		"display_name": "Stone Statue",
+		"max_stack_size": 64,
+		"tags": [
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tacz:target": {
+		"id": "tacz:target",
+		"display_name": "Humanoid Target",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tacz:workbench_a": {
+		"id": "tacz:workbench_a",
+		"display_name": "block.tacz.workbench_a",
+		"max_stack_size": 1,
+		"tags": [
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"tacz:workbench_b": {
+		"id": "tacz:workbench_b",
+		"display_name": "block.tacz.workbench_b",
+		"max_stack_size": 1,
+		"tags": [
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"tacz:workbench_c": {
+		"id": "tacz:workbench_c",
+		"display_name": "block.tacz.workbench_c",
+		"max_stack_size": 1,
+		"tags": [
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

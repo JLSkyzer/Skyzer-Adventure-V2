@@ -1,0 +1,181 @@
+{
+	"constructionwand:dynamic/wand_upgrade": {
+		"id": "constructionwand:dynamic/wand_upgrade",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"constructionwand:core_angel": {
+		"id": "constructionwand:core_angel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "constructionwand:core_angel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:feathers"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			[]
+		]
+	},
+	"constructionwand:core_destruction": {
+		"id": "constructionwand:core_destruction",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "constructionwand:core_destruction",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"item": "minecraft:diamond_pickaxe"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			{
+				"item": "minecraft:diamond_pickaxe"
+			},
+			{
+				"tag": "forge:glass_panes"
+			},
+			[]
+		]
+	},
+	"constructionwand:iron_wand": {
+		"id": "constructionwand:iron_wand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "constructionwand:iron_wand",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[]
+		]
+	},
+	"constructionwand:diamond_wand": {
+		"id": "constructionwand:diamond_wand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "constructionwand:diamond_wand",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:gems/diamond"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[]
+		]
+	},
+	"constructionwand:infinity_wand": {
+		"id": "constructionwand:infinity_wand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "constructionwand:infinity_wand",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:nether_stars"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[]
+		]
+	},
+	"constructionwand:stone_wand": {
+		"id": "constructionwand:stone_wand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "constructionwand:stone_wand",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "minecraft:stone_tool_materials"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[]
+		]
+	}
+}

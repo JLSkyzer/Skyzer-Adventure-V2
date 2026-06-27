@@ -1,0 +1,1639 @@
+{
+	"create_connected:crafting/kinetics/vertical_six_way_gearbox_from_conversion": {
+		"id": "create_connected:crafting/kinetics/vertical_six_way_gearbox_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:vertical_six_way_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:six_way_gearbox"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/parallel_gearbox_from_conversion": {
+		"id": "create_connected:crafting/kinetics/parallel_gearbox_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:parallel_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:vertical_parallel_gearbox"
+			}
+		]
+	},
+	"create_connected:item_application/splashing_catalyst_from_empty": {
+		"id": "create_connected:item_application/splashing_catalyst_from_empty",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fan_splashing_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:empty_fan_catalyst"
+			},
+			{
+				"item": "minecraft:water_bucket"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_vertical_step_from_conversion": {
+		"id": "create_connected:crafting/palettes/copycat_vertical_step_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_vertical_step",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:copycat_step"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragons_breath": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragons_breath",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_ending_catalyst_dragons_breath"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_light_gray_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_light_gray_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:light_gray_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:sequenced_assembly/control_chip": {
+		"id": "create_connected:sequenced_assembly/control_chip",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:control_chip",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"create_connected:crafting/kinetics/dashboard": {
+		"id": "create_connected:crafting/kinetics/dashboard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:dashboard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:display_board"
+			},
+			{
+				"item": "create:brass_casing"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_freezing": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_freezing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_freezing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/vertical_brass_gearbox_from_conversion": {
+		"id": "create_connected:crafting/kinetics/vertical_brass_gearbox_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:vertical_brass_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:brass_gearbox"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/redstone_link_wildcard": {
+		"id": "create_connected:crafting/kinetics/redstone_link_wildcard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:redstone_link_wildcard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:transmitter"
+			},
+			{
+				"item": "create:crafter_slot_cover"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/six_way_gearbox_from_conversion": {
+		"id": "create_connected:crafting/kinetics/six_way_gearbox_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:six_way_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:vertical_six_way_gearbox"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/fluid_vessel_from_conversion": {
+		"id": "create_connected:crafting/kinetics/fluid_vessel_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fluid_vessel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:fluid_tank"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/brass_chute": {
+		"id": "create_connected:crafting/kinetics/brass_chute",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:brass_chute",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"tag": "forge:plates/brass"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_beam": {
+		"id": "create_connected:crafting/palettes/copycat_beam",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_beam",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/clutch_from_conversion": {
+		"id": "create_connected:crafting/kinetics/clutch_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:clutch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:inverted_clutch"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/six_way_gearbox_from_parallel": {
+		"id": "create_connected:crafting/kinetics/six_way_gearbox_from_parallel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:six_way_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:parallel_gearbox"
+			},
+			{
+				"item": "create:large_cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_slab": {
+		"id": "create_connected:crafting/palettes/copycat_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/six_way_gearbox": {
+		"id": "create_connected:crafting/kinetics/six_way_gearbox",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:six_way_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:large_cogwheel"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:large_cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/gearshift_from_conversion": {
+		"id": "create_connected:crafting/kinetics/gearshift_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:gearshift",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:inverted_gearshift"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_enriched": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_enriched",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_enriched_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_fence": {
+		"id": "create_connected:crafting/palettes/copycat_fence",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_fence",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_cyan_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_cyan_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:cyan_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/inventory_bridge": {
+		"id": "create_connected:crafting/kinetics/inventory_bridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:inventory_bridge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:inventory_access_port"
+			},
+			{
+				"item": "create_connected:inventory_access_port"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/crank_wheel": {
+		"id": "create_connected:crafting/kinetics/crank_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:crank_wheel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:hand_crank"
+			},
+			{
+				"item": "create:cogwheel"
+			}
+		]
+	},
+	"create_connected:filling/fan_splashing_catalyst": {
+		"id": "create_connected:filling/fan_splashing_catalyst",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fan_splashing_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:empty_fan_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_splashing": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_splashing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_splashing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_stairs": {
+		"id": "create_connected:crafting/palettes/copycat_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_block": {
+		"id": "create_connected:crafting/palettes/copycat_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/inverted_gearshift_from_conversion": {
+		"id": "create_connected:crafting/kinetics/inverted_gearshift_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:inverted_gearshift",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:gearshift"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/large_crank_wheel": {
+		"id": "create_connected:crafting/kinetics/large_crank_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:large_crank_wheel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:hand_crank"
+			},
+			{
+				"item": "create:large_cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/vertical_parallel_gearbox_from_conversion": {
+		"id": "create_connected:crafting/kinetics/vertical_parallel_gearbox_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:vertical_parallel_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:parallel_gearbox"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_lime_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_lime_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:lime_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_sculking": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_sculking",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_sculking_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_wall": {
+		"id": "create_connected:crafting/palettes/copycat_wall",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_wall",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_fence_gate": {
+		"id": "create_connected:crafting/palettes/copycat_fence_gate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_fence_gate",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_brown_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_brown_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:brown_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/kinetic_battery": {
+		"id": "create_connected:crafting/kinetics/kinetic_battery",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:kinetic_battery",
+			"count": 8
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:precision_mechanism"
+			},
+			[],
+			[],
+			{
+				"item": "create:brass_casing"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_black_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_black_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:black_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_blue_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_blue_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:blue_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_resonance": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_resonance",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_resonance_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_red_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_red_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:red_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/kinetic_bridge": {
+		"id": "create_connected:crafting/kinetics/kinetic_bridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:kinetic_bridge",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:brass_casing"
+			},
+			[],
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:clutch"
+			},
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "create:brass_casing"
+			},
+			[]
+		]
+	},
+	"create_connected:item_application/haunting_catalyst_from_empty": {
+		"id": "create_connected:item_application/haunting_catalyst_from_empty",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fan_haunting_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:empty_fan_catalyst"
+			},
+			{
+				"item": "minecraft:soul_sand"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/freewheel_clutch": {
+		"id": "create_connected:crafting/kinetics/freewheel_clutch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:freewheel_clutch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/parallel_gearbox": {
+		"id": "create_connected:crafting/kinetics/parallel_gearbox",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:parallel_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:gearbox"
+			},
+			{
+				"item": "create:large_cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_white_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_white_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:white_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/inverted_clutch_from_conversion": {
+		"id": "create_connected:crafting/kinetics/inverted_clutch_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:inverted_clutch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:clutch"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_magenta_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_magenta_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:magenta_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_smoking": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_smoking",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_smoking_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/sequenced_pulse_generator": {
+		"id": "create_connected:crafting/kinetics/sequenced_pulse_generator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:sequenced_pulse_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create_connected:control_chip"
+			},
+			[],
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_chocolate_coating": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_chocolate_coating",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_chocolate_coating_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/centrifugal_clutch": {
+		"id": "create_connected:crafting/kinetics/centrifugal_clutch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:centrifugal_clutch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:speedometer"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/item_silo_from_conversion": {
+		"id": "create_connected:crafting/kinetics/item_silo_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:item_silo",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:item_vault"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_board": {
+		"id": "create_connected:crafting/palettes/copycat_board",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_board",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_blasting": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_blasting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_blasting_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/fluid_vessel": {
+		"id": "create_connected:crafting/kinetics/fluid_vessel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fluid_vessel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:barrels/wooden"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/brake": {
+		"id": "create_connected:crafting/kinetics/brake",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:brake",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_slab_from_panels": {
+		"id": "create_connected:crafting/palettes/copycat_slab_from_panels",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:copycat_panel"
+			},
+			{
+				"item": "create:copycat_panel"
+			}
+		]
+	},
+	"create_connected:item_application/smoking_catalyst_from_empty": {
+		"id": "create_connected:item_application/smoking_catalyst_from_empty",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fan_smoking_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:empty_fan_catalyst"
+			},
+			{
+				"item": "minecraft:netherrack"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/linked_transmitter_from_conversion": {
+		"id": "create_connected:crafting/kinetics/linked_transmitter_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:linked_transmitter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:redstone_link"
+			}
+		]
+	},
+	"create_connected:cutting/shaft": {
+		"id": "create_connected:cutting/shaft",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:shear_pin",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:shaft"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_purple_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_purple_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:purple_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/fluid_tank_from_conversion": {
+		"id": "create_connected:crafting/kinetics/fluid_tank_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:fluid_tank",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fluid_vessel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_exploding": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_exploding",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_exploding_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_catwalk": {
+		"id": "create_connected:crafting/palettes/copycat_catwalk",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_catwalk",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:copycat_board"
+			},
+			[],
+			{
+				"item": "create_connected:copycat_board"
+			},
+			[],
+			{
+				"item": "create_connected:copycat_board"
+			},
+			[]
+		]
+	},
+	"create_connected:item_application/blasting_catalyst_from_empty": {
+		"id": "create_connected:item_application/blasting_catalyst_from_empty",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fan_blasting_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:empty_fan_catalyst"
+			},
+			{
+				"item": "minecraft:lava_bucket"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_seething": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_seething",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_seething_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			[],
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_withering": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_withering",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_withering_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/inventory_access_port": {
+		"id": "create_connected:crafting/kinetics/inventory_access_port",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:inventory_access_port",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:chute"
+			},
+			{
+				"item": "create:electron_tube"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_light_blue_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_light_blue_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:light_blue_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragon_head": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragon_head",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_ending_catalyst_dragon_head"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_slab_from_beams": {
+		"id": "create_connected:crafting/palettes/copycat_slab_from_beams",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:copycat_beam"
+			},
+			{
+				"item": "create_connected:copycat_beam"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_vertical_step": {
+		"id": "create_connected:crafting/palettes/copycat_vertical_step",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_vertical_step",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_slab_from_steps": {
+		"id": "create_connected:crafting/palettes/copycat_slab_from_steps",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:copycat_step"
+			},
+			{
+				"item": "create:copycat_step"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_pink_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_pink_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:pink_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/item_vault_from_conversion": {
+		"id": "create_connected:crafting/kinetics/item_vault_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:item_vault",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:item_silo"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_block_from_slabs": {
+		"id": "create_connected:crafting/palettes/copycat_block_from_slabs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:copycat_slab"
+			},
+			{
+				"item": "create_connected:copycat_slab"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_gray_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_gray_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:gray_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_honey_coating": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_honey_coating",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_honey_coating_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_orange_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_orange_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:orange_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/six_way_gearbox_from_gearbox": {
+		"id": "create_connected:crafting/kinetics/six_way_gearbox_from_gearbox",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:six_way_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:gearbox"
+			},
+			{
+				"item": "create:large_cogwheel"
+			},
+			{
+				"item": "create:large_cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_sanding": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_sanding",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_sanding_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/brass_gearbox": {
+		"id": "create_connected:crafting/kinetics/brass_gearbox",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:brass_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:rotation_speed_controller"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			[]
+		]
+	},
+	"create_connected:crafting/kinetics/encased_chain_cogwheel": {
+		"id": "create_connected:crafting/kinetics/encased_chain_cogwheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:encased_chain_cogwheel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:encased_chain_drive"
+			},
+			{
+				"item": "create:cogwheel"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_yellow_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_yellow_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:yellow_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/item_silo": {
+		"id": "create_connected:crafting/kinetics/item_silo",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:item_silo",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:barrels/wooden"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_step_from_conversion": {
+		"id": "create_connected:crafting/palettes/copycat_step_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:copycat_step",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:copycat_vertical_step"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/redstone_link_from_conversion": {
+		"id": "create_connected:crafting/kinetics/redstone_link_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:redstone_link",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:linked_transmitter"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/brass_gearbox_from_conversion": {
+		"id": "create_connected:crafting/kinetics/brass_gearbox_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:brass_gearbox",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:vertical_brass_gearbox"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/cross_connector": {
+		"id": "create_connected:crafting/kinetics/cross_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:cross_connector",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:gearbox"
+			},
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[]
+		]
+	},
+	"create_connected:crafting/kinetics/overstress_clutch": {
+		"id": "create_connected:crafting/kinetics/overstress_clutch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:overstress_clutch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:electron_tube"
+			}
+		]
+	},
+	"create_connected:filling/fan_blasting_catalyst": {
+		"id": "create_connected:filling/fan_blasting_catalyst",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:fan_blasting_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:empty_fan_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_green_dye": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_green_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:green_fan_dyeing_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_haunting": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_haunting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_haunting_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/kinetics/empty_fan_catalyst_from_purifying": {
+		"id": "create_connected:crafting/kinetics/empty_fan_catalyst_from_purifying",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:empty_fan_catalyst",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:fan_purifying_catalyst"
+			}
+		]
+	},
+	"create_connected:crafting/palettes/copycat_box": {
+		"id": "create_connected:crafting/palettes/copycat_box",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_connected:copycat_box",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_connected:copycat_board"
+			},
+			{
+				"item": "create_connected:copycat_board"
+			},
+			[],
+			{
+				"item": "create_connected:copycat_board"
+			},
+			[],
+			{
+				"item": "create_connected:copycat_board"
+			},
+			[],
+			{
+				"item": "create_connected:copycat_board"
+			},
+			{
+				"item": "create_connected:copycat_board"
+			}
+		]
+	}
+}

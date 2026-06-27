@@ -1,0 +1,633 @@
+{
+	"mtsofficialpack:basecartridge": {
+		"id": "mtsofficialpack:basecartridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.basecartridge",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"mtsofficialpack:armorplate": {
+		"id": "mtsofficialpack:armorplate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.armorplate",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "mts:mtsofficialpack.plating"
+			},
+			{
+				"item": "mts:mtsofficialpack.plating"
+			},
+			{
+				"item": "mts:mtsofficialpack.plating"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "minecraft:terracotta"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			[],
+			{
+				"item": "mts:mtsofficialpack.screws"
+			}
+		]
+	},
+	"mtsofficialpack:solidfuel": {
+		"id": "mtsofficialpack:solidfuel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.solidfuel",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:coal"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			}
+		]
+	},
+	"mtsofficialpack:fuzeproxy": {
+		"id": "mtsofficialpack:fuzeproxy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.fuzeproxy",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:observer"
+			},
+			{
+				"item": "minecraft:gunpowder"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mtsofficialpack:processor": {
+		"id": "mtsofficialpack:processor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.processor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"item": "mts:mtsofficialpack.copperwire"
+			},
+			{
+				"item": "mts:mtsofficialpack.circuit"
+			},
+			{
+				"item": "mts:mtsofficialpack.copperwire"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "mts:mtsofficialpack.plating"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			}
+		]
+	},
+	"mtsofficialpack:sparkplug": {
+		"id": "mtsofficialpack:sparkplug",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.sparkplug",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			}
+		]
+	},
+	"mtsofficialpack:circuit": {
+		"id": "mtsofficialpack:circuit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.circuit",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:gems/quartz"
+			},
+			[],
+			{
+				"item": "minecraft:repeater"
+			},
+			{
+				"item": "mts:mtsofficialpack.copperwire"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "mts:mtsofficialpack.plastic"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"mtsofficialpack:headlight": {
+		"id": "mtsofficialpack:headlight",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.headlight",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:glass_panes/colorless"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:redstone_lamp"
+			},
+			[],
+			{
+				"item": "mts:mtsofficialpack.copperwire"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"mtsofficialpack:metaltube": {
+		"id": "mtsofficialpack:metaltube",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.metaltube",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "mts:mtsofficialpack.plating"
+			},
+			{
+				"item": "mts:mtsofficialpack.plating"
+			}
+		]
+	},
+	"mtsofficialpack:spring": {
+		"id": "mtsofficialpack:spring",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.spring",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "mts:mtsofficialpack.metaltube"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"mtsofficialpack:fuzeimpact": {
+		"id": "mtsofficialpack:fuzeimpact",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.fuzeimpact",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:gunpowder"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mtsofficialpack:screws": {
+		"id": "mtsofficialpack:screws",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.screws",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"mtsofficialpack:blowtorch": {
+		"id": "mtsofficialpack:blowtorch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.blowtorch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mts:mtsofficialpack.metaltube"
+			},
+			{
+				"item": "mts:mtsofficialpack.solidfuel"
+			}
+		]
+	},
+	"mtsofficialpack:irsensor": {
+		"id": "mtsofficialpack:irsensor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.irsensor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"tag": "forge:glass_panes/colorless"
+			},
+			[],
+			{
+				"tag": "forge:glass_panes/colorless"
+			},
+			{
+				"item": "mts:mtsofficialpack.circuit"
+			},
+			{
+				"item": "mts:mtsofficialpack.copperwire"
+			},
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "mts:mtsofficialpack.metaltube"
+			}
+		]
+	},
+	"mtsofficialpack:piston": {
+		"id": "mtsofficialpack:piston",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.piston",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[]
+		]
+	},
+	"mtsofficialpack:hydraulics": {
+		"id": "mtsofficialpack:hydraulics",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.hydraulics",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"item": "mts:mtsofficialpack.piston"
+			},
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"item": "mts:mtsofficialpack.metaltube"
+			},
+			[],
+			{
+				"item": "minecraft:water_bucket"
+			},
+			{
+				"item": "mts:mtsofficialpack.plastic"
+			},
+			[]
+		]
+	},
+	"mtsofficialpack:smallarmscartridge": {
+		"id": "mtsofficialpack:smallarmscartridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.smallarmscartridge",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"mtsofficialpack:copperwire": {
+		"id": "mtsofficialpack:copperwire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.copperwire",
+			"count": 8
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[]
+		]
+	},
+	"mtsofficialpack:explosives": {
+		"id": "mtsofficialpack:explosives",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.explosives",
+			"count": 3
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:slime_ball"
+			},
+			[],
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"item": "minecraft:gunpowder"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			[],
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			[]
+		]
+	},
+	"mtsofficialpack:don_icon": {
+		"id": "mtsofficialpack:don_icon",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.don_icon",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:brown_dye"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:orange_dye"
+			},
+			{
+				"item": "minecraft:painting"
+			},
+			{
+				"item": "minecraft:white_dye"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:blue_dye"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"mtsofficialpack:plastic": {
+		"id": "mtsofficialpack:plastic",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.plastic",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:sand"
+			},
+			[],
+			{
+				"item": "minecraft:coal"
+			},
+			{
+				"item": "minecraft:slime_ball"
+			},
+			{
+				"item": "minecraft:coal"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			}
+		]
+	},
+	"mtsofficialpack:repairkit": {
+		"id": "mtsofficialpack:repairkit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.repairkit",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"item": "mts:mtsofficialpack.plating"
+			},
+			{
+				"item": "mts:mtsofficialpack.copperwire"
+			},
+			{
+				"item": "mts:mtsofficialpack.blowtorch"
+			},
+			{
+				"item": "mts:mts.wrench"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			[],
+			{
+				"item": "minecraft:chest"
+			},
+			[]
+		]
+	},
+	"mtsofficialpack:plating": {
+		"id": "mtsofficialpack:plating",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mts:mtsofficialpack.plating",
+			"count": 10
+		},
+		"ingredients": [
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mts:mtsofficialpack.screws"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mts:mtsofficialpack.screws"
+			}
+		]
+	}
+}

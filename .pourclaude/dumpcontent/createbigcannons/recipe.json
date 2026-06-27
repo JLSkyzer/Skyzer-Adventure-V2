@@ -1,0 +1,2907 @@
+{
+	"createbigcannons:autocannon_ammo_container": {
+		"id": "createbigcannons:autocannon_ammo_container",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_ammo_container",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/brass"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createbigcannons:cutting/cannon_end_cast_mould": {
+		"id": "createbigcannons:cutting/cannon_end_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_end_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:shot_balls": {
+		"id": "createbigcannons:shot_balls",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:shot_balls",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"createbigcannons:cutting/very_large_cast_mould": {
+		"id": "createbigcannons:cutting/very_large_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:very_large_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:compacting/forge_nethersteel_nugget": {
+		"id": "createbigcannons:compacting/forge_nethersteel_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_nugget",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:nethersteel_ingot_from_block": {
+		"id": "createbigcannons:nethersteel_ingot_from_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_ingot",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:nethersteel_block"
+			}
+		]
+	},
+	"createbigcannons:mixing/congealed_nitro_no_nether": {
+		"id": "createbigcannons:mixing/congealed_nitro_no_nether",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:congealed_nitro",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:guncotton"
+			},
+			{
+				"tag": "createbigcannons:gelatinizers"
+			},
+			{
+				"tag": "createbigcannons:nitro_acidifiers"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_steel_block": {
+		"id": "createbigcannons:melting/melt_steel_block",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/steel"
+			}
+		]
+	},
+	"createbigcannons:drop_mortar_shell": {
+		"id": "createbigcannons:drop_mortar_shell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:drop_mortar_shell",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "createbigcannons:high_explosive_materials"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"item": "createbigcannons:powder_charge"
+			},
+			[]
+		]
+	},
+	"createbigcannons:compacting/forge_bronze_block": {
+		"id": "createbigcannons:compacting/forge_bronze_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:block_bronze",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:tracer_application": {
+		"id": "createbigcannons:tracer_application",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:mixing/alloy_bronze_tinless": {
+		"id": "createbigcannons:mixing/alloy_bronze_tinless",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:ingot_bronze",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:cinder_flour"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_bronze_nugget": {
+		"id": "createbigcannons:melting/melt_bronze_nugget",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:nugget_bronze"
+			}
+		]
+	},
+	"createbigcannons:wrought_iron_cannon_end": {
+		"id": "createbigcannons:wrought_iron_cannon_end",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:wrought_iron_cannon_end",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			[]
+		]
+	},
+	"createbigcannons:mixing/alloy_nethersteel_steel": {
+		"id": "createbigcannons:mixing/alloy_nethersteel_steel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_ingot",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:netherite_scrap"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createbigcannons:mixing/alloy_nethersteel_cast_iron": {
+		"id": "createbigcannons:mixing/alloy_nethersteel_cast_iron",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_ingot",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:netherite_scrap"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			}
+		]
+	},
+	"createbigcannons:worm": {
+		"id": "createbigcannons:worm",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:worm",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:worm_head"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"createbigcannons:big_cartridge_sheet": {
+		"id": "createbigcannons:big_cartridge_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:big_cartridge_sheet",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:plates/brass"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_bronze_ingot": {
+		"id": "createbigcannons:melting/melt_bronze_ingot",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:ingot_bronze"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_cast_iron_nugget": {
+		"id": "createbigcannons:melting/melt_cast_iron_nugget",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:nugget_cast_iron"
+			}
+		]
+	},
+	"createbigcannons:cast_iron_sliding_breechblock": {
+		"id": "createbigcannons:cast_iron_sliding_breechblock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_sliding_breechblock",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			[]
+		]
+	},
+	"createbigcannons:sequenced_assembly/cast_iron_autocannon_breech_extractor": {
+		"id": "createbigcannons:sequenced_assembly/cast_iron_autocannon_breech_extractor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_autocannon_breech_extractor",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:pair_of_cannon_wheels": {
+		"id": "createbigcannons:pair_of_cannon_wheels",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:pair_of_cannon_wheels",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"createbigcannons:cannon_mount_extension": {
+		"id": "createbigcannons:cannon_mount_extension",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_mount_extension",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[]
+		]
+	},
+	"createbigcannons:bronze_ingot_from_nuggets": {
+		"id": "createbigcannons:bronze_ingot_from_nuggets",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:ingot_bronze",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			},
+			{
+				"tag": "forge:nuggets/bronze"
+			}
+		]
+	},
+	"createbigcannons:ap_shot": {
+		"id": "createbigcannons:ap_shot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:ap_shot",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:melting/melt_steel_ingot": {
+		"id": "createbigcannons:melting/melt_steel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createbigcannons:compacting/iron_to_cast_iron_block": {
+		"id": "createbigcannons:compacting/iron_to_cast_iron_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"tag": "forge:storage_blocks/coal"
+			}
+		]
+	},
+	"createbigcannons:cutting/autocannon_cartridge_sheet_brass": {
+		"id": "createbigcannons:cutting/autocannon_cartridge_sheet_brass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_cartridge_sheet",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/brass"
+			}
+		]
+	},
+	"createbigcannons:compacting/forge_steel_nugget": {
+		"id": "createbigcannons:compacting/forge_steel_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:nugget_steel",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:cartridge_assembly": {
+		"id": "createbigcannons:cartridge_assembly",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:compacting/forge_cast_iron_block": {
+		"id": "createbigcannons:compacting/forge_cast_iron_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_block",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:worm_head": {
+		"id": "createbigcannons:worm_head",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:worm_head",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			[],
+			{
+				"item": "create:piston_extension_pole"
+			},
+			[]
+		]
+	},
+	"createbigcannons:tracer_removal": {
+		"id": "createbigcannons:tracer_removal",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:cannon_builder": {
+		"id": "createbigcannons:cannon_builder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_builder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"item": "create:andesite_casing"
+			},
+			[],
+			[],
+			{
+				"item": "create:piston_extension_pole"
+			},
+			[]
+		]
+	},
+	"createbigcannons:shrapnel_shell": {
+		"id": "createbigcannons:shrapnel_shell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:shrapnel_shell",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "createbigcannons:shot_balls"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:autocannon_ammo_container_filling_deployer": {
+		"id": "createbigcannons:autocannon_ammo_container_filling_deployer",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:steel_block": {
+		"id": "createbigcannons:steel_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:storage_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createbigcannons:cutting/empty_machine_gun_round": {
+		"id": "createbigcannons:cutting/empty_machine_gun_round",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:empty_machine_gun_round",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:autocannon_cartridge_sheet"
+			}
+		]
+	},
+	"createbigcannons:cutting/spring_wire_steel": {
+		"id": "createbigcannons:cutting/spring_wire_steel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:spring_wire",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"createbigcannons:mixing/alloy_steel": {
+		"id": "createbigcannons:mixing/alloy_steel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_steel",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:coals"
+			}
+		]
+	},
+	"createbigcannons:cutting/sliding_breech_cast_mould": {
+		"id": "createbigcannons:cutting/sliding_breech_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:sliding_breech_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:mixing/congealed_nitro": {
+		"id": "createbigcannons:mixing/congealed_nitro",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:congealed_nitro",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blaze_powder"
+			},
+			{
+				"item": "minecraft:magma_cream"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			}
+		]
+	},
+	"createbigcannons:gunpowder_from_pinches": {
+		"id": "createbigcannons:gunpowder_from_pinches",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:gunpowder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			},
+			{
+				"item": "createbigcannons:gunpowder_pinch"
+			}
+		]
+	},
+	"createbigcannons:delayed_inertia_fuze": {
+		"id": "createbigcannons:delayed_inertia_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:delayed_inertia_fuze",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:timed_fuze"
+			},
+			{
+				"item": "createbigcannons:inertia_fuze"
+			}
+		]
+	},
+	"createbigcannons:cannon_welder_mirrored": {
+		"id": "createbigcannons:cannon_welder_mirrored",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_welder",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "create:valve_handles"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:blaze_burner"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			[]
+		]
+	},
+	"createbigcannons:he_shell": {
+		"id": "createbigcannons:he_shell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:he_shell",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "createbigcannons:high_explosive_materials"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "createbigcannons:high_explosive_materials"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:compacting/packed_guncotton": {
+		"id": "createbigcannons:compacting/packed_guncotton",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:packed_guncotton",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:guncotton"
+			},
+			{
+				"tag": "createbigcannons:guncotton"
+			},
+			{
+				"tag": "createbigcannons:guncotton"
+			}
+		]
+	},
+	"createbigcannons:fluid_shell": {
+		"id": "createbigcannons:fluid_shell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:fluid_shell",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:casting_sand": {
+		"id": "createbigcannons:casting_sand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:casting_sand",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sand"
+			},
+			{
+				"item": "minecraft:sand"
+			},
+			{
+				"item": "minecraft:dirt"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			}
+		]
+	},
+	"createbigcannons:steel_screw_lock": {
+		"id": "createbigcannons:steel_screw_lock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:steel_screw_lock",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createbigcannons:compacting/packed_gunpowder": {
+		"id": "createbigcannons:compacting/packed_gunpowder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:packed_gunpowder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			}
+		]
+	},
+	"createbigcannons:quickfiring_mechanism": {
+		"id": "createbigcannons:quickfiring_mechanism",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:quickfiring_mechanism",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:lever"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:large_cogwheel"
+			}
+		]
+	},
+	"createbigcannons:sequenced_assembly/steel_autocannon_breech_extractor": {
+		"id": "createbigcannons:sequenced_assembly/steel_autocannon_breech_extractor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:steel_autocannon_breech_extractor",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:mortar_stone": {
+		"id": "createbigcannons:mortar_stone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:mortar_stone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "createbigcannons:stone"
+			},
+			[],
+			{
+				"tag": "createbigcannons:stone"
+			},
+			{
+				"tag": "createbigcannons:stone"
+			},
+			{
+				"tag": "createbigcannons:stone"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:cannon_loader": {
+		"id": "createbigcannons:cannon_loader",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_loader",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:piston_extension_pole"
+			}
+		]
+	},
+	"createbigcannons:big_cartridge_filling": {
+		"id": "createbigcannons:big_cartridge_filling",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:compacting/forge_cast_iron_nugget": {
+		"id": "createbigcannons:compacting/forge_cast_iron_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_nugget",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:block_armor_inspection_tool": {
+		"id": "createbigcannons:block_armor_inspection_tool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:block_armor_inspection_tool",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"item": "createbigcannons:recoil_spring"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			}
+		]
+	},
+	"createbigcannons:fuze_removal": {
+		"id": "createbigcannons:fuze_removal",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:melting/melt_cast_iron_ingot": {
+		"id": "createbigcannons:melting/melt_cast_iron_ingot",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			}
+		]
+	},
+	"createbigcannons:big_cartridge_filling_deployer": {
+		"id": "createbigcannons:big_cartridge_filling_deployer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:big_cartridge",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:cutting/very_small_cast_mould": {
+		"id": "createbigcannons:cutting/very_small_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:very_small_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:steel_sliding_breechblock": {
+		"id": "createbigcannons:steel_sliding_breechblock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:steel_sliding_breechblock",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[]
+		]
+	},
+	"createbigcannons:cutting/autocannon_cartridge_sheet_iron": {
+		"id": "createbigcannons:cutting/autocannon_cartridge_sheet_iron",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_cartridge_sheet",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_nethersteel_block": {
+		"id": "createbigcannons:melting/melt_nethersteel_block",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:block_nethersteel"
+			}
+		]
+	},
+	"createbigcannons:hardened_nitro": {
+		"id": "createbigcannons:hardened_nitro",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:hardened_nitro",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:congealed_nitro"
+			}
+		]
+	},
+	"createbigcannons:cutting/autocannon_breech_cast_mould": {
+		"id": "createbigcannons:cutting/autocannon_breech_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_breech_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:nethersteel_ingot_from_nuggets": {
+		"id": "createbigcannons:nethersteel_ingot_from_nuggets",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_ingot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			},
+			{
+				"item": "createbigcannons:nethersteel_nugget"
+			}
+		]
+	},
+	"createbigcannons:sequenced_assembly/pressing_autocannon_cartridge": {
+		"id": "createbigcannons:sequenced_assembly/pressing_autocannon_cartridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:empty_autocannon_cartridge",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:proximity_fuze": {
+		"id": "createbigcannons:proximity_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:proximity_fuze",
+			"count": 4
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:iron_bars"
+			},
+			[],
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			},
+			{
+				"tag": "createbigcannons:gems_quartz"
+			},
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"createbigcannons:sequenced_assembly/pressing_big_cartridge": {
+		"id": "createbigcannons:sequenced_assembly/pressing_big_cartridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:big_cartridge",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:munition_fuzing_deployer": {
+		"id": "createbigcannons:munition_fuzing_deployer",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:powder_charge": {
+		"id": "createbigcannons:powder_charge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:powder_charge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:packed_gunpowder"
+			},
+			{
+				"item": "createbigcannons:empty_powder_charge"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_cast_iron_block": {
+		"id": "createbigcannons:melting/melt_cast_iron_block",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:block_cast_iron"
+			}
+		]
+	},
+	"createbigcannons:ap_autocannon_round": {
+		"id": "createbigcannons:ap_autocannon_round",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:ap_autocannon_round",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"createbigcannons:cutting/large_cast_mould": {
+		"id": "createbigcannons:cutting/large_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:large_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:timed_fuze": {
+		"id": "createbigcannons:timed_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:timed_fuze",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:clock"
+			},
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			}
+		]
+	},
+	"createbigcannons:gas_mask": {
+		"id": "createbigcannons:gas_mask",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:gas_mask",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:leather"
+			},
+			[],
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"tag": "createbigcannons:glass"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			[],
+			{
+				"tag": "minecraft:wool"
+			},
+			[]
+		]
+	},
+	"createbigcannons:wrought_iron_cannon_chamber": {
+		"id": "createbigcannons:wrought_iron_cannon_chamber",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:wrought_iron_cannon_chamber",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"createbigcannons:sequenced_assembly/assembling_machine_gun_round": {
+		"id": "createbigcannons:sequenced_assembly/assembling_machine_gun_round",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:machine_gun_round",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:gunpowder_pinch": {
+		"id": "createbigcannons:gunpowder_pinch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:gunpowder_pinch",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:gunpowder"
+			}
+		]
+	},
+	"createbigcannons:mixing/alloy_bronze_brass": {
+		"id": "createbigcannons:mixing/alloy_bronze_brass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:ingot_bronze",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "create:cinder_flour"
+			}
+		]
+	},
+	"createbigcannons:cast_iron_ingot_from_nuggets": {
+		"id": "createbigcannons:cast_iron_ingot_from_nuggets",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_ingot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			},
+			{
+				"item": "createbigcannons:cast_iron_nugget"
+			}
+		]
+	},
+	"createbigcannons:cartridge_assembly_deployer": {
+		"id": "createbigcannons:cartridge_assembly_deployer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_cartridge",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:bronze_scrap": {
+		"id": "createbigcannons:bronze_scrap",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:nugget_bronze",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/bronze"
+			}
+		]
+	},
+	"createbigcannons:wrought_iron_drop_mortar_end_mirrored": {
+		"id": "createbigcannons:wrought_iron_drop_mortar_end_mirrored",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:wrought_iron_drop_mortar_end",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"item": "createbigcannons:wrought_iron_cannon_end"
+			}
+		]
+	},
+	"createbigcannons:cutting/autocannon_cartridge_sheet_copper": {
+		"id": "createbigcannons:cutting/autocannon_cartridge_sheet_copper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_cartridge_sheet",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_steel_nugget": {
+		"id": "createbigcannons:melting/melt_steel_nugget",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/steel"
+			}
+		]
+	},
+	"createbigcannons:wrought_iron_drop_mortar_end": {
+		"id": "createbigcannons:wrought_iron_drop_mortar_end",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:wrought_iron_drop_mortar_end",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:wrought_iron_cannon_end"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			}
+		]
+	},
+	"createbigcannons:solid_shot": {
+		"id": "createbigcannons:solid_shot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:solid_shot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:sequenced_assembly/filling_autocannon_cartridge": {
+		"id": "createbigcannons:sequenced_assembly/filling_autocannon_cartridge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:filled_autocannon_cartridge",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:compacting/forge_bronze_ingot": {
+		"id": "createbigcannons:compacting/forge_bronze_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:ingot_bronze",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:cutting/autocannon_cartridge_sheet_gold": {
+		"id": "createbigcannons:cutting/autocannon_cartridge_sheet_gold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_cartridge_sheet",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/gold"
+			}
+		]
+	},
+	"createbigcannons:compacting/forge_cast_iron_ingot": {
+		"id": "createbigcannons:compacting/forge_cast_iron_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_ingot",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:cast_iron_ingot_from_block": {
+		"id": "createbigcannons:cast_iron_ingot_from_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_ingot",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:cast_iron_block"
+			}
+		]
+	},
+	"createbigcannons:cast_iron_nugget": {
+		"id": "createbigcannons:cast_iron_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_nugget",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			}
+		]
+	},
+	"createbigcannons:log_cannon_end": {
+		"id": "createbigcannons:log_cannon_end",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:log_cannon_end",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "minecraft:wooden_buttons"
+			},
+			[],
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			[],
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			[]
+		]
+	},
+	"createbigcannons:cutting/autocannon_recoil_spring_cast_mould": {
+		"id": "createbigcannons:cutting/autocannon_recoil_spring_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_recoil_spring_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:wired_fuze": {
+		"id": "createbigcannons:wired_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:wired_fuze",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			}
+		]
+	},
+	"createbigcannons:sequenced_assembly/recoil_spring": {
+		"id": "createbigcannons:sequenced_assembly/recoil_spring",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:recoil_spring",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:delayed_impact_fuze": {
+		"id": "createbigcannons:delayed_impact_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:delayed_impact_fuze",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:timed_fuze"
+			},
+			{
+				"item": "createbigcannons:impact_fuze"
+			}
+		]
+	},
+	"createbigcannons:cutting/screw_breech_cast_mould": {
+		"id": "createbigcannons:cutting/screw_breech_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:screw_breech_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:impact_fuze": {
+		"id": "createbigcannons:impact_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:impact_fuze",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:impact_fuze_head"
+			},
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			}
+		]
+	},
+	"createbigcannons:cast_iron_block": {
+		"id": "createbigcannons:cast_iron_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			},
+			{
+				"item": "createbigcannons:cast_iron_ingot"
+			}
+		]
+	},
+	"createbigcannons:smoke_shell": {
+		"id": "createbigcannons:smoke_shell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:smoke_shell",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "minecraft:hay_block"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "minecraft:hay_block"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createbigcannons:steel_ingot_from_nuggets": {
+		"id": "createbigcannons:steel_ingot_from_nuggets",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			},
+			{
+				"tag": "forge:nuggets/steel"
+			}
+		]
+	},
+	"createbigcannons:cutting/medium_cast_mould": {
+		"id": "createbigcannons:cutting/medium_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:medium_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:nethersteel_nugget": {
+		"id": "createbigcannons:nethersteel_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_nugget",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			}
+		]
+	},
+	"createbigcannons:cutting/autocannon_barrel_cast_mould": {
+		"id": "createbigcannons:cutting/autocannon_barrel_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:autocannon_barrel_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:ram_rod": {
+		"id": "createbigcannons:ram_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:ram_rod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:ram_head"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"createbigcannons:bag_of_grapeshot": {
+		"id": "createbigcannons:bag_of_grapeshot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:bag_of_grapeshot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "createbigcannons:shot_balls"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:melting/melt_nethersteel_nugget": {
+		"id": "createbigcannons:melting/melt_nethersteel_nugget",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:nugget_nethersteel"
+			}
+		]
+	},
+	"createbigcannons:sequenced_assembly/bronze_autocannon_breech_extractor": {
+		"id": "createbigcannons:sequenced_assembly/bronze_autocannon_breech_extractor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:bronze_autocannon_breech_extractor",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:nethersteel_block": {
+		"id": "createbigcannons:nethersteel_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			}
+		]
+	},
+	"createbigcannons:tracer_tip": {
+		"id": "createbigcannons:tracer_tip",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:tracer_tip",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:dust_glowstone"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			}
+		]
+	},
+	"createbigcannons:cutting/spring_wire_iron": {
+		"id": "createbigcannons:cutting/spring_wire_iron",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:spring_wire",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createbigcannons:inertia_fuze": {
+		"id": "createbigcannons:inertia_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:inertia_fuze",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:impact_fuze_head"
+			},
+			{
+				"item": "createbigcannons:recoil_spring"
+			},
+			{
+				"tag": "createbigcannons:dusts_redstone"
+			}
+		]
+	},
+	"createbigcannons:bronze_block": {
+		"id": "createbigcannons:bronze_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:block_bronze",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			},
+			{
+				"tag": "forge:ingots/bronze"
+			}
+		]
+	},
+	"createbigcannons:fixed_cannon_mount": {
+		"id": "createbigcannons:fixed_cannon_mount",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:fixed_cannon_mount",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			}
+		]
+	},
+	"createbigcannons:empty_powder_charge": {
+		"id": "createbigcannons:empty_powder_charge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:empty_powder_charge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "minecraft:string"
+			}
+		]
+	},
+	"createbigcannons:milling/nitropowder": {
+		"id": "createbigcannons:milling/nitropowder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nitropowder",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:hardened_nitro"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_bronze_block": {
+		"id": "createbigcannons:melting/melt_bronze_block",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:block_bronze"
+			}
+		]
+	},
+	"createbigcannons:cannon_welder": {
+		"id": "createbigcannons:cannon_welder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_welder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "create:valve_handles"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:blaze_burner"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			[]
+		]
+	},
+	"createbigcannons:compacting/iron_to_cast_iron_ingot": {
+		"id": "createbigcannons:compacting/iron_to_cast_iron_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cast_iron_ingot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:coals"
+			}
+		]
+	},
+	"createbigcannons:machine_gun_round": {
+		"id": "createbigcannons:machine_gun_round",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:machine_gun_round",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"item": "createbigcannons:empty_machine_gun_round"
+			}
+		]
+	},
+	"createbigcannons:compacting/forge_steel_ingot": {
+		"id": "createbigcannons:compacting/forge_steel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_steel",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:mixing/guncotton": {
+		"id": "createbigcannons:mixing/guncotton",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:guncotton",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:can_be_nitrated"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "createbigcannons:nitro_acidifiers"
+			}
+		]
+	},
+	"createbigcannons:ap_shell": {
+		"id": "createbigcannons:ap_shell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:ap_shell",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "createbigcannons:ingot_cast_iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "createbigcannons:high_explosive_materials"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:log_cannon_chamber": {
+		"id": "createbigcannons:log_cannon_chamber",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:log_cannon_chamber",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "minecraft:logs"
+			},
+			[],
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			[],
+			{
+				"tag": "minecraft:logs"
+			},
+			[]
+		]
+	},
+	"createbigcannons:bronze_sliding_breechblock": {
+		"id": "createbigcannons:bronze_sliding_breechblock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:bronze_sliding_breechblock",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "createbigcannons:ingot_bronze"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "createbigcannons:ingot_bronze"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[],
+			{
+				"tag": "createbigcannons:ingot_bronze"
+			},
+			[]
+		]
+	},
+	"createbigcannons:compacting/forge_bronze_nugget": {
+		"id": "createbigcannons:compacting/forge_bronze_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:nugget_bronze",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:ram_head": {
+		"id": "createbigcannons:ram_head",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:ram_head",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:piston_extension_pole"
+			}
+		]
+	},
+	"createbigcannons:melting/melt_nethersteel_ingot": {
+		"id": "createbigcannons:melting/melt_nethersteel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "createbigcannons:ingot_nethersteel"
+			}
+		]
+	},
+	"createbigcannons:cannon_drill": {
+		"id": "createbigcannons:cannon_drill",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_drill",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			[],
+			{
+				"item": "create:piston_extension_pole"
+			},
+			[]
+		]
+	},
+	"createbigcannons:cutting/small_cast_mould": {
+		"id": "createbigcannons:cutting/small_cast_mould",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:small_cast_mould",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"createbigcannons:flak_autocannon_round": {
+		"id": "createbigcannons:flak_autocannon_round",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:flak_autocannon_round",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "createbigcannons:shot_balls"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createbigcannons:nethersteel_screw_lock": {
+		"id": "createbigcannons:nethersteel_screw_lock",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_screw_lock",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			},
+			{
+				"item": "createbigcannons:nethersteel_ingot"
+			}
+		]
+	},
+	"createbigcannons:compacting/forge_nethersteel_ingot": {
+		"id": "createbigcannons:compacting/forge_nethersteel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:nethersteel_ingot",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:munition_fuzing": {
+		"id": "createbigcannons:munition_fuzing",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:tracer_application_deployer": {
+		"id": "createbigcannons:tracer_application_deployer",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createbigcannons:mixing/alloy_bronze_tin": {
+		"id": "createbigcannons:mixing/alloy_bronze_tin",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:ingot_bronze",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			}
+		]
+	},
+	"createbigcannons:compacting/forge_steel_block": {
+		"id": "createbigcannons:compacting/forge_steel_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:storage_steel",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createbigcannons:basin_foundry_lid": {
+		"id": "createbigcannons:basin_foundry_lid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:basin_foundry_lid",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createbigcannons:cannon_mount": {
+		"id": "createbigcannons:cannon_mount",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_mount",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "createbigcannons:gunpowder"
+			}
+		]
+	},
+	"createbigcannons:cannon_carriage": {
+		"id": "createbigcannons:cannon_carriage",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:cannon_carriage",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "createbigcannons:pair_of_cannon_wheels"
+			},
+			[],
+			{
+				"item": "createbigcannons:pair_of_cannon_wheels"
+			}
+		]
+	},
+	"createbigcannons:big_cannon_sheet_inexpensive": {
+		"id": "createbigcannons:big_cannon_sheet_inexpensive",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createbigcannons:big_cartridge_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createbigcannons:inexpensive_big_cartridge_sheet"
+			},
+			{
+				"tag": "createbigcannons:inexpensive_big_cartridge_sheet"
+			},
+			{
+				"tag": "createbigcannons:inexpensive_big_cartridge_sheet"
+			},
+			{
+				"tag": "createbigcannons:inexpensive_big_cartridge_sheet"
+			}
+		]
+	}
+}

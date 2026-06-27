@@ -1,0 +1,193 @@
+{
+	"botania:babylon_weapon": {
+		"id": "botania:babylon_weapon",
+		"display_name": "Treasury Weapon",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/babylon_weapon",
+		"tags": []
+	},
+	"botania:corporea_spark": {
+		"id": "botania:corporea_spark",
+		"display_name": "Corporea Spark",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/corporea_spark",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:doppleganger": {
+		"id": "botania:doppleganger",
+		"display_name": "Guardian of Gaia",
+		"classification": "MONSTER",
+		"base_health": 320.0,
+		"base_speed": 0.4,
+		"loot_table": "botania:entities/doppleganger",
+		"tags": [
+			"c:bosses",
+			"botania:shaded_mesa_blacklist",
+			"forge:bosses"
+		]
+	},
+	"botania:ender_air": {
+		"id": "botania:ender_air",
+		"display_name": "Ender Air Cloud",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/ender_air",
+		"tags": []
+	},
+	"botania:ender_air_bottle": {
+		"id": "botania:ender_air_bottle",
+		"display_name": "Bottle of Ender Air",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/ender_air_bottle",
+		"tags": []
+	},
+	"botania:falling_star": {
+		"id": "botania:falling_star",
+		"display_name": "Falling Star",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/falling_star",
+		"tags": []
+	},
+	"botania:flame_ring": {
+		"id": "botania:flame_ring",
+		"display_name": "Flame Ring",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/flame_ring",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:magic_landmine": {
+		"id": "botania:magic_landmine",
+		"display_name": "Gaia Trap",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/magic_landmine",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:magic_missile": {
+		"id": "botania:magic_missile",
+		"display_name": "Magic Missile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/magic_missile",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:mana_burst": {
+		"id": "botania:mana_burst",
+		"display_name": "Mana Burst",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/mana_burst",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:mana_storm": {
+		"id": "botania:mana_storm",
+		"display_name": "Manastorm Epicenter",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/mana_storm",
+		"tags": []
+	},
+	"botania:pink_wither": {
+		"id": "botania:pink_wither",
+		"display_name": "Pink Wither",
+		"classification": "MISC",
+		"base_health": 300.0,
+		"base_speed": 0.6000000238418579,
+		"loot_table": "botania:entities/pink_wither",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:pixie": {
+		"id": "botania:pixie",
+		"display_name": "Pixie",
+		"classification": "MISC",
+		"base_health": 2.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "botania:entities/pixie",
+		"tags": []
+	},
+	"botania:player_mover": {
+		"id": "botania:player_mover",
+		"display_name": "Luminizer Beam",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/player_mover",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:pool_minecart": {
+		"id": "botania:pool_minecart",
+		"display_name": "Mana Pool Minecart",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/pool_minecart",
+		"tags": []
+	},
+	"botania:spark": {
+		"id": "botania:spark",
+		"display_name": "Spark",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/spark",
+		"tags": [
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"botania:thorn_chakram": {
+		"id": "botania:thorn_chakram",
+		"display_name": "Thorn Chakram",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/thorn_chakram",
+		"tags": []
+	},
+	"botania:thrown_item": {
+		"id": "botania:thrown_item",
+		"display_name": "Thrown Item",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/thrown_item",
+		"tags": []
+	},
+	"botania:vine_ball": {
+		"id": "botania:vine_ball",
+		"display_name": "Vine Ball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "botania:entities/vine_ball",
+		"tags": []
+	}
+}

@@ -1,0 +1,1229 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "construction_debut"
+	group: "1006000000000000"
+	icon: "mcwbridges:bamboo_bridge"
+	id: "2023000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Construction is one of the pillars of Skyzer."
+				""
+				"Framed Blocks, Chipped, Macaw's suite, Refurbished Furniture, Supplementaries,"
+				"and Bibliocraft give you an unprecedented toolkit for building."
+				""
+				"Create structures that blend the aesthetic of the Lost Civilization:"
+				"futuristic tech alongside natural, organic beauty."
+			]
+			icon: "framedblocks:framed_cube"
+			id: "3023000000000001"
+			rewards: [{
+				id: "5023000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4023000000000001"
+				item: "minecraft:bricks"
+				type: "item"
+			}]
+			title: "§f✦ The Art of Building"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000001"]
+			description: [
+				"Framed Blocks let you apply any block texture to any shape."
+				""
+				"Right-click a Framed Block with any block to give it that block's appearance."
+				"The shape stays — stair, slab, fence, wall — but the texture changes."
+				""
+				"Example: Oak Stair shape with Stone Bricks texture."
+				"Combine any shape with any texture for unlimited design combinations."
+			]
+			id: "3023000000000002"
+			rewards: [
+				{
+					count: 16
+					id: "5023000000000002"
+					item: "framedblocks:framed_cube"
+					type: "item"
+				}
+				{
+					id: "5023000000000003"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4023000000000002"
+				item: "framedblocks:framed_cube"
+				type: "item"
+			}]
+			title: "Framed Blocks"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000002"]
+			description: [
+				"Framed Slopes allow smooth diagonal transitions between levels."
+				""
+				"They're excellent for roofs, ramps, and curved surfaces that vanilla blocks"
+				"can't achieve. Apply any texture to them just like regular Framed Blocks."
+				""
+				"Combine Framed Slopes with Macaw's Roofs for the most realistic roofline possible."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000003"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5023000000000004"
+					item: "framedblocks:framed_slope"
+					type: "item"
+				}
+				{
+					id: "5023000000000005"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4023000000000003"
+				item: "framedblocks:framed_slope"
+				type: "item"
+			}]
+			title: "Framed Slopes"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3023000000000002"]
+			description: [
+				"A Double Framed Block holds two different textures at once."
+				""
+				"The front face shows one texture, the back another."
+				"This allows two-sided walls where each face looks completely different."
+				""
+				"Perfect for interior/exterior design where the inside and outside use different materials."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000004"
+			optional: true
+			rewards: [{
+				id: "5023000000000006"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4023000000000004"
+				item: "framedblocks:framed_double_slab"
+				type: "item"
+			}]
+			title: "Double Framed Block"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000002"]
+			description: [
+				"Framed Doors and Trapdoors apply custom textures to doors."
+				""
+				"Create stone doors, glass trapdoors with stone frames, or doors that look"
+				"like solid walls — the Framed Block texture system applies to all shapes."
+				""
+				"Use Framed Doors for secret passages — they blend perfectly with walls."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000005"
+			optional: true
+			rewards: [{
+				id: "5023000000000007"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4023000000000005"
+				item: "framedblocks:framed_door"
+				type: "item"
+			}]
+			title: "Framed Doors"
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3023000000000002"]
+			description: [
+				"Chipped adds hundreds of texture variants for vanilla blocks."
+				""
+				"Use the Chipped Workbench (Botanist's Workbench, Glassblower, Tinkerer, etc.)"
+				"to access many visual variants of stone, planks, glass, and more."
+				""
+				"No crafting cost — just place the block in the workbench and pick a variant."
+				"Perfect for adding visual variety to large walls and floors."
+			]
+			id: "3023000000000006"
+			rewards: [{
+				id: "5023000000000008"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4023000000000006"
+				item: "chipped:botanist_workbench"
+				type: "item"
+			}]
+			title: "Chipped"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000006"]
+			description: [
+				"Chipped's stone variants are perfect for castle and medieval architecture."
+				""
+				"Cobblestone, Stone Bricks, Deepslate, Blackstone — all have multiple visual variants."
+				"Break up monotonous walls by mixing 3–4 different stone variants together."
+				""
+				"The varied texture prevents the 'flat wall' look that even large builds often suffer from."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000007"
+			optional: true
+			rewards: [{
+				id: "5023000000000009"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4023000000000007"
+				item: "minecraft:stone"
+				type: "item"
+			}]
+			title: "Stone Variants"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000006"]
+			description: [
+				"Chipped wood variants let you add carved, painted, or decorative patterns to planks."
+				""
+				"Use them for paneling, wainscoting, window frames, and furniture backing."
+				"A carved oak plank variant makes a medieval inn feel instantly more authentic."
+				""
+				"Combine multiple wood types with their variants for rich interior texturing."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000008"
+			optional: true
+			rewards: [{
+				id: "500230000000000A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000000A"
+				item: "minecraft:oak_planks"
+				type: "item"
+			}]
+			title: "Wood Variants"
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3023000000000006"]
+			description: [
+				"Chipped glass variants allow stained, frosted, and decorative glass panels."
+				""
+				"Great for cathedral windows, modern office glazing, and greenhouse walls."
+				"Combine with Framed Blocks for glass panels in custom shapes."
+				""
+				"Frosted glass variants let light in while maintaining privacy — perfect for bathrooms and labs."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000009"
+			optional: true
+			rewards: [{
+				id: "500230000000000B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000000B"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			title: "Glass Variants"
+			x: 16.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3023000000000001"]
+			description: [
+				"Macaw's Doors adds dozens of door designs across all wood types and styles."
+				""
+				"From simple plank doors to elegant glass-paned doors and iron vault doors,"
+				"every architectural style has a matching door in Macaw's."
+				""
+				"The panel doors, double doors, and garage-style doors are especially useful"
+				"for large entrances and industrial builds."
+			]
+			id: "300230000000000C"
+			rewards: [{
+				id: "500230000000000C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000000C"
+				item: "mcwdoors:oak_modern_door"
+				type: "item"
+			}]
+			title: "Macaw's Doors"
+			x: 4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["300230000000000C"]
+			description: [
+				"Macaw's Windows adds windows of every shape and size."
+				""
+				"Roman arches, bay windows, skylight windows, shuttered casements —"
+				"every architectural period is represented."
+				""
+				"Use different window types for different building styles:"
+				"Gothic arched windows for cathedrals, flat modern windows for tech labs."
+			]
+			id: "300230000000000D"
+			rewards: [{
+				id: "500230000000000D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000000D"
+				item: "mcwwindows:oak_window"
+				type: "item"
+			}]
+			title: "Macaw's Windows"
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["300230000000000C"]
+			description: [
+				"Macaw's Roofs adds detailed roofing blocks in every angle and style."
+				""
+				"Roof types include tiles, slate, wooden shingles, metal sheets, and thatching."
+				"Every material has corner, ridge, and hip pieces for complete coverage."
+				""
+				"Use Macaw's Roofs with Framed Slopes for the most detailed rooflines in Skyzer."
+			]
+			id: "300230000000000E"
+			rewards: [{
+				id: "500230000000000E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000000E"
+				item: "mcwroofs:oak_planks_roof"
+				type: "item"
+			}]
+			title: "Macaw's Roofs"
+			x: 12.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["300230000000000D"]
+			description: [
+				"Macaw's Furniture adds chairs, tables, cabinets, and shelving."
+				""
+				"Combined with Refurbished Furniture, you can furnish complete rooms:"
+				"living rooms, offices, kitchens, libraries, and dungeons."
+				""
+				"Macaw's Furniture focuses on wooden furniture in classic styles."
+				"Use it for rustic taverns, medieval great halls, and cozy cabins."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300230000000000F"
+			optional: true
+			rewards: [{
+				id: "500230000000000F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000000F"
+				item: "mcwfurnitures:oak_table"
+				type: "item"
+			}]
+			title: "Macaw's Furniture"
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["300230000000000E"]
+			description: [
+				"Macaw's Bridges lets you build spanning bridges of all styles."
+				""
+				"Wood plank bridges, stone arch bridges, rope bridges, and modern cable bridges."
+				"Each type has support, rail, and middle pieces to build authentic-looking spans."
+				""
+				"Ideal for connecting buildings across ravines, water, or simply at height."
+			]
+			id: "3023000000000010"
+			rewards: [{
+				id: "5023000000000010"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4023000000000010"
+				item: "mcwbridges:oak_log_bridge_middle"
+				type: "item"
+			}]
+			title: "Macaw's Bridges"
+			x: 16.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3023000000000010"]
+			description: [
+				"Macaw's Paths adds decorative path, road, and walkway blocks."
+				""
+				"Cobblestone roads, garden paths, gravel driveways, and wooden boardwalks."
+				"Use them for outdoor landscaping and connecting your buildings."
+				""
+				"A well-designed path system makes your base feel like a real location, not just buildings."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000011"
+			optional: true
+			rewards: [{
+				id: "5023000000000011"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4023000000000011"
+				item: "mcwpaths:cobblestone_clover_paving"
+				type: "item"
+			}]
+			title: "Macaw's Paths"
+			x: 20.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3023000000000001"]
+			description: [
+				"Supplementaries adds rope — a functional decoration with many uses."
+				""
+				"Rope can be placed between two poles and dangles naturally."
+				"Hang lanterns, bells, and items from the rope for realistic lighting setups."
+				""
+				"Rope ladders are also available — rope placed vertically creates a climbable surface"
+				"that looks far more natural than vanilla ladders."
+			]
+			id: "3023000000000012"
+			rewards: [
+				{
+					count: 16
+					id: "5023000000000012"
+					item: "supplementaries:rope"
+					type: "item"
+				}
+				{
+					id: "5023000000000013"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4023000000000012"
+				item: "supplementaries:rope"
+				type: "item"
+			}]
+			title: "Supplementaries Rope"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3023000000000012"]
+			description: [
+				"Hang lanterns from ropes to create atmospheric lighting."
+				""
+				"Place two poles, connect them with rope using Shift+Right-click,"
+				"then hang any compatible item from the rope line."
+				""
+				"Lanterns, bells, and string lights all work."
+				"This creates the most realistic outdoor lighting in Skyzer."
+			]
+			id: "3023000000000013"
+			rewards: [{
+				id: "5023000000000014"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4023000000000013"
+				item: "supplementaries:rope"
+				type: "item"
+			}]
+			title: "Hanging Lanterns"
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3023000000000012"]
+			description: [
+				"Supplementaries Sign Posts replace wall-mounted signs with post-mounted ones."
+				""
+				"They stand on the ground and can have two directional arrows."
+				"Use them at crossroads to indicate which direction leads where in your base."
+				""
+				"They also display text that can be read from further away than vanilla signs."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000014"
+			optional: true
+			rewards: [{
+				id: "5023000000000015"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4023000000000014"
+				item: "supplementaries:sign_post_oak"
+				type: "item"
+			}]
+			title: "Sign Posts"
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3023000000000012"]
+			description: [
+				"Supplementaries Flags are decorative banners mounted on poles."
+				""
+				"They animate in the wind and support all vanilla banner patterns."
+				"Fly your colors from castle towers, guild halls, or market stalls."
+				""
+				"Great for marking your territory across Skyzer's landscape."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000015"
+			optional: true
+			rewards: [{
+				id: "5023000000000016"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4023000000000015"
+				item: "supplementaries:flag_white"
+				type: "item"
+			}]
+			title: "Flags"
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3023000000000013"]
+			description: [
+				"Supplementaries Sconces are wall-mounted torch holders."
+				""
+				"They look far more realistic than placing torches directly on walls."
+				"Available in iron, copper, and stone variants."
+				""
+				"Use Sconces inside castles, taverns, and dungeons for authentic lighting."
+				"They provide the same light level as torches without the visual clutter."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000016"
+			optional: true
+			rewards: [{
+				id: "5023000000000017"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4023000000000016"
+				item: "supplementaries:sconce"
+				type: "item"
+			}]
+			title: "Wall Sconces"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3023000000000013"]
+			description: [
+				"Supplementaries Jars can store items and are visible as decoration."
+				""
+				"Fill them with flowers, plants, or crafting materials for display."
+				"Glass jars on shelves or counters make kitchens and apothecaries feel real."
+				""
+				"Combine with Bibliocraft shelving for a detailed alchemist's workshop."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000017"
+			optional: true
+			rewards: [{
+				id: "5023000000000018"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4023000000000017"
+				item: "supplementaries:jar"
+				type: "item"
+			}]
+			title: "Display Jars"
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3023000000000013"]
+			description: [
+				"The Supplementaries Hourglass measures time and can trigger redstone."
+				""
+				"Place it on any surface — it flips and flows like a real hourglass."
+				"Connect it to redstone: it triggers a signal when the sand finishes flowing."
+				""
+				"Functional art and a precision timer all in one block."
+				"Perfect for automatic farms with timed activation."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000018"
+			optional: true
+			rewards: [{
+				id: "5023000000000019"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4023000000000018"
+				item: "supplementaries:hourglass"
+				type: "item"
+			}]
+			title: "Hourglass"
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3023000000000001"]
+			description: [
+				"Refurbished Furniture adds detailed, animated furniture to Skyzer."
+				""
+				"Sofas, armchairs, dining tables, counters, shower stalls, bathtubs,"
+				"bunk beds, dressers, and more — available in every wood type."
+				""
+				"Most pieces are multi-block: they connect to form large furniture sets."
+				"Place pieces next to each other and watch them snap together automatically."
+			]
+			id: "3023000000000019"
+			rewards: [{
+				id: "500230000000001A"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400230000000001A"
+				item: "refurbished_furniture:oak_chair"
+				type: "item"
+			}]
+			title: "Refurbished Furniture"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3023000000000019"]
+			description: [
+				"Build a complete kitchen using Refurbished Furniture."
+				""
+				"Combine counters, cabinets, a sink, a stove, and a refrigerator."
+				"Pair them with a Farmer's Delight Cooking Pot and Cutting Board for a fully"
+				"functional and decorative kitchen that's the heart of your base."
+				""
+				"The kitchen is often the first room players fully furnish — start here."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300230000000001B"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500230000000001B"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "500230000000001C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400230000000001B"
+				item: "refurbished_furniture:light_stove"
+				type: "item"
+			}]
+			title: "Complete Kitchen"
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3023000000000019"]
+			description: [
+				"Build a bathroom using Refurbished Furniture."
+				""
+				"A bathtub, shower stall, toilet, sink, and mirror."
+				"The shower and bath blocks have animated water effects when placed."
+				""
+				"A fully decorated bathroom is a small detail that makes a huge difference"
+				"in how lived-in and real your base feels."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300230000000001C"
+			optional: true
+			rewards: [{
+				id: "500230000000001D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400230000000001C"
+				item: "refurbished_furniture:white_toilet"
+				type: "item"
+			}]
+			title: "Bathroom"
+			x: 12.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3023000000000019"]
+			description: [
+				"Build a bedroom using Refurbished Furniture."
+				""
+				"A bed frame, nightstand, dresser, wardrobe, and bookshelf."
+				"Refurbished Furniture's beds are more decorative than vanilla beds"
+				"but function identically for sleeping and setting your spawn point."
+				""
+				"A complete bedroom makes your base feel like a home."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300230000000001D"
+			optional: true
+			rewards: [{
+				id: "500230000000001E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400230000000001D"
+				item: "minecraft:red_bed"
+				type: "item"
+			}]
+			title: "Bedroom"
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["3023000000000001"]
+			description: [
+				"Bibliocraft adds display-focused furniture for trophies, books, and armor."
+				""
+				"The Bookcase holds and displays books with visible spines."
+				"The Fancy Workbench gives your crafting station more visual character."
+				""
+				"Place a Bookcase in your enchanting room for both storage and atmosphere."
+				"Bibliocraft is the library and study mod of Skyzer."
+			]
+			id: "300230000000001E"
+			rewards: [{
+				id: "500230000000001F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000001E"
+				item: "bibliocraft:oak_bookcase"
+				type: "item"
+			}]
+			title: "Bibliocraft"
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["300230000000001E"]
+			description: [
+				"The Bibliocraft Armor Stand displays your armor as a mannequin."
+				""
+				"It holds a full set of armor and shows it on a human-shaped display."
+				"Unlike vanilla armor stands, Bibliocraft versions can hold items in each slot"
+				"and look far more realistic."
+				""
+				"Use them to show off trophy armor from boss kills."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300230000000001F"
+			optional: true
+			rewards: [{
+				id: "5023000000000020"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4023000000000020"
+				item: "bibliocraft:oak_fancy_armor_stand"
+				type: "item"
+			}]
+			title: "Trophy Armor Display"
+			x: 8.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["300230000000001E"]
+			description: [
+				"Build a full library room using Bibliocraft."
+				""
+				"Fill it with Bookcases, Reading Tables, and display cases."
+				"Your enchanting table is at home here — the library becomes your magic room."
+				""
+				"Combine with a Supplementaries Hourglass for a perfect alchemist's study atmosphere."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000020"
+			optional: true
+			rewards: [{
+				id: "5023000000000021"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6C68E64A8F59876B"
+				item: "bibliocraft:oak_bookcase"
+				type: "item"
+			}]
+			title: "Royal Library"
+			x: 12.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["3023000000000006"]
+			description: [
+				"The Construction Wand places large areas of blocks with a single click."
+				""
+				"Left-click extends a surface in the direction you're looking."
+				"Right-click changes the wand mode (floor, wall, ceiling, column)."
+				""
+				"Use it to quickly fill large flat surfaces without placing blocks one by one."
+				"Essential for building at scale in Skyzer."
+			]
+			id: "3023000000000021"
+			rewards: [{
+				id: "5023000000000022"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4023000000000021"
+				item: {
+					Count: 1
+					id: "constructionwand:stone_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Construction Wand"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000021"]
+			description: [
+				"The Max Reach Wand covers the largest possible area in a single click."
+				""
+				"It extends surfaces up to 256 blocks in all directions from your target block."
+				"Combined with the right block type, you can floor an entire region instantly."
+				""
+				"Perfect for laying foundations, flooring factory buildings, and paving roads."
+				"The wand uses the block type of your target — make sure you're targeting the right one."
+			]
+			id: "3023000000000022"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5023000000000023"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5023000000000024"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4023000000000022"
+				item: {
+					Count: 1
+					id: "constructionwand:iron_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Large Area Build"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3023000000000022"]
+			description: [
+				"Symmetrical buildings are far more impressive than asymmetric ones."
+				""
+				"The Construction Wand's mirror mode copies blocks to a mirrored position."
+				"Design one half of a building, then mirror it for perfect symmetry."
+				""
+				"The lost civilization's architecture was famous for its perfect proportions."
+				"Recapture that aesthetic in your builds."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000023"
+			optional: true
+			rewards: [{
+				id: "5023000000000025"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4023000000000023"
+				item: {
+					Count: 1
+					id: "constructionwand:diamond_wand"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Symmetry"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"300230000000000E"
+				"3023000000000009"
+			]
+			description: [
+				"Combine Macaw's Roofs with Chipped and Framed Blocks for a detailed facade."
+				""
+				"A well-designed facade uses:"
+				"• Macaw's Roofs for the roofline"
+				"• Macaw's Windows for window placement"
+				"• Chipped stone for wall texture variation"
+				"• Framed Blocks for custom-shaped trim"
+				""
+				"Build one exterior wall and make it look like the architecture of a lost civilization."
+			]
+			id: "3023000000000024"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5023000000000026"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5023000000000027"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4023000000000024"
+				item: "minecraft:bricks"
+				type: "item"
+			}]
+			title: "Detailed Facade"
+			x: 20.0d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"300230000000001B"
+				"300230000000001D"
+			]
+			description: [
+				"Design a complete interior using Refurbished Furniture, Supplementaries, and Bibliocraft."
+				""
+				"A full interior has:"
+				"• A kitchen (cooking + storage)"
+				"• A bedroom (rest + spawn point)"
+				"• A library or workshop (enchanting + display)"
+				"• Proper lighting with Sconces and hanging lanterns"
+				""
+				"The Lost Civilization built beautiful interiors. Rebuild their legacy."
+			]
+			id: "3023000000000025"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5023000000000028"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5023000000000029"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4023000000000025"
+				item: "mcwfurnitures:oak_table"
+				type: "item"
+			}]
+			title: "Complete Interior"
+			x: 20.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["300230000000000C"]
+			description: [
+				"Macaw's Trapdoors adds dozens of trap door styles matching every wood type and material."
+				""
+				"From simple plank trapdoors to iron grate hatches and glass pane trapdoors."
+				"Use them for lofts, hatch access to underground levels, and decorative floor openings."
+				""
+				"Glass trapdoors make excellent skylights when placed on ceilings — light comes in,"
+				"while the trap door texture adds detail."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000027"
+			optional: true
+			rewards: [{
+				id: "500230000000002D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000002B"
+				item: "mcwtrpdoors:oak_cottage_trapdoor"
+				type: "item"
+			}]
+			title: "Macaw's Trapdoors"
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300230000000000C"]
+			description: [
+				"Macaw's Fences & Walls adds matching fence and wall types for every material."
+				""
+				"Build fences in stone, deepslate, nether brick, end stone, and more"
+				"that match your building material — no more mismatched oak fences everywhere."
+				""
+				"The gate variants include ornate iron gates and wooden ranch-style gates"
+				"for a polished exterior boundary."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000028"
+			optional: true
+			rewards: [{
+				id: "500230000000002E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400230000000002C"
+				item: "mcwfences:oak_picket_fence"
+				type: "item"
+			}]
+			title: "Macaw's Fences"
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3023000000000011"]
+			description: [
+				"A well-designed outdoor area is as important as the interior."
+				""
+				"Use Macaw's Paths for roads and walkways, Supplementaries Rope for fencing,"
+				"Chipped blocks for garden walls, and flowers for natural decoration."
+				""
+				"Add a fountain, hedgerows, and a decorative gate for a complete estate."
+				"The Lost Civilization was known for its beautiful public spaces."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3023000000000029"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500230000000002F"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5023000000000030"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400230000000002D"
+				item: "mcwpaths:cobblestone_clover_paving"
+				type: "item"
+			}]
+			title: "Outdoor Landscaping"
+			x: 20.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["300230000000001F"]
+			description: [
+				"Paintings add character and culture to your builds."
+				""
+				"Hang paintings of different sizes to decorate walls in your base."
+				"A gallery wall with multiple paintings creates an impression of the civilization that lived here."
+				""
+				"Combine with Bibliocraft Armor Stands and display cases for a complete museum room."
+				"The ancient civilization left behind art — so should you."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302300000000002A"
+			optional: true
+			rewards: [{
+				id: "5023000000000031"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				count: 4L
+				id: "400230000000002E"
+				item: "minecraft:painting"
+				type: "item"
+			}]
+			title: "Painting Gallery"
+			x: 16.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3023000000000016"]
+			description: [
+				"Combine lighting types to create layered, atmospheric illumination."
+				""
+				"Layer your lighting:"
+				"• Ceiling: hanging lanterns from Supplementaries Rope"
+				"• Walls: Supplementaries Sconces at eye level"
+				"• Floor: Sea Lanterns or Shroomlights inset into decorative flooring"
+				""
+				"Three layers of light sources creates depth and mood in any interior."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302300000000002B"
+			optional: true
+			rewards: [{
+				id: "5023000000000032"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400230000000002F"
+				item: "minecraft:lantern"
+				type: "item"
+			}]
+			title: "Layered Lighting"
+			x: 20.0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"3023000000000024"
+				"3023000000000025"
+			]
+			description: [
+				"You have mastered the building tools of Skyzer."
+				""
+				"Your structures blend tech and nature — the signature aesthetic of the"
+				"Lost Civilization you're working to resurrect."
+				""
+				"The Infinity Wand has no durability and no range limit."
+				"Use it to build at truly massive scale — the megastructures of the ancient world."
+			]
+			icon: "constructionwand:infinity_wand"
+			id: "3023000000000026"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500230000000002A"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "500230000000002B"
+					item: "constructionwand:infinity_wand"
+					type: "item"
+				}
+				{
+					id: "500230000000002C"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "400230000000002A"
+				item: "minecraft:bricks"
+				type: "item"
+			}]
+			title: "§fGrand Architect"
+			x: 28.0d
+			y: 0.0d
+		}
+	]
+	title: "§f✦ Construction  Architecture"
+}

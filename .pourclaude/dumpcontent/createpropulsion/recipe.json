@@ -1,0 +1,1273 @@
+{
+	"createpropulsion:envelope_light_gray": {
+		"id": "createpropulsion:envelope_light_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_light_gray",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:light_gray_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/redstone_transmission": {
+		"id": "createpropulsion:crafting/redstone_transmission",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:redstone_transmission",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "create:speedometer"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "create:rotation_speed_controller"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"createpropulsion:crafting/assembly_gauge": {
+		"id": "createpropulsion:crafting/assembly_gauge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:assembly_gauge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createpropulsion:mechanical_crafting/hot_air_pump": {
+		"id": "createpropulsion:mechanical_crafting/hot_air_pump",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:hot_air_pump",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:phantom_membrane"
+			},
+			[],
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"item": "create:propeller"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createpropulsion:filling/invisibility_lens": {
+		"id": "createpropulsion:filling/invisibility_lens",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:invisibility_lens",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:optical_lens"
+			}
+		]
+	},
+	"createpropulsion:crushing/spruce_log": {
+		"id": "createpropulsion:crushing/spruce_log",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:pine_resin",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:spruce_log"
+			}
+		]
+	},
+	"createpropulsion:crafting/stirling_engine": {
+		"id": "createpropulsion:crafting/stirling_engine",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:stirling_engine",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/zinc"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:nuggets/zinc"
+			},
+			{
+				"tag": "forge:nuggets/zinc"
+			},
+			{
+				"item": "create:gearshift"
+			},
+			{
+				"tag": "forge:nuggets/zinc"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createpropulsion:envelope_blue": {
+		"id": "createpropulsion:envelope_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_blue",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:blue_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/optical_sensor": {
+		"id": "createpropulsion:crafting/optical_sensor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:optical_sensor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "createpropulsion:inline_optical_sensor"
+			}
+		]
+	},
+	"createpropulsion:crafting/thruster": {
+		"id": "createpropulsion:crafting/thruster",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:thruster",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:fluid_pipe"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"item": "create:chute"
+			},
+			[]
+		]
+	},
+	"createpropulsion:deploying/focus_lens": {
+		"id": "createpropulsion:deploying/focus_lens",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:focus_lens",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:optical_lens"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			}
+		]
+	},
+	"createpropulsion:milling/envelope": {
+		"id": "createpropulsion:milling/envelope",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:paper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/propeller": {
+		"id": "createpropulsion:crafting/propeller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:propeller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:shaft"
+			}
+		]
+	},
+	"createpropulsion:crafting/hot_air_burner": {
+		"id": "createpropulsion:crafting/hot_air_burner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:hot_air_burner",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"item": "minecraft:blast_furnace"
+			}
+		]
+	},
+	"createpropulsion:crafting/inline_optical_sensor": {
+		"id": "createpropulsion:crafting/inline_optical_sensor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:inline_optical_sensor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"item": "create:electron_tube"
+			},
+			[]
+		]
+	},
+	"createpropulsion:envelope_orange": {
+		"id": "createpropulsion:envelope_orange",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_orange",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:orange_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/physics_assembler": {
+		"id": "createpropulsion:crafting/physics_assembler",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:physics_assembler",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			}
+		]
+	},
+	"createpropulsion:deploying/copycat_wing": {
+		"id": "createpropulsion:deploying/copycat_wing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:copycat_wing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:tempered_wing"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"createpropulsion:envelope_green": {
+		"id": "createpropulsion:envelope_green",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_green",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:green_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/liquid_burner": {
+		"id": "createpropulsion:crafting/liquid_burner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:liquid_burner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"item": "create:propeller"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"tag": "forge:plates/obsidian"
+			}
+		]
+	},
+	"createpropulsion:crafting/envelope": {
+		"id": "createpropulsion:crafting/envelope",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	},
+	"createpropulsion:envelope_pink": {
+		"id": "createpropulsion:envelope_pink",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_pink",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:pink_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:envelope_yellow": {
+		"id": "createpropulsion:envelope_yellow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_yellow",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:yellow_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/lodestone_tracker": {
+		"id": "createpropulsion:crafting/lodestone_tracker",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:lodestone_tracker",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"tag": "forge:ingots/brass"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"createpropulsion:envelope_cyan": {
+		"id": "createpropulsion:envelope_cyan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_cyan",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:cyan_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/wooden_blade": {
+		"id": "createpropulsion:crafting/wooden_blade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:wooden_blade",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createpropulsion:envelope_purple": {
+		"id": "createpropulsion:envelope_purple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_purple",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:purple_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/wing": {
+		"id": "createpropulsion:crafting/wing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:wing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createpropulsion:deploying/fluid_lens": {
+		"id": "createpropulsion:deploying/fluid_lens",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:fluid_lens",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:optical_lens"
+			},
+			{
+				"item": "minecraft:glowstone_dust"
+			}
+		]
+	},
+	"createpropulsion:crafting/andesite_blade": {
+		"id": "createpropulsion:crafting/andesite_blade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:andesite_blade",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createpropulsion:crafting/tilt_adapter": {
+		"id": "createpropulsion:crafting/tilt_adapter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:tilt_adapter",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"item": "create:gantry_shaft"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:gantry_shaft"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"createpropulsion:envelope_gray": {
+		"id": "createpropulsion:envelope_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_gray",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:gray_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:crafting/solid_burner": {
+		"id": "createpropulsion:crafting/solid_burner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:solid_burner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"item": "minecraft:blast_furnace"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			}
+		]
+	},
+	"createpropulsion:crafting/copper_blade": {
+		"id": "createpropulsion:crafting/copper_blade",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:copper_blade",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createpropulsion:envelope_brown": {
+		"id": "createpropulsion:envelope_brown",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_brown",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:brown_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:envelope_magenta": {
+		"id": "createpropulsion:envelope_magenta",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_magenta",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:magenta_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:envelope_red": {
+		"id": "createpropulsion:envelope_red",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_red",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:red_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:mixing/turpentine": {
+		"id": "createpropulsion:mixing/turpentine",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "createpropulsion:pine_resin"
+			}
+		]
+	},
+	"createpropulsion:envelope_light_blue": {
+		"id": "createpropulsion:envelope_light_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_light_blue",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:light_blue_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:smelting/tempered_wing": {
+		"id": "createpropulsion:smelting/tempered_wing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:tempered_wing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:wing"
+			}
+		]
+	},
+	"createpropulsion:envelope_lime": {
+		"id": "createpropulsion:envelope_lime",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_lime",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:lime_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:mechanical_crafting/redstone_magnet": {
+		"id": "createpropulsion:mechanical_crafting/redstone_magnet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:redstone_magnet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createpropulsion:envelope_black": {
+		"id": "createpropulsion:envelope_black",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:envelope_black",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "minecraft:black_dye"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			},
+			{
+				"item": "createpropulsion:envelope"
+			}
+		]
+	},
+	"createpropulsion:sequenced_assembly/optical_lens": {
+		"id": "createpropulsion:sequenced_assembly/optical_lens",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createpropulsion:optical_lens",
+			"count": 1
+		},
+		"ingredients": []
+	}
+}

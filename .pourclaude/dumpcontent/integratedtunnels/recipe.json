@@ -1,0 +1,420 @@
+{
+	"integratedtunnels:crafting/part_exporter_world_item": {
+		"id": "integratedtunnels:crafting/part_exporter_world_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_world_item",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_exporter_item"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_interface_filter_energy": {
+		"id": "integratedtunnels:crafting/part_interface_filter_energy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_interface_filter_energy",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_energy"
+			},
+			{
+				"item": "integratedtunnels:part_interface_energy"
+			},
+			{
+				"item": "minecraft:hopper"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_interface_filter_fluid": {
+		"id": "integratedtunnels:crafting/part_interface_filter_fluid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_interface_filter_fluid",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_fluid"
+			},
+			{
+				"item": "integratedtunnels:part_interface_fluid"
+			},
+			{
+				"item": "minecraft:hopper"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_interface_energy": {
+		"id": "integratedtunnels:crafting/part_interface_energy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_interface_energy",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:energy_battery"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_item": {
+		"id": "integratedtunnels:crafting/part_importer_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_item",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_item"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_exporter_world_fluid": {
+		"id": "integratedtunnels:crafting/part_exporter_world_fluid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_world_fluid",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_exporter_fluid"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_world_fluid": {
+		"id": "integratedtunnels:crafting/part_importer_world_fluid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_world_fluid",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_importer_fluid"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_interface_item": {
+		"id": "integratedtunnels:crafting/part_interface_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_interface_item",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"tag": "forge:chests/wooden"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_fluid": {
+		"id": "integratedtunnels:crafting/part_importer_fluid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_fluid",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_fluid"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_energy": {
+		"id": "integratedtunnels:crafting/part_importer_energy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_energy",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_energy"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_exporter_world_block": {
+		"id": "integratedtunnels:crafting/part_exporter_world_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_world_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_exporter_item"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			},
+			{
+				"item": "minecraft:diamond_pickaxe"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_world_item": {
+		"id": "integratedtunnels:crafting/part_importer_world_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_world_item",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_importer_item"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_exporter_energy": {
+		"id": "integratedtunnels:crafting/part_exporter_energy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_energy",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_energy"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_exporter_fluid": {
+		"id": "integratedtunnels:crafting/part_exporter_fluid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_fluid",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_fluid"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_interface_filter_item": {
+		"id": "integratedtunnels:crafting/part_interface_filter_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_interface_filter_item",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_item"
+			},
+			{
+				"item": "integratedtunnels:part_interface_item"
+			},
+			{
+				"item": "minecraft:hopper"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_exporter_world_energy": {
+		"id": "integratedtunnels:crafting/part_exporter_world_energy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_world_energy",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_exporter_energy"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_world_block": {
+		"id": "integratedtunnels:crafting/part_importer_world_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_world_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_importer_item"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			},
+			{
+				"item": "minecraft:diamond_pickaxe"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_exporter_item": {
+		"id": "integratedtunnels:crafting/part_exporter_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_exporter_item",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_interface_item"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_importer_world_energy": {
+		"id": "integratedtunnels:crafting/part_importer_world_energy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_importer_world_energy",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_importer_energy"
+			},
+			{
+				"item": "integrateddynamics:logic_director"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_interface_fluid": {
+		"id": "integratedtunnels:crafting/part_interface_fluid",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_interface_fluid",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "minecraft:bucket"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_chunk"
+			}
+		]
+	},
+	"integratedtunnels:crafting/part_player_simulator": {
+		"id": "integratedtunnels:crafting/part_player_simulator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedtunnels:part_player_simulator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "integratedtunnels:part_exporter_world_item"
+			},
+			[],
+			{
+				"item": "integratedtunnels:part_importer_world_block"
+			},
+			{
+				"item": "integratedtunnels:part_importer_world_item"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "integratedtunnels:part_exporter_world_block"
+			}
+		]
+	}
+}

@@ -1,0 +1,898 @@
+
+#Configure the base stats for every weapon, these are base values that are changed according to the weapons material
+[tanto]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -1.5
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = -0.5
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.13
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.0
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 3
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.8
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[dagger]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -1.5
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = -0.4
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.1
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.65
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[parrying_dagger]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 1.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -1.6
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = -0.3
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.08
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.4
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 7
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.45
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[rondel_dagger]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -1.6
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = -0.2
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.4
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.05
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.45
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[xiphos]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.3
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.1
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.1
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.05
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 6
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.8
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[wakizashi]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.3
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.1
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.08
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 7
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.85
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[falchion]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.4
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.3
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.05
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.2
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 8
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.85
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[katana]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.3
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.5
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.08
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.15
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 8
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 1
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.85
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[arming_sword]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.2
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.6
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.05
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.25
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 8
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.7
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[sabre]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.35
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.6
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.04
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.3
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 9
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.8
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[kriegsmesser]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.35
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.8
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.1
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.25
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 10
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 2
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.9
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[rapier]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.0
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.0
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.04
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.3
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 7
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.5
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[longsword]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.2
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.0
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.05
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.3
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 9
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 1
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.7
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[nodachi]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.4
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.2
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.08
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 8
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 3
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.85
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[zweihander]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.35
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.4
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.05
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.3
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 10
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 3
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.75
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[morningstar]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.5
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.0
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.4
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.05
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.5
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[bearded_axe]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.7
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.2
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.25
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.85
+	#Does this weapon disable shields.
+	breaksShields = true
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[flanged_mace]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 5.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -3.0
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.4
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.4
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.05
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 5
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.25
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[war_hammer]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 5.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -3.1
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 0.4
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.5
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.05
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.25
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+
+[dane_axe]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.75
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.1
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.25
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 5
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 2
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.9
+	#Does this weapon disable shields.
+	breaksShields = true
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[naginata]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.4
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.7
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.05
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 5
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 2
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.85
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = true
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[lucerne_hammer]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 6.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -3.1
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.8
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.6
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.05
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 5
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 3
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.3
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[guisarme]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 4.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.8
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.8
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.25
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.15
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 5
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 1
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.65
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[halberd]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 5.5
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -3.1
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 1.9
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.5
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 6
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 3
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.9
+	#Does this weapon disable shields.
+	breaksShields = true
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[yari]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.2
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 2.0
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.08
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.2
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 5
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 1
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.6
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[spear]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 2.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.1
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 2.0
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.1
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.1
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 1
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.6
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[pike]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 1.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.35
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = 3.0
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.04
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.0
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 3
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 1
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.45
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = true
+
+[wooden_cudgel]
+	#Base attack damage.
+	#Range: 0.0 ~ 1000.0
+	damage = 3.0
+	#Attack speed, example values: 4.0 is very quick and -2.4 is vanilla sword speed.
+	#Range: -4.0 ~ 100.0
+	speed = -2.5
+	#Attack reach.
+	#Range: -5.0 ~ 500.0
+	reach = -0.1
+	#Armor Penetration.
+	#Range: 0.0 ~ 1.0
+	armorPen = 0.1
+	#Parry window in seconds.
+	#Range: 0.0 ~ 500.0
+	parryWindow = 0.0
+	#Max guard.
+	#Range: 0 ~ 500
+	maxGuard = 4
+	#Wielding level.
+	#Range: 0 ~ 3
+	wieldingLevel = 0
+	#Bleed chance.
+	#Range: 0.0 ~ 1.0
+	bleedChance = 0.05
+	#Does this weapon disable shields.
+	breaksShields = false
+	#Can this weapon sweep.
+	canSweep = false
+	#Is this weapon a polearm.
+	isPolearm = false
+

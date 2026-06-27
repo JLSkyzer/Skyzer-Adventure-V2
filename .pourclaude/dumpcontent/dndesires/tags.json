@@ -1,0 +1,22 @@
+{
+	"blocks": {
+		"dndesires:fan_processing_catalysts/sanding": [
+			"create_connected:fan_sanding_catalyst"
+		],
+		"dndesires:fan_processing_catalysts/seething": [
+			"create_connected:fan_seething_catalyst"
+		],
+		"dndesires:fan_processing_catalysts/freezing": [
+			"create_connected:fan_freezing_catalyst"
+		],
+		"dndesires:fan_processing_catalysts_freezing": [
+			"create_connected:fan_freezing_catalyst"
+		],
+		"dndesires:fan_processing_catalysts_superheating": [
+			"create_connected:fan_seething_catalyst"
+		],
+		"dndesires:fan_processing_catalysts_sanding": [
+			"create_connected:fan_sanding_catalyst"
+		]
+	}
+}

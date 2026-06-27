@@ -1,0 +1,3340 @@
+{
+	"pamhc2foodcore:appledonutitem": {
+		"id": "pamhc2foodcore:appledonutitem",
+		"display_name": "Apple Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applejellyitem": {
+		"id": "pamhc2foodcore:applejellyitem",
+		"display_name": "Apple Jelly",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:jellies/applejelly",
+			"forge:jellies"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applejellytoastitem": {
+		"id": "pamhc2foodcore:applejellytoastitem",
+		"display_name": "Apple Jelly Toast",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applejuiceitem": {
+		"id": "pamhc2foodcore:applejuiceitem",
+		"display_name": "Apple Juice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:juices",
+			"forge:juices/applejuice"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applemuffinitem": {
+		"id": "pamhc2foodcore:applemuffinitem",
+		"display_name": "Apple Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applepieitem": {
+		"id": "pamhc2foodcore:applepieitem",
+		"display_name": "Apple Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applepopsicleitem": {
+		"id": "pamhc2foodcore:applepopsicleitem",
+		"display_name": "Apple Popsicle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applesauceitem": {
+		"id": "pamhc2foodcore:applesauceitem",
+		"display_name": "Applesauce",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:applesmoothieitem": {
+		"id": "pamhc2foodcore:applesmoothieitem",
+		"display_name": "Apple Smoothie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:appleyogurtitem": {
+		"id": "pamhc2foodcore:appleyogurtitem",
+		"display_name": "Apple Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:baconandeggsitem": {
+		"id": "pamhc2foodcore:baconandeggsitem",
+		"display_name": "Bacon and Eggs",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:baconcheeseburgeritem": {
+		"id": "pamhc2foodcore:baconcheeseburgeritem",
+		"display_name": "Bacon Cheeseburger",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 25,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:bakedvegetablemedlyitem": {
+		"id": "pamhc2foodcore:bakedvegetablemedlyitem",
+		"display_name": "Baked Vegetable Medly",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:bakewareitem": {
+		"id": "pamhc2foodcore:bakewareitem",
+		"display_name": "Bakeware",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_bakeware/bakeware",
+			"forge:tool_bakeware"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:basiccheeseburgeritem": {
+		"id": "pamhc2foodcore:basiccheeseburgeritem",
+		"display_name": "Basic Cheeseburger",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 17,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:basicchickensandwichitem": {
+		"id": "pamhc2foodcore:basicchickensandwichitem",
+		"display_name": "Basic Chicken Sandwich",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:basicfishsandwichitem": {
+		"id": "pamhc2foodcore:basicfishsandwichitem",
+		"display_name": "Basic Fish Sandwich",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:basichamburgeritem": {
+		"id": "pamhc2foodcore:basichamburgeritem",
+		"display_name": "Basic Hamburger",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 13,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:batteritem": {
+		"id": "pamhc2foodcore:batteritem",
+		"display_name": "Batter",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:batter",
+			"forge:batter/batter"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:beefjerkyitem": {
+		"id": "pamhc2foodcore:beefjerkyitem",
+		"display_name": "Beef Jerky",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:beefpotpieitem": {
+		"id": "pamhc2foodcore:beefpotpieitem",
+		"display_name": "Beef Pot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:boiledeggitem": {
+		"id": "pamhc2foodcore:boiledeggitem",
+		"display_name": "Boiled Egg",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:boiledegg/boiledegg",
+			"forge:boiledegg"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:butteredbakedpotatoitem": {
+		"id": "pamhc2foodcore:butteredbakedpotatoitem",
+		"display_name": "Buttered Baked Potato",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:butteritem": {
+		"id": "pamhc2foodcore:butteritem",
+		"display_name": "Butter",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:butter/butter",
+			"forge:butter"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:caramelappleitem": {
+		"id": "pamhc2foodcore:caramelappleitem",
+		"display_name": "Caramel Apple",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carameldonutitem": {
+		"id": "pamhc2foodcore:carameldonutitem",
+		"display_name": "Caramel Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:caramelicecreamitem": {
+		"id": "pamhc2foodcore:caramelicecreamitem",
+		"display_name": "Caramel Ice Cream",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:icecreams",
+			"forge:icecreams/caramelicecream"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:caramelitem": {
+		"id": "pamhc2foodcore:caramelitem",
+		"display_name": "Caramel",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:caramel/caramel",
+			"forge:caramel"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:caramelmuffinitem": {
+		"id": "pamhc2foodcore:caramelmuffinitem",
+		"display_name": "Caramel Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:caramelpieitem": {
+		"id": "pamhc2foodcore:caramelpieitem",
+		"display_name": "Caramel Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:caramelyogurtitem": {
+		"id": "pamhc2foodcore:caramelyogurtitem",
+		"display_name": "Caramel Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotbreaditem": {
+		"id": "pamhc2foodcore:carrotbreaditem",
+		"display_name": "Carrot Bread",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotcakeitem": {
+		"id": "pamhc2foodcore:carrotcakeitem",
+		"display_name": "Carrot Cake",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotdonutitem": {
+		"id": "pamhc2foodcore:carrotdonutitem",
+		"display_name": "Carrot Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotjuiceitem": {
+		"id": "pamhc2foodcore:carrotjuiceitem",
+		"display_name": "Carrot Juice",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotmuffinitem": {
+		"id": "pamhc2foodcore:carrotmuffinitem",
+		"display_name": "Carrot Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotpieitem": {
+		"id": "pamhc2foodcore:carrotpieitem",
+		"display_name": "Carrot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:carrotsoupitem": {
+		"id": "pamhc2foodcore:carrotsoupitem",
+		"display_name": "Carrot Soup",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cheesecakeitem": {
+		"id": "pamhc2foodcore:cheesecakeitem",
+		"display_name": "Cheese Cake",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cheeseitem": {
+		"id": "pamhc2foodcore:cheeseitem",
+		"display_name": "Cheese",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cheese/cheese",
+			"forge:cheese"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chickendinneritem": {
+		"id": "pamhc2foodcore:chickendinneritem",
+		"display_name": "Chicken Dinner",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 21,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chickenjerkyitem": {
+		"id": "pamhc2foodcore:chickenjerkyitem",
+		"display_name": "Chicken Jerky",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chickennuggetitem": {
+		"id": "pamhc2foodcore:chickennuggetitem",
+		"display_name": "Chicken Nugget",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chickenpotpieitem": {
+		"id": "pamhc2foodcore:chickenpotpieitem",
+		"display_name": "Chicken Pot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatebaconitem": {
+		"id": "pamhc2foodcore:chocolatebaconitem",
+		"display_name": "Chocolate Bacon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatebaritem": {
+		"id": "pamhc2foodcore:chocolatebaritem",
+		"display_name": "Chocolate Bar",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:chocolatebar",
+			"forge:chocolatebar/chocolatebar"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatecakeitem": {
+		"id": "pamhc2foodcore:chocolatecakeitem",
+		"display_name": "Chocolate Cake",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatecaramelfudgeitem": {
+		"id": "pamhc2foodcore:chocolatecaramelfudgeitem",
+		"display_name": "Chocolate Caramel Fudge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatedonutitem": {
+		"id": "pamhc2foodcore:chocolatedonutitem",
+		"display_name": "Chocolate Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolateicecreamitem": {
+		"id": "pamhc2foodcore:chocolateicecreamitem",
+		"display_name": "Chocolate Ice Cream",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:icecreams/chocolateicecream",
+			"forge:icecreams"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatemilkitem": {
+		"id": "pamhc2foodcore:chocolatemilkitem",
+		"display_name": "Chocolate Milk",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatemuffinitem": {
+		"id": "pamhc2foodcore:chocolatemuffinitem",
+		"display_name": "Chocolate Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolatepieitem": {
+		"id": "pamhc2foodcore:chocolatepieitem",
+		"display_name": "Chocolate Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolaterollitem": {
+		"id": "pamhc2foodcore:chocolaterollitem",
+		"display_name": "Chocolate Roll",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chocolateyogurtitem": {
+		"id": "pamhc2foodcore:chocolateyogurtitem",
+		"display_name": "Chocolate Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorusdonutitem": {
+		"id": "pamhc2foodcore:chorusdonutitem",
+		"display_name": "Chorus Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorusjellyitem": {
+		"id": "pamhc2foodcore:chorusjellyitem",
+		"display_name": "Chorus Jelly",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:jellies",
+			"forge:jellies/chorusjelly"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorusjellytoastitem": {
+		"id": "pamhc2foodcore:chorusjellytoastitem",
+		"display_name": "Chorus Jelly Toast",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorusjuiceitem": {
+		"id": "pamhc2foodcore:chorusjuiceitem",
+		"display_name": "Chorus Juice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:juices/chorusjuice",
+			"forge:juices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorusmuffinitem": {
+		"id": "pamhc2foodcore:chorusmuffinitem",
+		"display_name": "Chorus Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:choruspieitem": {
+		"id": "pamhc2foodcore:choruspieitem",
+		"display_name": "Chorus Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:choruspopsicleitem": {
+		"id": "pamhc2foodcore:choruspopsicleitem",
+		"display_name": "Chorus Popsicle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorussmoothieitem": {
+		"id": "pamhc2foodcore:chorussmoothieitem",
+		"display_name": "Chorus Smoothie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:chorusyogurtitem": {
+		"id": "pamhc2foodcore:chorusyogurtitem",
+		"display_name": "Chorus Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cocoapowderitem": {
+		"id": "pamhc2foodcore:cocoapowderitem",
+		"display_name": "Cocoa Powder",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cocoapowder",
+			"forge:cocoapowder/cocoapowder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookedgroundbeefitem": {
+		"id": "pamhc2foodcore:cookedgroundbeefitem",
+		"display_name": "Cooked Ground Beef",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookedgroundchickenitem": {
+		"id": "pamhc2foodcore:cookedgroundchickenitem",
+		"display_name": "Cooked Ground Chicken",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookedgroundfishitem": {
+		"id": "pamhc2foodcore:cookedgroundfishitem",
+		"display_name": "Cooked Ground Fish",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookedgroundmuttonitem": {
+		"id": "pamhc2foodcore:cookedgroundmuttonitem",
+		"display_name": "Cooked Ground Mutton",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookedgroundporkitem": {
+		"id": "pamhc2foodcore:cookedgroundporkitem",
+		"display_name": "Cooked Ground Pork",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2foodcore:cookedgroundrabbititem": {
+		"id": "pamhc2foodcore:cookedgroundrabbititem",
+		"display_name": "Cooked Ground Rabbit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookiesandmilkitem": {
+		"id": "pamhc2foodcore:cookiesandmilkitem",
+		"display_name": "Cookies and Milk",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cookingoilitem": {
+		"id": "pamhc2foodcore:cookingoilitem",
+		"display_name": "Cooking Oil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cookingoil/cookingoil",
+			"forge:cookingoil",
+			"balm:cooking_oil"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cottoncandyitem": {
+		"id": "pamhc2foodcore:cottoncandyitem",
+		"display_name": "Cotton Candy",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:crackeritem": {
+		"id": "pamhc2foodcore:crackeritem",
+		"display_name": "Cracker",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cracker/cracker",
+			"forge:cracker"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:crackersandcheeseitem": {
+		"id": "pamhc2foodcore:crackersandcheeseitem",
+		"display_name": "Crackers and Cheese",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 15,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:creamitem": {
+		"id": "pamhc2foodcore:creamitem",
+		"display_name": "Cream",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cream",
+			"forge:cream/cream"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:cuttingboarditem": {
+		"id": "pamhc2foodcore:cuttingboarditem",
+		"display_name": "Cutting Board",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_cuttingboard",
+			"forge:tool_cuttingboard/cuttingboard"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:doughitem": {
+		"id": "pamhc2foodcore:doughitem",
+		"display_name": "Dough",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:dough/dough",
+			"forge:dough"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:epicbaconitem": {
+		"id": "pamhc2foodcore:epicbaconitem",
+		"display_name": "Epic Bacon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fishandchipsitem": {
+		"id": "pamhc2foodcore:fishandchipsitem",
+		"display_name": "Fish and Chips",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fishjerkyitem": {
+		"id": "pamhc2foodcore:fishjerkyitem",
+		"display_name": "Fish Jerky",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fishpotpieitem": {
+		"id": "pamhc2foodcore:fishpotpieitem",
+		"display_name": "Fish Pot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fishsticksitem": {
+		"id": "pamhc2foodcore:fishsticksitem",
+		"display_name": "Fish Sticks",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:flouritem": {
+		"id": "pamhc2foodcore:flouritem",
+		"display_name": "Flour",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour/flour",
+			"forge:flour"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:freshmilkitem": {
+		"id": "pamhc2foodcore:freshmilkitem",
+		"display_name": "Fresh Milk",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:milk/freshmilk",
+			"forge:milk"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:freshwateritem": {
+		"id": "pamhc2foodcore:freshwateritem",
+		"display_name": "Fresh Water",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:water/freshwater",
+			"forge:water"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:friedchickenitem": {
+		"id": "pamhc2foodcore:friedchickenitem",
+		"display_name": "Fried Chicken",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:friedeggitem": {
+		"id": "pamhc2foodcore:friedeggitem",
+		"display_name": "Fried Egg",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:friedegg/friedegg",
+			"forge:friedegg"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:friesitem": {
+		"id": "pamhc2foodcore:friesitem",
+		"display_name": "Fries",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fruitpunchitem": {
+		"id": "pamhc2foodcore:fruitpunchitem",
+		"display_name": "Fruit Punch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 13,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fruitsaladitem": {
+		"id": "pamhc2foodcore:fruitsaladitem",
+		"display_name": "Fruit Salad",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:fudgesicleitem": {
+		"id": "pamhc2foodcore:fudgesicleitem",
+		"display_name": "Fudgesicle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glazedcarrotsitem": {
+		"id": "pamhc2foodcore:glazedcarrotsitem",
+		"display_name": "Glazed Carrots",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberrydonutitem": {
+		"id": "pamhc2foodcore:glowberrydonutitem",
+		"display_name": "Glow Berry Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberryjellyitem": {
+		"id": "pamhc2foodcore:glowberryjellyitem",
+		"display_name": "Glow Berry Jelly",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:jellies",
+			"forge:jellies/glowberryjelly"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberryjellytoastitem": {
+		"id": "pamhc2foodcore:glowberryjellytoastitem",
+		"display_name": "Glow Berry Jelly Toast",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberryjuiceitem": {
+		"id": "pamhc2foodcore:glowberryjuiceitem",
+		"display_name": "Glow Berry Juice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:juices",
+			"forge:juices/glowberryjuice"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberrymuffinitem": {
+		"id": "pamhc2foodcore:glowberrymuffinitem",
+		"display_name": "Glow Berry Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberrypieitem": {
+		"id": "pamhc2foodcore:glowberrypieitem",
+		"display_name": "Glow Berry Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberrypopsicleitem": {
+		"id": "pamhc2foodcore:glowberrypopsicleitem",
+		"display_name": "Glow Berry Popsicle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberrysmoothieitem": {
+		"id": "pamhc2foodcore:glowberrysmoothieitem",
+		"display_name": "Glow Berry Smoothie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:glowberryyogurtitem": {
+		"id": "pamhc2foodcore:glowberryyogurtitem",
+		"display_name": "Glow Berry Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:grilledcheeseitem": {
+		"id": "pamhc2foodcore:grilledcheeseitem",
+		"display_name": "Grilled Cheese",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 13,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:grinderitem": {
+		"id": "pamhc2foodcore:grinderitem",
+		"display_name": "Grinder",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_grinder",
+			"forge:tool_grinder/grinder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:groundbeefitem": {
+		"id": "pamhc2foodcore:groundbeefitem",
+		"display_name": "Ground Beef",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:groundmeats",
+			"forge:groundmeats/groundbeef"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:groundchickenitem": {
+		"id": "pamhc2foodcore:groundchickenitem",
+		"display_name": "Ground Chicken",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:groundmeats",
+			"forge:groundmeats/groundchicken"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:groundfishitem": {
+		"id": "pamhc2foodcore:groundfishitem",
+		"display_name": "Ground Fish",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:groundmeats",
+			"forge:groundmeats/groundfish"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:groundmuttonitem": {
+		"id": "pamhc2foodcore:groundmuttonitem",
+		"display_name": "Ground Mutton",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:groundmeats",
+			"forge:groundmeats/groundmutton"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:groundporkitem": {
+		"id": "pamhc2foodcore:groundporkitem",
+		"display_name": "Ground Pork",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:groundmeats",
+			"forge:groundmeats/groundpork"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:groundrabbititem": {
+		"id": "pamhc2foodcore:groundrabbititem",
+		"display_name": "Ground Rabbit",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:groundmeats",
+			"forge:groundmeats/groundrabbit"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": true,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:gummycreepersitem": {
+		"id": "pamhc2foodcore:gummycreepersitem",
+		"display_name": "Gummy Creepers",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:honeyglazeddonutitem": {
+		"id": "pamhc2foodcore:honeyglazeddonutitem",
+		"display_name": "Honey Glazed Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 14,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:honeypieitem": {
+		"id": "pamhc2foodcore:honeypieitem",
+		"display_name": "Honey Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:hotchocolateitem": {
+		"id": "pamhc2foodcore:hotchocolateitem",
+		"display_name": "Hot Chocolate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:hotdogitem": {
+		"id": "pamhc2foodcore:hotdogitem",
+		"display_name": "Hot Dog",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 13,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:icecreamitem": {
+		"id": "pamhc2foodcore:icecreamitem",
+		"display_name": "Ice Cream",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:icecream/icecream",
+			"forge:icecream",
+			"forge:icecreams",
+			"forge:icecreams/icecream"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:jellybeansitem": {
+		"id": "pamhc2foodcore:jellybeansitem",
+		"display_name": "Jelly Beans",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:juiceritem": {
+		"id": "pamhc2foodcore:juiceritem",
+		"display_name": "Juicer",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_juicer",
+			"forge:tool_juicer/juicer"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:macncheeseitem": {
+		"id": "pamhc2foodcore:macncheeseitem",
+		"display_name": "Mac n Cheese",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:marshmellowsitem": {
+		"id": "pamhc2foodcore:marshmellowsitem",
+		"display_name": "Marshmellows",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:marshmellows",
+			"forge:marshmellows/marshmellows"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:mashedpotatoesitem": {
+		"id": "pamhc2foodcore:mashedpotatoesitem",
+		"display_name": "Mashed Potatoes",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:mayonaiseitem": {
+		"id": "pamhc2foodcore:mayonaiseitem",
+		"display_name": "Mayonnaise",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:condiments",
+			"forge:condiments/mayonaise"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:meatloafitem": {
+		"id": "pamhc2foodcore:meatloafitem",
+		"display_name": "Meatloaf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melondonutitem": {
+		"id": "pamhc2foodcore:melondonutitem",
+		"display_name": "Melon Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonjellyitem": {
+		"id": "pamhc2foodcore:melonjellyitem",
+		"display_name": "Melon Jelly",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:jellies/melonjelly",
+			"forge:jellies"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonjellytoastitem": {
+		"id": "pamhc2foodcore:melonjellytoastitem",
+		"display_name": "Melon Jelly Toast",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonjuiceitem": {
+		"id": "pamhc2foodcore:melonjuiceitem",
+		"display_name": "Melon Juice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:juices",
+			"forge:juices/melonjuice"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonmuffinitem": {
+		"id": "pamhc2foodcore:melonmuffinitem",
+		"display_name": "Melon Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonpopsicleitem": {
+		"id": "pamhc2foodcore:melonpopsicleitem",
+		"display_name": "Melon Popsicle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonsmoothieitem": {
+		"id": "pamhc2foodcore:melonsmoothieitem",
+		"display_name": "Melon Smoothie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:melonyogurtitem": {
+		"id": "pamhc2foodcore:melonyogurtitem",
+		"display_name": "Melon Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:mixingbowlitem": {
+		"id": "pamhc2foodcore:mixingbowlitem",
+		"display_name": "Mixing Bowl",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_mixingbowl/mixingbowl",
+			"forge:tool_mixingbowl"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:muttonjerkyitem": {
+		"id": "pamhc2foodcore:muttonjerkyitem",
+		"display_name": "Mutton Jerky",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:muttonpotpieitem": {
+		"id": "pamhc2foodcore:muttonpotpieitem",
+		"display_name": "Mutton Pot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:noodlesoupitem": {
+		"id": "pamhc2foodcore:noodlesoupitem",
+		"display_name": "Noodle Soup",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:p8juiceitem": {
+		"id": "pamhc2foodcore:p8juiceitem",
+		"display_name": "P8 Juice",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pastaitem": {
+		"id": "pamhc2foodcore:pastaitem",
+		"display_name": "Pasta",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pasta",
+			"forge:pasta/pasta"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pickledbeetsitem": {
+		"id": "pamhc2foodcore:pickledbeetsitem",
+		"display_name": "Pickled Beets",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:plaindonutitem": {
+		"id": "pamhc2foodcore:plaindonutitem",
+		"display_name": "Plain Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:porkjerkyitem": {
+		"id": "pamhc2foodcore:porkjerkyitem",
+		"display_name": "Pork Jerky",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:porkpotpieitem": {
+		"id": "pamhc2foodcore:porkpotpieitem",
+		"display_name": "Pork Pot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:potatochipsitem": {
+		"id": "pamhc2foodcore:potatochipsitem",
+		"display_name": "Potato Chips",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:potatosoupitem": {
+		"id": "pamhc2foodcore:potatosoupitem",
+		"display_name": "Potato Soup",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:potitem": {
+		"id": "pamhc2foodcore:potitem",
+		"display_name": "Pot",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_pot",
+			"forge:tool_pot/pot"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:potroastitem": {
+		"id": "pamhc2foodcore:potroastitem",
+		"display_name": "Pot Roast",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:powdereddonutitem": {
+		"id": "pamhc2foodcore:powdereddonutitem",
+		"display_name": "Powdered Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pumpkinbreaditem": {
+		"id": "pamhc2foodcore:pumpkinbreaditem",
+		"display_name": "Pumpkin Bread",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pumpkincheesecakeitem": {
+		"id": "pamhc2foodcore:pumpkincheesecakeitem",
+		"display_name": "Pumpkin Cheese Cake",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 12,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pumpkindonutitem": {
+		"id": "pamhc2foodcore:pumpkindonutitem",
+		"display_name": "Pumpkin Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 11,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pumpkinmuffinitem": {
+		"id": "pamhc2foodcore:pumpkinmuffinitem",
+		"display_name": "Pumpkin Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pumpkinsoupitem": {
+		"id": "pamhc2foodcore:pumpkinsoupitem",
+		"display_name": "Pumpkin Soup",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:pumpkinyogurtitem": {
+		"id": "pamhc2foodcore:pumpkinyogurtitem",
+		"display_name": "Pumpkin Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:rabbitjerkyitem": {
+		"id": "pamhc2foodcore:rabbitjerkyitem",
+		"display_name": "Rabbit Jerky",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:rabbitpotpieitem": {
+		"id": "pamhc2foodcore:rabbitpotpieitem",
+		"display_name": "Rabbit Pot Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:roastedsunflowerseedsitem": {
+		"id": "pamhc2foodcore:roastedsunflowerseedsitem",
+		"display_name": "Roasted Sunflower Seeds",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:rolleritem": {
+		"id": "pamhc2foodcore:rolleritem",
+		"display_name": "Roller",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_roller/roller",
+			"forge:tool_roller"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:saltitem": {
+		"id": "pamhc2foodcore:saltitem",
+		"display_name": "Salt",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:salt",
+			"forge:salt/salt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:saucepanitem": {
+		"id": "pamhc2foodcore:saucepanitem",
+		"display_name": "Saucepan",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_saucepan",
+			"forge:tool_saucepan/saucepan"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:scrambledeggitem": {
+		"id": "pamhc2foodcore:scrambledeggitem",
+		"display_name": "Scrambled Egg",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:scrambledegg",
+			"forge:scrambledegg/scrambledegg"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:skilletitem": {
+		"id": "pamhc2foodcore:skilletitem",
+		"display_name": "Skillet",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tool_skillet/skillet",
+			"forge:tool_skillet"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:smoresitem": {
+		"id": "pamhc2foodcore:smoresitem",
+		"display_name": "Smores",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:softpretzelitem": {
+		"id": "pamhc2foodcore:softpretzelitem",
+		"display_name": "Soft Pretzel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sprinklesdonutitem": {
+		"id": "pamhc2foodcore:sprinklesdonutitem",
+		"display_name": "Sprinkles Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 13,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:stewitem": {
+		"id": "pamhc2foodcore:stewitem",
+		"display_name": "Stew",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 15,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:stockitem": {
+		"id": "pamhc2foodcore:stockitem",
+		"display_name": "Stock",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:stock/stock",
+			"forge:stock"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sunflowerseedsitem": {
+		"id": "pamhc2foodcore:sunflowerseedsitem",
+		"display_name": "Sunflower Seeds",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants",
+			"forge:nuts",
+			"forge:nuts/sunflowerseeds",
+			"forge:flour_plants/sunflowerseeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberrydonutitem": {
+		"id": "pamhc2foodcore:sweetberrydonutitem",
+		"display_name": "Sweet Berry Donut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 10,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberryjellyitem": {
+		"id": "pamhc2foodcore:sweetberryjellyitem",
+		"display_name": "Sweet Berry Jelly",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:jellies/sweetberryjelly",
+			"forge:jellies"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberryjellytoastitem": {
+		"id": "pamhc2foodcore:sweetberryjellytoastitem",
+		"display_name": "Sweet Berry Jelly Toast",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 9,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberryjuiceitem": {
+		"id": "pamhc2foodcore:sweetberryjuiceitem",
+		"display_name": "Sweet Berry Juice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:juices",
+			"forge:juices/sweetberryjuice"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberrymuffinitem": {
+		"id": "pamhc2foodcore:sweetberrymuffinitem",
+		"display_name": "Sweet Berry Muffin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberrypieitem": {
+		"id": "pamhc2foodcore:sweetberrypieitem",
+		"display_name": "Sweet Berry Pie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 7,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberrypopsicleitem": {
+		"id": "pamhc2foodcore:sweetberrypopsicleitem",
+		"display_name": "Sweet Berry Popsicle",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 6,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberrysmoothieitem": {
+		"id": "pamhc2foodcore:sweetberrysmoothieitem",
+		"display_name": "Sweet Berry Smoothie",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:sweetberryyogurtitem": {
+		"id": "pamhc2foodcore:sweetberryyogurtitem",
+		"display_name": "Sweet Berry Yogurt",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:toastitem": {
+		"id": "pamhc2foodcore:toastitem",
+		"display_name": "Toast",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:toast",
+			"forge:toast/toast"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:trailmixitem": {
+		"id": "pamhc2foodcore:trailmixitem",
+		"display_name": "Trail Mix",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 8,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:vinegaritem": {
+		"id": "pamhc2foodcore:vinegaritem",
+		"display_name": "Vinegar",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vinegar/vinegar",
+			"forge:vinegar"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 4,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2foodcore:yogurtitem": {
+		"id": "pamhc2foodcore:yogurtitem",
+		"display_name": "Yogurt",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:yogurt",
+			"forge:yogurt/yogurt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 1.2,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	}
+}

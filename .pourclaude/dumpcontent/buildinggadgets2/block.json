@@ -1,0 +1,29 @@
+{
+	"buildinggadgets2:render_block": {
+		"id": "buildinggadgets2:render_block",
+		"display_name": "Render Block (DO NOT USE)",
+		"max_stack_size": null,
+		"tags": [
+			"mekanism:cardboard_blacklist",
+			"forge:relocation_not_supported"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"buildinggadgets2:template_manager": {
+		"id": "buildinggadgets2:template_manager",
+		"display_name": "Template Manager",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

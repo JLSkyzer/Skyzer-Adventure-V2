@@ -1,0 +1,1342 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "apotheosis"
+	group: "1002000000000000"
+	icon: "minecraft:enchanting_table"
+	id: "200C000000000000"
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Apotheosis transforms enchanting, gems, bosses, and spawners into something extraordinary."
+				""
+				"Beyond-limit enchantments, magical gem socketing, affix bosses, spawner control —"
+				"it's the most impactful combat progression mod in Skyzer."
+				""
+				"Master all four systems and you will be nearly unstoppable."
+			]
+			icon: "minecraft:enchanting_table"
+			id: "300C000000000001"
+			rewards: [{
+				id: "500C000000000001"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "400C000000000001"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "The Ancient Art of Enchanting"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300C000000000001"]
+			description: [
+				"The Enchanting Table is your gateway to magical power."
+				""
+				"Apotheosis enhances it dramatically — bookshelves can now be placed"
+				"in a 5×5 area at multiple heights to unlock stronger enchantments."
+				""
+				"Build one and start enchanting. Even basic Protection II helps early on."
+			]
+			id: "300C000000000002"
+			rewards: [
+				{
+					count: 8
+					id: "500C000000000002"
+					item: "minecraft:bookshelf"
+					type: "item"
+				}
+				{
+					id: "500C000000000003"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400C000000000002"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "Enchanting Table"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300C000000000002"]
+			description: [
+				"Apotheosis adds powerful bookshelf variants that unlock stronger enchantments."
+				""
+				"• Dusty Shelf: early upgrade, easy to craft"
+				"• Hellshelf: nether-tier, crafted from nether bricks and blaze rods"
+				"• Seashelf: ocean-tier, crafted from prismarine and heart of the sea"
+				"• Crystalline Shelf: end-tier, crafted from end stone and ender crystals"
+				""
+				"Place 8 Apotheosis shelves around your enchanting table to unlock enhanced enchants!"
+			]
+			id: "300C000000000003"
+			min_width: 300
+			rewards: [{
+				id: "500C000000000004"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 8L
+				id: "400C000000000003"
+				item: "apotheosis:stoneshelf"
+				type: "item"
+			}]
+			title: "Magical Bookshelves"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300C000000000002"]
+			description: [
+				"The Hellshelf is the first Apotheosis bookshelf you'll craft."
+				""
+				"Made from Nether Bricks and Blaze Rods, it provides high enchantability"
+				"even before you reach the ocean or the End."
+				""
+				"Place these as your primary shelves immediately after your first Nether trip."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000004"
+			optional: true
+			rewards: [{
+				id: "500C000000000005"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400C000000000004"
+				item: "apotheosis:hellshelf"
+				type: "item"
+			}]
+			title: "Hellshelf"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["300C000000000003"]
+			description: [
+				"The Seashelf is crafted from Prismarine Bricks and Heart of the Sea."
+				""
+				"It provides excellent enchantability — a mid-tier shelf upgrade after Ocean exploration."
+				""
+				"Farm Ocean Monuments for the prismarine you need."
+				"Elder Guardians drop the Heart of the Sea."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000005"
+			optional: true
+			rewards: [{
+				id: "500C000000000006"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400C000000000005"
+				item: "apotheosis:seashelf"
+				type: "item"
+			}]
+			title: "Seashelf"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["300C000000000003"]
+			description: [
+				"The Crystalline Shelf is the highest-tier Apotheosis bookshelf."
+				""
+				"Crafted from End Stone Bricks and Ender Crystals, a room filled with"
+				"Crystalline Shelves enables the most powerful enchantments possible."
+				""
+				"The ancient civilization's great enchanters worked in halls lined with these."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000006"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500C000000000007"
+					item: "apotheosis:crystal_seashelf"
+					type: "item"
+				}
+				{
+					id: "500C000000000008"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400C000000000006"
+				item: "apotheosis:crystal_seashelf"
+				type: "item"
+			}]
+			title: "Crystalline Shelf"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["300C000000000003"]
+			description: [
+				"With the right mix of Apotheosis shelves arranged in the 5×5 ring"
+				"around your enchanting table, you reach a much higher enchanting level."
+				""
+				"Higher enchanting level = more powerful options on every item."
+				"Try to build a dedicated enchanting room and fill it with your best shelves."
+				""
+				"A full Crystalline Shelf setup is the endgame target for your enchanting room."
+			]
+			id: "300C000000000007"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000009"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C00000000000A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "400C000000000007"
+				item: "apotheosis:crystal_seashelf"
+				type: "item"
+			}]
+			title: "Maximum Enchanting Power"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300C000000000002"]
+			description: [
+				"The Salvaging Table is one of Apotheosis's most essential utilities."
+				""
+				"Place any enchanted item in it to extract all its enchantments as books."
+				"The item is destroyed — but the enchantments are saved."
+				""
+				"Perfect for recycling affix item drops, extracting rare enchants from trash gear,"
+				"and keeping your enchantment book library stocked without grinding."
+			]
+			id: "300C000000000008"
+			rewards: [
+				{
+					count: 4
+					id: "500C00000000000B"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "500C00000000000C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400C000000000008"
+				item: "apotheosis:salvaging_table"
+				type: "item"
+			}]
+			title: "Salvaging Table"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			description: [
+				"A perfect sword combines the best available enchantments in one weapon."
+				""
+				"Target combination:"
+				"• Sharpness VI or VII"
+				"• Looting III"
+				"• Unbreaking IV"
+				"• Sweeping Edge III"
+				"• Fire Aspect II"
+				"• Mending I"
+				""
+				"The Apotheosis anvil never says 'Too Expensive!' — combine freely."
+			]
+			id: "300C00000000000D"
+			min_width: 300
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000011"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C000000000012"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "400C00000000000D"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "The Perfect Blade"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Full armor enchanted beyond vanilla limits is nearly impenetrable."
+				""
+				"Target for each piece:"
+				"• Protection V+ (or specialized protection per slot)"
+				"• Unbreaking IV"
+				"• Mending I"
+				"• Feather Falling IV on boots"
+				"• Thorns III on chestplate (optional)"
+				""
+				"A complete set transforms you into a walking fortress."
+			]
+			id: "300C00000000000E"
+			min_width: 300
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000013"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C000000000014"
+					type: "xp"
+					xp: 750
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "400C00000000000E"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_chestplate"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "The Perfect Armor"
+			x: 24.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["300C000000000007"]
+			description: [
+				"Apotheosis introduces a gem system that lets you socket magical gems into equipment."
+				""
+				"Gems drop from Apotheosis's affix bosses and high-tier dungeon chests."
+				"Each gem has a rarity tier: Common → Uncommon → Rare → Epic → Legendary."
+				""
+				"Even a Common gem can provide +5% max HP or +3% attack damage."
+				"Higher rarity gems provide dramatically stronger bonuses."
+			]
+			id: "300C000000000010"
+			rewards: [{
+				id: "500C000000000017"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400C000000000010"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			title: "The Gem System"
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["300C000000000010"]
+			description: [
+				"To socket a gem, use a Vial of Socketing — a crafted consumable"
+				"that opens a gem slot in a piece of equipment."
+				""
+				"Combine the Vial with your item to add a slot, then combine the gem"
+				"with the slotted item to insert it."
+				""
+				"Each piece of equipment can hold up to 3 gem slots."
+				"Use the Vial of Extraction to remove a gem without destroying it."
+			]
+			id: "300C000000000011"
+			rewards: [{
+				id: "500C000000000018"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "400C000000000011"
+				item: "apotheosis:sigil_of_socketing"
+				type: "item"
+			}]
+			title: "Socketing Gems"
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["300C000000000011"]
+			description: [
+				"Uncommon gems are a notable step up from Common gems."
+				""
+				"They drop from Uncommon-tier Apotheosis affix mobs (green glow) or dungeon chests."
+				""
+				"Even one Uncommon gem in a weapon can grant +10% attack damage"
+				"or an on-hit effect like weakness or poison."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000012"
+			optional: true
+			rewards: [{
+				id: "500C000000000019"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400C000000000012"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 16.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300C000000000012"]
+			description: [
+				"Rare gems significantly boost your stats — worth hunting specifically for."
+				""
+				"Farm Rare-tier Apotheosis bosses (blue glow) to increase your chances."
+				"Three Rare gems in one armor piece can provide +20-30% max HP."
+				""
+				"The Rare tier is where gem socketing starts to feel truly impactful."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000013"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000001A"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C00000000001B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400C000000000013"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 20.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300C000000000013"]
+			description: [
+				"Epic gems are late-game power gems with massive stat bonuses."
+				""
+				"They only drop from Epic-tier (purple glow) or higher Apotheosis bosses."
+				"An Epic gem might grant +25% crit chance, +30% attack speed, or +40 max HP."
+				""
+				"These bonuses are comparable to a full set of enchantments on a single gem."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000014"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000001C"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C00000000001D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400C000000000014"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 24.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300C000000000014"]
+			description: [
+				"Legendary gems are the rarest and most powerful gems in Apotheosis."
+				""
+				"They only drop from Legendary-tier bosses (orange glow) — among the hardest enemies"
+				"in the overworld short of endgame bosses."
+				""
+				"A Legendary gem can provide unique stat bonuses, on-kill effects,"
+				"or conditional multipliers that no other item in the game can provide."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000015"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000001E"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C00000000001F"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [{
+				id: "400C000000000015"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 28.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300C000000000011"]
+			description: [
+				"A fully socketed weapon has all three gem slots filled with gems."
+				""
+				"Use additional Vials of Socketing to add the second and third slots."
+				"Target Epic or Legendary gems for all three slots."
+				""
+				"A Sharpness VII sword with three Epic gems and Headcleave II"
+				"is one of the most powerful weapons at mid-game progression."
+			]
+			id: "300C000000000016"
+			rewards: [{
+				id: "500C000000000020"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				count: 3L
+				id: "400C000000000016"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			title: "Fully Socketed Weapon"
+			x: 20.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["300C000000000016"]
+			description: [
+				"Socket gems into all four armor pieces for maximum protection."
+				""
+				"Defensive gem strategy:"
+				"• HP-boosting gems on chestplate and leggings"
+				"• Armor-rating gems on helmet and boots"
+				"• Or focus all slots on one defensive stat you need most"
+				""
+				"Fully socketed armor + Protection V+ = near-immunity to basic mobs."
+			]
+			id: "300C000000000017"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000021"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C000000000022"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400C000000000017"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			title: "Fully Socketed Armor"
+			x: 24.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["300C000000000017"]
+			description: [
+				"You have mastered the Apotheosis gem system."
+				""
+				"Your socketed weapon and armor set rivals anything the ancient civilization forged."
+				"The combination of beyond-limit enchantments and socketed gems makes you"
+				"far stronger than any vanilla-geared player could ever be."
+				""
+				"Now turn your attention to the affix boss system and spawner control."
+			]
+			id: "300C000000000018"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000023"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C000000000024"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "400C000000000018"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			title: "§5Gem Master"
+			x: 28.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["300C000000000007"]
+			description: [
+				"Apotheosis adds 'affixes' — magical modifiers — to natural mob spawns."
+				""
+				"Affixed mobs glow with a colored outline indicating their rarity tier:"
+				"White = Common • Green = Uncommon • Blue = Rare"
+				"Purple = Epic • Orange = Legendary • Red = Ancient"
+				""
+				"Kill your first affix mob. Notice the glow color and look at their improved stats."
+			]
+			id: "300C000000000019"
+			min_width: 300
+			rewards: [{
+				id: "500C000000000025"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C000000000019"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Affix Mobs"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C000000000019"]
+			description: [
+				"Uncommon-tier mobs (green glow) are stronger than Common affix mobs."
+				""
+				"They have one additional modifier — things like increased speed, fire resistance,"
+				"poison on hit, or regeneration."
+				""
+				"They drop Uncommon-tier gems and affix items. Kill 5 to get familiar with them."
+			]
+			id: "300C00000000001A"
+			rewards: [{
+				id: "500C000000000026"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C00000000001A"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Uncommon Enemies"
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C00000000001A"]
+			description: [
+				"Rare-tier mobs (blue glow) are significantly more dangerous."
+				""
+				"They may have: 'Wither on hit', 'Knockback immune', 'Projectile reflecting',"
+				"'Speed III', 'Regeneration II', or even 'Teleportation'."
+				""
+				"Kill 3 Rare affix mobs — they reliably drop Rare gems and affix items,"
+				"making them worth hunting specifically for gear upgrades."
+			]
+			id: "300C00000000001B"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000027"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C000000000028"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C00000000001B"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Rare Enemies"
+			x: 20.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C00000000001B"]
+			description: [
+				"Epic-tier mobs (purple glow) are boss-level threats."
+				""
+				"They have 2–4 powerful modifiers and dramatically boosted HP and damage output."
+				"Fighting an Epic mob alone without proper gear will get you killed quickly."
+				""
+				"Prepare potions, full enchanted armor, and a strong weapon."
+				"They drop Epic gems and high-tier affix items reliably."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C00000000001C"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000029"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C00000000002A"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C00000000001C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C00000000001B"]
+			description: [
+				"Legendary-tier mobs (orange glow) are among the most dangerous enemies"
+				"in the overworld outside of dedicated boss arenas."
+				""
+				"They can kill a diamond-armored player in a few hits if not prepared."
+				"Full enchanted armor (Prot V+), socketed gems, and potions are mandatory."
+				""
+				"The reward is worth the risk — Legendary gems and top-tier affix items drop here."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C00000000001D"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000002B"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C00000000002C"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C00000000001D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 28.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C00000000001A"]
+			description: [
+				"Apotheosis affix mobs drop 'affix items' — weapons and armor with random"
+				"magical attributes baked in."
+				""
+				"An affix weapon might deal bonus Fire damage, give Speed on kill,"
+				"regenerate HP on hit, or reflect damage back at attackers."
+				""
+				"Every affix item is unique — treat every drop as a potential upgrade."
+			]
+			id: "300C00000000001E"
+			rewards: [{
+				id: "500C00000000002D"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400C00000000001E"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			title: "Affix Items"
+			x: 16.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["300C00000000001E"]
+			description: [
+				"Rare-tier affix items have stronger affixes, sometimes with 2 modifiers."
+				""
+				"A Rare affix sword might deal +20% damage to undead, apply Poison on hit,"
+				"and give +5% attack speed."
+				""
+				"Use the Salvaging Table on weak affix items to recover their enchantments —"
+				"never throw away an affix item without checking it first."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C00000000001F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000002E"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C00000000002F"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400C00000000001F"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["300C00000000001F"]
+			description: [
+				"Epic-tier affix items have 2–3 powerful affixes — often competing with"
+				"hand-crafted gear at the same progression stage."
+				""
+				"An Epic chestplate might provide +30% max HP, +15% damage reduction,"
+				"and reflect 10% of melee damage as magic."
+				""
+				"When you find an Epic affix item that fits your build, use it."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000020"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000030"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C000000000031"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				id: "400C000000000020"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["300C000000000020"]
+			description: [
+				"Legendary affix items are the most powerful randomly generated equipment"
+				"in Apotheosis — and among the best items in Skyzer outside of crafted endgame gear."
+				""
+				"A Legendary weapon can outperform many crafted items for several hours of gameplay."
+				""
+				"Don't salvage a Legendary until you have a clear upgrade."
+				"They are extremely rare drops even from Legendary-tier mobs."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000021"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000032"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C000000000033"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				id: "400C000000000021"
+				item: "apotheosis:gem"
+				type: "item"
+			}]
+			x: 28.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["300C00000000001B"]
+			description: [
+				"Apotheosis's affix bosses drop Boss Hearts when killed."
+				""
+				"Consuming a Boss Heart permanently increases your maximum HP."
+				"Kill 10 Rare+ affix bosses to collect enough Hearts for a meaningful HP boost."
+				""
+				"Boss Hearts are one of the most efficient ways to increase survivability"
+				"before you unlock Scaling Health's full system or Mekanism armor."
+			]
+			id: "300C000000000022"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000034"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C000000000035"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C000000000022"
+				type: "kill"
+				value: 10L
+			}]
+			title: "Boss Hunter"
+			x: 32.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C000000000022"]
+			description: [
+				"Ancient-tier mobs (red glow) are the rarest and most fearsome affix enemies."
+				""
+				"They appear rarely in the world and carry the most extreme modifier combinations."
+				"Even late-game geared players should be cautious when encountering one."
+				""
+				"The reward: the highest drop rate for Legendary and Mythic tier gems and items."
+				"Seek them out whenever you spot one — don't run away."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000023"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000036"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "500C000000000037"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400C000000000023"
+				type: "kill"
+				value: 1L
+			}]
+			x: 36.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["300C000000000008"]
+			description: [
+				"Apotheosis completely revamps the spawner system."
+				""
+				"Spawners can now be:"
+				"• Picked up with a Silk Touch III pickaxe"
+				"• Modified to spawn different mob types using Spawn Eggs"
+				"• Upgraded to spawn faster, with higher cap, and larger range"
+				"• Placed anywhere in your base for automated farms"
+				""
+				"Find a spawner in a dungeon, mineshaft, or Apotheosis structure to start."
+			]
+			id: "300C000000000024"
+			min_width: 300
+			rewards: [{
+				id: "500C000000000038"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400C000000000024"
+				item: "minecraft:spawner"
+				type: "item"
+			}]
+			title: "Spawner Found"
+			x: 8.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["300C000000000024"]
+			description: [
+				"The 'Capturing' enchantment lets you collect Spawn Eggs from killed mobs."
+				""
+				"Apply Capturing to a sword — when you kill a mob, it has a % chance"
+				"to drop its corresponding Spawn Egg."
+				""
+				"Use these eggs to change your spawner's mob type."
+				"Capturing III on a weapon gives the best drop rate."
+			]
+			id: "300C000000000025"
+			rewards: [{
+				id: "500C000000000039"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400C000000000025"
+				item: "minecraft:enchanted_book"
+				type: "item"
+			}]
+			title: "Capturing Enchantment"
+			x: 12.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["300C000000000025"]
+			description: [
+				"To change a spawner's mob type, simply open it (right-click) and"
+				"place a Spawn Egg in its GUI slot."
+				""
+				"Convert a dungeon Skeleton Spawner into a Blaze Spawner for nether-free blaze rods."
+				"Or convert it to a Zombie Spawner for easy XP and rotten flesh."
+				""
+				"Mob type changes are permanent until you change the egg again."
+			]
+			id: "300C000000000026"
+			rewards: [{
+				id: "500C00000000003A"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "400C000000000026"
+				item: "minecraft:spawner"
+				type: "item"
+			}]
+			title: "Spawner Modification"
+			x: 16.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["300C000000000026"]
+			description: [
+				"Apotheosis spawners can be upgraded with special items applied in their GUI."
+				""
+				"Available upgrades include:"
+				"• Spawn Range Increase — targets more of the room"
+				"• Spawn Delay Reduction — spawns faster"
+				"• Max Nearby Entity Increase — allows more mobs at once"
+				"• Player Range Increase — activates from farther away"
+				""
+				"A fully upgraded spawner produces mobs at an industrial rate."
+			]
+			id: "300C000000000027"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000003B"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500C00000000003C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400C000000000027"
+				item: "minecraft:spawner"
+				type: "item"
+			}]
+			title: "Spawner Upgrades"
+			x: 20.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["300C000000000027"]
+			description: [
+				"An automated spawner farm pairs a modified, upgraded spawner with"
+				"a killing mechanism — fans pushing mobs into blades, lava blades, etc."
+				""
+				"The farm generates XP and drops continuously and passively."
+				"Route the XP into Create's Enchantment Industry for a never-ending enchant supply."
+				""
+				"This is one of the most powerful passive systems in all of Skyzer."
+			]
+			id: "300C000000000028"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C00000000003D"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500C00000000003E"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "400C000000000028"
+				item: "minecraft:spawner"
+				type: "item"
+			}]
+			title: "Spawner Farm"
+			x: 24.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["300C000000000008"]
+			description: [
+				"Apotheosis enhances vanilla potion brewing with extended and amplified options."
+				""
+				"Redstone doubles the duration of potions — far beyond vanilla extension."
+				"Glowstone amplifies the effect level — allowing Strength II, Speed II, etc."
+				""
+				"Always brew in bulk using a Create Deployer automated brewing setup"
+				"to keep your potion stocks high before major boss fights."
+			]
+			id: "300C00000000002E"
+			rewards: [{
+				id: "500C000000000044"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400C00000000002E"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Enhanced Potions"
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["300C00000000002E"]
+			description: [
+				"Strength II potions double your melee damage for the duration."
+				"Regeneration II potions heal faster than any passive recovery."
+				""
+				"Combined with Apotheosis's unique enchantments and gem bonuses,"
+				"a well-stocked potion inventory can carry you through boss fights"
+				"that would otherwise be impossible at your gear level."
+				""
+				"Build a potion stockpile before any major boss attempt."
+			]
+			id: "300C00000000002F"
+			rewards: [{
+				id: "500C000000000045"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				count: 16L
+				id: "400C00000000002F"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Potion Stockpile"
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["300C00000000002F"]
+			description: [
+				"Splash and Lingering potions add area-effect utility to combat."
+				""
+				"Lingering Weakness thrown at a group of mobs reduces their damage output"
+				"while Lingering Regeneration heals you and any allies in the area."
+				""
+				"A lingering Strength II potion in a dungeon corridor can clear rooms safely."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300C000000000030"
+			optional: true
+			rewards: [{
+				id: "500C000000000046"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400C000000000030"
+				item: "minecraft:lingering_potion"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"300C000000000018"
+				"300C000000000022"
+				"300C000000000028"
+			]
+			description: [
+				"The ultimate Apotheosis load-out combines all mastered systems:"
+				""
+				"• Weapon: Sharpness VII, Life Steal III, Headcleave II, Execute IV, Looting III"
+				"• Armor: Protection VI+ on all pieces, Unbreaking IV, Mending"
+				"• Gems: Epic or Legendary gems in all weapon and armor slots"
+				"• Spawner Farm: generating unlimited XP and drops passively"
+				"• Boss Hearts consumed: permanent HP increase secured"
+				""
+				"With this combination, you can challenge any non-endgame boss in Skyzer."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "300C000000000033"
+			min_width: 350
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000047"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "500C000000000048"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "400C000000000033"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Ultimate Equipment"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300C000000000033"]
+			description: [
+				"You have mastered every system Apotheosis offers."
+				""
+				"From your first enchanting table to beyond-limit enchantments,"
+				"gem socketing, affix boss hunting, spawner control, and unique combat spells —"
+				"you have resurrected the ancient civilization's mastery of magical enhancement."
+				""
+				"Your knowledge and gear are ready for the next pillar of progression."
+				"The realms of Botania and Mekanism await."
+			]
+			icon: "minecraft:enchanting_table"
+			id: "300C000000000034"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500C000000000049"
+					table_id: 720575940379279365L
+					type: "random"
+				}
+				{
+					id: "500C00000000004A"
+					type: "xp"
+					xp: 6000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "400C000000000034"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "§6Grand Enchanter"
+			x: 36.0d
+			y: 0.0d
+		}
+	]
+	title: "§6✦ Apotheosis: Enchanting Mastery"
+}

@@ -1,0 +1,836 @@
+{
+	"waystones:warp_dust": {
+		"id": "waystones:warp_dust",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:warp_dust",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			}
+		]
+	},
+	"waystones:sharestone": {
+		"id": "waystones:sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			[],
+			{
+				"item": "waystones:warp_stone"
+			},
+			[],
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"waystones:warp_stone": {
+		"id": "waystones:warp_stone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:warp_stone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"tag": "balm:emeralds"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			}
+		]
+	},
+	"waystones:black_sharestone": {
+		"id": "waystones:black_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:black_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:black_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:gray_sharestone": {
+		"id": "waystones:gray_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:gray_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:gray_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:pink_sharestone": {
+		"id": "waystones:pink_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:pink_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:pink_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:portstone": {
+		"id": "waystones:portstone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:portstone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			[],
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:polished_andesite"
+			},
+			{
+				"item": "minecraft:polished_andesite"
+			},
+			{
+				"item": "minecraft:polished_andesite"
+			}
+		]
+	},
+	"waystones:brown_sharestone": {
+		"id": "waystones:brown_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:brown_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:brown_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:orange_sharestone": {
+		"id": "waystones:orange_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:orange_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:orange_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:end_stone_waystone": {
+		"id": "waystones:end_stone_waystone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:end_stone_waystone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:end_stone_bricks"
+			},
+			[],
+			{
+				"item": "minecraft:end_stone_bricks"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:end_stone_bricks"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"waystones:warp_scroll": {
+		"id": "waystones:warp_scroll",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:warp_scroll",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"tag": "balm:purple_dyes"
+			},
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	},
+	"waystones:blue_sharestone": {
+		"id": "waystones:blue_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:blue_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:blue_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:purple_sharestone": {
+		"id": "waystones:purple_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:purple_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:purple_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:cyan_sharestone": {
+		"id": "waystones:cyan_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:cyan_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:cyan_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:sandy_waystone": {
+		"id": "waystones:sandy_waystone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:sandy_waystone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:chiseled_sandstone"
+			},
+			[],
+			{
+				"item": "minecraft:chiseled_sandstone"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:chiseled_sandstone"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"waystones:white_sharestone": {
+		"id": "waystones:white_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:white_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:white_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:attuned_shard": {
+		"id": "waystones:attuned_shard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:attuned_shard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "waystones:warp_dust"
+			}
+		]
+	},
+	"waystones:mossy_waystone": {
+		"id": "waystones:mossy_waystone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:mossy_waystone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:mossy_stone_bricks"
+			},
+			[],
+			{
+				"item": "minecraft:mossy_stone_bricks"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:mossy_stone_bricks"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"waystones:light_blue_sharestone": {
+		"id": "waystones:light_blue_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:light_blue_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:light_blue_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:clear_sharestone": {
+		"id": "waystones:clear_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:bone_meal"
+			},
+			{
+				"tag": "waystones:dyed_sharestone"
+			}
+		]
+	},
+	"waystones:waystone": {
+		"id": "waystones:waystone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:waystone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			[],
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"waystones:magenta_sharestone": {
+		"id": "waystones:magenta_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:magenta_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:magenta_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:return_scroll": {
+		"id": "waystones:return_scroll",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:return_scroll",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"tag": "balm:purple_dyes"
+			},
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	},
+	"waystones:bound_scroll": {
+		"id": "waystones:bound_scroll",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:bound_scroll",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "balm:purple_dyes"
+			},
+			{
+				"tag": "balm:purple_dyes"
+			},
+			{
+				"tag": "balm:purple_dyes"
+			},
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"tag": "balm:gold_nuggets"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	},
+	"waystones:lime_sharestone": {
+		"id": "waystones:lime_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:lime_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:lime_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:crumbling_attuned_shard": {
+		"id": "waystones:crumbling_attuned_shard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:crumbling_attuned_shard",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			}
+		]
+	},
+	"waystones:deepslate_waystone": {
+		"id": "waystones:deepslate_waystone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:deepslate_waystone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:deepslate"
+			},
+			[],
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	},
+	"waystones:red_sharestone": {
+		"id": "waystones:red_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:red_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:red_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:mossy_waystone_convert": {
+		"id": "waystones:mossy_waystone_convert",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:mossy_waystone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "waystones:waystone"
+			},
+			{
+				"item": "minecraft:vine"
+			},
+			{
+				"item": "minecraft:vine"
+			},
+			{
+				"item": "minecraft:vine"
+			}
+		]
+	},
+	"waystones:yellow_sharestone": {
+		"id": "waystones:yellow_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:yellow_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:yellow_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:light_gray_sharestone": {
+		"id": "waystones:light_gray_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:light_gray_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:light_gray_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:green_sharestone": {
+		"id": "waystones:green_sharestone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:green_sharestone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "balm:green_dyes"
+			},
+			{
+				"tag": "waystones:sharestone"
+			}
+		]
+	},
+	"waystones:warp_plate": {
+		"id": "waystones:warp_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:warp_plate",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "waystones:warp_dust"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			}
+		]
+	},
+	"waystones:blackstone_waystone": {
+		"id": "waystones:blackstone_waystone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "waystones:blackstone_waystone",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:blackstone"
+			},
+			[],
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "waystones:warp_stone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:obsidian"
+			}
+		]
+	}
+}

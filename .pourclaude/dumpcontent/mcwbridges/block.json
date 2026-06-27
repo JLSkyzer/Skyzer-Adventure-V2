@@ -1,0 +1,2963 @@
+{
+	"mcwbridges:acacia_bridge_pier": {
+		"id": "mcwbridges:acacia_bridge_pier",
+		"display_name": "Acacia Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:acacia_log_bridge_middle": {
+		"id": "mcwbridges:acacia_log_bridge_middle",
+		"display_name": "Acacia Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:acacia_log_bridge_stair": {
+		"id": "mcwbridges:acacia_log_bridge_stair",
+		"display_name": "Acacia Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:acacia_rail_bridge": {
+		"id": "mcwbridges:acacia_rail_bridge",
+		"display_name": "Acacia Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:acacia_rope_bridge_stair": {
+		"id": "mcwbridges:acacia_rope_bridge_stair",
+		"display_name": "Rope Acacia Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:andesite_bridge": {
+		"id": "mcwbridges:andesite_bridge",
+		"display_name": "Andesite Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:andesite_bridge_pier": {
+		"id": "mcwbridges:andesite_bridge_pier",
+		"display_name": "Andesite Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:andesite_bridge_stair": {
+		"id": "mcwbridges:andesite_bridge_stair",
+		"display_name": "Andesite Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:asian_red_bridge": {
+		"id": "mcwbridges:asian_red_bridge",
+		"display_name": "Asian Red Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:special_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:asian_red_bridge_pier": {
+		"id": "mcwbridges:asian_red_bridge_pier",
+		"display_name": "Asian Red Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:wooden_piers",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:asian_red_bridge_stair": {
+		"id": "mcwbridges:asian_red_bridge_stair",
+		"display_name": "Asian Red Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_andesite_bridge": {
+		"id": "mcwbridges:balustrade_andesite_bridge",
+		"display_name": "Balustrade Andesite Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_blackstone_bridge": {
+		"id": "mcwbridges:balustrade_blackstone_bridge",
+		"display_name": "Balustrade Blackstone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_bricks_bridge": {
+		"id": "mcwbridges:balustrade_bricks_bridge",
+		"display_name": "Balustrade Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_cobblestone_bridge": {
+		"id": "mcwbridges:balustrade_cobblestone_bridge",
+		"display_name": "Balustrade Cobblestone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_deepslate_bricks_bridge": {
+		"id": "mcwbridges:balustrade_deepslate_bricks_bridge",
+		"display_name": "Balustrade Deepslate Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_deepslate_tiles_bridge": {
+		"id": "mcwbridges:balustrade_deepslate_tiles_bridge",
+		"display_name": "Balustrade Deepslate Tiles Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_diorite_bridge": {
+		"id": "mcwbridges:balustrade_diorite_bridge",
+		"display_name": "Balustrade Diorite Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_end_stone_bricks_bridge": {
+		"id": "mcwbridges:balustrade_end_stone_bricks_bridge",
+		"display_name": "Balustrade End Stone Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_granite_bridge": {
+		"id": "mcwbridges:balustrade_granite_bridge",
+		"display_name": "Balustrade Granite Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_mossy_cobblestone_bridge": {
+		"id": "mcwbridges:balustrade_mossy_cobblestone_bridge",
+		"display_name": "Balustrade Mossy Cobblestone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_mossy_stone_bricks_bridge": {
+		"id": "mcwbridges:balustrade_mossy_stone_bricks_bridge",
+		"display_name": "Balustrade Mossy Stone Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_mud_bricks_bridge": {
+		"id": "mcwbridges:balustrade_mud_bricks_bridge",
+		"display_name": "Balustrade Mud Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_nether_bricks_bridge": {
+		"id": "mcwbridges:balustrade_nether_bricks_bridge",
+		"display_name": "Balustrade Nether Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_orange_sandstone_bridge": {
+		"id": "mcwbridges:balustrade_orange_sandstone_bridge",
+		"display_name": "Balustrade Red Sandstone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_prismarine_bricks_bridge": {
+		"id": "mcwbridges:balustrade_prismarine_bricks_bridge",
+		"display_name": "Balustrade Prismarine Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_sandstone_bridge": {
+		"id": "mcwbridges:balustrade_sandstone_bridge",
+		"display_name": "Balustrade Sandstone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:balustrade_stone_bricks_bridge": {
+		"id": "mcwbridges:balustrade_stone_bricks_bridge",
+		"display_name": "Balustrade Stone Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:bamboo_bridge": {
+		"id": "mcwbridges:bamboo_bridge",
+		"display_name": "Bamboo Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:bamboo_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:bamboo_bridge_pier": {
+		"id": "mcwbridges:bamboo_bridge_pier",
+		"display_name": "Bamboo Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"mcwbridges:bamboo_piers",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:bamboo_bridge_stair": {
+		"id": "mcwbridges:bamboo_bridge_stair",
+		"display_name": "Bamboo Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"mcwbridges:bamboo_stairs",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:birch_bridge_pier": {
+		"id": "mcwbridges:birch_bridge_pier",
+		"display_name": "Birch Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:birch_log_bridge_middle": {
+		"id": "mcwbridges:birch_log_bridge_middle",
+		"display_name": "Birch Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:birch_log_bridge_stair": {
+		"id": "mcwbridges:birch_log_bridge_stair",
+		"display_name": "Birch Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:birch_rail_bridge": {
+		"id": "mcwbridges:birch_rail_bridge",
+		"display_name": "Birch Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:birch_rope_bridge_stair": {
+		"id": "mcwbridges:birch_rope_bridge_stair",
+		"display_name": "Rope Birch Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:blackstone_bridge": {
+		"id": "mcwbridges:blackstone_bridge",
+		"display_name": "Blackstone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:blackstone_bridge_pier": {
+		"id": "mcwbridges:blackstone_bridge_pier",
+		"display_name": "Blackstone Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:blackstone_bridge_stair": {
+		"id": "mcwbridges:blackstone_bridge_stair",
+		"display_name": "Blackstone Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:brick_bridge": {
+		"id": "mcwbridges:brick_bridge",
+		"display_name": "Brick Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:brick_bridge_pier": {
+		"id": "mcwbridges:brick_bridge_pier",
+		"display_name": "Brick Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:brick_bridge_stair": {
+		"id": "mcwbridges:brick_bridge_stair",
+		"display_name": "Brick Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:bridge_lantern": {
+		"id": "mcwbridges:bridge_lantern",
+		"display_name": "Bridge Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:bridge_lights"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:bridge_torch": {
+		"id": "mcwbridges:bridge_torch",
+		"display_name": "Bridge Torch",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:bridge_lights"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cherry_bridge_pier": {
+		"id": "mcwbridges:cherry_bridge_pier",
+		"display_name": "Cherry Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cherry_log_bridge_middle": {
+		"id": "mcwbridges:cherry_log_bridge_middle",
+		"display_name": "Cherry Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cherry_log_bridge_stair": {
+		"id": "mcwbridges:cherry_log_bridge_stair",
+		"display_name": "Cherry Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cherry_rail_bridge": {
+		"id": "mcwbridges:cherry_rail_bridge",
+		"display_name": "Cherry Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cherry_rope_bridge_stair": {
+		"id": "mcwbridges:cherry_rope_bridge_stair",
+		"display_name": "Rope Cherry Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cobblestone_bridge": {
+		"id": "mcwbridges:cobblestone_bridge",
+		"display_name": "Cobblestone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cobblestone_bridge_pier": {
+		"id": "mcwbridges:cobblestone_bridge_pier",
+		"display_name": "Cobblestone Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:cobblestone_bridge_stair": {
+		"id": "mcwbridges:cobblestone_bridge_stair",
+		"display_name": "Cobblestone Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:crimson_bridge_pier": {
+		"id": "mcwbridges:crimson_bridge_pier",
+		"display_name": "Crimson Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:crimson_log_bridge_middle": {
+		"id": "mcwbridges:crimson_log_bridge_middle",
+		"display_name": "Crimson Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:crimson_log_bridge_stair": {
+		"id": "mcwbridges:crimson_log_bridge_stair",
+		"display_name": "Crimson Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:crimson_rail_bridge": {
+		"id": "mcwbridges:crimson_rail_bridge",
+		"display_name": "Crimson Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:crimson_rope_bridge_stair": {
+		"id": "mcwbridges:crimson_rope_bridge_stair",
+		"display_name": "Rope Crimson Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dark_oak_bridge_pier": {
+		"id": "mcwbridges:dark_oak_bridge_pier",
+		"display_name": "Dark Oak Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dark_oak_log_bridge_middle": {
+		"id": "mcwbridges:dark_oak_log_bridge_middle",
+		"display_name": "Dark Oak Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dark_oak_log_bridge_stair": {
+		"id": "mcwbridges:dark_oak_log_bridge_stair",
+		"display_name": "Dark Oak Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dark_oak_rail_bridge": {
+		"id": "mcwbridges:dark_oak_rail_bridge",
+		"display_name": "Dark Oak Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dark_oak_rope_bridge_stair": {
+		"id": "mcwbridges:dark_oak_rope_bridge_stair",
+		"display_name": "Rope Dark Oak Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:deepslate_brick_bridge": {
+		"id": "mcwbridges:deepslate_brick_bridge",
+		"display_name": "Deepslate Brick Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:deepslate_brick_bridge_pier": {
+		"id": "mcwbridges:deepslate_brick_bridge_pier",
+		"display_name": "Deepslate Brick Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:deepslate_brick_bridge_stair": {
+		"id": "mcwbridges:deepslate_brick_bridge_stair",
+		"display_name": "Deepslate Brick Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:deepslate_tile_bridge": {
+		"id": "mcwbridges:deepslate_tile_bridge",
+		"display_name": "Deepslate Tile Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:deepslate_tile_bridge_pier": {
+		"id": "mcwbridges:deepslate_tile_bridge_pier",
+		"display_name": "Deepslate Tile Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:deepslate_tile_bridge_stair": {
+		"id": "mcwbridges:deepslate_tile_bridge_stair",
+		"display_name": "Deepslate Tile Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:diorite_bridge": {
+		"id": "mcwbridges:diorite_bridge",
+		"display_name": "Diorite Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:diorite_bridge_pier": {
+		"id": "mcwbridges:diorite_bridge_pier",
+		"display_name": "Diorite Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:diorite_bridge_stair": {
+		"id": "mcwbridges:diorite_bridge_stair",
+		"display_name": "Diorite Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dry_bamboo_bridge": {
+		"id": "mcwbridges:dry_bamboo_bridge",
+		"display_name": "Dry Bamboo Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:bamboo_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dry_bamboo_bridge_pier": {
+		"id": "mcwbridges:dry_bamboo_bridge_pier",
+		"display_name": "Dry Bamboo Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"mcwbridges:bamboo_piers",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:dry_bamboo_bridge_stair": {
+		"id": "mcwbridges:dry_bamboo_bridge_stair",
+		"display_name": "Dry Bamboo Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"mcwbridges:bamboo_stairs",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:end_stone_bricks_bridge": {
+		"id": "mcwbridges:end_stone_bricks_bridge",
+		"display_name": "End Stone Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:end_stone_bricks_bridge_pier": {
+		"id": "mcwbridges:end_stone_bricks_bridge_pier",
+		"display_name": "End Stone Bricks Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:end_stone_bricks_bridge_stair": {
+		"id": "mcwbridges:end_stone_bricks_bridge_stair",
+		"display_name": "End Stone Bricks Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:glass_bridge": {
+		"id": "mcwbridges:glass_bridge",
+		"display_name": "Glass Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"mcwbridges:glass_bridges",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:glass_bridge_pier": {
+		"id": "mcwbridges:glass_bridge_pier",
+		"display_name": "Glass Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:glass_bridge_stair": {
+		"id": "mcwbridges:glass_bridge_stair",
+		"display_name": "Glass Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:granite_bridge": {
+		"id": "mcwbridges:granite_bridge",
+		"display_name": "Granite Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:granite_bridge_pier": {
+		"id": "mcwbridges:granite_bridge_pier",
+		"display_name": "Granite Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:granite_bridge_stair": {
+		"id": "mcwbridges:granite_bridge_stair",
+		"display_name": "Granite Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:iron_bridge": {
+		"id": "mcwbridges:iron_bridge",
+		"display_name": "Iron Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:metal_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:iron_bridge_pier": {
+		"id": "mcwbridges:iron_bridge_pier",
+		"display_name": "Iron Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:iron_bridge_stair": {
+		"id": "mcwbridges:iron_bridge_stair",
+		"display_name": "Iron Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:jungle_bridge_pier": {
+		"id": "mcwbridges:jungle_bridge_pier",
+		"display_name": "Jungle Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:jungle_log_bridge_middle": {
+		"id": "mcwbridges:jungle_log_bridge_middle",
+		"display_name": "Jungle Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:jungle_log_bridge_stair": {
+		"id": "mcwbridges:jungle_log_bridge_stair",
+		"display_name": "Jungle Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:jungle_rail_bridge": {
+		"id": "mcwbridges:jungle_rail_bridge",
+		"display_name": "Jungle Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:jungle_rope_bridge_stair": {
+		"id": "mcwbridges:jungle_rope_bridge_stair",
+		"display_name": "Rope Jungle Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mangrove_bridge_pier": {
+		"id": "mcwbridges:mangrove_bridge_pier",
+		"display_name": "Mangrove Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mangrove_log_bridge_middle": {
+		"id": "mcwbridges:mangrove_log_bridge_middle",
+		"display_name": "Mangrove Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mangrove_log_bridge_stair": {
+		"id": "mcwbridges:mangrove_log_bridge_stair",
+		"display_name": "Mangrove Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mangrove_rail_bridge": {
+		"id": "mcwbridges:mangrove_rail_bridge",
+		"display_name": "Mangrove Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mangrove_rope_bridge_stair": {
+		"id": "mcwbridges:mangrove_rope_bridge_stair",
+		"display_name": "Rope Mangrove Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mossy_cobblestone_bridge": {
+		"id": "mcwbridges:mossy_cobblestone_bridge",
+		"display_name": "Mossy Cobblestone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mossy_cobblestone_bridge_pier": {
+		"id": "mcwbridges:mossy_cobblestone_bridge_pier",
+		"display_name": "Mossy Cobblestone Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mossy_cobblestone_bridge_stair": {
+		"id": "mcwbridges:mossy_cobblestone_bridge_stair",
+		"display_name": "Mossy Cobblestone Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mossy_stone_brick_bridge": {
+		"id": "mcwbridges:mossy_stone_brick_bridge",
+		"display_name": "Mossy Stone Brick Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mossy_stone_bridge_pier": {
+		"id": "mcwbridges:mossy_stone_bridge_pier",
+		"display_name": "Mossy Stone Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mossy_stone_bridge_stair": {
+		"id": "mcwbridges:mossy_stone_bridge_stair",
+		"display_name": "Mossy Stone Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mud_brick_bridge": {
+		"id": "mcwbridges:mud_brick_bridge",
+		"display_name": "Mud Brick Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mud_brick_bridge_pier": {
+		"id": "mcwbridges:mud_brick_bridge_pier",
+		"display_name": "Mud Brick Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:mud_brick_bridge_stair": {
+		"id": "mcwbridges:mud_brick_bridge_stair",
+		"display_name": "Mud Brick Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:nether_bricks_bridge": {
+		"id": "mcwbridges:nether_bricks_bridge",
+		"display_name": "Nether Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:nether_bricks_bridge_pier": {
+		"id": "mcwbridges:nether_bricks_bridge_pier",
+		"display_name": "Nether Bricks Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:nether_bricks_bridge_stair": {
+		"id": "mcwbridges:nether_bricks_bridge_stair",
+		"display_name": "Nether Bricks Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:oak_bridge_pier": {
+		"id": "mcwbridges:oak_bridge_pier",
+		"display_name": "Oak Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:oak_log_bridge_middle": {
+		"id": "mcwbridges:oak_log_bridge_middle",
+		"display_name": "Oak Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:oak_log_bridge_stair": {
+		"id": "mcwbridges:oak_log_bridge_stair",
+		"display_name": "Oak Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:oak_rail_bridge": {
+		"id": "mcwbridges:oak_rail_bridge",
+		"display_name": "Oak Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:oak_rope_bridge_stair": {
+		"id": "mcwbridges:oak_rope_bridge_stair",
+		"display_name": "Rope Oak Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:orange_sandstone_bridge": {
+		"id": "mcwbridges:orange_sandstone_bridge",
+		"display_name": "Red Sandstone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:prismarine_bricks_bridge": {
+		"id": "mcwbridges:prismarine_bricks_bridge",
+		"display_name": "Prismarine Bricks Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:prismarine_bricks_bridge_pier": {
+		"id": "mcwbridges:prismarine_bricks_bridge_pier",
+		"display_name": "Prismarine Bricks Bridge Pier",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:prismarine_bricks_bridge_stair": {
+		"id": "mcwbridges:prismarine_bricks_bridge_stair",
+		"display_name": "Prismarine Bricks Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:red_sandstone_bridge_pier": {
+		"id": "mcwbridges:red_sandstone_bridge_pier",
+		"display_name": "Red Sandstone Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:red_sandstone_bridge_stair": {
+		"id": "mcwbridges:red_sandstone_bridge_stair",
+		"display_name": "Red Sandstone Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_acacia_bridge": {
+		"id": "mcwbridges:rope_acacia_bridge",
+		"display_name": "Rope Acacia Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_birch_bridge": {
+		"id": "mcwbridges:rope_birch_bridge",
+		"display_name": "Rope Birch Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_cherry_bridge": {
+		"id": "mcwbridges:rope_cherry_bridge",
+		"display_name": "Rope Cherry Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_crimson_bridge": {
+		"id": "mcwbridges:rope_crimson_bridge",
+		"display_name": "Rope Crimson Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_dark_oak_bridge": {
+		"id": "mcwbridges:rope_dark_oak_bridge",
+		"display_name": "Rope Dark Oak Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_jungle_bridge": {
+		"id": "mcwbridges:rope_jungle_bridge",
+		"display_name": "Rope Jungle Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_mangrove_bridge": {
+		"id": "mcwbridges:rope_mangrove_bridge",
+		"display_name": "Rope Mangrove Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_oak_bridge": {
+		"id": "mcwbridges:rope_oak_bridge",
+		"display_name": "Rope Oak Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_spruce_bridge": {
+		"id": "mcwbridges:rope_spruce_bridge",
+		"display_name": "Rope Spruce Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:rope_warped_bridge": {
+		"id": "mcwbridges:rope_warped_bridge",
+		"display_name": "Rope Warped Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_bridges",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:sandstone_bridge": {
+		"id": "mcwbridges:sandstone_bridge",
+		"display_name": "Sandstone Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:sandstone_bridge_pier": {
+		"id": "mcwbridges:sandstone_bridge_pier",
+		"display_name": "Sandstone Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:sandstone_bridge_stair": {
+		"id": "mcwbridges:sandstone_bridge_stair",
+		"display_name": "Sandstone Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:spruce_bridge_pier": {
+		"id": "mcwbridges:spruce_bridge_pier",
+		"display_name": "Spruce Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:spruce_log_bridge_middle": {
+		"id": "mcwbridges:spruce_log_bridge_middle",
+		"display_name": "Spruce Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:spruce_log_bridge_stair": {
+		"id": "mcwbridges:spruce_log_bridge_stair",
+		"display_name": "Spruce Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:spruce_rail_bridge": {
+		"id": "mcwbridges:spruce_rail_bridge",
+		"display_name": "Spruce Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:spruce_rope_bridge_stair": {
+		"id": "mcwbridges:spruce_rope_bridge_stair",
+		"display_name": "Rope Spruce Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:stone_brick_bridge": {
+		"id": "mcwbridges:stone_brick_bridge",
+		"display_name": "Stone Brick Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:combination_step_sound_blocks",
+			"mcwbridges:stone_bridges",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:stone_brick_bridge_stair": {
+		"id": "mcwbridges:stone_brick_bridge_stair",
+		"display_name": "Stone Brick Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:stone_bridge_pier": {
+		"id": "mcwbridges:stone_bridge_pier",
+		"display_name": "Stone Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"mcwbridges:stone_piers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:warped_bridge_pier": {
+		"id": "mcwbridges:warped_bridge_pier",
+		"display_name": "Warped Bridge Support",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:wooden_piers",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:warped_log_bridge_middle": {
+		"id": "mcwbridges:warped_log_bridge_middle",
+		"display_name": "Warped Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"mcwbridges:log_bridges",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:warped_log_bridge_stair": {
+		"id": "mcwbridges:warped_log_bridge_stair",
+		"display_name": "Warped Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"mcwbridges:log_stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:warped_rail_bridge": {
+		"id": "mcwbridges:warped_rail_bridge",
+		"display_name": "Warped Rail Bridge",
+		"max_stack_size": 64,
+		"tags": [
+			"mcwbridges:rail_bridges",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mcwbridges:warped_rope_bridge_stair": {
+		"id": "mcwbridges:warped_rope_bridge_stair",
+		"display_name": "Rope Warped Bridge Stair",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"mcwbridges:rope_stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

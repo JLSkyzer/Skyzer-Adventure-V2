@@ -1,0 +1,221 @@
+{
+	"mowziesmobs:clawed_log": {
+		"id": "mowziesmobs:clawed_log",
+		"display_name": "Clawed Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:jungle_logs",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mowziesmobs:gong": {
+		"id": "mowziesmobs:gong",
+		"display_name": "Gong",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mowziesmobs:gong_part": {
+		"id": "mowziesmobs:gong_part",
+		"display_name": "block.mowziesmobs.gong_part",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mowziesmobs:painted_acacia": {
+		"id": "mowziesmobs:painted_acacia",
+		"display_name": "Painted Acacia Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mowziesmobs:painted_acacia_slab": {
+		"id": "mowziesmobs:painted_acacia_slab",
+		"display_name": "Painted Acacia Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mowziesmobs:raked_sand": {
+		"id": "mowziesmobs:raked_sand",
+		"display_name": "Raked Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:bamboo_plantable_on",
+			"minecraft:mineable/shovel",
+			"alexsmobs:leafcutter_pupa_usable_on",
+			"artifacts:mineable/digging_claws",
+			"forge:sand/colorless",
+			"alexsmobs:crocodile_spawns",
+			"forge:mineable/paxel",
+			"alexsmobs:anaconda_spawns",
+			"minecraft:dragon_immune",
+			"alexsmobs:caiman_spawns",
+			"alexsmobs:roadrunner_spawns",
+			"mowziesmobs:geomancy_tunnelable",
+			"alexsmobs:fly_spawns",
+			"alexsmobs:alligator_snapping_turtle_spawns",
+			"alexsmobs:rattlesnake_spawns",
+			"minecraft:mineable/mattock",
+			"alexsmobs:seal_spawns",
+			"minecraft:azalea_grows_on",
+			"mowziesmobs:can_grottol_dig",
+			"alexsmobs:kangaroo_spawns",
+			"alexsmobs:komodo_dragon_spawns",
+			"alexsmobs:platypus_spawns",
+			"minecraft:lush_ground_replaceable",
+			"alexsmobs:emu_spawns",
+			"cucumber:mineable/paxel",
+			"alexsmobs:am_spawns",
+			"alexsmobs:mimic_octopus_spawns",
+			"minecraft:azalea_root_replaceable",
+			"alexsmobs:lobster_spawns",
+			"immersiveengineering:mineable/drill",
+			"forge:sand",
+			"mowziesmobs:geomancy_useable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mowziesmobs:red_raked_sand": {
+		"id": "mowziesmobs:red_raked_sand",
+		"display_name": "Red Raked Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:bamboo_plantable_on",
+			"minecraft:mineable/shovel",
+			"alexsmobs:leafcutter_pupa_usable_on",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:crocodile_spawns",
+			"forge:mineable/paxel",
+			"alexsmobs:anaconda_spawns",
+			"minecraft:dragon_immune",
+			"alexsmobs:caiman_spawns",
+			"alexsmobs:roadrunner_spawns",
+			"mowziesmobs:geomancy_tunnelable",
+			"alexsmobs:fly_spawns",
+			"alexsmobs:alligator_snapping_turtle_spawns",
+			"alexsmobs:rattlesnake_spawns",
+			"minecraft:mineable/mattock",
+			"alexsmobs:seal_spawns",
+			"minecraft:azalea_grows_on",
+			"mowziesmobs:can_grottol_dig",
+			"alexsmobs:kangaroo_spawns",
+			"alexsmobs:komodo_dragon_spawns",
+			"alexsmobs:platypus_spawns",
+			"minecraft:lush_ground_replaceable",
+			"alexsmobs:emu_spawns",
+			"cucumber:mineable/paxel",
+			"alexsmobs:am_spawns",
+			"alexsmobs:mimic_octopus_spawns",
+			"minecraft:azalea_root_replaceable",
+			"alexsmobs:lobster_spawns",
+			"immersiveengineering:mineable/drill",
+			"forge:sand/red",
+			"forge:sand",
+			"mowziesmobs:geomancy_useable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mowziesmobs:thatch_block": {
+		"id": "mowziesmobs:thatch_block",
+		"display_name": "Thatch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

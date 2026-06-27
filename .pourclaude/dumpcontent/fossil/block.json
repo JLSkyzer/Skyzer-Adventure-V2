@@ -1,0 +1,5584 @@
+{
+	"fossil:amber_block": {
+		"id": "fossil:amber_block",
+		"display_name": "Amber Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:amber_chunk": {
+		"id": "fossil:amber_chunk",
+		"display_name": "Amber Chunk",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:amber_chunk_dominican": {
+		"id": "fossil:amber_chunk_dominican",
+		"display_name": "Dominican Amber Chunk",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:amber_chunk_mosquito": {
+		"id": "fossil:amber_chunk_mosquito",
+		"display_name": "Mosquito Amber Chunk",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:amber_ore": {
+		"id": "fossil:amber_ore",
+		"display_name": "Amber Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:analyzer": {
+		"id": "fossil:analyzer",
+		"display_name": "Analyzer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_chest": {
+		"id": "fossil:ancient_chest",
+		"display_name": "Ancient Chest",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:ancient_glass": {
+		"id": "fossil:ancient_glass",
+		"display_name": "Ancient Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"supplementaries:brick_breakable_recursive",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"c:glass_blocks",
+			"fossil:unbreakable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:ancient_stone": {
+		"id": "fossil:ancient_stone",
+		"display_name": "Ancient Stone",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:ancient_stone_bricks": {
+		"id": "fossil:ancient_stone_bricks",
+		"display_name": "Ancient Stone Bricks",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_stone_slab": {
+		"id": "fossil:ancient_stone_slab",
+		"display_name": "Ancient Stone Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_stone_stairs": {
+		"id": "fossil:ancient_stone_stairs",
+		"display_name": "Ancient Stone Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_stone_wall": {
+		"id": "fossil:ancient_stone_wall",
+		"display_name": "Ancient Stone Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_wood_log": {
+		"id": "fossil:ancient_wood_log",
+		"display_name": "Ancient Wood Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"fossil:ancient_wood_logs",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:ancient_wood_planks": {
+		"id": "fossil:ancient_wood_planks",
+		"display_name": "Ancient Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_wood_slab": {
+		"id": "fossil:ancient_wood_slab",
+		"display_name": "Ancient Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:ancient_wood_stairs": {
+		"id": "fossil:ancient_wood_stairs",
+		"display_name": "Ancient Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:anu_barrier_face": {
+		"id": "fossil:anu_barrier_face",
+		"display_name": "block.fossil.anu_barrier_face",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.8
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:anu_barrier_origin": {
+		"id": "fossil:anu_barrier_origin",
+		"display_name": "block.fossil.anu_barrier_origin",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.8
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:anu_portal": {
+		"id": "fossil:anu_portal",
+		"display_name": "Mysterious Lair Portal",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:portals",
+			"buildinggadgets2:deny"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:anu_statue": {
+		"id": "fossil:anu_statue",
+		"display_name": "Anu Statue",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:anubite_statue": {
+		"id": "fossil:anubite_statue",
+		"display_name": "Anubite Statue",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:ash_vent": {
+		"id": "fossil:ash_vent",
+		"display_name": "block.fossil.ash_vent",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:bennettitales_large": {
+		"id": "fossil:bennettitales_large",
+		"display_name": "Large Bennettitales",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:plants",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plantable_on_sand"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:bennettitales_small": {
+		"id": "fossil:bennettitales_small",
+		"display_name": "Small Bennettitales",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:plants",
+			"fossil:mood_bonus",
+			"fossil:plantable_on_sand"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:bubble_blower": {
+		"id": "fossil:bubble_blower",
+		"display_name": "Bubble Blower",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"fossil:unbreakable",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_button": {
+		"id": "fossil:calamites_button",
+		"display_name": "Calamites Button",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel",
+			"minecraft:wooden_buttons",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"minecraft:buttons",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"create:wrench_pickup",
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_door": {
+		"id": "fossil:calamites_door",
+		"display_name": "Calamites Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_fence": {
+		"id": "fossil:calamites_fence",
+		"display_name": "Calamites Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_fence_gate": {
+		"id": "fossil:calamites_fence_gate",
+		"display_name": "Calamites Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:fence_gates",
+			"tacz:bullet_ignore",
+			"minecraft:dragon_immune",
+			"minecraft:unstable_bottom_center",
+			"minecraft:mineable/axe",
+			"forge:mineable/paxel",
+			"create:movable_empty_collider",
+			"tacz:interact_key/whitelist",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_leaves": {
+		"id": "fossil:calamites_leaves",
+		"display_name": "Calamites Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"framedblocks:frameable",
+			"minecraft:sword_efficient",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:potoo_perches",
+			"tacz:bullet_ignore",
+			"supplementaries:hang_from_ropes",
+			"artifacts:mineable/digging_claws",
+			"fossil:mood_bonus",
+			"create:fan_transparent",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:leaves",
+			"ftbessentials:ignore_rtp",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"supplementaries:map_tint_generic",
+			"ad_astra:passes_flood_fill",
+			"alexsmobs:warped_mosco_breakables",
+			"cucumber:mineable/sickle",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:void_worm_breakables",
+			"minecraft:dragon_immune",
+			"alexsmobs:leafcutter_ant_breakables",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:hummingbird_spawns",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/hoe",
+			"alexsmobs:elephant_foodblocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:calamites_log": {
+		"id": "fossil:calamites_log",
+		"display_name": "Calamites Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"fossil:calamites_logs",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:calamites_planks": {
+		"id": "fossil:calamites_planks",
+		"display_name": "Calamites Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_pressure_plate": {
+		"id": "fossil:calamites_pressure_plate",
+		"display_name": "Calamites Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:wooden_pressure_plates",
+			"minecraft:wall_post_override",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"create:wrench_pickup",
+			"minecraft:pressure_plates"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_sapling": {
+		"id": "fossil:calamites_sapling",
+		"display_name": "Calamites Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_slab": {
+		"id": "fossil:calamites_slab",
+		"display_name": "Calamites Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_stairs": {
+		"id": "fossil:calamites_stairs",
+		"display_name": "Calamites Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_trapdoor": {
+		"id": "fossil:calamites_trapdoor",
+		"display_name": "Calamites Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:trapdoors",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"tacz:interact_key/whitelist",
+			"minecraft:wooden_trapdoors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:calamites_wood": {
+		"id": "fossil:calamites_wood",
+		"display_name": "Calamites Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"fossil:calamites_logs",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cephalotaxus": {
+		"id": "fossil:cephalotaxus",
+		"display_name": "Cephalotaxus",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:comfy_bed": {
+		"id": "fossil:comfy_bed",
+		"display_name": "Comfy Bed",
+		"max_stack_size": 64,
+		"tags": [
+			"buildinggadgets2:deny",
+			"mekanism:cardboard_blacklist",
+			"minecraft:beds",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_button": {
+		"id": "fossil:cordaites_button",
+		"display_name": "Cordaites Button",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel",
+			"minecraft:wooden_buttons",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"minecraft:buttons",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"create:wrench_pickup",
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_door": {
+		"id": "fossil:cordaites_door",
+		"display_name": "Cordaites Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_fence": {
+		"id": "fossil:cordaites_fence",
+		"display_name": "Cordaites Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_fence_gate": {
+		"id": "fossil:cordaites_fence_gate",
+		"display_name": "Cordaites Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:fence_gates",
+			"tacz:bullet_ignore",
+			"minecraft:dragon_immune",
+			"minecraft:unstable_bottom_center",
+			"minecraft:mineable/axe",
+			"forge:mineable/paxel",
+			"create:movable_empty_collider",
+			"tacz:interact_key/whitelist",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_leaves": {
+		"id": "fossil:cordaites_leaves",
+		"display_name": "Cordaites Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"framedblocks:frameable",
+			"minecraft:sword_efficient",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:potoo_perches",
+			"tacz:bullet_ignore",
+			"supplementaries:hang_from_ropes",
+			"artifacts:mineable/digging_claws",
+			"fossil:mood_bonus",
+			"create:fan_transparent",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:leaves",
+			"ftbessentials:ignore_rtp",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"supplementaries:map_tint_generic",
+			"ad_astra:passes_flood_fill",
+			"alexsmobs:warped_mosco_breakables",
+			"cucumber:mineable/sickle",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:void_worm_breakables",
+			"minecraft:dragon_immune",
+			"alexsmobs:leafcutter_ant_breakables",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:hummingbird_spawns",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/hoe",
+			"alexsmobs:elephant_foodblocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:cordaites_log": {
+		"id": "fossil:cordaites_log",
+		"display_name": "Cordaites Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"alexsmobs:potoo_perches",
+			"fossil:cordaites_logs",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:cordaites_planks": {
+		"id": "fossil:cordaites_planks",
+		"display_name": "Cordaites Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_pressure_plate": {
+		"id": "fossil:cordaites_pressure_plate",
+		"display_name": "Cordaites Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:wooden_pressure_plates",
+			"minecraft:wall_post_override",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"create:wrench_pickup",
+			"minecraft:pressure_plates"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_sapling": {
+		"id": "fossil:cordaites_sapling",
+		"display_name": "Cordaites Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_slab": {
+		"id": "fossil:cordaites_slab",
+		"display_name": "Cordaites Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_stairs": {
+		"id": "fossil:cordaites_stairs",
+		"display_name": "Cordaites Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_trapdoor": {
+		"id": "fossil:cordaites_trapdoor",
+		"display_name": "Cordaites Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:trapdoors",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"tacz:interact_key/whitelist",
+			"minecraft:wooden_trapdoors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cordaites_wood": {
+		"id": "fossil:cordaites_wood",
+		"display_name": "Cordaites Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"alexsmobs:potoo_perches",
+			"fossil:cordaites_logs",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:crataegus": {
+		"id": "fossil:crataegus",
+		"display_name": "Crataegus",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:eight_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:culture_vat": {
+		"id": "fossil:culture_vat",
+		"display_name": "Culture Vat",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:cyathea": {
+		"id": "fossil:cyathea",
+		"display_name": "Cyathea",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mood_bonus",
+			"fossil:plants",
+			"prehistoricfauna:twenty_five_hunger_plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:dense_sand": {
+		"id": "fossil:dense_sand",
+		"display_name": "Dense Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"fossil:unbreakable",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/shovel",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:dictyophyllum": {
+		"id": "fossil:dictyophyllum",
+		"display_name": "Dictyophyllum",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:dillhoffia": {
+		"id": "fossil:dillhoffia",
+		"display_name": "Dillhoffia",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:dipteris": {
+		"id": "fossil:dipteris",
+		"display_name": "Dipteris",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mood_bonus",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:drum": {
+		"id": "fossil:drum",
+		"display_name": "Drum",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:duisbergia": {
+		"id": "fossil:duisbergia",
+		"display_name": "Duisbergia",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mood_bonus",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:ephedra": {
+		"id": "fossil:ephedra",
+		"display_name": "Ephedra",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:eight_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fake_obsidian": {
+		"id": "fossil:fake_obsidian",
+		"display_name": "Fake Obsidian",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:feeder": {
+		"id": "fossil:feeder",
+		"display_name": "Feeder",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"fossil:unbreakable",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_anu_destroyed": {
+		"id": "fossil:figurine_anu_destroyed",
+		"display_name": "Destroyed Anu Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:figurine_anu_pristine": {
+		"id": "fossil:figurine_anu_pristine",
+		"display_name": "Pristine Anu Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_anu_restored": {
+		"id": "fossil:figurine_anu_restored",
+		"display_name": "Restored Anu Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_enderman_destroyed": {
+		"id": "fossil:figurine_enderman_destroyed",
+		"display_name": "Destroyed Enderman Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:figurine_enderman_pristine": {
+		"id": "fossil:figurine_enderman_pristine",
+		"display_name": "Pristine Enderman Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_enderman_restored": {
+		"id": "fossil:figurine_enderman_restored",
+		"display_name": "Restored Enderman Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_piglin_destroyed": {
+		"id": "fossil:figurine_piglin_destroyed",
+		"display_name": "Destroyed Piglin Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:figurine_piglin_pristine": {
+		"id": "fossil:figurine_piglin_pristine",
+		"display_name": "Pristine Piglin Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_piglin_restored": {
+		"id": "fossil:figurine_piglin_restored",
+		"display_name": "Restored Piglin Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_skeleton_destroyed": {
+		"id": "fossil:figurine_skeleton_destroyed",
+		"display_name": "Destroyed Skeleton Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:figurine_skeleton_pristine": {
+		"id": "fossil:figurine_skeleton_pristine",
+		"display_name": "Pristine Skeleton Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_skeleton_restored": {
+		"id": "fossil:figurine_skeleton_restored",
+		"display_name": "Restored Skeleton Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_steve_destroyed": {
+		"id": "fossil:figurine_steve_destroyed",
+		"display_name": "Destroyed Steve Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:figurine_steve_pristine": {
+		"id": "fossil:figurine_steve_pristine",
+		"display_name": "Pristine Steve Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_steve_restored": {
+		"id": "fossil:figurine_steve_restored",
+		"display_name": "Restored Steve Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_zombie_destroyed": {
+		"id": "fossil:figurine_zombie_destroyed",
+		"display_name": "Destroyed Zombie Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:figurine_zombie_pristine": {
+		"id": "fossil:figurine_zombie_pristine",
+		"display_name": "Pristine Zombie Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:figurine_zombie_restored": {
+		"id": "fossil:figurine_zombie_restored",
+		"display_name": "Restored Zombie Figurine",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:figurines"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:florissantia": {
+		"id": "fossil:florissantia",
+		"display_name": "Florissantia",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:foozia": {
+		"id": "fossil:foozia",
+		"display_name": "Foozia",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mood_bonus",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_calcite": {
+		"id": "fossil:fossil_calcite",
+		"display_name": "Calcite Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.25
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_deepslate": {
+		"id": "fossil:fossil_deepslate",
+		"display_name": "Deepslate Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 7.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_dripstone": {
+		"id": "fossil:fossil_dripstone",
+		"display_name": "Dripstone Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_red_sandstone": {
+		"id": "fossil:fossil_red_sandstone",
+		"display_name": "Red Sandstone Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.6
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_sandstone": {
+		"id": "fossil:fossil_sandstone",
+		"display_name": "Sandstone Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.6
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_stone": {
+		"id": "fossil:fossil_stone",
+		"display_name": "Stone Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:fossil_tuff": {
+		"id": "fossil:fossil_tuff",
+		"display_name": "Tuff Fossil Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:home_portal": {
+		"id": "fossil:home_portal",
+		"display_name": "Overworld Portal",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:portals",
+			"buildinggadgets2:deny"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:horsetail_large": {
+		"id": "fossil:horsetail_large",
+		"display_name": "Large Horsetail",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mood_bonus",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:horsetail_small": {
+		"id": "fossil:horsetail_small",
+		"display_name": "Small Horsetail",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:iced_dirt": {
+		"id": "fossil:iced_dirt",
+		"display_name": "Iced Dirt",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:platypus_spawns",
+			"minecraft:dirt",
+			"minecraft:bamboo_plantable_on",
+			"alexsmobs:leafcutter_pupa_usable_on",
+			"minecraft:sculk_replaceable",
+			"alexsmobs:am_spawns",
+			"alexsmobs:lobster_spawns",
+			"alexsmobs:seal_spawns",
+			"genesis:moon_carver_replaceables",
+			"alexsmobs:komodo_dragon_spawns",
+			"minecraft:needs_stone_tool",
+			"biomeswevegone:snowy_plant_placeable",
+			"biomeswevegone:hydrangea_bush_placeable",
+			"minecraft:dragon_immune",
+			"alexsmobs:kangaroo_spawns",
+			"alexsmobs:fly_spawns",
+			"minecraft:lush_ground_replaceable",
+			"alexsmobs:alligator_snapping_turtle_spawns",
+			"minecraft:moss_replaceable",
+			"minecraft:azalea_root_replaceable",
+			"minecraft:dead_bush_may_place_on",
+			"minecraft:sculk_replaceable_world_gen",
+			"alexsmobs:crocodile_spawns",
+			"biomeswevegone:bwg_mushroom_placeable",
+			"minecraft:big_dripleaf_placeable",
+			"alexsmobs:emu_spawns",
+			"alexsmobs:mimic_octopus_spawns",
+			"alexsmobs:anaconda_spawns",
+			"framedblocks:camo_sustain_plant",
+			"quark:fallen_log_can_spawn_on",
+			"minecraft:nether_carver_replaceables",
+			"mowziesmobs:can_grottol_dig",
+			"mowziesmobs:geomancy_useable",
+			"alexsmobs:rattlesnake_spawns",
+			"immersiveengineering:survey_tool_targets",
+			"minecraft:overworld_carver_replaceables",
+			"minecraft:azalea_grows_on",
+			"alexsmobs:caiman_spawns",
+			"alexsmobs:roadrunner_spawns",
+			"mowziesmobs:geomancy_tunnelable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:large_chain_fence": {
+		"id": "fossil:large_chain_fence",
+		"display_name": "Large Chain Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fences/wooden",
+			"minecraft:fences",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"supplementaries:posts",
+			"minecraft:wooden_fences",
+			"supplementaries:walls",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"ad_astra:passes_flood_fill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"create:fan_transparent",
+			"immersiveengineering:mineable/drill",
+			"tacz:bullet_ignore",
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"minecraft:mineable/mattock",
+			"forge:fences"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:licopodiophyta": {
+		"id": "fossil:licopodiophyta",
+		"display_name": "Licopodiophyta",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_plant": {
+		"id": "fossil:mutant_plant",
+		"display_name": "Mutant Plant",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:two_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_button": {
+		"id": "fossil:mutant_tree_button",
+		"display_name": "Mutant Tree Button",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel",
+			"minecraft:wooden_buttons",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"minecraft:buttons",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"create:wrench_pickup",
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_door": {
+		"id": "fossil:mutant_tree_door",
+		"display_name": "Mutant Tree Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_fence": {
+		"id": "fossil:mutant_tree_fence",
+		"display_name": "Mutant Tree Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_fence_gate": {
+		"id": "fossil:mutant_tree_fence_gate",
+		"display_name": "Mutant Tree Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:fence_gates",
+			"tacz:bullet_ignore",
+			"minecraft:dragon_immune",
+			"minecraft:unstable_bottom_center",
+			"minecraft:mineable/axe",
+			"forge:mineable/paxel",
+			"create:movable_empty_collider",
+			"tacz:interact_key/whitelist",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_leaves": {
+		"id": "fossil:mutant_tree_leaves",
+		"display_name": "Mutant Tree Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"framedblocks:frameable",
+			"minecraft:sword_efficient",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:potoo_perches",
+			"tacz:bullet_ignore",
+			"supplementaries:hang_from_ropes",
+			"artifacts:mineable/digging_claws",
+			"fossil:mood_bonus",
+			"create:fan_transparent",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:leaves",
+			"ftbessentials:ignore_rtp",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"supplementaries:map_tint_generic",
+			"ad_astra:passes_flood_fill",
+			"alexsmobs:warped_mosco_breakables",
+			"cucumber:mineable/sickle",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:void_worm_breakables",
+			"minecraft:dragon_immune",
+			"alexsmobs:leafcutter_ant_breakables",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:hummingbird_spawns",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/hoe",
+			"alexsmobs:elephant_foodblocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_log": {
+		"id": "fossil:mutant_tree_log",
+		"display_name": "Mutant Tree Log",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mutant_tree_logs",
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_planks": {
+		"id": "fossil:mutant_tree_planks",
+		"display_name": "Mutant Tree Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_pressure_plate": {
+		"id": "fossil:mutant_tree_pressure_plate",
+		"display_name": "Mutant Tree Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:wooden_pressure_plates",
+			"minecraft:wall_post_override",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"create:wrench_pickup",
+			"minecraft:pressure_plates"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_sapling": {
+		"id": "fossil:mutant_tree_sapling",
+		"display_name": "Mutant Tree Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_slab": {
+		"id": "fossil:mutant_tree_slab",
+		"display_name": "Mutant Tree Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_stairs": {
+		"id": "fossil:mutant_tree_stairs",
+		"display_name": "Mutant Tree Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_trapdoor": {
+		"id": "fossil:mutant_tree_trapdoor",
+		"display_name": "Mutant Tree Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:trapdoors",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"tacz:interact_key/whitelist",
+			"minecraft:wooden_trapdoors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_tumor": {
+		"id": "fossil:mutant_tree_tumor",
+		"display_name": "block.fossil.mutant_tree_tumor",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_vine": {
+		"id": "fossil:mutant_tree_vine",
+		"display_name": "Mutant Tree Vines",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"fossil:plants",
+			"artifacts:mineable/digging_claws",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:climbable",
+			"fossil:mood_bonus",
+			"cucumber:mineable/paxel",
+			"minecraft:fall_damage_resetting"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:mutant_tree_wood": {
+		"id": "fossil:mutant_tree_wood",
+		"display_name": "Mutant Tree Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mutant_tree_logs",
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:obsidian_spikes": {
+		"id": "fossil:obsidian_spikes",
+		"display_name": "Obsidian Spikes",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:osmunda": {
+		"id": "fossil:osmunda",
+		"display_name": "Osmunda",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:palm_button": {
+		"id": "fossil:palm_button",
+		"display_name": "Palm Button",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel",
+			"minecraft:wooden_buttons",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"minecraft:buttons",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"create:wrench_pickup",
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_door": {
+		"id": "fossil:palm_door",
+		"display_name": "Palm Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_fence": {
+		"id": "fossil:palm_fence",
+		"display_name": "Palm Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_fence_gate": {
+		"id": "fossil:palm_fence_gate",
+		"display_name": "Palm Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:fence_gates",
+			"tacz:bullet_ignore",
+			"minecraft:dragon_immune",
+			"minecraft:unstable_bottom_center",
+			"minecraft:mineable/axe",
+			"forge:mineable/paxel",
+			"create:movable_empty_collider",
+			"tacz:interact_key/whitelist",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_leaves": {
+		"id": "fossil:palm_leaves",
+		"display_name": "Palm Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"framedblocks:frameable",
+			"minecraft:sword_efficient",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:potoo_perches",
+			"tacz:bullet_ignore",
+			"supplementaries:hang_from_ropes",
+			"artifacts:mineable/digging_claws",
+			"fossil:mood_bonus",
+			"create:fan_transparent",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:leaves",
+			"ftbessentials:ignore_rtp",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"supplementaries:map_tint_generic",
+			"ad_astra:passes_flood_fill",
+			"alexsmobs:warped_mosco_breakables",
+			"cucumber:mineable/sickle",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:void_worm_breakables",
+			"minecraft:dragon_immune",
+			"alexsmobs:leafcutter_ant_breakables",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:hummingbird_spawns",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/hoe",
+			"alexsmobs:elephant_foodblocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:palm_log": {
+		"id": "fossil:palm_log",
+		"display_name": "Palm Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:palm_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:palm_planks": {
+		"id": "fossil:palm_planks",
+		"display_name": "Palm Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_pressure_plate": {
+		"id": "fossil:palm_pressure_plate",
+		"display_name": "Palm Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:wooden_pressure_plates",
+			"minecraft:wall_post_override",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"create:wrench_pickup",
+			"minecraft:pressure_plates"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_sapling": {
+		"id": "fossil:palm_sapling",
+		"display_name": "Palm Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_slab": {
+		"id": "fossil:palm_slab",
+		"display_name": "Palm Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_stairs": {
+		"id": "fossil:palm_stairs",
+		"display_name": "Palm Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_trapdoor": {
+		"id": "fossil:palm_trapdoor",
+		"display_name": "Palm Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:trapdoors",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"tacz:interact_key/whitelist",
+			"minecraft:wooden_trapdoors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:palm_wood": {
+		"id": "fossil:palm_wood",
+		"display_name": "Palm Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:palm_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:permafrost_block": {
+		"id": "fossil:permafrost_block",
+		"display_name": "Permafrost Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:plant_ferns": {
+		"id": "fossil:plant_ferns",
+		"display_name": "Prehistoric Ferns",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:reinforced_glass": {
+		"id": "fossil:reinforced_glass",
+		"display_name": "Reinforced Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"supplementaries:brick_breakable_recursive",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"c:glass_blocks",
+			"fossil:unbreakable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 25.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sagenopteris": {
+		"id": "fossil:sagenopteris",
+		"display_name": "Sagenopteris",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:sarcophagus": {
+		"id": "fossil:sarcophagus",
+		"display_name": "Sarcophagus",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0E7
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:sarracenia": {
+		"id": "fossil:sarracenia",
+		"display_name": "Sarracenia",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mood_bonus",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:shell": {
+		"id": "fossil:shell",
+		"display_name": "Shell",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:sifter": {
+		"id": "fossil:sifter",
+		"display_name": "Sifter",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_button": {
+		"id": "fossil:sigillaria_button",
+		"display_name": "Sigillaria Button",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel",
+			"minecraft:wooden_buttons",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"minecraft:buttons",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"create:wrench_pickup",
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_door": {
+		"id": "fossil:sigillaria_door",
+		"display_name": "Sigillaria Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_fence": {
+		"id": "fossil:sigillaria_fence",
+		"display_name": "Sigillaria Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_fence_gate": {
+		"id": "fossil:sigillaria_fence_gate",
+		"display_name": "Sigillaria Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:fence_gates",
+			"tacz:bullet_ignore",
+			"minecraft:dragon_immune",
+			"minecraft:unstable_bottom_center",
+			"minecraft:mineable/axe",
+			"forge:mineable/paxel",
+			"create:movable_empty_collider",
+			"tacz:interact_key/whitelist",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_leaves": {
+		"id": "fossil:sigillaria_leaves",
+		"display_name": "Sigillaria Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"framedblocks:frameable",
+			"minecraft:sword_efficient",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:potoo_perches",
+			"tacz:bullet_ignore",
+			"supplementaries:hang_from_ropes",
+			"artifacts:mineable/digging_claws",
+			"fossil:mood_bonus",
+			"create:fan_transparent",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:leaves",
+			"ftbessentials:ignore_rtp",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"supplementaries:map_tint_generic",
+			"ad_astra:passes_flood_fill",
+			"alexsmobs:warped_mosco_breakables",
+			"cucumber:mineable/sickle",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:void_worm_breakables",
+			"minecraft:dragon_immune",
+			"alexsmobs:leafcutter_ant_breakables",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:hummingbird_spawns",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/hoe",
+			"alexsmobs:elephant_foodblocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_log": {
+		"id": "fossil:sigillaria_log",
+		"display_name": "Sigillaria Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"fossil:sigillaria_logs",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_planks": {
+		"id": "fossil:sigillaria_planks",
+		"display_name": "Sigillaria Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_pressure_plate": {
+		"id": "fossil:sigillaria_pressure_plate",
+		"display_name": "Sigillaria Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:wooden_pressure_plates",
+			"minecraft:wall_post_override",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"create:wrench_pickup",
+			"minecraft:pressure_plates"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_sapling": {
+		"id": "fossil:sigillaria_sapling",
+		"display_name": "Sigillaria Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_slab": {
+		"id": "fossil:sigillaria_slab",
+		"display_name": "Sigillaria Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_stairs": {
+		"id": "fossil:sigillaria_stairs",
+		"display_name": "Sigillaria Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_trapdoor": {
+		"id": "fossil:sigillaria_trapdoor",
+		"display_name": "Sigillaria Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:trapdoors",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"tacz:interact_key/whitelist",
+			"minecraft:wooden_trapdoors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:sigillaria_wood": {
+		"id": "fossil:sigillaria_wood",
+		"display_name": "Sigillaria Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"fossil:sigillaria_logs",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:skull": {
+		"id": "fossil:skull",
+		"display_name": "Skull Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:skull_lantern": {
+		"id": "fossil:skull_lantern",
+		"display_name": "Skull Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:slime_trail": {
+		"id": "fossil:slime_trail",
+		"display_name": "Slime Trail",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:rails",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"create:wrench_pickup",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/shovel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:prevent_mob_spawning_inside",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:small_chain_fence": {
+		"id": "fossil:small_chain_fence",
+		"display_name": "Small Chain Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fences/wooden",
+			"minecraft:fences",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"supplementaries:posts",
+			"minecraft:wooden_fences",
+			"supplementaries:walls",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"ad_astra:passes_flood_fill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"create:fan_transparent",
+			"immersiveengineering:mineable/drill",
+			"tacz:bullet_ignore",
+			"cucumber:mineable/paxel",
+			"minecraft:walls",
+			"minecraft:mineable/mattock",
+			"forge:fences"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_calamites_log": {
+		"id": "fossil:stripped_calamites_log",
+		"display_name": "Stripped Calamites Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"fossil:calamites_logs",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_calamites_wood": {
+		"id": "fossil:stripped_calamites_wood",
+		"display_name": "Stripped Calamites Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"fossil:calamites_logs",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_cordaites_log": {
+		"id": "fossil:stripped_cordaites_log",
+		"display_name": "Stripped Cordaites Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"alexsmobs:potoo_perches",
+			"fossil:cordaites_logs",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_cordaites_wood": {
+		"id": "fossil:stripped_cordaites_wood",
+		"display_name": "Stripped Cordaites Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"alexsmobs:potoo_perches",
+			"fossil:cordaites_logs",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_mutant_tree_log": {
+		"id": "fossil:stripped_mutant_tree_log",
+		"display_name": "Stripped Mutant Tree Log",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mutant_tree_logs",
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_mutant_tree_wood": {
+		"id": "fossil:stripped_mutant_tree_wood",
+		"display_name": "Stripped Mutant Tree Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:mutant_tree_logs",
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_palm_log": {
+		"id": "fossil:stripped_palm_log",
+		"display_name": "Stripped Palm Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:palm_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_palm_wood": {
+		"id": "fossil:stripped_palm_wood",
+		"display_name": "Stripped Palm Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:palm_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_sigillaria_log": {
+		"id": "fossil:stripped_sigillaria_log",
+		"display_name": "Stripped Sigillaria Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"fossil:sigillaria_logs",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_sigillaria_wood": {
+		"id": "fossil:stripped_sigillaria_wood",
+		"display_name": "Stripped Sigillaria Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"fossil:sigillaria_logs",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_tempskya_log": {
+		"id": "fossil:stripped_tempskya_log",
+		"display_name": "Stripped Tempskya Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:tempskya_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:stripped_tempskya_wood": {
+		"id": "fossil:stripped_tempskya_wood",
+		"display_name": "Stripped Tempskya Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:tempskya_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tar": {
+		"id": "fossil:tar",
+		"display_name": "Tar",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:tarred_dirt": {
+		"id": "fossil:tarred_dirt",
+		"display_name": "Tarred Dirt",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:bamboo_plantable_on",
+			"alexsmobs:roadrunner_spawns",
+			"alexsmobs:leafcutter_pupa_usable_on",
+			"alexsmobs:komodo_dragon_spawns",
+			"alexsmobs:crocodile_spawns",
+			"minecraft:moss_replaceable",
+			"genesis:moon_carver_replaceables",
+			"alexsmobs:anaconda_spawns",
+			"alexsmobs:kangaroo_spawns",
+			"minecraft:soul_speed_blocks",
+			"framedblocks:camo_sustain_plant",
+			"alexsmobs:emu_spawns",
+			"alexsmobs:seal_spawns",
+			"alexsmobs:fly_spawns",
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:nether_carver_replaceables",
+			"immersiveengineering:survey_tool_targets",
+			"minecraft:mineable/shovel",
+			"minecraft:lush_ground_replaceable",
+			"minecraft:big_dripleaf_placeable",
+			"minecraft:overworld_carver_replaceables",
+			"mowziesmobs:geomancy_tunnelable",
+			"minecraft:sculk_replaceable",
+			"biomeswevegone:snowy_plant_placeable",
+			"minecraft:azalea_grows_on",
+			"alexsmobs:rattlesnake_spawns",
+			"minecraft:dragon_immune",
+			"alexsmobs:mimic_octopus_spawns",
+			"alexsmobs:lobster_spawns",
+			"immersiveengineering:mineable/drill",
+			"mowziesmobs:geomancy_useable",
+			"alexsmobs:am_spawns",
+			"minecraft:dirt",
+			"biomeswevegone:bwg_mushroom_placeable",
+			"mowziesmobs:can_grottol_dig",
+			"alexsmobs:alligator_snapping_turtle_spawns",
+			"quark:fallen_log_can_spawn_on",
+			"alexsmobs:caiman_spawns",
+			"biomeswevegone:hydrangea_bush_placeable",
+			"forge:mineable/paxel",
+			"minecraft:dead_bush_may_place_on",
+			"minecraft:azalea_root_replaceable",
+			"minecraft:sculk_replaceable_world_gen",
+			"minecraft:mineable/mattock",
+			"alexsmobs:platypus_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:tempskya_button": {
+		"id": "fossil:tempskya_button",
+		"display_name": "Tempskya Button",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel",
+			"minecraft:wooden_buttons",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"minecraft:buttons",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"create:wrench_pickup",
+			"tacz:interact_key/whitelist"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_door": {
+		"id": "fossil:tempskya_door",
+		"display_name": "Tempskya Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_fence": {
+		"id": "fossil:tempskya_fence",
+		"display_name": "Tempskya Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_fence_gate": {
+		"id": "fossil:tempskya_fence_gate",
+		"display_name": "Tempskya Fence Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"minecraft:fence_gates",
+			"tacz:bullet_ignore",
+			"minecraft:dragon_immune",
+			"minecraft:unstable_bottom_center",
+			"minecraft:mineable/axe",
+			"forge:mineable/paxel",
+			"create:movable_empty_collider",
+			"tacz:interact_key/whitelist",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_leaf": {
+		"id": "fossil:tempskya_leaf",
+		"display_name": "Tempskya Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"framedblocks:frameable",
+			"minecraft:sword_efficient",
+			"minecraft:parrots_spawnable_on",
+			"alexsmobs:potoo_perches",
+			"tacz:bullet_ignore",
+			"supplementaries:hang_from_ropes",
+			"artifacts:mineable/digging_claws",
+			"fossil:mood_bonus",
+			"create:fan_transparent",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:leaves",
+			"ftbessentials:ignore_rtp",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"supplementaries:map_tint_generic",
+			"ad_astra:passes_flood_fill",
+			"alexsmobs:warped_mosco_breakables",
+			"cucumber:mineable/sickle",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:void_worm_breakables",
+			"minecraft:dragon_immune",
+			"alexsmobs:leafcutter_ant_breakables",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:hummingbird_spawns",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/hoe",
+			"alexsmobs:elephant_foodblocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:tempskya_log": {
+		"id": "fossil:tempskya_log",
+		"display_name": "Tempskya Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:tempskya_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:tempskya_planks": {
+		"id": "fossil:tempskya_planks",
+		"display_name": "Tempskya Wood Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_pressure_plate": {
+		"id": "fossil:tempskya_pressure_plate",
+		"display_name": "Tempskya Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:wooden_pressure_plates",
+			"minecraft:wall_post_override",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"create:wrench_pickup",
+			"minecraft:pressure_plates"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_sapling": {
+		"id": "fossil:tempskya_sapling",
+		"display_name": "Tempskya Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_slab": {
+		"id": "fossil:tempskya_slab",
+		"display_name": "Tempskya Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_stairs": {
+		"id": "fossil:tempskya_stairs",
+		"display_name": "Tempskya Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_top": {
+		"id": "fossil:tempskya_top",
+		"display_name": "Tempskya Top",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:tempskya_trapdoor": {
+		"id": "fossil:tempskya_trapdoor",
+		"display_name": "Tempskya Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:trapdoors",
+			"cucumber:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"stellarity:non_solid",
+			"tacz:interact_key/whitelist",
+			"minecraft:wooden_trapdoors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:tempskya_wood": {
+		"id": "fossil:tempskya_wood",
+		"display_name": "Tempskya Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"fossil:tempskya_logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vaccinium": {
+		"id": "fossil:vaccinium",
+		"display_name": "Vaccinium",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:eight_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plants"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_black": {
+		"id": "fossil:vase_amphora_black",
+		"display_name": "Black Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_blue": {
+		"id": "fossil:vase_amphora_blue",
+		"display_name": "Blue Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_brown": {
+		"id": "fossil:vase_amphora_brown",
+		"display_name": "Brown Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_cyan": {
+		"id": "fossil:vase_amphora_cyan",
+		"display_name": "Cyan Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_damaged": {
+		"id": "fossil:vase_amphora_damaged",
+		"display_name": "Damaged Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_gray": {
+		"id": "fossil:vase_amphora_gray",
+		"display_name": "Gray Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_green": {
+		"id": "fossil:vase_amphora_green",
+		"display_name": "Green Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_light_blue": {
+		"id": "fossil:vase_amphora_light_blue",
+		"display_name": "Light Blue Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_light_gray": {
+		"id": "fossil:vase_amphora_light_gray",
+		"display_name": "Light Gray Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_lime": {
+		"id": "fossil:vase_amphora_lime",
+		"display_name": "Lime Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_magenta": {
+		"id": "fossil:vase_amphora_magenta",
+		"display_name": "Magenta Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_orange": {
+		"id": "fossil:vase_amphora_orange",
+		"display_name": "Orange Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_pink": {
+		"id": "fossil:vase_amphora_pink",
+		"display_name": "Pink Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_purple": {
+		"id": "fossil:vase_amphora_purple",
+		"display_name": "Purple Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_red": {
+		"id": "fossil:vase_amphora_red",
+		"display_name": "Red Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_restored": {
+		"id": "fossil:vase_amphora_restored",
+		"display_name": "Restored Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_white": {
+		"id": "fossil:vase_amphora_white",
+		"display_name": "White Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_amphora_yellow": {
+		"id": "fossil:vase_amphora_yellow",
+		"display_name": "Yellow Amphora",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_black": {
+		"id": "fossil:vase_kylix_black",
+		"display_name": "Black Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_blue": {
+		"id": "fossil:vase_kylix_blue",
+		"display_name": "Blue Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_brown": {
+		"id": "fossil:vase_kylix_brown",
+		"display_name": "Brown Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_cyan": {
+		"id": "fossil:vase_kylix_cyan",
+		"display_name": "Cyan Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_damaged": {
+		"id": "fossil:vase_kylix_damaged",
+		"display_name": "Damaged Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_gray": {
+		"id": "fossil:vase_kylix_gray",
+		"display_name": "Gray Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_green": {
+		"id": "fossil:vase_kylix_green",
+		"display_name": "Green Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_light_blue": {
+		"id": "fossil:vase_kylix_light_blue",
+		"display_name": "Light Blue Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_light_gray": {
+		"id": "fossil:vase_kylix_light_gray",
+		"display_name": "Light Gray Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_lime": {
+		"id": "fossil:vase_kylix_lime",
+		"display_name": "Lime Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_magenta": {
+		"id": "fossil:vase_kylix_magenta",
+		"display_name": "Magenta Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_orange": {
+		"id": "fossil:vase_kylix_orange",
+		"display_name": "Orange Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_pink": {
+		"id": "fossil:vase_kylix_pink",
+		"display_name": "Pink Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_purple": {
+		"id": "fossil:vase_kylix_purple",
+		"display_name": "Purple Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_red": {
+		"id": "fossil:vase_kylix_red",
+		"display_name": "Red Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_restored": {
+		"id": "fossil:vase_kylix_restored",
+		"display_name": "Restored Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_white": {
+		"id": "fossil:vase_kylix_white",
+		"display_name": "White Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_kylix_yellow": {
+		"id": "fossil:vase_kylix_yellow",
+		"display_name": "Yellow Kylix",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_black": {
+		"id": "fossil:vase_volute_black",
+		"display_name": "Black Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_blue": {
+		"id": "fossil:vase_volute_blue",
+		"display_name": "Blue Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_brown": {
+		"id": "fossil:vase_volute_brown",
+		"display_name": "Brown Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_cyan": {
+		"id": "fossil:vase_volute_cyan",
+		"display_name": "Cyan Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_damaged": {
+		"id": "fossil:vase_volute_damaged",
+		"display_name": "Damaged Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_gray": {
+		"id": "fossil:vase_volute_gray",
+		"display_name": "Gray Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_green": {
+		"id": "fossil:vase_volute_green",
+		"display_name": "Green Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_light_blue": {
+		"id": "fossil:vase_volute_light_blue",
+		"display_name": "Light Blue Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_light_gray": {
+		"id": "fossil:vase_volute_light_gray",
+		"display_name": "Light Gray Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_lime": {
+		"id": "fossil:vase_volute_lime",
+		"display_name": "Lime Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_magenta": {
+		"id": "fossil:vase_volute_magenta",
+		"display_name": "Magenta Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_orange": {
+		"id": "fossil:vase_volute_orange",
+		"display_name": "Orange Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_pink": {
+		"id": "fossil:vase_volute_pink",
+		"display_name": "Pink Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_purple": {
+		"id": "fossil:vase_volute_purple",
+		"display_name": "Purple Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_red": {
+		"id": "fossil:vase_volute_red",
+		"display_name": "Red Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_restored": {
+		"id": "fossil:vase_volute_restored",
+		"display_name": "Restored Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_white": {
+		"id": "fossil:vase_volute_white",
+		"display_name": "White Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:vase_volute_yellow": {
+		"id": "fossil:vase_volute_yellow",
+		"display_name": "Yellow Volute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_ash": {
+		"id": "fossil:volcanic_ash",
+		"display_name": "Volcanic Ash",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:volcanic_brick_slab": {
+		"id": "fossil:volcanic_brick_slab",
+		"display_name": "Volcanic Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_brick_stairs": {
+		"id": "fossil:volcanic_brick_stairs",
+		"display_name": "Volcanic Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_brick_wall": {
+		"id": "fossil:volcanic_brick_wall",
+		"display_name": "Volcanic Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_bricks": {
+		"id": "fossil:volcanic_bricks",
+		"display_name": "Volcanic Bricks",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_rock": {
+		"id": "fossil:volcanic_rock",
+		"display_name": "Volcanic Rock",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:volcanic_tile_slab": {
+		"id": "fossil:volcanic_tile_slab",
+		"display_name": "Volcanic Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_tile_stairs": {
+		"id": "fossil:volcanic_tile_stairs",
+		"display_name": "Volcanic Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_tile_wall": {
+		"id": "fossil:volcanic_tile_wall",
+		"display_name": "Volcanic Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:volcanic_tiles": {
+		"id": "fossil:volcanic_tiles",
+		"display_name": "Volcanic Tiles",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:welwitschia": {
+		"id": "fossil:welwitschia",
+		"display_name": "Welwitschia",
+		"max_stack_size": 64,
+		"tags": [
+			"prehistoricfauna:six_hunger_plants",
+			"fossil:plants",
+			"fossil:mood_bonus",
+			"fossil:plantable_on_sand"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"fossil:worktable": {
+		"id": "fossil:worktable",
+		"display_name": "Archeology Workbench",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"fossil:zamites": {
+		"id": "fossil:zamites",
+		"display_name": "Zamites",
+		"max_stack_size": 64,
+		"tags": [
+			"fossil:plants",
+			"prehistoricfauna:twelve_hunger_plants",
+			"fossil:mood_bonus",
+			"fossil:plantable_on_sand"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

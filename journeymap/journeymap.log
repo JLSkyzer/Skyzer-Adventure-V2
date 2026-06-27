@@ -1,13 +1,12 @@
-[15:32:41] [Render thread/INFO] [JMLogger] JourneyMap log initialized.
-[15:32:41] [Render thread/INFO] [JourneymapClient] initialize ENTER
-[15:32:41] [Render thread/INFO] [ClientAPI] [ClientAPI] built with JourneyMap API 1.9-SNAPSHOT
-[15:32:41] [Render thread/INFO] [PluginHelper] Initializing plugins with Client API: journeymap.client.api.impl.ClientAPI
-[15:32:41] [Render thread/INFO] [PluginHelper] Initialized IClientPlugin: net.blay09.mods.waystones.compat.JourneyMapIntegration
-[15:32:41] [Render thread/INFO] [PluginHelper] Initialized IClientPlugin: me.frankv.jmi.JMIJourneyMapPlugin
-[15:32:41] [Render thread/DEBUG] [JourneymapClient] Loading and Generating Journeymap configs
-[15:32:42] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
-[15:32:42] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): splashViewed=null
-[15:32:42] [Render thread/INFO] [?] Version: JourneyMap 1.20.1-5.10.3, built with forge 1.20.1-47.2.30
+[20:16:19] [Render thread/INFO] [JMLogger] JourneyMap log initialized.
+[20:16:19] [Render thread/INFO] [JourneymapClient] initialize ENTER
+[20:16:19] [Render thread/INFO] [ClientAPI] [ClientAPI] built with JourneyMap API 1.9-SNAPSHOT
+[20:16:19] [Render thread/INFO] [PluginHelper] Initializing plugins with Client API: journeymap.client.api.impl.ClientAPI
+[20:16:19] [Render thread/INFO] [PluginHelper] Initialized IClientPlugin: net.blay09.mods.waystones.compat.JourneyMapIntegration
+[20:16:19] [Render thread/INFO] [PluginHelper] Initialized IClientPlugin: me.frankv.jmi.JMIJourneyMapPlugin
+[20:16:19] [Render thread/DEBUG] [JourneymapClient] Loading and Generating Journeymap configs
+[20:16:19] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[20:16:19] [Render thread/INFO] [?] Version: JourneyMap 1.20.1-5.10.3, built with forge 1.20.1-47.2.30
 forge: 47.4.20
 Environment: os.name, os.arch, java.version, user.country, user.language=null, game language=en_us, locale=en_us
 Features: 
@@ -19,25 +18,87 @@ Features:
 	MapSurface : singleplayer = true , multiplayer = true
 	MapCaves : singleplayer = true , multiplayer = true
 	MapBiome : singleplayer = true , multiplayer = true
-MiniMapProperties{state=Valid, file=journeymap.minimap.config, configVersion=5.10.3, zoomLevel=0, compassFontScale=1.0, terrainAlpha=100, showEntityNames=true, positionX=0.9, positionY=0.25, effectVertical=false, showPlayerHeading=true, sizePercent=30, playerDisplayScale=1.0, showDayNight=true, showPets=true, preferredMapType=day, showCompass=true, mobDisplay=jm.common.entity_display.dots, systemTimeRealFormat=HH:mm:ss, shape=jm.minimap.shape_circle, showSelf=true, selfDisplayScale=1.0, showGrid=true, reticleOrientation=jm.minimap.orientation.compass, gameTimeRealFormat=HH:mm:ss, effectTranslateX=0, showWaypoints=true, minimapKeyMovementSpeed=0.001, showAnimals=true, infoSlotAlpha=0.7, effectTranslateY=0, showWaypointLabels=true, moveEffectIcons=true, position=jm.minimap.position_topright, fontScale=1.0, showPlayers=true, waypointIconScale=1.0, frameAlpha=100, effectReversed=false, backgroundAlpha=0.8, enabled=true, showVillagers=true, info2Label=jm.theme.labelsource.gametime, info3Label=jm.theme.labelsource.location, showMobs=true, waypointLabelScale=1.0, showReticle=true, orientation=jm.minimap.orientation.north, info4Label=jm.theme.labelsource.biome, locationFormat=xzyv, playerDisplay=jm.common.entity_display.dots, mobDisplayScale=1.0, showCaves=true, showMobHeading=true, locationFormatVerbose=true, info1Label=jm.theme.labelsource.blank}
+MiniMapProperties{state=Valid, file=journeymap.minimap.config, configVersion=5.10.3, zoomLevel=0, compassFontScale=1.0, terrainAlpha=100, showEntityNames=true, positionX=0.9, positionY=0.25, effectVertical=false, showPlayerHeading=true, sizePercent=30, playerDisplayScale=1.0, showDayNight=true, showPets=true, preferredMapType=day, showCompass=true, mobDisplay=jm.common.entity_display.dots, systemTimeRealFormat=HH:mm:ss, shape=jm.minimap.shape_circle, showSelf=true, selfDisplayScale=1.0, showGrid=true, reticleOrientation=jm.minimap.orientation.compass, gameTimeRealFormat=HH:mm:ss, effectTranslateX=-75, showWaypoints=true, minimapKeyMovementSpeed=0.001, showAnimals=true, infoSlotAlpha=0.7, effectTranslateY=0, showWaypointLabels=true, moveEffectIcons=true, position=jm.minimap.position_topright, fontScale=1.0, showPlayers=true, waypointIconScale=1.0, frameAlpha=100, effectReversed=false, backgroundAlpha=0.8, enabled=true, showVillagers=true, info2Label=jm.theme.labelsource.gametime, info3Label=jm.theme.labelsource.location, showMobs=true, waypointLabelScale=1.0, showReticle=true, orientation=jm.minimap.orientation.north, info4Label=jm.theme.labelsource.biome, locationFormat=xzyv, playerDisplay=jm.common.entity_display.dots, mobDisplayScale=1.0, showCaves=true, showMobHeading=true, locationFormatVerbose=true, info1Label=jm.theme.labelsource.blank}
 MiniMapProperties{state=Valid, file=journeymap.minimap2.config, configVersion=5.10.3, zoomLevel=0, compassFontScale=1.0, terrainAlpha=100, showEntityNames=true, positionX=0.9, positionY=0.25, effectVertical=false, showPlayerHeading=true, sizePercent=30, playerDisplayScale=1.0, showDayNight=true, showPets=true, preferredMapType=day, showCompass=true, mobDisplay=jm.common.entity_display.dots, systemTimeRealFormat=HH:mm:ss, shape=jm.minimap.shape_rectangle, showSelf=true, selfDisplayScale=1.0, showGrid=true, reticleOrientation=jm.minimap.orientation.compass, gameTimeRealFormat=HH:mm:ss, effectTranslateX=0, showWaypoints=true, minimapKeyMovementSpeed=0.001, showAnimals=true, infoSlotAlpha=0.7, effectTranslateY=0, showWaypointLabels=true, moveEffectIcons=true, position=jm.minimap.position_topright, fontScale=1.0, showPlayers=true, waypointIconScale=1.0, frameAlpha=100, effectReversed=false, backgroundAlpha=0.8, enabled=true, showVillagers=true, info2Label=jm.theme.labelsource.gametime, info3Label=jm.theme.labelsource.location, showMobs=true, waypointLabelScale=1.0, showReticle=true, orientation=jm.minimap.orientation.north, info4Label=jm.theme.labelsource.biome, locationFormat=xzyv, playerDisplay=jm.common.entity_display.dots, mobDisplayScale=1.0, showCaves=true, showMobHeading=true, locationFormatVerbose=true, info1Label=jm.theme.labelsource.blank}
 FullMapProperties{state=Valid, file=journeymap.fullmap.config, configVersion=5.10.3, zoomLevel=0, showPlayers=true, waypointIconScale=1.0, showEntityNames=true, showPlayerHeading=true, showVillagers=true, showPlayerLoc=true, showKeys=true, playerDisplayScale=1.0, showMobs=true, showPets=true, waypointLabelScale=1.0, preferredMapType=day, mobDisplay=jm.common.entity_display.dots, showSelf=true, locationFormat=xzyv, playerDisplay=jm.common.entity_display.dots, mobDisplayScale=1.0, selfDisplayScale=1.0, showGrid=true, showMouseLoc=true, showWaypoints=true, showCaves=true, showAnimals=true, showMobHeading=true, showWaypointLabels=true, locationFormatVerbose=true, fontScale=1.0}
 WaypointProperties{state=Valid, file=journeymap.waypoint.config, configVersion=5.10.3, autoRemoveDeathpointDistance=2, dateFormat=MM-dd-yyyy, autoRemoveDeathpoints=false, fullscreenDoubleClickToCreate=true, managerDimensionFocus=false, minDistance=4, boldLabel=false, textureSmall=true, showDeathpointlabel=true, beaconEnabled=true, createDeathpoints=true, showName=true, disableStrikeThrough=false, maxDistance=0, autoHideLabel=true, autoRemoveTempWaypoints=2, teleportCommand=/tp {name} {x} {y} {z}, showStaticBeam=true, shaderBeacon=false, timeFormat=HH:mm:ss, showDeviationLabel=false, showDistance=true, showRotatingBeam=true, fontScale=2.0, showTexture=true, managerEnabled=true}
 WebMapProperties{state=Valid, file=journeymap.webmap.config, configVersion=5.10.3, port=8080, enabled=false}
-CoreProperties{state=Valid, file=journeymap.core.config, configVersion=5.10.3, verboseColorPalette=false, maxPlayersData=32, mapSurfaceAboveCaves=true, dataCachingEnabled=true, optionsManagerViewed=null, announceMod=true, colorPassive=#bbbbbb, mapBlendWater=false, renderDistanceSurfaceMax=0, seedId=false, radarVerticalDistance=16, mapBlendGrass=true, recordCacheStats=false, hideSneakingEntities=true, revealShape=jm.minimap.shape_circle, mapBiome=true, alwaysMapSurface=false, colorVillager=#88e188, mapPlants=false, colorPet=#0077ff, radarLateralDistance=64, mapBathymetry=false, mapCrops=true, maxMobsData=32, mapPlantShadows=false, alwaysMapCaves=false, checkUpdates=true, mapBlendFoliage=true, hideSpectators=false, mappingEnabled=true, colorPlayer=#ffffff, tileHighDisplayQuality=true, cacheVillagersData=2200, logLevel=INFO, maxVillagersData=32, mapWaterBiomeColors=false, maxAnimalsData=32, mapTransparency=true, caveBlackAsClear=false, tileRenderType=1, caveIgnoreGlass=true, mapTopography=true, renderDistanceCaveMax=0, mapAntialiasing=true, colorSelf=#0000ff, cachePlayersData=2000, cacheMobsData=3000, cachePlayerData=1000, splashViewed=null, colorHostile=#ff0000, cacheAnimalsData=3100, themeName=OceanMonument, mapCaveLighting=true, renderDelay=2, glErrorChecking=false, autoMapPoll=2000}
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeKeyEvents
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeChatEvents
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeHudOverlayEvents
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeWorldEvent
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeChunkEvents
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeClientTickEvent
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeRenderLevelLastEvent
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeLoggedInEvent
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeTextureStitchedEvent
-[15:32:42] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgePopupCustomEvents
-[15:32:42] [Render thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 1 avg 188.04ms
-[15:33:03] [Render thread/INFO] [JourneymapClient] Journeymap PostInit
-[15:33:03] [Render thread/DEBUG] [JourneymapClient] postInitialize ENTER
-[15:33:03] [Render thread/TRACE] [ThemeLoader] Initializing themes ...
-[15:33:04] [Render thread/INFO] [ThemeLoader] Preloaded theme textures: 73
-[15:33:04] [Render thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed count 1 avg 317.89ms
+CoreProperties{state=Valid, file=journeymap.core.config, configVersion=5.10.3, verboseColorPalette=false, maxPlayersData=32, mapSurfaceAboveCaves=true, dataCachingEnabled=true, optionsManagerViewed=null, announceMod=true, colorPassive=#bbbbbb, mapBlendWater=false, renderDistanceSurfaceMax=0, seedId=false, radarVerticalDistance=16, mapBlendGrass=true, recordCacheStats=false, hideSneakingEntities=true, revealShape=jm.minimap.shape_circle, mapBiome=true, alwaysMapSurface=false, colorVillager=#88e188, mapPlants=false, colorPet=#0077ff, radarLateralDistance=64, mapBathymetry=false, mapCrops=true, maxMobsData=32, mapPlantShadows=false, alwaysMapCaves=false, checkUpdates=true, mapBlendFoliage=true, hideSpectators=false, mappingEnabled=true, colorPlayer=#ffffff, tileHighDisplayQuality=true, cacheVillagersData=2200, logLevel=INFO, maxVillagersData=32, mapWaterBiomeColors=false, maxAnimalsData=32, mapTransparency=true, caveBlackAsClear=false, tileRenderType=1, caveIgnoreGlass=true, mapTopography=true, renderDistanceCaveMax=0, mapAntialiasing=true, colorSelf=#0000ff, cachePlayersData=2000, cacheMobsData=3000, cachePlayerData=1000, splashViewed=5.10.3, colorHostile=#ff0000, cacheAnimalsData=3100, themeName=OceanMonument, mapCaveLighting=true, renderDelay=2, glErrorChecking=false, autoMapPoll=2000}
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeKeyEvents
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeChatEvents
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeHudOverlayEvents
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeWorldEvent
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeChunkEvents
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeClientTickEvent
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeRenderLevelLastEvent
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeLoggedInEvent
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgeTextureStitchedEvent
+[20:16:19] [Render thread/DEBUG] [ForgeEventHandlerManager] Handler registered: journeymap.client.event.forge.ForgePopupCustomEvents
+[20:16:19] [Render thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 1 avg 216.59ms
+[20:16:51] [Render thread/INFO] [JourneymapClient] Journeymap PostInit
+[20:16:51] [Render thread/DEBUG] [JourneymapClient] postInitialize ENTER
+[20:16:51] [Render thread/TRACE] [ThemeLoader] Initializing themes ...
+[20:16:52] [Render thread/INFO] [ThemeLoader] Preloaded theme textures: 73
+[20:16:52] [Render thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed count 1 avg 345.01ms
+[20:17:33] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
+[20:18:40] [Render thread/INFO] [ChatLog] JourneyMap: Press [J]
+[20:18:40] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[20:18:40] [Render thread/INFO] [ModBlockDelegate] Custom modded block handling enabled for create
+[20:18:40] [Render thread/ERROR] [ModPropertyEnum] Error reflecting PropertyEnum on %s.%s: %s
+[20:18:40] [Render thread/ERROR] [ModPropertyEnum] Error reflecting PropertyEnum on %s.%s: %s
+[20:18:40] [Render thread/INFO] [ModBlockDelegate] Custom modded block handling enabled for bibliocraft
+[20:18:40] [Render thread/INFO] [ModBlockDelegate] Custom modded block handling enabled for biomesoplenty
+[20:18:40] [Render thread/INFO] [WaypointStore] Loaded 0 waypoints from C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\sp\New World\waypoints
+[20:18:40] [Render thread/INFO] [JourneymapClient] Mapping started in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\sp\New World\overworld. Memory: 16960MB total, 6390MB free 
+[20:18:41] [Render thread/WARN] [JMLogger] Can't get entityTexture for animalgarden_mouse:textures/entity_icon/mouse/default.png
+[20:18:44] [Render thread/INFO] [JourneymapClient] Mapping halted in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\offline\minecraft:overworld
+[20:18:48] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
+[20:18:52] [Netty Client IO #1/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
+[20:18:53] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[20:18:53] [Render thread/INFO] [WaypointStore] Loaded 0 waypoints from C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\Skyzer~Adventure~Beyond\waypoints
+[20:18:53] [Render thread/INFO] [JourneymapClient] Mapping started in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\Skyzer~Adventure~Beyond\overworld. Memory: 16960MB total, 10743MB free 
+[20:18:58] [Render thread/INFO] [JourneymapClient] Mapping halted in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\Skyzer~Adventure~Beyond\minecraft:overworld
+[20:18:58] [Render thread/INFO] [JourneymapClient] World UID is set to: 0f580823-6413-48c0-bd98-17c70b537626
+[20:19:19] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/florist.png
+[20:19:19] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/woodworker.png
+[20:19:19] [Render thread/WARN] [JMLogger] Can't get entityTexture for guardvillagers:textures/entity_icon/guard/guard.png
+[20:19:19] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/oceanographer.png
+[20:19:19] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/engineer.png
+[20:19:19] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/platypus.png
+[20:19:19] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[20:19:20] [Render thread/INFO] [WaypointStore] Loaded 0 waypoints from C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\Skyzer~Adventure~Beyond_0f580823~6413~48c0~bd98~17c70b537626\waypoints
+[20:19:20] [Render thread/INFO] [JourneymapClient] Mapping started in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\Skyzer~Adventure~Beyond_0f580823~6413~48c0~bd98~17c70b537626\overworld. Memory: 16960MB total, 6363MB free 
+[20:19:32] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/hunter.png
+[20:21:15] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/oceanographer.png
+[20:21:17] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/florist.png
+[20:21:17] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/woodworker.png
+[20:21:17] [Render thread/WARN] [JMLogger] Can't get entityTexture for guardvillagers:textures/entity_icon/guard/guard.png
+[20:21:17] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/engineer.png
+[20:21:17] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/platypus.png
+[20:21:17] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/hunter.png
+[20:24:37] [Render thread/WARN] [JMLogger] Can't get entityTexture for monsterexpansion:textures/entity_icon/kobeko_leaf.png
+[20:25:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/crow.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/oceanographer.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/florist.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/engineer.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/hunter.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/woodworker.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/crow.png
+[20:25:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for guardvillagers:textures/entity_icon/guard/guard.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/florist.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/oceanographer.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/engineer.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/hunter.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for minecraft:textures/entity_icon/villager/woodworker.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/crow.png
+[20:27:11] [Render thread/WARN] [JMLogger] Can't get entityTexture for guardvillagers:textures/entity_icon/guard/guard.png
+[20:29:22] [Render thread/INFO] [JourneymapClient] Mapping halted in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\Skyzer~Adventure~Beyond_0f580823~6413~48c0~bd98~17c70b537626\minecraft:overworld
+[20:29:23] [Render thread/INFO] [MappingMonitorTask] World ID has been reset.
+[20:29:23] [Render thread/INFO] [JourneymapClient] World UID is set to: null
+[20:29:34] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
+[20:29:58] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[20:29:58] [Render thread/INFO] [WaypointStore] Loaded 0 waypoints from C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\sp\New World\waypoints
+[20:29:58] [Render thread/INFO] [JourneymapClient] Mapping started in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\sp\New World\overworld. Memory: 16960MB total, 3611MB free 
+[20:30:04] [Render thread/WARN] [JMLogger] Can't get entityTexture for animalgarden_mouse:textures/entity_icon/mouse/default.png
+[20:51:48] [Render thread/INFO] [JourneymapClient] Mapping halted in C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\journeymap\data\mp\offline\minecraft:overworld
+[20:51:52] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs

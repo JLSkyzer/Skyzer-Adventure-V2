@@ -1,0 +1,67 @@
+{
+	"cosmos:entity_ashed_tnt": {
+		"id": "cosmos:entity_ashed_tnt",
+		"display_name": "Entity corroded sulpher tnt2",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "cosmos:entities/entity_ashed_tnt",
+		"tags": []
+	},
+	"cosmos:entitycorrodedsulphertnt": {
+		"id": "cosmos:entitycorrodedsulphertnt",
+		"display_name": "Entity corroded sulpher tnt",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "cosmos:entities/entitycorrodedsulphertnt",
+		"tags": []
+	},
+	"cosmos:nickel_rover": {
+		"id": "cosmos:nickel_rover",
+		"display_name": "Nickel Rover",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "cosmos:entities/nickel_rover",
+		"tags": []
+	},
+	"cosmos:rocket_seat": {
+		"id": "cosmos:rocket_seat",
+		"display_name": "Rocket Seat",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "cosmos:entities/rocket_seat",
+		"tags": [
+			"cosmos:flyable"
+		]
+	},
+	"cosmos:steel_rover": {
+		"id": "cosmos:steel_rover",
+		"display_name": "Steel Rover",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "cosmos:entities/steel_rover",
+		"tags": []
+	},
+	"cosmos:sulphuric_shards": {
+		"id": "cosmos:sulphuric_shards",
+		"display_name": "entity.cosmos.sulphuric_shards",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "cosmos:entities/sulphuric_shards",
+		"tags": []
+	},
+	"cosmos:titanium_rover": {
+		"id": "cosmos:titanium_rover",
+		"display_name": "Titanium Rover",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "cosmos:entities/titanium_rover",
+		"tags": []
+	}
+}

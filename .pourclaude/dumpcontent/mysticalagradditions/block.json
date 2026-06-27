@@ -1,0 +1,549 @@
+{
+	"mysticalagradditions:awakened_draconium_crux": {
+		"id": "mysticalagradditions:awakened_draconium_crux",
+		"display_name": "Awakened Draconium Crux",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:dragon_egg_crux": {
+		"id": "mysticalagradditions:dragon_egg_crux",
+		"display_name": "Dragon Egg Crux",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:end_inferium_ore": {
+		"id": "mysticalagradditions:end_inferium_ore",
+		"display_name": "End Inferium Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:atomic_disassembler_ore",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"mowziesmobs:geomancy_tunnelable",
+			"forge:ores/inferium",
+			"mowziesmobs:can_grottol_dig",
+			"immersiveengineering:mineable/rockcutter",
+			"mowziesmobs:geomancy_useable",
+			"minecraft:needs_stone_tool",
+			"forge:ore_rates/singular",
+			"forge:ores",
+			"forge:ores_in_ground/endstone",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:end_prosperity_ore": {
+		"id": "mysticalagradditions:end_prosperity_ore",
+		"display_name": "End Prosperity Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:atomic_disassembler_ore",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"mowziesmobs:geomancy_tunnelable",
+			"forge:ores/prosperity",
+			"mowziesmobs:can_grottol_dig",
+			"immersiveengineering:mineable/rockcutter",
+			"mowziesmobs:geomancy_useable",
+			"forge:ore_rates/singular",
+			"forge:ores",
+			"forge:ores_in_ground/endstone",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:gaia_spirit_crux": {
+		"id": "mysticalagradditions:gaia_spirit_crux",
+		"display_name": "Gaia Spirit Crux",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:imperium_coal_block": {
+		"id": "mysticalagradditions:imperium_coal_block",
+		"display_name": "Imperium Coal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/pickaxe",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks/imperium_coal",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:inferium_coal_block": {
+		"id": "mysticalagradditions:inferium_coal_block",
+		"display_name": "Inferium Coal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk",
+			"forge:storage_blocks/inferium_coal"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:insanium_block": {
+		"id": "mysticalagradditions:insanium_block",
+		"display_name": "Insanium Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"forge:storage_blocks/insanium_essence",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:insanium_coal_block": {
+		"id": "mysticalagradditions:insanium_coal_block",
+		"display_name": "Insanium Coal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"forge:storage_blocks/insanium_coal",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:insanium_farmland": {
+		"id": "mysticalagradditions:insanium_farmland",
+		"display_name": "Insanium Farmland",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:insanium_gemstone_block": {
+		"id": "mysticalagradditions:insanium_gemstone_block",
+		"display_name": "Insanium Gemstone Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:storage_blocks",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_iron_tool",
+			"forge:storage_blocks/insanium_gemstone",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:insanium_ingot_block": {
+		"id": "mysticalagradditions:insanium_ingot_block",
+		"display_name": "Insanium Ingot Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:storage_blocks",
+			"forge:mineable/paxel",
+			"forge:storage_blocks/insanium_ingot",
+			"immersiveengineering:mineable/drill",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:molten_imperium": {
+		"id": "mysticalagradditions:molten_imperium",
+		"display_name": "block.mysticalagradditions.molten_imperium",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:molten_inferium": {
+		"id": "mysticalagradditions:molten_inferium",
+		"display_name": "block.mysticalagradditions.molten_inferium",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:molten_prudentium": {
+		"id": "mysticalagradditions:molten_prudentium",
+		"display_name": "block.mysticalagradditions.molten_prudentium",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:molten_soulium": {
+		"id": "mysticalagradditions:molten_soulium",
+		"display_name": "block.mysticalagradditions.molten_soulium",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:molten_supremium": {
+		"id": "mysticalagradditions:molten_supremium",
+		"display_name": "block.mysticalagradditions.molten_supremium",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:molten_tertium": {
+		"id": "mysticalagradditions:molten_tertium",
+		"display_name": "block.mysticalagradditions.molten_tertium",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:nether_inferium_ore": {
+		"id": "mysticalagradditions:nether_inferium_ore",
+		"display_name": "Nether Inferium Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:ores_in_ground/netherrack",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:atomic_disassembler_ore",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"mowziesmobs:geomancy_tunnelable",
+			"forge:ores/inferium",
+			"mowziesmobs:can_grottol_dig",
+			"immersiveengineering:mineable/rockcutter",
+			"mowziesmobs:geomancy_useable",
+			"forge:ore_rates/singular",
+			"forge:ores",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:nether_prosperity_ore": {
+		"id": "mysticalagradditions:nether_prosperity_ore",
+		"display_name": "Nether Prosperity Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:ores_in_ground/netherrack",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:atomic_disassembler_ore",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"mowziesmobs:geomancy_tunnelable",
+			"forge:ores/prosperity",
+			"mowziesmobs:can_grottol_dig",
+			"immersiveengineering:mineable/rockcutter",
+			"mowziesmobs:geomancy_useable",
+			"forge:ore_rates/singular",
+			"forge:ores",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:nether_star_crux": {
+		"id": "mysticalagradditions:nether_star_crux",
+		"display_name": "Nether Star Crux",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:neutronium_crux": {
+		"id": "mysticalagradditions:neutronium_crux",
+		"display_name": "Neutronium Crux",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:nitro_crystal_crux": {
+		"id": "mysticalagradditions:nitro_crystal_crux",
+		"display_name": "Nitro Crystal Crux",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"mysticalagradditions:prudentium_coal_block": {
+		"id": "mysticalagradditions:prudentium_coal_block",
+		"display_name": "Prudentium Coal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"forge:storage_blocks/prudentium_coal",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:supremium_coal_block": {
+		"id": "mysticalagradditions:supremium_coal_block",
+		"display_name": "Supremium Coal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"forge:storage_blocks/supremium_coal",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"mysticalagradditions:tertium_coal_block": {
+		"id": "mysticalagradditions:tertium_coal_block",
+		"display_name": "Tertium Coal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"forge:storage_blocks/tertium_coal",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

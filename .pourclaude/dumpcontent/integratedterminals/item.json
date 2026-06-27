@@ -1,0 +1,69 @@
+{
+	"integratedterminals:chorus_glass": {
+		"id": "integratedterminals:chorus_glass",
+		"display_name": "Chorus Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"integratedterminals:menril_glass": {
+		"id": "integratedterminals:menril_glass",
+		"display_name": "Menril Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"integratedterminals:part_terminal_crafting_job": {
+		"id": "integratedterminals:part_terminal_crafting_job",
+		"display_name": "Crafting Job Terminal",
+		"max_stack_size": 64,
+		"tags": [
+			"integrateddynamics:parts"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"integratedterminals:part_terminal_storage": {
+		"id": "integratedterminals:part_terminal_storage",
+		"display_name": "Storage Terminal",
+		"max_stack_size": 64,
+		"tags": [
+			"integrateddynamics:parts"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"integratedterminals:terminal_storage_portable": {
+		"id": "integratedterminals:terminal_storage_portable",
+		"display_name": "Portable Storage Terminal",
+		"max_stack_size": 64,
+		"tags": [
+			"curios:belt",
+			"curios:body"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

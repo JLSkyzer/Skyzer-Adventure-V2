@@ -1,0 +1,154 @@
+{
+	"mutantmonsters:mutant_skeleton_chestplate": {
+		"id": "mutantmonsters:mutant_skeleton_chestplate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mutantmonsters:mutant_skeleton_chestplate",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mutantmonsters:mutant_skeleton_arms"
+			},
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib_cage"
+			}
+		]
+	},
+	"mutantmonsters:mutant_skeleton_leggings": {
+		"id": "mutantmonsters:mutant_skeleton_leggings",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mutantmonsters:mutant_skeleton_leggings",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_pelvis"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			}
+		]
+	},
+	"mutantmonsters:mutant_skeleton_boots": {
+		"id": "mutantmonsters:mutant_skeleton_boots",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mutantmonsters:mutant_skeleton_boots",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			}
+		]
+	},
+	"mutantmonsters:creeper_minion_tracker": {
+		"id": "mutantmonsters:creeper_minion_tracker",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mutantmonsters:creeper_minion_tracker",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "mutantmonsters:creeper_shard"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"mutantmonsters:mutant_skeleton_rib_cage": {
+		"id": "mutantmonsters:mutant_skeleton_rib_cage",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mutantmonsters:mutant_skeleton_rib_cage",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib"
+			},
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib"
+			},
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_rib"
+			}
+		]
+	},
+	"mutantmonsters:mutant_skeleton_arms": {
+		"id": "mutantmonsters:mutant_skeleton_arms",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mutantmonsters:mutant_skeleton_arms",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mutantmonsters:mutant_skeleton_shoulder_pad"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_shoulder_pad"
+			},
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			},
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			},
+			[],
+			{
+				"item": "mutantmonsters:mutant_skeleton_limb"
+			}
+		]
+	}
+}

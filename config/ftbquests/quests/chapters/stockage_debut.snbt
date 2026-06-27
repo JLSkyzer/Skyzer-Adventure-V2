@@ -1,0 +1,1176 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "stockage_debut"
+	group: "1005000000000000"
+	icon: "sophisticatedstorage:iron_barrel"
+	id: "201F000000000000"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Organisation is the invisible foundation of every great base."
+				""
+				"Without a good storage system, your base becomes a chaos of random chests"
+				"and you waste more time searching for items than actually playing."
+				""
+				"Skyzer gives you three powerful systems:"
+				"• Sophisticated Backpacks & Storage — upgraded portable and base storage"
+				"• Modular Routers — automated item routing between containers"
+				"• Integrated Dynamics — logic circuits for monitoring and automation"
+			]
+			icon: "sophisticatedstorage:iron_barrel"
+			id: "301F000000000001"
+			rewards: [{
+				id: "501F000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "401F000000000001"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "§e✦ Storage  Logistics"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000001"]
+			description: [
+				"The Sophisticated Backpack is a wearable inventory expansion."
+				""
+				"Equip it in your chest armor slot (or use Curios) for an extra 9 inventory slots."
+				"Right-click it to open. Upgrades dramatically expand its capabilities."
+				""
+				"Start here — the backpack grows with you throughout the entire game."
+				"A full Netherite Backpack with upgrades is one of the best items in Skyzer."
+			]
+			id: "301F000000000002"
+			rewards: [
+				{
+					id: "501F000000000002"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+				{
+					id: "501F000000000003"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "401F000000000002"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Sophisticated Backpack"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000002"]
+			description: [
+				"The Copper Backpack is the first material upgrade for your backpack."
+				""
+				"It has more slots than the basic backpack and can hold more upgrade cards."
+				""
+				"Upgrade path: Basic → Copper → Iron → Gold → Diamond → Netherite"
+				"Each tier adds slots and upgrade capacity — the material doesn't need crafting from scratch,"
+				"upgrade your existing backpack with the material in a crafting table."
+			]
+			id: "301F000000000003"
+			rewards: [{
+				id: "501F000000000004"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F000000000003"
+				item: "sophisticatedbackpacks:copper_backpack"
+				type: "item"
+			}]
+			title: "Copper Backpack"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000003"]
+			description: [
+				"The Iron Backpack provides a significant storage upgrade over Copper."
+				""
+				"With more slots and upgrade capacity, it starts to feel like a true portable base."
+				""
+				"At this tier, start thinking about which upgrades you need most:"
+				"Pickup for mining, Filter for sorting, Tank for carrying fluids."
+			]
+			id: "301F000000000004"
+			rewards: [{
+				id: "501F000000000005"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000004"
+				item: "sophisticatedbackpacks:iron_backpack"
+				type: "item"
+			}]
+			title: "Iron Backpack"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000004"]
+			description: [
+				"The Gold Backpack dramatically expands your portable storage."
+				""
+				"It holds enough for extended mining and exploring sessions without returning to base."
+				"The additional upgrade slots let you combine multiple upgrades effectively."
+				""
+				"Gold Backpack is the recommended tier for Nether exploration."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000005"
+			optional: true
+			rewards: [{
+				id: "501F000000000006"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "401F000000000005"
+				item: "sophisticatedbackpacks:gold_backpack"
+				type: "item"
+			}]
+			title: "Gold Backpack"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000005"]
+			description: [
+				"The Diamond Backpack is one of the largest backpacks available."
+				""
+				"With maximum upgrade slots, you can combine Pickup + Filter + Tank + Crafting"
+				"into one backpack — a complete mobile base in your chest slot."
+				""
+				"Diamond tier is suitable for extended spaceflight and dimension exploration."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000006"
+			optional: true
+			rewards: [{
+				id: "501F000000000007"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "401F000000000006"
+				item: "sophisticatedbackpacks:diamond_backpack"
+				type: "item"
+			}]
+			title: "Diamond Backpack"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000006"]
+			description: [
+				"The Netherite Backpack is the ultimate portable storage in Skyzer."
+				""
+				"It survives fire and lava damage — essential when exploring the Nether or Venus."
+				"Maximum slots, maximum upgrade capacity, fire immune."
+				""
+				"A Netherite Backpack with Pickup, Filter, Tank, and Crafting upgrades"
+				"is one of the most powerful quality-of-life items in the modpack."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000007"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "501F000000000008"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "501F000000000009"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "401F000000000007"
+				item: "sophisticatedbackpacks:netherite_backpack"
+				type: "item"
+			}]
+			title: "Netherite Backpack"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["301F000000000004"]
+			description: [
+				"The Pickup Upgrade makes your backpack automatically collect nearby items."
+				""
+				"Place it in the backpack's upgrade slot. Items dropped on the ground near you"
+				"get pulled directly into the backpack."
+				""
+				"Essential for mining — no more hunting for ore drops after a vein."
+				"Combine with a Filter Upgrade to only pick up items you want."
+			]
+			id: "301F000000000008"
+			rewards: [
+				{
+					id: "501F00000000000A"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					type: "item"
+				}
+				{
+					id: "501F00000000000B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401F000000000008"
+				item: "sophisticatedbackpacks:pickup_upgrade"
+				type: "item"
+			}]
+			title: "Pickup Upgrade"
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["301F000000000008"]
+			description: [
+				"The Filter Upgrade controls exactly what goes into each backpack slot."
+				""
+				"Set up a backpack with filtered slots: one section for ores, one for food,"
+				"one for building blocks. Items automatically sort themselves as they enter."
+				""
+				"The Filter Upgrade is what turns a backpack into an organized portable system."
+			]
+			id: "301F000000000009"
+			rewards: [{
+				id: "501F00000000000C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000009"
+				item: "sophisticatedbackpacks:advanced_filter_upgrade"
+				type: "item"
+			}]
+			title: "Filter Upgrade"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["301F000000000009"]
+			description: [
+				"The Tank Upgrade converts backpack slots into a fluid tank."
+				""
+				"Fill it with a Bucket to store liquids: water, lava, milk, or any mod fluid."
+				"Carry emergency lava for fire starting, water for Nether travel,"
+				"or potion fluids from Mekanism."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F00000000000A"
+			optional: true
+			rewards: [{
+				id: "501F00000000000D"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F00000000000A"
+				item: "sophisticatedbackpacks:tank_upgrade"
+				type: "item"
+			}]
+			title: "Tank Upgrade"
+			x: 20.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["301F000000000009"]
+			description: [
+				"The Crafting Upgrade adds a small crafting grid inside your backpack."
+				""
+				"Craft items on the go without opening a crafting table."
+				"Set up recipes in advance and craft with materials directly from the backpack."
+				""
+				"Combine with a Pickup Upgrade: collect materials and craft the output automatically."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F00000000000B"
+			optional: true
+			rewards: [{
+				id: "501F00000000000E"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F00000000000B"
+				item: "sophisticatedbackpacks:crafting_upgrade"
+				type: "item"
+			}]
+			title: "Crafting Upgrade"
+			x: 20.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["301F000000000009"]
+			description: [
+				"The Smelting Upgrade automatically smelts items as they enter the backpack."
+				""
+				"Raw ores and smeltable items get cooked before being stored."
+				"Combine with the Pickup Upgrade for a full mining automation chain:"
+				"break ore → auto-pick up → auto-smelt → stored as ingots."
+				""
+				"Fuel the Smelting Upgrade with coal placed in its fuel slot."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F00000000000C"
+			optional: true
+			rewards: [{
+				id: "501F00000000000F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F00000000000C"
+				item: "sophisticatedbackpacks:smelting_upgrade"
+				type: "item"
+			}]
+			title: "Auto-Smelting"
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["301F000000000001"]
+			description: [
+				"The Sophisticated Storage Iron Barrel holds a single item type in large quantities."
+				""
+				"Unlike vanilla barrels that hold 27 stacks of anything, the Sophisticated Barrel"
+				"dedicates all its space to one item — perfect for bulk storage of common resources."
+				""
+				"Use them for: iron ingots, stone, wood logs, gravel, sand, cobblestone."
+				"Stack them in rows for a clean, organized bulk storage room."
+			]
+			id: "301F00000000000D"
+			rewards: [
+				{
+					count: 4
+					id: "501F000000000010"
+					item: "sophisticatedstorage:iron_barrel"
+					type: "item"
+				}
+				{
+					id: "501F000000000011"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "401F00000000000D"
+				item: "sophisticatedstorage:iron_barrel"
+				type: "item"
+			}]
+			title: "Sophisticated Barrel"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["301F00000000000D"]
+			description: [
+				"The Stack Upgrade dramatically increases a barrel or chest's capacity."
+				""
+				"Insert it into the barrel's upgrade slot to multiply the max stack size by a factor."
+				"Combine multiple Stack Upgrades for even higher capacity."
+				""
+				"A Diamond Barrel with 4 Stack Upgrades can hold millions of items — true bulk storage."
+			]
+			id: "301F00000000000E"
+			rewards: [{
+				id: "501F000000000012"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F00000000000E"
+				item: "sophisticatedstorage:stack_upgrade_tier_1"
+				type: "item"
+			}]
+			title: "Stack Upgrade"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["301F00000000000D"]
+			description: [
+				"The Gold Barrel holds more than the Iron Barrel and accepts more upgrades."
+				""
+				"For high-traffic resources (like copper or iron in a Create factory),"
+				"a Gold or Diamond Barrel with Stack Upgrades keeps up with production rates."
+				""
+				"The Diamond Barrel is the endgame bulk storage solution."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F00000000000F"
+			optional: true
+			rewards: [{
+				id: "501F000000000013"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F00000000000F"
+				item: "sophisticatedstorage:gold_barrel"
+				type: "item"
+			}]
+			title: "Gold Barrel"
+			x: 8.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["301F000000000001"]
+			description: [
+				"The Sophisticated Storage Chest upgrades the vanilla chest with a new slot for upgrade cards."
+				""
+				"Unlike Sophisticated Barrels (one item type), chests hold any combination of items."
+				"Upgrade cards modify how the chest works: filter inputs, sort contents, auto-deposit."
+				""
+				"Start with an Iron Chest near your crafting area and add upgrades as needed."
+			]
+			id: "301F000000000010"
+			rewards: [
+				{
+					count: 2
+					id: "501F000000000014"
+					item: "sophisticatedstorage:iron_chest"
+					type: "item"
+				}
+				{
+					id: "501F000000000015"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "401F000000000010"
+				item: "sophisticatedstorage:iron_chest"
+				type: "item"
+			}]
+			title: "Sophisticated Chest"
+			x: 4.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["301F000000000010"]
+			description: [
+				"A Pickup Upgrade on a Sophisticated Chest acts as an item vacuum."
+				""
+				"The chest pulls in nearby dropped items automatically."
+				"Place it under a mob farm output or beside a Create funnel for hands-free collection."
+				""
+				"Set a range on the Pickup Upgrade to control how far it reaches."
+			]
+			id: "301F000000000011"
+			rewards: [{
+				id: "501F000000000016"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F000000000011"
+				item: "sophisticatedstorage:pickup_upgrade"
+				type: "item"
+			}]
+			title: "Chest Auto-Collect"
+			x: 8.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["301F000000000010"]
+			description: [
+				"A Filter Upgrade on a chest controls what can enter that chest."
+				""
+				"Set an allowlist (only these items enter) or denylist (everything except these)."
+				"With multiple filtered chests, items automatically sort themselves on deposit."
+				""
+				"Example: one chest for ores, one for food, one for tools — each with a filter."
+			]
+			id: "301F000000000012"
+			rewards: [{
+				id: "501F000000000017"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F000000000012"
+				item: "sophisticatedstorage:advanced_filter_upgrade"
+				type: "item"
+			}]
+			title: "Chest Filter"
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["301F000000000012"]
+			description: [
+				"The Compacting Upgrade auto-crafts items into compressed forms."
+				""
+				"Example: stores individual nuggets, auto-crafts them into ingots,"
+				"then auto-crafts ingots into blocks — maximizing storage space."
+				""
+				"Essential for ore processing where you're generating large quantities of nuggets or shards."
+			]
+			id: "301F000000000013"
+			rewards: [{
+				id: "501F000000000018"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000013"
+				item: "sophisticatedstorage:compacting_upgrade"
+				type: "item"
+			}]
+			title: "Compacting Upgrade"
+			x: 16.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["301F000000000011"]
+			description: [
+				"Upgrade your Iron Chest to a Gold Chest for significantly more storage."
+				""
+				"The Gold Chest holds more items and accepts more upgrade cards simultaneously."
+				"Upgrade in the crafting table — your items and upgrades stay inside during the upgrade."
+				""
+				"Gold Chests are ideal for your main sorting room."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000014"
+			optional: true
+			rewards: [{
+				id: "501F000000000019"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000014"
+				item: "sophisticatedstorage:gold_chest"
+				type: "item"
+			}]
+			title: "Gold Chest"
+			x: 8.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["301F000000000014"]
+			description: [
+				"The Diamond Chest is the highest standard storage tier."
+				""
+				"Maximum slots, maximum upgrades — a Diamond Chest with Compacting + Filter + Pickup"
+				"is a fully autonomous storage node."
+				""
+				"Build a wall of Diamond Chests for a storage room worthy of the Lost Civilization."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000015"
+			optional: true
+			rewards: [
+				{
+					id: "501F00000000001A"
+					item: "sophisticatedstorage:diamond_chest"
+					type: "item"
+				}
+				{
+					id: "501F00000000001B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "401F000000000015"
+				item: "sophisticatedstorage:diamond_chest"
+				type: "item"
+			}]
+			title: "Diamond Chest"
+			x: 12.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["301F000000000010"]
+			description: [
+				"The Modular Router is Skyzer's most flexible automated item transport block."
+				""
+				"It sits next to containers and moves items using slot-based Modules."
+				"Each Module defines a specific behavior: extract, insert, send, detect, sort."
+				""
+				"Modular Routers replace Hoppers in most automated systems."
+				"They're faster, smarter, and can work at range with the right modules."
+			]
+			id: "301F000000000016"
+			rewards: [
+				{
+					id: "501F00000000001C"
+					item: "modularrouters:modular_router"
+					type: "item"
+				}
+				{
+					id: "501F00000000001D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401F000000000016"
+				item: "modularrouters:modular_router"
+				type: "item"
+			}]
+			title: "Modular Router"
+			x: 4.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["301F000000000016"]
+			description: [
+				"The Distributor Module sends items from a Router to multiple targets."
+				""
+				"Configure it with a list of target containers — the Router distributes items"
+				"round-robin or fills targets sequentially based on your settings."
+				""
+				"Use it to fill multiple Sophisticated Chests automatically after a mining session."
+			]
+			id: "301F000000000018"
+			rewards: [
+				{
+					id: "05001F0000000020"
+					item: "modularrouters:distributor_module"
+					type: "item"
+				}
+				{
+					id: "501F000000000021"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "401F000000000018"
+				item: "modularrouters:distributor_module"
+				type: "item"
+			}]
+			title: "Distributor Module"
+			x: 12.0d
+			y: -16.0d
+		}
+		{
+			description: [
+				"The Sender Module sends items from a Router to a container anywhere in the world."
+				""
+				"It works over any distance — even across dimensions with the right configuration."
+				"Configure it with the coordinates of the target container."
+				""
+				"Send items from your farm to your base chest without pipes or belts."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000019"
+			optional: true
+			rewards: [{
+				id: "501F000000000022"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000019"
+				item: "modularrouters:modular_router"
+				type: "item"
+			}]
+			title: "Sender Module"
+			x: 8.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["301F000000000018"]
+			description: [
+				"The Detector Module triggers a redstone signal when items move through the Router."
+				""
+				"Use it to count items, trigger alarms, or chain automated systems together."
+				"Connect it to other Modular Routers or Create mechanical systems."
+				""
+				"Example: trigger a furnace activation when the ore input chest fills above a threshold."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F00000000001A"
+			optional: true
+			rewards: [{
+				id: "501F000000000023"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F00000000001A"
+				item: "modularrouters:detector_module"
+				type: "item"
+			}]
+			title: "Detector Module"
+			x: 16.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["301F000000000018"]
+			description: [
+				"The Sorter Module routes items to different containers based on item type."
+				""
+				"Configure sorting rules: gold ingots go left, iron ingots go right, everything else goes forward."
+				"Replace all your item-sorting hopper towers with a single Modular Router + Sorter Module."
+				""
+				"The Sorter Module is the core of a clean, organized automatic storage system."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F00000000001B"
+			optional: true
+			rewards: [{
+				id: "501F000000000024"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F00000000001B"
+				item: "modularrouters:distributor_module"
+				type: "item"
+			}]
+			title: "Sorter Module"
+			x: 16.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["301F000000000018"]
+			description: [
+				"Connect multiple Modular Routers to build a complete item distribution network."
+				""
+				"The system: Mining output → Router (Extractor) → Hub Router (Distributor) → Sorted Chests"
+				"All items automatically flow to the right destination without player intervention."
+				""
+				"A working item network is the mark of a truly organized base."
+			]
+			id: "301F00000000001C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "501F000000000025"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "501F000000000026"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "401F00000000001C"
+				item: "modularrouters:modular_router"
+				type: "item"
+			}]
+			title: "Distribution Network"
+			x: 20.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["301F000000000001"]
+			description: [
+				"Integrated Dynamics cables connect blocks into a data and logic network."
+				""
+				"Unlike item transport (Modular Routers), ID cables transmit data:"
+				"inventory levels, machine states, fluid amounts, energy readings."
+				""
+				"Run cables from your machines to a central reader to monitor everything at once."
+				"This is the data backbone of a smart automated base."
+			]
+			id: "301F00000000001D"
+			rewards: [
+				{
+					count: 8
+					id: "501F000000000027"
+					item: "integrateddynamics:cable"
+					type: "item"
+				}
+				{
+					id: "501F000000000028"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "401F00000000001D"
+				item: "integrateddynamics:cable"
+				type: "item"
+			}]
+			title: "Integrated Dynamics Cables"
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["301F00000000001D"]
+			description: [
+				"The Variable Reader connects to an adjacent block and reads its data."
+				""
+				"Point it at a chest to read item counts, or at a Sophisticated Barrel"
+				"to know how full it is. The data travels through your ID cable network."
+				""
+				"Chain multiple readers to your network for a complete picture of your storage."
+			]
+			id: "301F00000000001E"
+			rewards: [{
+				id: "501F000000000029"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F00000000001E"
+				item: "integrateddynamics:variable"
+				type: "item"
+			}]
+			title: "Variable Reader"
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["301F00000000001E"]
+			description: [
+				"The Variable Board displays values read from your ID network."
+				""
+				"Place it on a wall and it shows the data of any connected reader — like a dashboard."
+				"Configure multiple boards for different systems: one for ores, one for food, one for energy."
+				""
+				"Your base now has a real-time status display visible at a glance."
+			]
+			id: "301F00000000001F"
+			rewards: [
+				{
+					id: "501F00000000002A"
+					item: "integrateddynamics:variablestore"
+					type: "item"
+				}
+				{
+					id: "501F00000000002B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401F00000000001F"
+				item: "integrateddynamics:variablestore"
+				type: "item"
+			}]
+			title: "Variable Board"
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["301F00000000001F"]
+			description: [
+				"Display Panels show text, numbers, and item icons read from the ID network."
+				""
+				"Build a control room with panels showing:"
+				"• Storage levels for key resources"
+				"• Machine on/off status"
+				"• Energy production vs consumption"
+				""
+				"Integrated Dynamics turns your base into an intelligent automated facility."
+			]
+			id: "301F000000000020"
+			rewards: [{
+				id: "501F00000000002C"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "401F000000000020"
+				item: "integrateddynamics:part_display_panel"
+				type: "item"
+			}]
+			title: "Control Room Dashboard"
+			x: 16.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["301F00000000001F"]
+			description: [
+				"Integrated Dynamics Operators allow logic operations on your network data."
+				""
+				"You can compute: if (iron_barrel < 1000) then activate_miner"
+				"This turns your base into an intelligent automated system that responds to conditions."
+				""
+				"Operators, Readers, and Writers together form the logic backbone of a smart factory."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000021"
+			optional: true
+			rewards: [{
+				id: "501F00000000002D"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "401F000000000021"
+				item: "integrateddynamics:logic_programmer"
+				type: "item"
+			}]
+			title: "Logic Operators"
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["301F00000000000C"]
+			description: [
+				"The Netherite Backpack is the pinnacle of portable storage."
+				""
+				"With the largest inventory and highest upgrade slot count of any backpack tier,"
+				"it becomes a mobile sorting system — filter, pickup, tank, and crafting upgrades together."
+				""
+				"The Lost Civilization's explorers carried these into dangerous dimensions and returned rich."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000023"
+			optional: true
+			rewards: [
+				{
+					id: "501F000000000031"
+					item: "sophisticatedbackpacks:netherite_backpack"
+					type: "item"
+				}
+				{
+					id: "501F000000000032"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "401F000000000023"
+				item: "sophisticatedbackpacks:netherite_backpack"
+				type: "item"
+			}]
+			title: "Netherite Backpack"
+			x: 0.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["301F000000000015"]
+			description: [
+				"The Void Upgrade automatically destroys items that exceed the chest's capacity."
+				""
+				"Instead of backing up and jamming your automation, overflow items are voided silently."
+				"Combine with a Filter Upgrade to void only specific low-value excess items."
+				""
+				"Essential for cobblestone generators and mob farms that produce infinite junk."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000024"
+			optional: true
+			rewards: [{
+				id: "501F000000000033"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000024"
+				item: "sophisticatedstorage:void_upgrade"
+				type: "item"
+			}]
+			title: "Void Upgrade"
+			x: 16.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["301F000000000016"]
+			description: [
+				"The Sender Module pushes items from a Modular Router into an adjacent container."
+				""
+				"Configure which slot to send from, set a filter, and define the target side."
+				"Pair a Sender on one Router with an Extractor on another for long-distance item transport."
+				""
+				"This replaces long hopper chains with a clean two-router point-to-point connection."
+			]
+			id: "301F000000000025"
+			rewards: [
+				{
+					id: "501F000000000034"
+					item: "modularrouters:sender_module_1"
+					type: "item"
+				}
+				{
+					id: "501F000000000035"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401F000000000025"
+				item: "modularrouters:sender_module_1"
+				type: "item"
+			}]
+			title: "Sender Module"
+			x: 8.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["301F000000000025"]
+			description: [
+				"The Puller Module draws items from a container on the specified face into the Router."
+				""
+				"Works at range — place the Router far from the source chest and it still pulls items."
+				"Great for draining chests in hard-to-reach build locations."
+				""
+				"Upgrade to Mk2 for faster pull speed and greater range."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000026"
+			optional: true
+			rewards: [{
+				id: "501F000000000036"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000026"
+				item: "modularrouters:puller_module_1"
+				type: "item"
+			}]
+			title: "Puller Module"
+			x: 12.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["301F000000000010"]
+			description: [
+				"The Tank Upgrade adds a liquid tank inside a Sophisticated Chest or Barrel."
+				""
+				"Store potions, liquid XP, water, or lava alongside solid items in the same container."
+				"Pairs perfectly with the Fluid Transfer Upgrade for auto-filling and draining."
+				""
+				"One chest can now handle both a potion reserve and the ingredients to brew more."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000027"
+			optional: true
+			rewards: [{
+				id: "501F000000000037"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "401F000000000027"
+				item: "sophisticatedstorage:stack_upgrade_tier_1"
+				type: "item"
+			}]
+			title: "Tank Upgrade"
+			x: 4.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["301F000000000013"]
+			description: [
+				"The Smelting Upgrade automatically smelts items deposited into the chest."
+				""
+				"Drop raw iron ore in — it comes out as iron ingots."
+				"Uses experience stored in the chest's XP bottle slot to power the smelting process."
+				""
+				"Combined with a Pickup Upgrade on your mining output, raw ores smelt themselves."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301F000000000028"
+			optional: true
+			rewards: [{
+				id: "501F000000000038"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "401F000000000028"
+				item: "sophisticatedstorage:smelting_upgrade"
+				type: "item"
+			}]
+			title: "Smelting Upgrade"
+			x: 20.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"301F000000000020"
+				"301F00000000001C"
+			]
+			description: [
+				"You have mastered the storage and logistics systems of Skyzer."
+				""
+				"Your base now has:"
+				"• Sophisticated Backpacks for portable sorted storage"
+				"• Sophisticated Chests and Barrels with upgrades for base storage"
+				"• Modular Routers distributing items automatically"
+				"• Integrated Dynamics monitoring and controlling everything"
+				""
+				"The Lost Civilization's warehouses ran themselves. So does yours."
+			]
+			icon: "sophisticatedstorage:diamond_chest"
+			id: "301F000000000022"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "501F00000000002E"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "501F00000000002F"
+					item: "sophisticatedstorage:diamond_chest"
+					type: "item"
+				}
+				{
+					id: "501F000000000030"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "401F000000000022"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "§eWarehouse Director"
+			x: 24.0d
+			y: -5.5d
+		}
+	]
+	title: "§e✦ Storage  Logistics"
+}

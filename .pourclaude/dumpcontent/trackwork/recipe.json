@@ -1,0 +1,655 @@
+{
+	"trackwork:horn": {
+		"id": "trackwork:horn",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:horn",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "minecraft:note_block"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[]
+		]
+	},
+	"trackwork:simple_wheel": {
+		"id": "trackwork:simple_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:simple_wheel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:mechanical_piston"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "trackwork:simple_wheel_part"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"trackwork:oleo_wheel": {
+		"id": "trackwork:oleo_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:oleo_wheel",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "create:piston_extension_pole"
+			},
+			[],
+			{
+				"item": "create:mechanical_piston"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "trackwork:small_simple_wheel_part"
+			}
+		]
+	},
+	"trackwork:large_suspension_track": {
+		"id": "trackwork:large_suspension_track",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:large_suspension_track",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "trackwork:med_suspension_track"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"trackwork:med_simple_wheel": {
+		"id": "trackwork:med_simple_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:med_simple_wheel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:mechanical_piston"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:gearbox"
+			},
+			{
+				"item": "trackwork:med_simple_wheel_part"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"trackwork:med_simple_wheel_part": {
+		"id": "trackwork:med_simple_wheel_part",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:med_simple_wheel_part",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			}
+		]
+	},
+	"trackwork:med_suspension_track": {
+		"id": "trackwork:med_suspension_track",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:med_suspension_track",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "trackwork:suspension_track"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"trackwork:med_phys_track": {
+		"id": "trackwork:med_phys_track",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:med_phys_track",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "trackwork:phys_track"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"trackwork:large_phys_track": {
+		"id": "trackwork:large_phys_track",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:large_phys_track",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "trackwork:med_phys_track"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"trackwork:large_simple_wheel_part": {
+		"id": "trackwork:large_simple_wheel_part",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:large_simple_wheel_part",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			[],
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			[],
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			{
+				"item": "minecraft:dried_kelp_block"
+			},
+			[]
+		]
+	},
+	"trackwork:large_simple_wheel": {
+		"id": "trackwork:large_simple_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:large_simple_wheel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:mechanical_piston"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "trackwork:large_simple_wheel_part"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"trackwork:phys_track": {
+		"id": "trackwork:phys_track",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:phys_track",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			}
+		]
+	},
+	"trackwork:track_tool_kit": {
+		"id": "trackwork:track_tool_kit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:track_tool_kit",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:wrench"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"item": "create:hand_crank"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:red_toolbox"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"trackwork:track_level_controller": {
+		"id": "trackwork:track_level_controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:track_level_controller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:encased_chain_drive"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create:mechanical_piston"
+			}
+		]
+	},
+	"trackwork:simple_wheel_part": {
+		"id": "trackwork:simple_wheel_part",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:simple_wheel_part",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[],
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[],
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[]
+		]
+	},
+	"trackwork:suspension_track": {
+		"id": "trackwork:suspension_track",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:suspension_track",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:mechanical_piston"
+			},
+			[],
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			},
+			{
+				"item": "create:belt_connector"
+			}
+		]
+	},
+	"trackwork:small_simple_wheel_part": {
+		"id": "trackwork:small_simple_wheel_part",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:small_simple_wheel_part",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[],
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[],
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			[]
+		]
+	},
+	"trackwork:small_simple_wheel": {
+		"id": "trackwork:small_simple_wheel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "trackwork:small_simple_wheel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:mechanical_piston"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:gearbox"
+			},
+			{
+				"item": "trackwork:small_simple_wheel_part"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	}
+}

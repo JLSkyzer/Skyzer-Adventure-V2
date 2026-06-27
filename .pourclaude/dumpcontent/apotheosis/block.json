@@ -1,0 +1,686 @@
+{
+	"apotheosis:augmenting_table": {
+		"id": "apotheosis:augmenting_table",
+		"display_name": "Augmenting Table",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:beeshelf": {
+		"id": "apotheosis:beeshelf",
+		"display_name": "Beeshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.75
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:blazing_hellshelf": {
+		"id": "apotheosis:blazing_hellshelf",
+		"display_name": "Blazing Hellshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:boss_spawner": {
+		"id": "apotheosis:boss_spawner",
+		"display_name": "Boss Spawner",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"apotheosis:crystal_seashelf": {
+		"id": "apotheosis:crystal_seashelf",
+		"display_name": "Crystalline Seashelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:deepshelf": {
+		"id": "apotheosis:deepshelf",
+		"display_name": "Deepshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:dormant_deepshelf": {
+		"id": "apotheosis:dormant_deepshelf",
+		"display_name": "Dormant Deepshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:draconic_endshelf": {
+		"id": "apotheosis:draconic_endshelf",
+		"display_name": "Draconic Endshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:echoing_deepshelf": {
+		"id": "apotheosis:echoing_deepshelf",
+		"display_name": "Echoing Deepshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:echoing_sculkshelf": {
+		"id": "apotheosis:echoing_sculkshelf",
+		"display_name": "Echoing Sculkshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:ender_library": {
+		"id": "apotheosis:ender_library",
+		"display_name": "Library of Alexandria",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:endshelf": {
+		"id": "apotheosis:endshelf",
+		"display_name": "Endshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:filtering_shelf": {
+		"id": "apotheosis:filtering_shelf",
+		"display_name": "Seashelf of Aquatic Filtration",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.75
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:gem_cutting_table": {
+		"id": "apotheosis:gem_cutting_table",
+		"display_name": "Gem Cutting Table",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:glowing_hellshelf": {
+		"id": "apotheosis:glowing_hellshelf",
+		"display_name": "Glowing Hellshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:heart_seashelf": {
+		"id": "apotheosis:heart_seashelf",
+		"display_name": "Heart-Forged Seashelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:hellshelf": {
+		"id": "apotheosis:hellshelf",
+		"display_name": "Hellshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:infused_hellshelf": {
+		"id": "apotheosis:infused_hellshelf",
+		"display_name": "Infused Hellshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:infused_seashelf": {
+		"id": "apotheosis:infused_seashelf",
+		"display_name": "Infused Seashelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:library": {
+		"id": "apotheosis:library",
+		"display_name": "Enchantment Library",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:melonshelf": {
+		"id": "apotheosis:melonshelf",
+		"display_name": "Melonshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.75
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:pearl_endshelf": {
+		"id": "apotheosis:pearl_endshelf",
+		"display_name": "Pearlescent Endshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:rectifier": {
+		"id": "apotheosis:rectifier",
+		"display_name": "Shelf of Seabound Rectification",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:rectifier_t2": {
+		"id": "apotheosis:rectifier_t2",
+		"display_name": "Shelf of Hellbound Rectification",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:rectifier_t3": {
+		"id": "apotheosis:rectifier_t3",
+		"display_name": "Shelf of End-Fused Rectification",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:reforging_table": {
+		"id": "apotheosis:reforging_table",
+		"display_name": "Reforging Table",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:salvaging_table": {
+		"id": "apotheosis:salvaging_table",
+		"display_name": "Salvaging Table",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:seashelf": {
+		"id": "apotheosis:seashelf",
+		"display_name": "Seashelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:sightshelf": {
+		"id": "apotheosis:sightshelf",
+		"display_name": "Hellshelf of Sight",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:sightshelf_t2": {
+		"id": "apotheosis:sightshelf_t2",
+		"display_name": "Hellshelf of Masterful Sight",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:simple_reforging_table": {
+		"id": "apotheosis:simple_reforging_table",
+		"display_name": "Simple Reforging Table",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:soul_touched_deepshelf": {
+		"id": "apotheosis:soul_touched_deepshelf",
+		"display_name": "Soul-Touched Deepshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:soul_touched_sculkshelf": {
+		"id": "apotheosis:soul_touched_sculkshelf",
+		"display_name": "Soul-Touched Sculkshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:stoneshelf": {
+		"id": "apotheosis:stoneshelf",
+		"display_name": "Stoneshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.75
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"apotheosis:treasure_shelf": {
+		"id": "apotheosis:treasure_shelf",
+		"display_name": "Deepshelf of Arcane Treasures",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.75
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

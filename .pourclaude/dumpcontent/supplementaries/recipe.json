@@ -1,0 +1,7695 @@
+{
+	"supplementaries:soap/dirty_shard": {
+		"id": "supplementaries:soap/dirty_shard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "quark:clear_shard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "quark:dirty_shard"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:cannonball_2": {
+		"id": "supplementaries:cannonball_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:cannonball",
+			"count": 10
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:storage_blocks/lead"
+			},
+			[],
+			{
+				"tag": "forge:storage_blocks/lead"
+			},
+			{
+				"tag": "forge:storage_blocks/lead"
+			},
+			{
+				"tag": "forge:storage_blocks/lead"
+			},
+			[],
+			{
+				"tag": "forge:storage_blocks/lead"
+			},
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_light_gray": {
+		"id": "supplementaries:candle_holders/candle_holder_light_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_light_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:light_gray_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:cage": {
+		"id": "supplementaries:cage",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:cage",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			[],
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"supplementaries:bomb": {
+		"id": "supplementaries:bomb",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bomb",
+			"count": 4
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:tnt"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"supplementaries:soap/spike": {
+		"id": "supplementaries:soap/spike",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bamboo_spikes",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bamboo_spikes_tipped"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_light_blue": {
+		"id": "supplementaries:candle_holders/candle_holder_light_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_light_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:light_blue_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:flags/flag_white": {
+		"id": "supplementaries:flags/flag_white",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_white",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_ebony": {
+		"id": "supplementaries:biomeswevegone/sign_post_ebony",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_ebony",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:ebony",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_dead": {
+		"id": "supplementaries:biomesoplenty/sign_post_dead",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_dead",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:dead",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:fossil/sign_post_ancient_wood": {
+		"id": "supplementaries:fossil/sign_post_ancient_wood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_ancient_wood",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:ancient_wood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:ancient_wood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:ancient_wood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:ancient_wood",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:stone_tile_stairs": {
+		"id": "supplementaries:stone_tile_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			[],
+			[],
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			[],
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_yellow_2": {
+		"id": "supplementaries:bunting/bunting_yellow_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			[],
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:altimeter": {
+		"id": "supplementaries:altimeter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:altimeter",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[]
+		]
+	},
+	"supplementaries:flags/flag_light_blue": {
+		"id": "supplementaries:flags/flag_light_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_light_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:wrench": {
+		"id": "supplementaries:wrench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:wrench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[]
+		]
+	},
+	"supplementaries:daub": {
+		"id": "supplementaries:daub",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:daub",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "supplementaries:straw"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"tag": "supplementaries:straw"
+			}
+		]
+	},
+	"supplementaries:confetti_popper": {
+		"id": "supplementaries:confetti_popper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:confetti_popper",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes"
+			},
+			{
+				"tag": "forge:dyes"
+			},
+			{
+				"tag": "forge:dyes"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:gunpowder"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			[],
+			{
+				"item": "minecraft:paper"
+			},
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_yellow": {
+		"id": "supplementaries:bunting/bunting_yellow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:yellow_dye"
+			}
+		]
+	},
+	"supplementaries:daub_cross_brace": {
+		"id": "supplementaries:daub_cross_brace",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:daub_cross_brace",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"item": "supplementaries:daub"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			}
+		]
+	},
+	"supplementaries:flags/flag_purple": {
+		"id": "supplementaries:flags/flag_purple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_purple",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:pancake": {
+		"id": "supplementaries:pancake",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:pancake",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"tag": "forge:milk"
+			},
+			{
+				"tag": "forge:grain"
+			},
+			{
+				"tag": "forge:eggs"
+			}
+		]
+	},
+	"supplementaries:soap/dirty_glass": {
+		"id": "supplementaries:soap/dirty_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:glass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "quark:dirty_glass"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_palm": {
+		"id": "supplementaries:biomesoplenty/sign_post_palm",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_palm",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:palm",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_pink_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_pink_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_pink",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/pink"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_magenta_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_magenta_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_magenta",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/magenta"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:slingshot": {
+		"id": "supplementaries:slingshot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:slingshot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:rabbit_hide"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"item": "minecraft:slime_ball"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_pine": {
+		"id": "supplementaries:biomeswevegone/sign_post_pine",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_pine",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:pine",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_fir": {
+		"id": "supplementaries:biomesoplenty/sign_post_fir",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_fir",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:fir",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:doormat_2": {
+		"id": "supplementaries:doormat_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:doormat",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			}
+		]
+	},
+	"supplementaries:planter": {
+		"id": "supplementaries:planter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:planter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:brick"
+			},
+			{
+				"item": "minecraft:bone_meal"
+			},
+			{
+				"item": "minecraft:brick"
+			},
+			{
+				"item": "minecraft:brick"
+			},
+			{
+				"item": "minecraft:dirt"
+			},
+			{
+				"item": "minecraft:brick"
+			},
+			{
+				"item": "minecraft:brick"
+			},
+			{
+				"item": "minecraft:brick"
+			},
+			{
+				"item": "minecraft:brick"
+			}
+		]
+	},
+	"supplementaries:cannon_2": {
+		"id": "supplementaries:cannon_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:cannon",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "supplementaries:slingshot"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:lapis_brick_wall": {
+		"id": "supplementaries:lapis_brick_wall",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks_wall",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			}
+		]
+	},
+	"supplementaries:soap_block": {
+		"id": "supplementaries:soap_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:soap_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_cyan": {
+		"id": "supplementaries:candle_holders/candle_holder_cyan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_cyan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cyan_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:rope": {
+		"id": "supplementaries:rope",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:rope",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_green_enchanted": {
+		"id": "supplementaries:biomeswevegone/sign_post_green_enchanted",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_green_enchanted",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:green_enchanted",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:hourglass": {
+		"id": "supplementaries:hourglass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:hourglass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:glass"
+			}
+		]
+	},
+	"supplementaries:item_shelf": {
+		"id": "supplementaries:item_shelf",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:item_shelf",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_light_blue": {
+		"id": "supplementaries:bunting/bunting_light_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:light_blue_dye"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_rainbow_eucalyptus": {
+		"id": "supplementaries:biomeswevegone/sign_post_rainbow_eucalyptus",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_rainbow_eucalyptus",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:rainbow_eucalyptus",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:boat_jar": {
+		"id": "supplementaries:boat_jar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:jar_boat",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:jar"
+			},
+			{
+				"tag": "minecraft:boats"
+			}
+		]
+	},
+	"supplementaries:flags/flag_black": {
+		"id": "supplementaries:flags/flag_black",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_black",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:rope_arrow_create": {
+		"id": "supplementaries:rope_arrow_create",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:timber_brace": {
+		"id": "supplementaries:timber_brace",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:timber_brace",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:awnings/awning_orange": {
+		"id": "supplementaries:awnings/awning_orange",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_orange",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/orange"
+			}
+		]
+	},
+	"supplementaries:stonecutting/lapis_brick_slab_from_bricks": {
+		"id": "supplementaries:stonecutting/lapis_brick_slab_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:lapis_bricks"
+			}
+		]
+	},
+	"supplementaries:soap/tipped_arrow": {
+		"id": "supplementaries:soap/tipped_arrow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:arrow",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:tipped_arrow"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:stonecutting/blackstone_tile_wall_from_bricks": {
+		"id": "supplementaries:stonecutting/blackstone_tile_wall_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile_wall",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackstone_tile"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_redwood": {
+		"id": "supplementaries:biomesoplenty/sign_post_redwood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_redwood",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:redwood",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:slidy_block": {
+		"id": "supplementaries:slidy_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:slidy_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:tuff"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:tuff"
+			},
+			{
+				"item": "minecraft:tuff"
+			},
+			{
+				"item": "minecraft:tuff"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:tuff"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"supplementaries:deepslate_lamp": {
+		"id": "supplementaries:deepslate_lamp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:deepslate_lamp",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:shroomlight"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:deepslate"
+			}
+		]
+	},
+	"supplementaries:stonecutting/ash_brick_wall_from_bricks": {
+		"id": "supplementaries:stonecutting/ash_brick_wall_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks_wall",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_bricks"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_willow": {
+		"id": "supplementaries:biomeswevegone/sign_post_willow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_willow",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:willow",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:wind_vane": {
+		"id": "supplementaries:wind_vane",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:wind_vane",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[]
+		]
+	},
+	"supplementaries:checker": {
+		"id": "supplementaries:checker",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:checker_block",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			}
+		]
+	},
+	"supplementaries:bellows": {
+		"id": "supplementaries:bellows",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bellows",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:leather"
+			},
+			[],
+			{
+				"item": "minecraft:leather"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_blue_2": {
+		"id": "supplementaries:bunting/bunting_blue_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			[],
+			{
+				"item": "minecraft:blue_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:fine_wood_slab": {
+		"id": "supplementaries:fine_wood_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fine_wood_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			{
+				"item": "supplementaries:fine_wood"
+			}
+		]
+	},
+	"supplementaries:stonecutting/lapis_brick_stairs_from_bricks": {
+		"id": "supplementaries:stonecutting/lapis_brick_stairs_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:lapis_bricks"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_light_blue": {
+		"id": "supplementaries:awnings/awning_light_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_light_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/light_blue"
+			}
+		]
+	},
+	"supplementaries:gold_trapdoor": {
+		"id": "supplementaries:gold_trapdoor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:gold_trapdoor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"supplementaries:stonecutting/checker_slab": {
+		"id": "supplementaries:stonecutting/checker_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:checker_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:checker_block"
+			}
+		]
+	},
+	"supplementaries:statue": {
+		"id": "supplementaries:statue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:statue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:clay"
+			},
+			{
+				"item": "minecraft:smooth_stone_slab"
+			}
+		]
+	},
+	"supplementaries:item_lore": {
+		"id": "supplementaries:item_lore",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:bunting/bunting_red_2": {
+		"id": "supplementaries:bunting/bunting_red_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			[],
+			{
+				"item": "minecraft:red_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:netherite_trapdoor": {
+		"id": "supplementaries:netherite_trapdoor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:netherite_trapdoor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:gold_trapdoor"
+			},
+			{
+				"item": "minecraft:netherite_scrap"
+			}
+		]
+	},
+	"supplementaries:stone_tile": {
+		"id": "supplementaries:stone_tile",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			},
+			{
+				"item": "minecraft:stone_bricks"
+			}
+		]
+	},
+	"supplementaries:integration/sconce_haunting": {
+		"id": "supplementaries:integration/sconce_haunting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sconce_soul",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:sconce"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_pink": {
+		"id": "supplementaries:candle_holders/candle_holder_pink",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_pink",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:pink_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_mahogany": {
+		"id": "supplementaries:biomesoplenty/sign_post_mahogany",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_mahogany",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:mahogany",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_white_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_white_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_white",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/white"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_green": {
+		"id": "supplementaries:bunting/bunting_green",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:green_dye"
+			}
+		]
+	},
+	"supplementaries:sugar_cube_uncrafting": {
+		"id": "supplementaries:sugar_cube_uncrafting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:sugar",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:sugar_cube"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_green_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_green_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_green",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/green"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:strings": {
+		"id": "supplementaries:strings",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:string",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:flax"
+			}
+		]
+	},
+	"supplementaries:jar": {
+		"id": "supplementaries:jar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:jar",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glass"
+			}
+		]
+	},
+	"supplementaries:quark/sign_post_blossom": {
+		"id": "supplementaries:quark/sign_post_blossom",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:quark/sign_post_blossom",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "quark:blossom",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:fossil/sign_post_calamites": {
+		"id": "supplementaries:fossil/sign_post_calamites",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_calamites",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:calamites",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:calamites",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:calamites",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:calamites",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:soap/dirty_glass_pane": {
+		"id": "supplementaries:soap/dirty_glass_pane",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:glass_pane",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "quark:dirty_glass_pane"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:flags/flag_cyan": {
+		"id": "supplementaries:flags/flag_cyan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_cyan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:spring_launcher": {
+		"id": "supplementaries:spring_launcher",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:spring_launcher",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:slime_block"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:sticky_piston"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:gunpowder"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:stonecutting/blackstone_tile_stairs_from_bricks": {
+		"id": "supplementaries:stonecutting/blackstone_tile_stairs_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackstone_tile"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_blue_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_blue_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/blue"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:cog_block": {
+		"id": "supplementaries:cog_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:cog_block",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:redstone_block"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"supplementaries:flags/flag_green": {
+		"id": "supplementaries:flags/flag_green",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_green",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_blue": {
+		"id": "supplementaries:candle_holders/candle_holder_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blue_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:fodder": {
+		"id": "supplementaries:fodder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fodder",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:hay_block"
+			},
+			{
+				"item": "supplementaries:flax_block"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_brown": {
+		"id": "supplementaries:candle_holders/candle_holder_brown",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_brown",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:brown_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_purple": {
+		"id": "supplementaries:bunting/bunting_purple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:purple_dye"
+			}
+		]
+	},
+	"supplementaries:redstone_illuminator": {
+		"id": "supplementaries:redstone_illuminator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:redstone_illuminator",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:sea_lantern"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[]
+		]
+	},
+	"supplementaries:sus_bricks": {
+		"id": "supplementaries:sus_bricks",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:blackboard_duplicate": {
+		"id": "supplementaries:blackboard_duplicate",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:genesis/sign_post_withering_willow": {
+		"id": "supplementaries:genesis/sign_post_withering_willow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:genesis/sign_post_withering_willow",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "genesis:withering_willow",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "genesis:withering_willow",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "genesis:withering_willow",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "genesis:withering_willow",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:lock_block": {
+		"id": "supplementaries:lock_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lock_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_magic": {
+		"id": "supplementaries:biomesoplenty/sign_post_magic",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_magic",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:magic",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:pedestal": {
+		"id": "supplementaries:pedestal",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:pedestal",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone_brick_slab"
+			},
+			{
+				"item": "minecraft:stone_brick_slab"
+			},
+			{
+				"item": "minecraft:stone_brick_slab"
+			},
+			[],
+			[
+				{
+					"item": "minecraft:stone_bricks"
+				},
+				{
+					"item": "minecraft:chiseled_stone_bricks"
+				}
+			],
+			[],
+			{
+				"item": "minecraft:stone_brick_slab"
+			},
+			{
+				"item": "minecraft:stone_brick_slab"
+			},
+			{
+				"item": "minecraft:stone_brick_slab"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_orange": {
+		"id": "supplementaries:candle_holders/candle_holder_orange",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_orange",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:orange_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_red": {
+		"id": "supplementaries:candle_holders/candle_holder_red",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_red",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:red_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:present_dye": {
+		"id": "supplementaries:present_dye",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:biomesoplenty/sign_post_hellbark": {
+		"id": "supplementaries:biomesoplenty/sign_post_hellbark",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_hellbark",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:hellbark",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:ash_brick_wall": {
+		"id": "supplementaries:ash_brick_wall",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks_wall",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			}
+		]
+	},
+	"supplementaries:integration/tipped_spikes_washing": {
+		"id": "supplementaries:integration/tipped_spikes_washing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bamboo_spikes",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bamboo_spikes_tipped"
+			}
+		]
+	},
+	"supplementaries:antique_book": {
+		"id": "supplementaries:antique_book",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:bunting/bunting_lime": {
+		"id": "supplementaries:bunting/bunting_lime",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:lime_dye"
+			}
+		]
+	},
+	"supplementaries:soap": {
+		"id": "supplementaries:soap",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:soap",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:water_bucket"
+			},
+			{
+				"tag": "forge:ash"
+			},
+			{
+				"tag": "forge:ash"
+			},
+			{
+				"tag": "forge:ash"
+			},
+			{
+				"tag": "forge:ash"
+			},
+			{
+				"item": "minecraft:porkchop"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_gray_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_gray_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/gray"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:quark/sign_post_ancient": {
+		"id": "supplementaries:quark/sign_post_ancient",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:quark/sign_post_ancient",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "quark:ancient",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:lapis_bricks": {
+		"id": "supplementaries:lapis_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/lapis"
+			},
+			{
+				"tag": "forge:gems/lapis"
+			},
+			{
+				"tag": "forge:gems/lapis"
+			},
+			{
+				"tag": "forge:gems/lapis"
+			}
+		]
+	},
+	"supplementaries:safe": {
+		"id": "supplementaries:safe",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:awnings/awning": {
+		"id": "supplementaries:awnings/awning",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_pink": {
+		"id": "supplementaries:bunting/bunting_pink",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:pink_dye"
+			}
+		]
+	},
+	"supplementaries:blackstone_tile_slab": {
+		"id": "supplementaries:blackstone_tile_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_umbran": {
+		"id": "supplementaries:biomesoplenty/sign_post_umbran",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_umbran",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:umbran",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_lime_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_lime_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_lime",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/lime"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:pulley": {
+		"id": "supplementaries:pulley",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:pulley_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_magenta": {
+		"id": "supplementaries:awnings/awning_magenta",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_magenta",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/magenta"
+			}
+		]
+	},
+	"supplementaries:ash_brick": {
+		"id": "supplementaries:ash_brick",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_brick",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ash"
+			}
+		]
+	},
+	"supplementaries:stool_from_feather_block": {
+		"id": "supplementaries:stool_from_feather_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "quark:white_stool",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:feather_block"
+			},
+			{
+				"item": "supplementaries:feather_block"
+			},
+			{
+				"item": "supplementaries:feather_block"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"supplementaries:dispenser_minecart_quark": {
+		"id": "supplementaries:dispenser_minecart_quark",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:dispenser_minecart",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:dispenser"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:stonecutting/lapis_brick_wall_from_bricks": {
+		"id": "supplementaries:stonecutting/lapis_brick_wall_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks_wall",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:lapis_bricks"
+			}
+		]
+	},
+	"supplementaries:lapis_brick_stairs": {
+		"id": "supplementaries:lapis_brick_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			[],
+			[],
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			[],
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			}
+		]
+	},
+	"supplementaries:stone_lamp": {
+		"id": "supplementaries:stone_lamp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_lamp",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:shroomlight"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			}
+		]
+	},
+	"supplementaries:clock_block": {
+		"id": "supplementaries:clock_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:clock_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:clock"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:stone_tile_wall": {
+		"id": "supplementaries:stone_tile_wall",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile_wall",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_pink": {
+		"id": "supplementaries:awnings/awning_pink",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_pink",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/pink"
+			}
+		]
+	},
+	"supplementaries:bamboo_spikes": {
+		"id": "supplementaries:bamboo_spikes",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bamboo_spikes",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:bamboo"
+			},
+			[],
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"item": "minecraft:bamboo"
+			},
+			[],
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"supplementaries:rope_arrow_add": {
+		"id": "supplementaries:rope_arrow_add",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:awnings/awning_cyan": {
+		"id": "supplementaries:awnings/awning_cyan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_cyan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/cyan"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_gray": {
+		"id": "supplementaries:candle_holders/candle_holder_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:gray_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:globe_sepia": {
+		"id": "supplementaries:globe_sepia",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:globe_sepia",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:globe"
+			},
+			{
+				"item": "supplementaries:antique_ink"
+			}
+		]
+	},
+	"supplementaries:fossil/sign_post_cordaites": {
+		"id": "supplementaries:fossil/sign_post_cordaites",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_cordaites",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:cordaites",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:cordaites",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:cordaites",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:cordaites",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_black_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_black_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_black",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/black"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_red_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_red_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_red",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/red"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:soap_block_uncrafting": {
+		"id": "supplementaries:soap_block_uncrafting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:soap",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:soap_block"
+			}
+		]
+	},
+	"supplementaries:blackstone_tile_stairs": {
+		"id": "supplementaries:blackstone_tile_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			[],
+			[],
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			[],
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_lime_2": {
+		"id": "supplementaries:bunting/bunting_lime_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			[],
+			{
+				"item": "minecraft:lime_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:flags/flag_gray": {
+		"id": "supplementaries:flags/flag_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_orange_2": {
+		"id": "supplementaries:bunting/bunting_orange_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			[],
+			{
+				"item": "minecraft:orange_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_mahogany": {
+		"id": "supplementaries:biomeswevegone/sign_post_mahogany",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_mahogany",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:mahogany",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:treasure_map_recipe": {
+		"id": "supplementaries:treasure_map_recipe",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:fossil/sign_post_tempskya": {
+		"id": "supplementaries:fossil/sign_post_tempskya",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_tempskya",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:tempskya",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:tempskya",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:tempskya",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:tempskya",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:soap/clear": {
+		"id": "supplementaries:soap/clear",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:blackstone_tile": {
+		"id": "supplementaries:blackstone_tile",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:polished_blackstone_bricks"
+			},
+			{
+				"item": "minecraft:polished_blackstone_bricks"
+			},
+			{
+				"item": "minecraft:polished_blackstone_bricks"
+			},
+			{
+				"item": "minecraft:polished_blackstone_bricks"
+			}
+		]
+	},
+	"supplementaries:relayer": {
+		"id": "supplementaries:relayer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:relayer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			}
+		]
+	},
+	"supplementaries:goblet": {
+		"id": "supplementaries:goblet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:goblet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_aspen": {
+		"id": "supplementaries:biomeswevegone/sign_post_aspen",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_aspen",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:aspen",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:gold_door": {
+		"id": "supplementaries:gold_door",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:gold_door",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_pink_2": {
+		"id": "supplementaries:bunting/bunting_pink_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			[],
+			{
+				"item": "minecraft:pink_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:turn_table": {
+		"id": "supplementaries:turn_table",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:turn_table",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:cobblestone"
+			}
+		]
+	},
+	"supplementaries:botania/sign_post_dreamwood": {
+		"id": "supplementaries:botania/sign_post_dreamwood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:botania/sign_post_dreamwood",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:dreamwood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:dreamwood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:dreamwood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:dreamwood",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_purple": {
+		"id": "supplementaries:candle_holders/candle_holder_purple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_purple",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:purple_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:sugar_cube": {
+		"id": "supplementaries:sugar_cube",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sugar_cube",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			}
+		]
+	},
+	"supplementaries:sus_sand": {
+		"id": "supplementaries:sus_sand",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:flax_block_uncrafting": {
+		"id": "supplementaries:flax_block_uncrafting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flax",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:flax_block"
+			}
+		]
+	},
+	"supplementaries:flags/flag_from_banner": {
+		"id": "supplementaries:flags/flag_from_banner",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:sign_post_mangrove": {
+		"id": "supplementaries:sign_post_mangrove",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_mangrove",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:mangrove",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:trapped_present": {
+		"id": "supplementaries:trapped_present",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:bunting/bunting_gray": {
+		"id": "supplementaries:bunting/bunting_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:gray_dye"
+			}
+		]
+	},
+	"supplementaries:flax_block": {
+		"id": "supplementaries:flax_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flax_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			},
+			{
+				"item": "supplementaries:flax"
+			}
+		]
+	},
+	"supplementaries:speaker_block": {
+		"id": "supplementaries:speaker_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:speaker_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_brown": {
+		"id": "supplementaries:bunting/bunting_brown",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:brown_dye"
+			}
+		]
+	},
+	"supplementaries:integrateddynamics/sign_post_menril": {
+		"id": "supplementaries:integrateddynamics/sign_post_menril",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:integrateddynamics/sign_post_menril",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "integrateddynamics:menril",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "integrateddynamics:menril",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "integrateddynamics:menril",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "integrateddynamics:menril",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:timber_frame": {
+		"id": "supplementaries:timber_frame",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:timber_frame",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[]
+		]
+	},
+	"supplementaries:sign_post_spruce": {
+		"id": "supplementaries:sign_post_spruce",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_spruce",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:spruce",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:blackstone_tile_wall": {
+		"id": "supplementaries:blackstone_tile_wall",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile_wall",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			},
+			{
+				"item": "supplementaries:blackstone_tile"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_brown": {
+		"id": "supplementaries:awnings/awning_brown",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_brown",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/brown"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_light_blue_2": {
+		"id": "supplementaries:bunting/bunting_light_blue_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			[],
+			{
+				"item": "minecraft:light_blue_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:bubble_blower": {
+		"id": "supplementaries:bubble_blower",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bubble_blower",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_white_mangrove": {
+		"id": "supplementaries:biomeswevegone/sign_post_white_mangrove",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_white_mangrove",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:white_mangrove",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_blue": {
+		"id": "supplementaries:bunting/bunting_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:blue_dye"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_light_gray": {
+		"id": "supplementaries:bunting/bunting_light_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:light_gray_dye"
+			}
+		]
+	},
+	"supplementaries:bamboo_spikes_tipped": {
+		"id": "supplementaries:bamboo_spikes_tipped",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:sconce_lever": {
+		"id": "supplementaries:sconce_lever",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sconce_lever",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:sconce"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"supplementaries:feather_block_uncrafting": {
+		"id": "supplementaries:feather_block_uncrafting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:feather",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:feather_block"
+			}
+		]
+	},
+	"supplementaries:lumisene_bucket": {
+		"id": "supplementaries:lumisene_bucket",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lumisene_bucket",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:bucket"
+			}
+		]
+	},
+	"supplementaries:flags/flag_red": {
+		"id": "supplementaries:flags/flag_red",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_red",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:red_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_red": {
+		"id": "supplementaries:bunting/bunting_red",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:red_dye"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_willow": {
+		"id": "supplementaries:biomesoplenty/sign_post_willow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_willow",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:willow",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:spiky_bomb_2": {
+		"id": "supplementaries:spiky_bomb_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bomb_spiky",
+			"count": 4
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			{
+				"item": "minecraft:tnt"
+			},
+			{
+				"tag": "forge:ingots/lead"
+			},
+			[],
+			{
+				"tag": "forge:ingots/lead"
+			},
+			[]
+		]
+	},
+	"supplementaries:quark/sign_post_azalea": {
+		"id": "supplementaries:quark/sign_post_azalea",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:quark/sign_post_azalea",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "quark:azalea",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_witch_hazel": {
+		"id": "supplementaries:biomeswevegone/sign_post_witch_hazel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_witch_hazel",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:witch_hazel",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:dragon_banne_pattern": {
+		"id": "supplementaries:dragon_banne_pattern",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:dragon_banner_pattern",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:dragon_head"
+			}
+		]
+	},
+	"supplementaries:gravel_bricks": {
+		"id": "supplementaries:gravel_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:gravel_bricks",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:gravel"
+			},
+			{
+				"item": "minecraft:gravel"
+			}
+		]
+	},
+	"supplementaries:candy": {
+		"id": "supplementaries:candy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candy",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:honey_bottle"
+			}
+		]
+	},
+	"supplementaries:sign_post_dark_oak": {
+		"id": "supplementaries:sign_post_dark_oak",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_dark_oak",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:dark_oak",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_maple": {
+		"id": "supplementaries:biomeswevegone/sign_post_maple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_maple",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:maple",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:soap/blackboard": {
+		"id": "supplementaries:soap/blackboard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackboard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackboard"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:dispenser_minecart": {
+		"id": "supplementaries:dispenser_minecart",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:dispenser_minecart",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:dispenser"
+			},
+			{
+				"item": "minecraft:minecart"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_gray_2": {
+		"id": "supplementaries:bunting/bunting_gray_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			{
+				"item": "minecraft:gray_wool"
+			},
+			[],
+			{
+				"item": "minecraft:gray_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:stonecutting/stone_tile_stairs_from_bricks": {
+		"id": "supplementaries:stonecutting/stone_tile_stairs_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:stone_tile"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_jacaranda": {
+		"id": "supplementaries:biomeswevegone/sign_post_jacaranda",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_jacaranda",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:jacaranda",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:daub_brace": {
+		"id": "supplementaries:daub_brace",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:daub_brace",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"item": "supplementaries:daub"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:flute": {
+		"id": "supplementaries:flute",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flute",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"item": "minecraft:bamboo"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_light_gray_2": {
+		"id": "supplementaries:bunting/bunting_light_gray_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			[],
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_purple_2": {
+		"id": "supplementaries:bunting/bunting_purple_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			{
+				"item": "minecraft:purple_wool"
+			},
+			[],
+			{
+				"item": "minecraft:purple_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:soap/globe_sepia": {
+		"id": "supplementaries:soap/globe_sepia",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:globe",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:globe_sepia"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_sakura": {
+		"id": "supplementaries:biomeswevegone/sign_post_sakura",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_sakura",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:sakura",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:sconce": {
+		"id": "supplementaries:sconce",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sconce",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:torch"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[]
+		]
+	},
+	"supplementaries:sus_gravel": {
+		"id": "supplementaries:sus_gravel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:notice_board": {
+		"id": "supplementaries:notice_board",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:notice_board",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:cannon": {
+		"id": "supplementaries:cannon",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:cannon",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:dispenser"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:biomesoplenty/sign_post_jacaranda": {
+		"id": "supplementaries:biomesoplenty/sign_post_jacaranda",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomesoplenty/sign_post_jacaranda",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomesoplenty:jacaranda",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_yellow_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_yellow_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_yellow",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/yellow"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_blue": {
+		"id": "supplementaries:awnings/awning_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/blue"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_purple_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_purple_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_purple",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/purple"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_gray": {
+		"id": "supplementaries:awnings/awning_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/gray"
+			}
+		]
+	},
+	"supplementaries:flags/flag_yellow": {
+		"id": "supplementaries:flags/flag_yellow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_yellow",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:yellow_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_light_gray_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_light_gray_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_light_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/light_gray"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:slice_map": {
+		"id": "supplementaries:slice_map",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:slice_map",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "supplementaries:altimeters"
+			},
+			{
+				"item": "minecraft:map"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_palm": {
+		"id": "supplementaries:biomeswevegone/sign_post_palm",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_palm",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:palm",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_fir": {
+		"id": "supplementaries:biomeswevegone/sign_post_fir",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_fir",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:fir",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:born_in_chaos_v1/sign_post_scorched": {
+		"id": "supplementaries:born_in_chaos_v1/sign_post_scorched",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:born_in_chaos_v1/sign_post_scorched",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "born_in_chaos_v1:scorched",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "born_in_chaos_v1:scorched",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "born_in_chaos_v1:scorched",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "born_in_chaos_v1:scorched",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_orange_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_orange_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_orange",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/orange"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:timber_cross_brace": {
+		"id": "supplementaries:timber_cross_brace",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:timber_cross_brace",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			[],
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			}
+		]
+	},
+	"supplementaries:fine_wood_stairs": {
+		"id": "supplementaries:fine_wood_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fine_wood_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			[],
+			[],
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			[],
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			{
+				"item": "supplementaries:fine_wood"
+			},
+			{
+				"item": "supplementaries:fine_wood"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_ironwood": {
+		"id": "supplementaries:biomeswevegone/sign_post_ironwood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_ironwood",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:ironwood",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:fossil/sign_post_palm": {
+		"id": "supplementaries:fossil/sign_post_palm",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_palm",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:palm",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:palm",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:palm",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:palm",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_cyan_2": {
+		"id": "supplementaries:bunting/bunting_cyan_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			[],
+			{
+				"item": "minecraft:cyan_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:sign_post_birch": {
+		"id": "supplementaries:sign_post_birch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_birch",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:birch",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:stonecutting/ash_brick_stairs_from_bricks": {
+		"id": "supplementaries:stonecutting/ash_brick_stairs_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_bricks"
+			}
+		]
+	},
+	"supplementaries:netherite_door": {
+		"id": "supplementaries:netherite_door",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:netherite_door",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:gold_door"
+			},
+			{
+				"item": "minecraft:netherite_scrap"
+			}
+		]
+	},
+	"supplementaries:soap/piston": {
+		"id": "supplementaries:soap/piston",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:piston",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sticky_piston"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:flags/flag_light_gray": {
+		"id": "supplementaries:flags/flag_light_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_light_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:light_gray_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:flags/flag_blue": {
+		"id": "supplementaries:flags/flag_blue",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:blue_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:fossil/sign_post_mutant_tree": {
+		"id": "supplementaries:fossil/sign_post_mutant_tree",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_mutant_tree",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:mutant_tree",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:mutant_tree",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:mutant_tree",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:mutant_tree",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_black_2": {
+		"id": "supplementaries:bunting/bunting_black_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			{
+				"item": "minecraft:black_wool"
+			},
+			[],
+			{
+				"item": "minecraft:black_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:present": {
+		"id": "supplementaries:present",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:present",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			[],
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	},
+	"supplementaries:lumisene_bottle": {
+		"id": "supplementaries:lumisene_bottle",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lumisene_bottle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glow_berries"
+			},
+			{
+				"item": "minecraft:glass_bottle"
+			}
+		]
+	},
+	"supplementaries:stonecutting/blackstone_tile": {
+		"id": "supplementaries:stonecutting/blackstone_tile",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:polished_blackstone_bricks"
+			}
+		]
+	},
+	"supplementaries:sign_post_bamboo": {
+		"id": "supplementaries:sign_post_bamboo",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_bamboo",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:bamboo",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:end_stone_lamp": {
+		"id": "supplementaries:end_stone_lamp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:end_stone_lamp",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:shroomlight"
+			},
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:end_stone"
+			},
+			{
+				"item": "minecraft:end_stone"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_zelkova": {
+		"id": "supplementaries:biomeswevegone/sign_post_zelkova",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_zelkova",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:zelkova",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:createdieselgenerators/sign_post_chip_wood": {
+		"id": "supplementaries:createdieselgenerators/sign_post_chip_wood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:createdieselgenerators/sign_post_chip_wood",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "createdieselgenerators:chip_wood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "createdieselgenerators:chip_wood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "createdieselgenerators:chip_wood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "createdieselgenerators:chip_wood",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:flags/flag_brown": {
+		"id": "supplementaries:flags/flag_brown",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_brown",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:iron_gate": {
+		"id": "supplementaries:iron_gate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:iron_gate",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			}
+		]
+	},
+	"supplementaries:stonecutting/stone_tile_wall_from_bricks": {
+		"id": "supplementaries:stonecutting/stone_tile_wall_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile_wall",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:stone_tile"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_white": {
+		"id": "supplementaries:candle_holders/candle_holder_white",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_white",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:white_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_black": {
+		"id": "supplementaries:candle_holders/candle_holder_black",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_black",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:black_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_green": {
+		"id": "supplementaries:awnings/awning_green",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_green",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/green"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_yellow": {
+		"id": "supplementaries:awnings/awning_yellow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_yellow",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/yellow"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_lime": {
+		"id": "supplementaries:candle_holders/candle_holder_lime",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_lime",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:lime_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_white_2": {
+		"id": "supplementaries:bunting/bunting_white_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			{
+				"item": "minecraft:white_wool"
+			},
+			[],
+			{
+				"item": "minecraft:white_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:hat_stand": {
+		"id": "supplementaries:hat_stand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:hat_stand",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"item": "minecraft:smooth_stone_slab"
+			}
+		]
+	},
+	"supplementaries:fine_wood": {
+		"id": "supplementaries:fine_wood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fine_wood",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:honeycomb"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:logs"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_black": {
+		"id": "supplementaries:bunting/bunting_black",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:black_dye"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_cypress": {
+		"id": "supplementaries:biomeswevegone/sign_post_cypress",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_cypress",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:cypress",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:stonecutting/stone_tile_slab": {
+		"id": "supplementaries:stonecutting/stone_tile_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:stone_tile"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_yellow": {
+		"id": "supplementaries:candle_holders/candle_holder_yellow",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_yellow",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:yellow_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_redwood": {
+		"id": "supplementaries:biomeswevegone/sign_post_redwood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_redwood",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:redwood",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:botania/sign_post_livingwood": {
+		"id": "supplementaries:botania/sign_post_livingwood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:botania/sign_post_livingwood",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:livingwood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:livingwood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:livingwood",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "botania:livingwood",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:awnings/awning_black": {
+		"id": "supplementaries:awnings/awning_black",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_black",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/black"
+			}
+		]
+	},
+	"supplementaries:sign_post_crimson": {
+		"id": "supplementaries:sign_post_crimson",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_crimson",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:crimson",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:blackboard": {
+		"id": "supplementaries:blackboard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackboard",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			[],
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"tag": "supplementaries:blackboard_white"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			[]
+		]
+	},
+	"supplementaries:ad_astra/sign_post_aeronos": {
+		"id": "supplementaries:ad_astra/sign_post_aeronos",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ad_astra/sign_post_aeronos",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:aeronos",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:aeronos",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:aeronos",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:aeronos",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder": {
+		"id": "supplementaries:candle_holders/candle_holder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:sconce_soul": {
+		"id": "supplementaries:sconce_soul",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sconce_soul",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:soul_torch"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[]
+		]
+	},
+	"supplementaries:flint_block_uncrafting": {
+		"id": "supplementaries:flint_block_uncrafting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:flint",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:flint_block"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_magenta_2": {
+		"id": "supplementaries:bunting/bunting_magenta_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			[],
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:feather_block": {
+		"id": "supplementaries:feather_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:feather_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			},
+			{
+				"item": "minecraft:feather"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_baobab": {
+		"id": "supplementaries:biomeswevegone/sign_post_baobab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_baobab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:baobab",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:stonecutting/blackstone_tile_slab": {
+		"id": "supplementaries:stonecutting/blackstone_tile_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_tile_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:blackstone_tile"
+			}
+		]
+	},
+	"supplementaries:blackstone_lamp": {
+		"id": "supplementaries:blackstone_lamp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:blackstone_lamp",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:shroomlight"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			},
+			{
+				"item": "minecraft:blackstone"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_white": {
+		"id": "supplementaries:bunting/bunting_white",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:white_dye"
+			}
+		]
+	},
+	"supplementaries:flags/flag_pink": {
+		"id": "supplementaries:flags/flag_pink",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_pink",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:pink_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:sign_post_jungle": {
+		"id": "supplementaries:sign_post_jungle",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_jungle",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:jungle",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:daub_frame": {
+		"id": "supplementaries:daub_frame",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:daub_frame",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"item": "supplementaries:daub"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[]
+		]
+	},
+	"supplementaries:awnings/awning_purple": {
+		"id": "supplementaries:awnings/awning_purple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_purple",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/purple"
+			}
+		]
+	},
+	"supplementaries:checker_slab": {
+		"id": "supplementaries:checker_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:checker_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:checker_block"
+			},
+			{
+				"item": "supplementaries:checker_block"
+			},
+			{
+				"item": "supplementaries:checker_block"
+			}
+		]
+	},
+	"supplementaries:stone_tile_slab": {
+		"id": "supplementaries:stone_tile_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			},
+			{
+				"item": "supplementaries:stone_tile"
+			}
+		]
+	},
+	"supplementaries:sign_post_acacia": {
+		"id": "supplementaries:sign_post_acacia",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_acacia",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:acacia",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_cyan": {
+		"id": "supplementaries:bunting/bunting_cyan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:cyan_dye"
+			}
+		]
+	},
+	"supplementaries:flags/flag_orange": {
+		"id": "supplementaries:flags/flag_orange",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_orange",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:orange_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_cika": {
+		"id": "supplementaries:biomeswevegone/sign_post_cika",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_cika",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:cika",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_orange": {
+		"id": "supplementaries:bunting/bunting_orange",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:orange_dye"
+			}
+		]
+	},
+	"supplementaries:bubble_blower_charge": {
+		"id": "supplementaries:bubble_blower_charge",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"supplementaries:gold_gate": {
+		"id": "supplementaries:gold_gate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:gold_gate",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"supplementaries:ash_brick_slab": {
+		"id": "supplementaries:ash_brick_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			}
+		]
+	},
+	"supplementaries:faucet": {
+		"id": "supplementaries:faucet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:faucet",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_magenta": {
+		"id": "supplementaries:bunting/bunting_magenta",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:bunting"
+			},
+			{
+				"item": "minecraft:magenta_dye"
+			}
+		]
+	},
+	"supplementaries:lunch_basket": {
+		"id": "supplementaries:lunch_basket",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lunch_basket",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:bamboo"
+			},
+			[],
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"tag": "minecraft:wool_carpets"
+			},
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"item": "minecraft:bamboo"
+			},
+			{
+				"item": "minecraft:bamboo"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_cyan_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_cyan_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_cyan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/cyan"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:flint_block": {
+		"id": "supplementaries:flint_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flint_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			},
+			{
+				"item": "minecraft:flint"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_white": {
+		"id": "supplementaries:awnings/awning_white",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_white",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/white"
+			}
+		]
+	},
+	"supplementaries:flags/flag_lime": {
+		"id": "supplementaries:flags/flag_lime",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_lime",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:lime_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_magenta": {
+		"id": "supplementaries:candle_holders/candle_holder_magenta",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_magenta",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:magenta_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_skyris": {
+		"id": "supplementaries:biomeswevegone/sign_post_skyris",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_skyris",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:skyris",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:key": {
+		"id": "supplementaries:key",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:key",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"supplementaries:fire_pit": {
+		"id": "supplementaries:fire_pit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fire_pit",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "supplementaries:lumisene_bottle"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"supplementaries:crank": {
+		"id": "supplementaries:crank",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:crank",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/wooden"
+			},
+			[],
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			},
+			{
+				"item": "minecraft:stone"
+			}
+		]
+	},
+	"supplementaries:lapis_brick_slab": {
+		"id": "supplementaries:lapis_brick_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:lapis_bricks_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			},
+			{
+				"item": "supplementaries:lapis_bricks"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_red": {
+		"id": "supplementaries:awnings/awning_red",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_red",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/red"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_green": {
+		"id": "supplementaries:candle_holders/candle_holder_green",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_green",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:green_candle"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"supplementaries:ash_brick_stairs": {
+		"id": "supplementaries:ash_brick_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks_stairs",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			[],
+			[],
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			[],
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			},
+			{
+				"item": "supplementaries:ash_bricks"
+			}
+		]
+	},
+	"supplementaries:crystal_display": {
+		"id": "supplementaries:crystal_display",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:crystal_display",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:deepslate"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			}
+		]
+	},
+	"supplementaries:bunting/bunting_brown_2": {
+		"id": "supplementaries:bunting/bunting_brown_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			{
+				"item": "minecraft:brown_wool"
+			},
+			[],
+			{
+				"item": "minecraft:brown_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:sack": {
+		"id": "supplementaries:sack",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sack",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			},
+			[],
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			},
+			{
+				"tag": "forge:crops/flax"
+			}
+		]
+	},
+	"supplementaries:ash_bricks": {
+		"id": "supplementaries:ash_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_brick"
+			},
+			{
+				"item": "supplementaries:ash_brick"
+			},
+			{
+				"item": "supplementaries:ash_brick"
+			},
+			{
+				"item": "supplementaries:ash_brick"
+			}
+		]
+	},
+	"supplementaries:stonecutting/stone_tile": {
+		"id": "supplementaries:stonecutting/stone_tile",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:stone_tile",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stone_bricks"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_florus": {
+		"id": "supplementaries:biomeswevegone/sign_post_florus",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_florus",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:florus",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:sign_post_warped": {
+		"id": "supplementaries:sign_post_warped",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_warped",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:warped",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:sign_post_cherry": {
+		"id": "supplementaries:sign_post_cherry",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_cherry",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "minecraft:cherry",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_light_blue_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_light_blue_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_light_blue",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/light_blue"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:soap/map": {
+		"id": "supplementaries:soap/map",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:map",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:filled_map"
+			},
+			{
+				"item": "supplementaries:soap"
+			}
+		]
+	},
+	"supplementaries:stonecutting/ash_brick_slab_from_bricks": {
+		"id": "supplementaries:stonecutting/ash_brick_slab_from_bricks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ash_bricks_slab",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:ash_bricks"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_lime": {
+		"id": "supplementaries:awnings/awning_lime",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_lime",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/lime"
+			}
+		]
+	},
+	"supplementaries:sign_post_oak": {
+		"id": "supplementaries:sign_post_oak",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:sign_post_oak",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:oak_sign"
+			}
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_blue_enchanted": {
+		"id": "supplementaries:biomeswevegone/sign_post_blue_enchanted",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_blue_enchanted",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:blue_enchanted",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:ad_astra/sign_post_glacian": {
+		"id": "supplementaries:ad_astra/sign_post_glacian",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ad_astra/sign_post_glacian",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:glacian",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:glacian",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:glacian",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:glacian",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:biomeswevegone/sign_post_holly": {
+		"id": "supplementaries:biomeswevegone/sign_post_holly",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:biomeswevegone/sign_post_holly",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "biomeswevegone:holly",
+				"ingredient": {
+					"item": "minecraft:oak_sign"
+				},
+				"type": "moonlight:block_type_swap"
+			}
+		]
+	},
+	"supplementaries:bed_from_feather_block": {
+		"id": "supplementaries:bed_from_feather_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:white_bed",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:feather_block"
+			},
+			{
+				"item": "supplementaries:feather_block"
+			},
+			{
+				"item": "supplementaries:feather_block"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"supplementaries:ad_astra/sign_post_strophar": {
+		"id": "supplementaries:ad_astra/sign_post_strophar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:ad_astra/sign_post_strophar",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:strophar",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:strophar",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:strophar",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "ad_astra:strophar",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:candle_holders/candle_holder_brown_dye": {
+		"id": "supplementaries:candle_holders/candle_holder_brown_dye",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:candle_holder_brown",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dyes/brown"
+			},
+			{
+				"item": "supplementaries:candle_holder"
+			}
+		]
+	},
+	"supplementaries:fossil/sign_post_sigillaria": {
+		"id": "supplementaries:fossil/sign_post_sigillaria",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:fossil/sign_post_sigillaria",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:sigillaria",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:sigillaria",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:sigillaria",
+				"ingredient": {
+					"item": "minecraft:oak_planks"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[],
+			{
+				"block_type": "wood_type",
+				"from": "minecraft:oak",
+				"to": "fossil:sigillaria",
+				"ingredient": {
+					"item": "minecraft:stick"
+				},
+				"type": "moonlight:block_type_swap"
+			},
+			[]
+		]
+	},
+	"supplementaries:flower_box": {
+		"id": "supplementaries:flower_box",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flower_box",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"item": "minecraft:dirt"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			},
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"supplementaries:awnings/awning_light_gray": {
+		"id": "supplementaries:awnings/awning_light_gray",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:awning_light_gray",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "supplementaries:awning"
+			},
+			{
+				"tag": "forge:dyes/light_gray"
+			}
+		]
+	},
+	"supplementaries:flags/flag_magenta": {
+		"id": "supplementaries:flags/flag_magenta",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:flag_magenta",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:magenta_wool"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			[],
+			[]
+		]
+	},
+	"supplementaries:bunting/bunting_green_2": {
+		"id": "supplementaries:bunting/bunting_green_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:bunting",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:string"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			{
+				"item": "minecraft:green_wool"
+			},
+			[],
+			{
+				"item": "minecraft:green_wool"
+			},
+			[]
+		]
+	},
+	"supplementaries:wicker_fence": {
+		"id": "supplementaries:wicker_fence",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "supplementaries:wicker_fence",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:sugar_cane"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:sugar_cane"
+			},
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	}
+}

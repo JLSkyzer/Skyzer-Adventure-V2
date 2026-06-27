@@ -1,0 +1,1186 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "create_avance"
+	group: "1004000000000000"
+	icon: "create:sequenced_gearshift"
+	id: "2014000000000000"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"You've mastered the basics of Create. Now it's time to build real factories."
+				""
+				"Steam power, trains, artillery, enchantment automation — Create has no limits."
+				""
+				"The ancient civilization ran entire megafactories powered by gears and steam!"
+			]
+			icon: "create:steam_engine"
+			id: "3014000000000001"
+			rewards: [{
+				id: "5014000000000001"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4014000000000001"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "§b✦ Advanced Create Engineering"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3014000000000001"]
+			description: [
+				"The Steam Engine generates more rotational force than any windmill."
+				""
+				"Build a Boiler using heated Fluid Tanks and a Blaze Burner."
+				"Feed it lava or heated steam to produce Rotational Force at high RPM."
+				""
+				"A max-size steam setup can power an entire factory floor."
+			]
+			id: "3014000000000002"
+			min_width: 250
+			rewards: [{
+				id: "5014000000000002"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4014000000000002"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					id: "4014000000000003"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+			]
+			title: "Steam Power"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"The Large Boiler Multiblock scales steam power to factory levels."
+				""
+				"Build a 5×5×5 structure from Boiler Casings — the larger the boiler, the more steam."
+				"Feed it from an automated Lava supply via Mechanical Pump + Fluid Pipe."
+				""
+				"A max-size boiler can power more machines than a player can reasonably build."
+			]
+			id: "3014000000000020"
+			rewards: [{
+				id: "5014000000000020"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "4014000000000020"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			title: "Large Boiler"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"The Sequenced Gearshift executes timed rotational pulses in sequence."
+				""
+				"Program it to drive machines in precise timed patterns — perfect for automated workflows."
+				"Use it with a Mechanical Arm for timed item routing between machines."
+			]
+			id: "3014000000000003"
+			rewards: [{
+				id: "5014000000000003"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4014000000000004"
+				item: "create:sequenced_gearshift"
+				type: "item"
+			}]
+			title: "Sequenced Automation"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"The Mechanical Crafter is a 3×3 crafting grid powered by rotation."
+				""
+				"Connect Crafters together to form a large automated crafting setup."
+				"Supply ingredients via Funnels and collect output via Arm or Chute."
+				""
+				"The Mechanical Crafter is required for several Create progression items."
+			]
+			id: "3014000000000021"
+			rewards: [
+				{
+					count: 4
+					id: "5014000000000021"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+				{
+					id: "5014000000000022"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4014000000000021"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			title: "Mechanical Crafter"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3014000000000021"]
+			description: [
+				"The Mechanical Arm is Create's most powerful item-routing block."
+				""
+				"Configure it to pick items from any source and deposit them in any target."
+				"Multiple arms in sequence can form a fully automated assembly line."
+			]
+			id: "3014000000000004"
+			rewards: [{
+				id: "5014000000000004"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4014000000000005"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Mechanical Arm"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3014000000000004"]
+			description: [
+				"The Display Link reads values from machines and sends them to Display Boards."
+				""
+				"Track machine speed, stress, fluid levels, and item counts on wall-mounted displays."
+				"Combine multiple Display Boards for a real-time factory dashboard."
+				""
+				"Know exactly what's happening in your factory at all times."
+			]
+			id: "3014000000000022"
+			rewards: [
+				{
+					id: "5014000000000023"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					id: "5014000000000024"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "4014000000000022"
+					item: "create:display_link"
+					type: "item"
+				}
+				{
+					id: "4014000000000023"
+					item: "create:display_board"
+					type: "item"
+				}
+			]
+			title: "Factory Dashboard"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"The Pulley Elevator is a vertical transport system using Rope Pulleys."
+				""
+				"Build a Rope Pulley connected to a Shaft — it lowers a platform on rope."
+				"Players and items can ride the platform up or down through any height."
+				""
+				"Elevator contraptions in factory towers make vertical movement effortless."
+			]
+			id: "3014000000000023"
+			rewards: [
+				{
+					id: "5014000000000025"
+					item: "create:rope_pulley"
+					type: "item"
+				}
+				{
+					id: "5014000000000026"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4014000000000024"
+				item: "create:rope_pulley"
+				type: "item"
+			}]
+			title: "Pulley Elevator"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3014000000000023"]
+			description: [
+				"The Contraption concept in Create allows entire structures to move together."
+				""
+				"Mechanical Piston + Bearing = moving platforms and structures."
+				"Build a piston-powered door, a harvester, or a giant rotating tower!"
+			]
+			id: "3014000000000007"
+			rewards: [{
+				id: "5014000000000008"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "400140000000000A"
+					item: "create:mechanical_piston"
+					type: "item"
+				}
+				{
+					id: "400140000000000B"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+			]
+			title: "Moving Contraptions"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3014000000000007"]
+			description: [
+				"The Portable Storage Interface links moving contraptions to external storage."
+				""
+				"Mount it on a contraption — when it passes over a matching fixed one, it can deposit/withdraw."
+				"Use it to automatically empty a mining contraption's loot into a chest at the end of its run."
+				""
+				"Portable Storage Interfaces make resource-gathering contraptions fully automatic."
+			]
+			id: "3014000000000024"
+			rewards: [
+				{
+					count: 2
+					id: "5014000000000027"
+					item: "create:portable_storage_interface"
+					type: "item"
+				}
+				{
+					id: "5014000000000028"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4014000000000025"
+				item: "create:portable_storage_interface"
+				type: "item"
+			}]
+			title: "Portable Storage Interface"
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3014000000000024"]
+			description: [
+				"A Gantry system allows machines to move along a track automatically."
+				""
+				"The Gantry Carriage slides along Gantry Shafts while carrying a contraption payload."
+				"Build a gantry-mounted Drill to create a horizontal strip-mining machine."
+				""
+				"Gantry setups can build full rooms in your factory automatically."
+			]
+			id: "3014000000000025"
+			rewards: [
+				{
+					id: "5014000000000029"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+				{
+					id: "500140000000002A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "4014000000000026"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+				{
+					id: "4014000000000027"
+					item: "create:gantry_shaft"
+					type: "item"
+				}
+			]
+			title: "Gantry System"
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"Create: Trains adds fully functional railways to your world."
+				""
+				"Place Track, build a Station, craft a Train Schedule, then use a Locomotive."
+				"Trains can carry cargo and passengers between your bases automatically!"
+			]
+			id: "3014000000000005"
+			min_width: 300
+			rewards: [
+				{
+					id: "5014000000000005"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 32
+					id: "5014000000000006"
+					item: "create:track"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4014000000000006"
+					item: "create:track_signal"
+					type: "item"
+				}
+				{
+					id: "4014000000000007"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					id: "4014000000000008"
+					item: "create:schedule"
+					type: "item"
+				}
+			]
+			title: "Railway Network"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3014000000000005"]
+			description: [
+				"The Train Track Signal lets multiple trains run on the same rail network safely."
+				""
+				"Train signals divide the track into blocks — a train holds its block until it clears."
+				"Chain Signals handle complex junctions with multiple incoming/outgoing routes."
+				""
+				"Build a real freight logistics system between your bases!"
+			]
+			id: "3014000000000006"
+			rewards: [{
+				id: "5014000000000007"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "4014000000000009"
+				item: "create:track_signal"
+				type: "item"
+			}]
+			title: "Rail Signals"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3014000000000006"]
+			description: [
+				"Cargo Wagons carry items between train stations automatically."
+				""
+				"Connect them to your factory with a Train Depot that loads/unloads via Funnels."
+				"Set up a schedule: go to Mining Outpost → load ore → return → unload to factory."
+				""
+				"A running cargo train is the ultimate Create logistics system."
+			]
+			id: "3014000000000026"
+			rewards: [{
+				id: "500140000000002B"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "4014000000000028"
+				item: "create:track_station"
+				type: "item"
+			}]
+			title: "Cargo Train Network"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"Create: Diesel Generators adds diesel engines powered by liquid fuels."
+				""
+				"A diesel engine generates far more rotational force than a steam engine."
+				"Produce diesel from animal fat or vegetable oil, then pipe it to your engine."
+			]
+			id: "3014000000000008"
+			rewards: [{
+				id: "500140000000000C"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "400140000000000D"
+				item: "createdieselgenerators:diesel_engine"
+				type: "item"
+			}]
+			title: "Diesel Engine"
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000008"]
+			description: [
+				"Biodiesel is a renewable diesel fuel produced from plant oils and ethanol."
+				""
+				"Process: Sunflowers → Plant Oil (Mechanical Press) + Ethanol → Biodiesel in a Mixer."
+				"Biodiesel burns cleaner and is fully renewable — plant more sunflowers!"
+				""
+				"A Biodiesel production line + Diesel Engine = indefinite free power."
+			]
+			id: "3014000000000028"
+			rewards: [{
+				id: "500140000000002D"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "400140000000002A"
+				item: "createdieselgenerators:diesel_engine"
+				type: "item"
+			}]
+			title: "Biodiesel Production"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000008"]
+			description: [
+				"Create: Big Cannons adds massive artillery to Minecraft."
+				""
+				"Build a cannon barrel from Cannon Barrel blocks, add a Breech and Trigger."
+				"Load it with Powder Charge + Cannonball and fire!"
+				""
+				"Perfect for base defense or clearing a mountain for your mega-factory."
+			]
+			id: "3014000000000009"
+			min_width: 300
+			rewards: [
+				{
+					id: "500140000000000E"
+					type: "xp"
+					xp: 750
+				}
+				{
+					count: 8
+					id: "500140000000000F"
+					item: "createbigcannons:ap_shot"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "400140000000000E"
+					item: "createbigcannons:bronze_cannon_barrel"
+					type: "item"
+				}
+				{
+					id: "400140000000000F"
+					item: "createbigcannons:bronze_sliding_breech"
+					type: "item"
+				}
+			]
+			title: "Big Cannons!"
+			x: 20.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000009"]
+			description: [
+				"Advanced ammunition types for Create: Big Cannons."
+				""
+				"Incendiary shells, scatter shells, shrapnel — each serves a different purpose."
+				"Automate shell loading with a Mechanical Arm for rapid fire."
+			]
+			id: "300140000000001A"
+			optional: true
+			rewards: [{
+				id: "5014000000000010"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4014000000000010"
+				item: "createbigcannons:he_shell"
+				type: "item"
+			}]
+			title: "Advanced Ammo (Optional)"
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000009"]
+			description: [
+				"A Create cannon mounted on a Contraption can rotate and aim."
+				""
+				"Combine a Mechanical Bearing with a mounted cannon for a rotating turret."
+				"Add a Clockwork Bearing to track targets or rotate on a schedule."
+				""
+				"A rotating cannon turret is the ultimate Create base defense system."
+			]
+			id: "3014000000000029"
+			optional: true
+			rewards: [{
+				id: "500140000000002E"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "400140000000002B"
+				item: "createbigcannons:cast_iron_cannon_barrel"
+				type: "item"
+			}]
+			title: "Cannon Turret"
+			x: 24.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"The Disenchanter extracts all enchantments from a book or tool into Liquid XP."
+				""
+				"Redirect extracted Liquid XP to your Enchanter for a lossless recycling system."
+				"Never waste a misenchanted book again."
+			]
+			id: "300140000000001C"
+			optional: true
+			rewards: [{
+				id: "5014000000000012"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4014000000000013"
+				item: "create_enchantment_industry:disenchanter"
+				type: "item"
+			}]
+			title: "Disenchanter (Optional)"
+			x: 32.0d
+			y: -7.0d
+		}
+		{
+			description: [
+				"A mob farm combined with Create's XP collection gives you unlimited Liquid XP."
+				""
+				"Connect an XP drain or Mob Grinder output to an Experience Pylon."
+				"Then run Liquid XP into your Enchanter for a factory that produces max-enchanted gear."
+				""
+				"This setup produces the best-enchanted gear in Skyzer without any manual grinding."
+			]
+			id: "300140000000001D"
+			rewards: [{
+				id: "5014000000000013"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "4014000000000014"
+				item: "create:experience_nugget"
+				type: "item"
+			}]
+			title: "Infinite Enchantments"
+			x: 32.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300140000000001D"]
+			description: [
+				"The Integrated Factory assembles multiple Mechanically Crafted components automatically."
+				""
+				"Connect your Crafter array to your ore processing line and your enchanting setup."
+				"Supply raw materials at one end, collect enchanted finished goods at the other."
+				""
+				"A fully integrated Crafter + Arm + Enchanter factory is the pinnacle of Create automation."
+			]
+			id: "300140000000002A"
+			rewards: [{
+				id: "500140000000002F"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				id: "400140000000002C"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			title: "Integrated Factory"
+			x: 36.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000006"]
+			description: [
+				"The Linked Controller sends Redstone signals wirelessly to Receivers."
+				""
+				"Place a Linked Receiver next to any machine and pair it with a Controller."
+				"Press buttons on the Controller to remotely start/stop machines from anywhere."
+				""
+				"Essential for operating contraptions and machinery from a control room."
+			]
+			id: "300140000000002B"
+			rewards: [
+				{
+					id: "5014000000000030"
+					item: "create:linked_controller"
+					type: "item"
+				}
+				{
+					id: "5014000000000031"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400140000000002D"
+				item: "create:linked_controller"
+				type: "item"
+			}]
+			title: "Linked Controller"
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300140000000002B"]
+			description: [
+				"A Control Room uses Linked Controllers and Display Boards to operate the factory remotely."
+				""
+				"Place Linked Controllers in the control room, pair them to machines on the factory floor."
+				"Add Display Boards connected to Speedometers, Stressometers, and Fluid Tanks."
+				""
+				"Operate your entire factory from a single centralized command center."
+			]
+			id: "300140000000002C"
+			rewards: [{
+				id: "5014000000000032"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "400140000000002E"
+				item: "create:display_link"
+				type: "item"
+			}]
+			title: "Control Room"
+			x: 24.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3014000000000003"]
+			description: [
+				"The Encased Chain Drive transmits rotation across long distances efficiently."
+				""
+				"Unlike normal shaft+cogwheel combinations, Chain Drives don't change RPM."
+				"Use them to run power from your boiler room to machines on the other side of the factory."
+				""
+				"Chain Drives make sprawling factory layouts much cleaner to power."
+			]
+			id: "300140000000002D"
+			rewards: [
+				{
+					count: 8
+					id: "5014000000000033"
+					item: "create:encased_chain_drive"
+					type: "item"
+				}
+				{
+					id: "5014000000000034"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400140000000002F"
+				item: "create:encased_chain_drive"
+				type: "item"
+			}]
+			title: "Chain Drive"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300140000000002D"]
+			description: [
+				"The Clutch and Gearshift give you on/off and direction control over rotation."
+				""
+				"Clutch: a Redstone signal disconnects rotation — an on/off switch for machines."
+				"Gearshift: a Redstone signal reverses rotation direction."
+				""
+				"Use these to build machines that only run when needed — saving stress capacity."
+			]
+			id: "300140000000002E"
+			rewards: [{
+				id: "5014000000000035"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "4014000000000030"
+					item: "create:clutch"
+					type: "item"
+				}
+				{
+					id: "4014000000000031"
+					item: "create:gearshift"
+					type: "item"
+				}
+			]
+			title: "Clutch  Gearshift"
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"The Item Vault is Create's high-capacity item storage block."
+				""
+				"Each Vault holds 20 stacks of a single item — chain them for massive storage."
+				"Connect them to Funnels or Mechanical Arms for automatic filling and emptying."
+				""
+				"Replace scattered chests with Item Vaults for a clean, organized factory."
+			]
+			id: "300140000000002F"
+			rewards: [
+				{
+					count: 4
+					id: "5014000000000036"
+					item: "create:item_vault"
+					type: "item"
+				}
+				{
+					id: "5014000000000037"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4014000000000032"
+				item: "create:item_vault"
+				type: "item"
+			}]
+			title: "Item Vault"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300140000000002F"]
+			description: [
+				"The Schematic Cannon rebuilds complete structures from saved schematics."
+				""
+				"Save a factory module using the Schematic & Quill, then duplicate it anywhere."
+				"Load a schematic and supply materials — the Cannon places every block automatically."
+				""
+				"Use schematic cannons to rapidly duplicate factory wings as your production grows."
+			]
+			id: "3014000000000030"
+			rewards: [
+				{
+					id: "5014000000000038"
+					item: "create:schematicannon"
+					type: "item"
+				}
+				{
+					id: "5014000000000039"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4014000000000033"
+				item: "create:schematicannon"
+				type: "item"
+			}]
+			title: "Schematic Cannon"
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3014000000000030"]
+			description: [
+				"Build a factory wing using only the Schematic Cannon — no manual placing."
+				""
+				"Design a module in Creative mode, save the schematic, deploy with the Cannon."
+				"Each wing can be: a smelting hall, an ore processing line, an enchanting room."
+				""
+				"Factory design through schematics is how the ancient civilization built at massive scale."
+			]
+			id: "3014000000000031"
+			optional: true
+			rewards: [{
+				id: "500140000000003A"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "4014000000000034"
+				item: "create:schematicannon"
+				type: "item"
+			}]
+			title: "Factory Architect"
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3014000000000020"]
+			description: [
+				"The Blaze Burner feeds your Boiler with heat — it requires Blazes to ignite."
+				""
+				"Catch a Blaze in a Blaze Cage or Blaze Burner block, then feed it fuel."
+				"Lava Buckets, Blaze Cakes, and Liquid Fuel all heat the Burner."
+				""
+				"A properly heated Boiler with large Blaze Burners produces maximum steam output."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000032"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "500140000000003B"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "500140000000003C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4014000000000035"
+				item: "create:blaze_burner"
+				type: "item"
+			}]
+			title: "Blaze Burner"
+			x: 8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3014000000000002"]
+			description: [
+				"The Rotation Speed Controller adjusts the RPM of any connected shaft."
+				""
+				"Higher RPM = faster machines, but higher stress on your network."
+				"Lower RPM = less stress but slower processing speed."
+				""
+				"Use it to tune each machine to exactly the speed you need — no more, no less."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000033"
+			optional: true
+			rewards: [
+				{
+					id: "500140000000003D"
+					item: "create:rotation_speed_controller"
+					type: "item"
+				}
+				{
+					id: "500140000000003E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4014000000000036"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			title: "Speed Controller"
+			x: 4.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3014000000000004"]
+			description: [
+				"The Mechanical Saw cuts logs into planks and shapes blocks into slabs and stairs."
+				""
+				"On a contraption, it can strip a whole forest of logs in one pass."
+				"Connect to a Belt below the saw to collect all the planks automatically."
+				""
+				"A Saw + Harvester on one contraption = a fully automated lumber mill."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000034"
+			optional: true
+			rewards: [
+				{
+					id: "500140000000003F"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+				{
+					id: "5014000000000040"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4014000000000037"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			title: "Mechanical Saw"
+			x: 20.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3014000000000028"]
+			description: [
+				"Create: Diesel Generators lets you produce Liquid Fuel from Coal and other sources."
+				""
+				"Process Coal in a Still (Diesel Generators machine) to produce Coal Gas, then Crude Oil."
+				"Refine into Diesel for maximum engine efficiency."
+				""
+				"A Coal Gas → Diesel pipeline gives you effectively infinite fuel from a quarry."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000035"
+			optional: true
+			rewards: [{
+				id: "5014000000000041"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "4014000000000038"
+				item: "createdieselgenerators:diesel_engine"
+				type: "item"
+			}]
+			title: "Liquid Fuel Production"
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3014000000000006"]
+			description: [
+				"Train Signal Blocks at intersections manage complex multi-route train networks."
+				""
+				"Chain Signals detect approaching trains and hold them until the path is clear."
+				"Station Overrides let you divert specific trains onto alternate routes."
+				""
+				"A well-signaled network allows dozens of trains to run without collisions."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000036"
+			optional: true
+			rewards: [{
+				id: "5014000000000042"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "4014000000000039"
+				item: "create:track_signal"
+				type: "item"
+			}]
+			title: "Railway Junction"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3014000000000025"]
+			description: [
+				"A Gantry-based Auto-Builder constructs identical structures automatically."
+				""
+				"Mount a Deployer on a Gantry Carriage — it places blocks as it moves along the track."
+				"Supply blocks via a contraption-mounted chest and a Portable Storage Interface."
+				""
+				"Auto-builders can construct entire factory wings without player input."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000037"
+			optional: true
+			rewards: [{
+				id: "5014000000000043"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				id: "401400000000003A"
+				item: "create:gantry_carriage"
+				type: "item"
+			}]
+			title: "Gantry Auto-Builder"
+			x: 20.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3014000000000001"]
+			description: [
+				"The Flywheel stores rotational energy as mechanical inertia."
+				""
+				"Connected to a power source, it smooths out power delivery fluctuations."
+				"When your boiler stutters or fuel runs low, the Flywheel bridges the gap."
+				""
+				"Large Flywheels absorb more energy — use them near critical machine clusters."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000038"
+			optional: true
+			rewards: [
+				{
+					id: "5014000000000044"
+					item: "create:flywheel"
+					type: "item"
+				}
+				{
+					id: "5014000000000045"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401400000000003B"
+				item: "create:flywheel"
+				type: "item"
+			}]
+			title: "Flywheel"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3014000000000029"]
+			description: [
+				"A fully automated cannon battery loads, fires, and reloads without player input."
+				""
+				"Mechanical Arms deliver Powder Charges and Cannonballs to the Cannon Breech."
+				"A Redstone Clock triggers the Cannon every N seconds for continuous fire."
+				""
+				"Build 4+ turrets around your base perimeter for impenetrable automated defense."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3014000000000039"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5014000000000046"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "5014000000000047"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				id: "401400000000003C"
+				item: "createbigcannons:cast_iron_cannon_barrel"
+				type: "item"
+			}]
+			title: "Automated Cannon Battery"
+			x: 28.0d
+			y: -10.5d
+		}
+		{
+			dependencies: [
+				"300140000000002C"
+				"300140000000001D"
+			]
+			description: [
+				"A true mega-factory integrates every Create subsystem:"
+				""
+				"— Large Boilers + Diesel Engines for power"
+				"— Mechanical Arms routing items between all machines"
+				"— Cargo Trains for inter-base logistics"
+				"— Liquid XP enchanting lines for automated gear"
+				"— Artillery for base defense"
+				"— A Control Room to monitor and operate everything"
+				""
+				"Build the factory that the ancient civilization would be proud of."
+			]
+			icon: "create:sequenced_gearshift"
+			id: "300140000000001E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5014000000000014"
+					table_id: 720575940379279365L
+					type: "random"
+				}
+				{
+					count: 64
+					id: "5014000000000015"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					id: "5014000000000016"
+					type: "xp"
+					xp: 8000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4014000000000015"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "§bMaster Engineer"
+			x: 40.0d
+			y: 0.0d
+		}
+	]
+	title: "§b✦ Create: Advanced Factories"
+}

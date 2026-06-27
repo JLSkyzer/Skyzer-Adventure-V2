@@ -1,0 +1,1427 @@
+{
+	"alexsmobs:alligator_snapping_turtle": {
+		"id": "alexsmobs:alligator_snapping_turtle",
+		"display_name": "Alligator Snapping Turtle",
+		"classification": "CREATURE",
+		"base_health": 18.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/alligator_snapping_turtle",
+		"tags": []
+	},
+	"alexsmobs:anaconda": {
+		"id": "alexsmobs:anaconda",
+		"display_name": "Anaconda",
+		"classification": "CREATURE",
+		"base_health": 40.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/anaconda",
+		"tags": [
+			"supplementaries:capture_blacklist"
+		]
+	},
+	"alexsmobs:anaconda_part": {
+		"id": "alexsmobs:anaconda_part",
+		"display_name": "Anaconda",
+		"classification": "MISC",
+		"base_health": 10.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/anaconda_part",
+		"tags": []
+	},
+	"alexsmobs:anteater": {
+		"id": "alexsmobs:anteater",
+		"display_name": "Anteater",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/anteater",
+		"tags": [
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:scatters_crows"
+		]
+	},
+	"alexsmobs:bald_eagle": {
+		"id": "alexsmobs:bald_eagle",
+		"display_name": "Bald Eagle",
+		"classification": "CREATURE",
+		"base_health": 16.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/bald_eagle",
+		"tags": [
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:cage_catchable",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:neutral_land_animals",
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:banana_slug": {
+		"id": "alexsmobs:banana_slug",
+		"display_name": "Banana Slug",
+		"classification": "CREATURE",
+		"base_health": 4.0,
+		"base_speed": 0.10000000149011612,
+		"loot_table": "alexsmobs:entities/banana_slug",
+		"tags": [
+			"alexsmobs:caiman_targets"
+		]
+	},
+	"alexsmobs:bison": {
+		"id": "alexsmobs:bison",
+		"display_name": "Bison",
+		"classification": "CREATURE",
+		"base_health": 40.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/bison",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"ad_astra:can_survive_extreme_cold",
+			"minecraft:powder_snow_walkable_mobs"
+		]
+	},
+	"alexsmobs:blobfish": {
+		"id": "alexsmobs:blobfish",
+		"display_name": "Blobfish",
+		"classification": "WATER_AMBIENT",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/blobfish",
+		"tags": [
+			"alexsmobs:giant_squid_targets"
+		]
+	},
+	"alexsmobs:blue_jay": {
+		"id": "alexsmobs:blue_jay",
+		"display_name": "Blue Jay",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/blue_jay",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:bone_serpent": {
+		"id": "alexsmobs:bone_serpent",
+		"display_name": "Bone Serpent",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 1.4500000476837158,
+		"loot_table": "alexsmobs:entities/bone_serpent",
+		"tags": [
+			"supplementaries:capture_blacklist"
+		]
+	},
+	"alexsmobs:bone_serpent_part": {
+		"id": "alexsmobs:bone_serpent_part",
+		"display_name": "Bone Serpent Bones",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/bone_serpent_part",
+		"tags": []
+	},
+	"alexsmobs:bunfungus": {
+		"id": "alexsmobs:bunfungus",
+		"display_name": "Bunfungus",
+		"classification": "CREATURE",
+		"base_health": 80.0,
+		"base_speed": 0.20999999344348907,
+		"loot_table": "alexsmobs:entities/bunfungus",
+		"tags": []
+	},
+	"alexsmobs:cachalot_echo": {
+		"id": "alexsmobs:cachalot_echo",
+		"display_name": "Whale Echo",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/cachalot_echo",
+		"tags": []
+	},
+	"alexsmobs:cachalot_whale": {
+		"id": "alexsmobs:cachalot_whale",
+		"display_name": "Cachalot Whale",
+		"classification": "WATER_CREATURE",
+		"base_health": 160.0,
+		"base_speed": 1.2000000476837158,
+		"loot_table": "alexsmobs:entities/cachalot_whale",
+		"tags": [
+			"alexsmobs:mimic_octopus_fears"
+		]
+	},
+	"alexsmobs:caiman": {
+		"id": "alexsmobs:caiman",
+		"display_name": "Caiman",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/caiman",
+		"tags": [
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:mimic_octopus_fears",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:capuchin_monkey": {
+		"id": "alexsmobs:capuchin_monkey",
+		"display_name": "Capuchin Monkey",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.4000000059604645,
+		"loot_table": "alexsmobs:entities/capuchin_monkey",
+		"tags": [
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"supplementaries:cage_catchable",
+			"alexsmobs:anaconda_targets",
+			"domesticationinnovation:petstore_cage_1",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:catfish": {
+		"id": "alexsmobs:catfish",
+		"display_name": "Catfish",
+		"classification": "WATER_AMBIENT",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/catfish",
+		"tags": [
+			"alexsmobs:mantis_shrimp_targets",
+			"alexsmobs:bald_eagle_targets",
+			"alexsmobs:mimic_octopus_fears",
+			"alexsmobs:giant_squid_targets",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:centipede_body": {
+		"id": "alexsmobs:centipede_body",
+		"display_name": "Cave Centipede Body",
+		"classification": "MISC",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/centipede_body",
+		"tags": []
+	},
+	"alexsmobs:centipede_head": {
+		"id": "alexsmobs:centipede_head",
+		"display_name": "Cave Centipede",
+		"classification": "MONSTER",
+		"base_health": 35.0,
+		"base_speed": 0.2199999988079071,
+		"loot_table": "alexsmobs:entities/centipede_head",
+		"tags": [
+			"mob_grinding_utils:no_dirt_spawn"
+		]
+	},
+	"alexsmobs:centipede_tail": {
+		"id": "alexsmobs:centipede_tail",
+		"display_name": "Cave Centipede Tail",
+		"classification": "MISC",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/centipede_tail",
+		"tags": []
+	},
+	"alexsmobs:cockroach": {
+		"id": "alexsmobs:cockroach",
+		"display_name": "Cockroach",
+		"classification": "AMBIENT",
+		"base_health": 6.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "alexsmobs:entities/cockroach",
+		"tags": [
+			"supplementaries:urn_spawn",
+			"supplementaries:cage_catchable",
+			"supplementaries:jar_catchable",
+			"alexsmobs:warped_toad_targets"
+		]
+	},
+	"alexsmobs:cockroach_egg": {
+		"id": "alexsmobs:cockroach_egg",
+		"display_name": "Cockroach Ootheca",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/cockroach_egg",
+		"tags": []
+	},
+	"alexsmobs:comb_jelly": {
+		"id": "alexsmobs:comb_jelly",
+		"display_name": "Comb Jelly",
+		"classification": "WATER_AMBIENT",
+		"base_health": 6.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/comb_jelly",
+		"tags": []
+	},
+	"alexsmobs:cosmaw": {
+		"id": "alexsmobs:cosmaw",
+		"display_name": "Cosmaw",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/cosmaw",
+		"tags": []
+	},
+	"alexsmobs:cosmic_cod": {
+		"id": "alexsmobs:cosmic_cod",
+		"display_name": "Cosmic Cod",
+		"classification": "AMBIENT",
+		"base_health": 4.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "alexsmobs:entities/cosmic_cod",
+		"tags": []
+	},
+	"alexsmobs:crimson_mosquito": {
+		"id": "alexsmobs:crimson_mosquito",
+		"display_name": "Crimson Mosquito",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/crimson_mosquito",
+		"tags": [
+			"alexsmobs:warped_toad_targets"
+		]
+	},
+	"alexsmobs:crocodile": {
+		"id": "alexsmobs:crocodile",
+		"display_name": "Crocodile",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/crocodile",
+		"tags": [
+			"supplementaries:cage_baby_catchable",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:crow": {
+		"id": "alexsmobs:crow",
+		"display_name": "Crow",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/crow",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"alexsmobs:froststalker_targets",
+			"supplementaries:cage_catchable",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:passive_land_animals",
+			"domesticationinnovation:petstore_cage_3",
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"alexsmobs:devils_hole_pupfish": {
+		"id": "alexsmobs:devils_hole_pupfish",
+		"display_name": "Devil's Hole Pupfish",
+		"classification": "WATER_AMBIENT",
+		"base_health": 2.0,
+		"base_speed": 0.3400000035762787,
+		"loot_table": "alexsmobs:entities/devils_hole_pupfish",
+		"tags": [
+			"alexsmobs:giant_squid_targets",
+			"alexsmobs:anaconda_targets",
+			"domesticationinnovation:petstore_fishtank"
+		]
+	},
+	"alexsmobs:dropbear": {
+		"id": "alexsmobs:dropbear",
+		"display_name": "Dropbear",
+		"classification": "MONSTER",
+		"base_health": 22.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/dropbear",
+		"tags": []
+	},
+	"alexsmobs:elephant": {
+		"id": "alexsmobs:elephant",
+		"display_name": "Elephant",
+		"classification": "CREATURE",
+		"base_health": 85.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "alexsmobs:entities/elephant",
+		"tags": [
+			"supplementaries:eats_fodder",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:crimson_mosquito_targets"
+		]
+	},
+	"alexsmobs:emu": {
+		"id": "alexsmobs:emu",
+		"display_name": "Emu",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "alexsmobs:entities/emu",
+		"tags": [
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:emu_egg": {
+		"id": "alexsmobs:emu_egg",
+		"display_name": "entity.alexsmobs.emu_egg",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/emu_egg",
+		"tags": []
+	},
+	"alexsmobs:endergrade": {
+		"id": "alexsmobs:endergrade",
+		"display_name": "Endergrade",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/endergrade",
+		"tags": [
+			"alexsmobs:scatters_crows",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:neutral_land_animals",
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:enderiophage": {
+		"id": "alexsmobs:enderiophage",
+		"display_name": "Enderiophage",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/enderiophage",
+		"tags": [
+			"supplementaries:jar_catchable",
+			"supplementaries:cage_catchable"
+		]
+	},
+	"alexsmobs:enderiophage_rocket": {
+		"id": "alexsmobs:enderiophage_rocket",
+		"display_name": "Enderiophage Rocket",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/enderiophage_rocket",
+		"tags": []
+	},
+	"alexsmobs:farseer": {
+		"id": "alexsmobs:farseer",
+		"display_name": "Farseer",
+		"classification": "MONSTER",
+		"base_health": 70.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "alexsmobs:entities/farseer",
+		"tags": [
+			"mob_grinding_utils:no_dirt_spawn"
+		]
+	},
+	"alexsmobs:fart": {
+		"id": "alexsmobs:fart",
+		"display_name": "Fart Cloud",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/fart",
+		"tags": []
+	},
+	"alexsmobs:flutter": {
+		"id": "alexsmobs:flutter",
+		"display_name": "Flutter",
+		"classification": "AMBIENT",
+		"base_health": 8.0,
+		"base_speed": 0.20999999344348907,
+		"loot_table": "alexsmobs:entities/flutter",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"domesticationinnovation:petstore_cage_1",
+			"supplementaries:urn_spawn"
+		]
+	},
+	"alexsmobs:fly": {
+		"id": "alexsmobs:fly",
+		"display_name": "Fly",
+		"classification": "AMBIENT",
+		"base_health": 2.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/fly",
+		"tags": [
+			"alexsmobs:warped_toad_targets",
+			"supplementaries:urn_spawn",
+			"minecraft:frog_food",
+			"supplementaries:jar_catchable",
+			"supplementaries:cage_catchable"
+		]
+	},
+	"alexsmobs:flying_fish": {
+		"id": "alexsmobs:flying_fish",
+		"display_name": "Flying Fish",
+		"classification": "WATER_AMBIENT",
+		"base_health": 6.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/flying_fish",
+		"tags": [
+			"alexsmobs:bald_eagle_targets",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:giant_squid_targets",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:mantis_shrimp_targets",
+			"domesticationinnovation:petstore_fishtank"
+		]
+	},
+	"alexsmobs:frilled_shark": {
+		"id": "alexsmobs:frilled_shark",
+		"display_name": "Frilled Shark",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/frilled_shark",
+		"tags": [
+			"alexsmobs:mimic_octopus_fears"
+		]
+	},
+	"alexsmobs:froststalker": {
+		"id": "alexsmobs:froststalker",
+		"display_name": "Froststalker",
+		"classification": "CREATURE",
+		"base_health": 24.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/froststalker",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"domesticationinnovation:petstore_cage_2",
+			"ad_astra:can_survive_extreme_cold"
+		]
+	},
+	"alexsmobs:gazelle": {
+		"id": "alexsmobs:gazelle",
+		"display_name": "Gazelle",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/gazelle",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:passive_land_animals",
+			"supplementaries:cage_baby_catchable",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:gelada_monkey": {
+		"id": "alexsmobs:gelada_monkey",
+		"display_name": "Gelada Monkey",
+		"classification": "CREATURE",
+		"base_health": 18.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/gelada_monkey",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:tiger_targets",
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:giant_squid": {
+		"id": "alexsmobs:giant_squid",
+		"display_name": "Giant Squid",
+		"classification": "WATER_CREATURE",
+		"base_health": 38.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/giant_squid",
+		"tags": [
+			"alexsmobs:cachalot_whale_targets"
+		]
+	},
+	"alexsmobs:gorilla": {
+		"id": "alexsmobs:gorilla",
+		"display_name": "Gorilla",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/gorilla",
+		"tags": [
+			"alexsmobs:scatters_crows",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:neutral_land_animals",
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:grizzly_bear": {
+		"id": "alexsmobs:grizzly_bear",
+		"display_name": "Grizzly Bear",
+		"classification": "CREATURE",
+		"base_health": 55.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/grizzly_bear",
+		"tags": [
+			"alexsmobs:skunk_fears",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:crimson_mosquito_targets"
+		]
+	},
+	"alexsmobs:gust": {
+		"id": "alexsmobs:gust",
+		"display_name": "Gust",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/gust",
+		"tags": []
+	},
+	"alexsmobs:guster": {
+		"id": "alexsmobs:guster",
+		"display_name": "Guster",
+		"classification": "MONSTER",
+		"base_health": 16.0,
+		"base_speed": 0.2,
+		"loot_table": "alexsmobs:entities/guster",
+		"tags": []
+	},
+	"alexsmobs:hammerhead_shark": {
+		"id": "alexsmobs:hammerhead_shark",
+		"display_name": "Hammerhead Shark",
+		"classification": "WATER_CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.5,
+		"loot_table": "alexsmobs:entities/hammerhead_shark",
+		"tags": [
+			"alexsmobs:mimic_octopus_fears"
+		]
+	},
+	"alexsmobs:hemolymph": {
+		"id": "alexsmobs:hemolymph",
+		"display_name": "Hemolymph",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/hemolymph",
+		"tags": []
+	},
+	"alexsmobs:hummingbird": {
+		"id": "alexsmobs:hummingbird",
+		"display_name": "Hummingbird",
+		"classification": "CREATURE",
+		"base_health": 4.0,
+		"base_speed": 0.44999998807907104,
+		"loot_table": "alexsmobs:entities/hummingbird",
+		"tags": [
+			"supplementaries:jar_catchable",
+			"supplementaries:cage_catchable"
+		]
+	},
+	"alexsmobs:ice_shard": {
+		"id": "alexsmobs:ice_shard",
+		"display_name": "entity.alexsmobs.ice_shard",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/ice_shard",
+		"tags": []
+	},
+	"alexsmobs:jerboa": {
+		"id": "alexsmobs:jerboa",
+		"display_name": "Jerboa",
+		"classification": "AMBIENT",
+		"base_health": 4.0,
+		"base_speed": 0.44999998807907104,
+		"loot_table": "alexsmobs:entities/jerboa",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"alexsmobs:bald_eagle_targets",
+			"alexsmobs:froststalker_targets",
+			"supplementaries:cage_catchable",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:passive_land_animals",
+			"domesticationinnovation:petstore_cage_1",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"alexsmobs:kangaroo": {
+		"id": "alexsmobs:kangaroo",
+		"display_name": "Kangaroo",
+		"classification": "CREATURE",
+		"base_health": 22.0,
+		"base_speed": 0.5,
+		"loot_table": "alexsmobs:entities/kangaroo",
+		"tags": [
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:komodo_dragon": {
+		"id": "alexsmobs:komodo_dragon",
+		"display_name": "Komodo Dragon",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "alexsmobs:entities/komodo_dragon",
+		"tags": [
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:laviathan": {
+		"id": "alexsmobs:laviathan",
+		"display_name": "Laviathan",
+		"classification": "CREATURE",
+		"base_health": 60.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/laviathan",
+		"tags": []
+	},
+	"alexsmobs:leafcutter_ant": {
+		"id": "alexsmobs:leafcutter_ant",
+		"display_name": "Leafcutter Ant",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/leafcutter_ant",
+		"tags": [
+			"alexsmobs:warped_toad_targets",
+			"supplementaries:jar_catchable"
+		]
+	},
+	"alexsmobs:lobster": {
+		"id": "alexsmobs:lobster",
+		"display_name": "Lobster",
+		"classification": "WATER_AMBIENT",
+		"base_health": 5.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/lobster",
+		"tags": [
+			"domesticationinnovation:petstore_fishtank",
+			"supplementaries:cage_catchable",
+			"alexsmobs:mantis_shrimp_targets"
+		]
+	},
+	"alexsmobs:maned_wolf": {
+		"id": "alexsmobs:maned_wolf",
+		"display_name": "Maned Wolf",
+		"classification": "CREATURE",
+		"base_health": 16.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/maned_wolf",
+		"tags": [
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:anaconda_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"domesticationinnovation:petstore_cage_1",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:mantis_shrimp": {
+		"id": "alexsmobs:mantis_shrimp",
+		"display_name": "Mantis Shrimp",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/mantis_shrimp",
+		"tags": [
+			"alexsmobs:mimic_octopus_fears"
+		]
+	},
+	"alexsmobs:mimic_octopus": {
+		"id": "alexsmobs:mimic_octopus",
+		"display_name": "Mimic Octopus",
+		"classification": "WATER_CREATURE",
+		"base_health": 16.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/mimic_octopus",
+		"tags": [
+			"alexsmobs:mantis_shrimp_targets",
+			"alexsmobs:cachalot_whale_targets"
+		]
+	},
+	"alexsmobs:mimicube": {
+		"id": "alexsmobs:mimicube",
+		"display_name": "Mimicube",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.44999998807907104,
+		"loot_table": "alexsmobs:entities/mimicube",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"minecraft:powder_snow_walkable_mobs",
+			"supplementaries:tickable_when_captured"
+		]
+	},
+	"alexsmobs:moose": {
+		"id": "alexsmobs:moose",
+		"display_name": "Moose",
+		"classification": "CREATURE",
+		"base_health": 55.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/moose",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"minecraft:freeze_immune_entity_types",
+			"alexsmobs:neutral_land_animals",
+			"ad_astra:can_survive_extreme_cold",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:orca_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:mosquito_spit": {
+		"id": "alexsmobs:mosquito_spit",
+		"display_name": "Mosquito Blood",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/mosquito_spit",
+		"tags": []
+	},
+	"alexsmobs:mud_ball": {
+		"id": "alexsmobs:mud_ball",
+		"display_name": "Mud Ball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/mud_ball",
+		"tags": []
+	},
+	"alexsmobs:mudskipper": {
+		"id": "alexsmobs:mudskipper",
+		"display_name": "Mudskipper",
+		"classification": "CREATURE",
+		"base_health": 12.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/mudskipper",
+		"tags": [
+			"domesticationinnovation:petstore_fishtank"
+		]
+	},
+	"alexsmobs:mungus": {
+		"id": "alexsmobs:mungus",
+		"display_name": "Mungus",
+		"classification": "CREATURE",
+		"base_health": 15.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/mungus",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:murmur": {
+		"id": "alexsmobs:murmur",
+		"display_name": "Murmur",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/murmur",
+		"tags": [
+			"alexsmobs:ignores_kimono",
+			"supplementaries:capture_blacklist"
+		]
+	},
+	"alexsmobs:murmur_head": {
+		"id": "alexsmobs:murmur_head",
+		"display_name": "Murmur",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/murmur_head",
+		"tags": [
+			"alexsmobs:ignores_kimono"
+		]
+	},
+	"alexsmobs:orca": {
+		"id": "alexsmobs:orca",
+		"display_name": "Orca",
+		"classification": "WATER_CREATURE",
+		"base_health": 60.0,
+		"base_speed": 1.350000023841858,
+		"loot_table": "alexsmobs:entities/orca",
+		"tags": [
+			"alexsmobs:mimic_octopus_fears"
+		]
+	},
+	"alexsmobs:platypus": {
+		"id": "alexsmobs:platypus",
+		"display_name": "Platypus",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/platypus",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:pollen_ball": {
+		"id": "alexsmobs:pollen_ball",
+		"display_name": "Pollen Ball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/pollen_ball",
+		"tags": []
+	},
+	"alexsmobs:potoo": {
+		"id": "alexsmobs:potoo",
+		"display_name": "Potoo",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/potoo",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"domesticationinnovation:petstore_cage_3"
+		]
+	},
+	"alexsmobs:raccoon": {
+		"id": "alexsmobs:raccoon",
+		"display_name": "Raccoon",
+		"classification": "CREATURE",
+		"base_health": 9.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/raccoon",
+		"tags": [
+			"supplementaries:eats_fodder",
+			"alexsmobs:bald_eagle_targets",
+			"minecraft:freeze_immune_entity_types",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:scatters_crows",
+			"minecraft:powder_snow_walkable_mobs",
+			"ad_astra:can_survive_extreme_cold",
+			"supplementaries:cage_catchable",
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:rain_frog": {
+		"id": "alexsmobs:rain_frog",
+		"display_name": "Rain Frog",
+		"classification": "AMBIENT",
+		"base_health": 6.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/rain_frog",
+		"tags": [
+			"alexsmobs:caiman_targets",
+			"supplementaries:cage_catchable"
+		]
+	},
+	"alexsmobs:rattlesnake": {
+		"id": "alexsmobs:rattlesnake",
+		"display_name": "Rattlesnake",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.2800000011920929,
+		"loot_table": "alexsmobs:entities/rattlesnake",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"alexsmobs:scatters_crows",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:crimson_mosquito_targets"
+		]
+	},
+	"alexsmobs:rhinoceros": {
+		"id": "alexsmobs:rhinoceros",
+		"display_name": "Rhinoceros",
+		"classification": "CREATURE",
+		"base_health": 60.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/rhinoceros",
+		"tags": []
+	},
+	"alexsmobs:roadrunner": {
+		"id": "alexsmobs:roadrunner",
+		"display_name": "Roadrunner",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.44999998807907104,
+		"loot_table": "alexsmobs:entities/roadrunner",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:rocky_roller": {
+		"id": "alexsmobs:rocky_roller",
+		"display_name": "Rocky Roller",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/rocky_roller",
+		"tags": []
+	},
+	"alexsmobs:sand_shot": {
+		"id": "alexsmobs:sand_shot",
+		"display_name": "Thrown Sand",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/sand_shot",
+		"tags": []
+	},
+	"alexsmobs:sea_bear": {
+		"id": "alexsmobs:sea_bear",
+		"display_name": "Sea Bear",
+		"classification": "WATER_CREATURE",
+		"base_health": 200.0,
+		"base_speed": 0.32499998807907104,
+		"loot_table": "alexsmobs:entities/sea_bear",
+		"tags": []
+	},
+	"alexsmobs:seagull": {
+		"id": "alexsmobs:seagull",
+		"display_name": "Seagull",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/seagull",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"domesticationinnovation:petstore_cage_3"
+		]
+	},
+	"alexsmobs:seal": {
+		"id": "alexsmobs:seal",
+		"display_name": "Seal",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.18000000715255737,
+		"loot_table": "alexsmobs:entities/seal",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:orca_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:anaconda_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:cage_baby_catchable"
+		]
+	},
+	"alexsmobs:shark_tooth_arrow": {
+		"id": "alexsmobs:shark_tooth_arrow",
+		"display_name": "Shark Tooth Arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/shark_tooth_arrow",
+		"tags": []
+	},
+	"alexsmobs:shoebill": {
+		"id": "alexsmobs:shoebill",
+		"display_name": "Shoebill",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/shoebill",
+		"tags": [
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:skelewag": {
+		"id": "alexsmobs:skelewag",
+		"display_name": "Skelewag",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.45,
+		"loot_table": "alexsmobs:entities/skelewag",
+		"tags": [
+			"alexsmobs:sunbird_scorch_targets"
+		]
+	},
+	"alexsmobs:skreecher": {
+		"id": "alexsmobs:skreecher",
+		"display_name": "Skreecher",
+		"classification": "CREATURE",
+		"base_health": 2.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/skreecher",
+		"tags": []
+	},
+	"alexsmobs:skunk": {
+		"id": "alexsmobs:skunk",
+		"display_name": "Skunk",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/skunk",
+		"tags": []
+	},
+	"alexsmobs:snow_leopard": {
+		"id": "alexsmobs:snow_leopard",
+		"display_name": "Snow Leopard",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "alexsmobs:entities/snow_leopard",
+		"tags": [
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:scatters_crows",
+			"ad_astra:can_survive_extreme_cold",
+			"minecraft:freeze_immune_entity_types",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:soul_vulture": {
+		"id": "alexsmobs:soul_vulture",
+		"display_name": "Soul Vulture",
+		"classification": "MONSTER",
+		"base_health": 12.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/soul_vulture",
+		"tags": [
+			"alexsmobs:sunbird_scorch_targets"
+		]
+	},
+	"alexsmobs:spectre": {
+		"id": "alexsmobs:spectre",
+		"display_name": "Spectre",
+		"classification": "CREATURE",
+		"base_health": 50.0,
+		"base_speed": 1.0,
+		"loot_table": "alexsmobs:entities/spectre",
+		"tags": []
+	},
+	"alexsmobs:squid_grapple": {
+		"id": "alexsmobs:squid_grapple",
+		"display_name": "Tentacle",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/squid_grapple",
+		"tags": []
+	},
+	"alexsmobs:straddleboard": {
+		"id": "alexsmobs:straddleboard",
+		"display_name": "Straddleboard",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/straddleboard",
+		"tags": []
+	},
+	"alexsmobs:straddler": {
+		"id": "alexsmobs:straddler",
+		"display_name": "Straddler",
+		"classification": "MONSTER",
+		"base_health": 28.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/straddler",
+		"tags": []
+	},
+	"alexsmobs:stradpole": {
+		"id": "alexsmobs:stradpole",
+		"display_name": "Stradpole",
+		"classification": "WATER_AMBIENT",
+		"base_health": 4.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/stradpole",
+		"tags": []
+	},
+	"alexsmobs:sugar_glider": {
+		"id": "alexsmobs:sugar_glider",
+		"display_name": "Sugar Glider",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/sugar_glider",
+		"tags": [
+			"domesticationinnovation:petstore_cage_1",
+			"supplementaries:cage_catchable",
+			"alexsmobs:caiman_targets",
+			"domesticationinnovation:petstore_cage_3"
+		]
+	},
+	"alexsmobs:sunbird": {
+		"id": "alexsmobs:sunbird",
+		"display_name": "Sunbird",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 1.0,
+		"loot_table": "alexsmobs:entities/sunbird",
+		"tags": [
+			"minecraft:powder_snow_walkable_mobs"
+		]
+	},
+	"alexsmobs:tarantula_hawk": {
+		"id": "alexsmobs:tarantula_hawk",
+		"display_name": "Tarantula Hawk",
+		"classification": "CREATURE",
+		"base_health": 18.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/tarantula_hawk",
+		"tags": [
+			"alexsmobs:warped_toad_targets"
+		]
+	},
+	"alexsmobs:tasmanian_devil": {
+		"id": "alexsmobs:tasmanian_devil",
+		"display_name": "Tasmanian Devil",
+		"classification": "CREATURE",
+		"base_health": 14.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/tasmanian_devil",
+		"tags": [
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:anaconda_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:cage_catchable",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets"
+		]
+	},
+	"alexsmobs:tendon_segment": {
+		"id": "alexsmobs:tendon_segment",
+		"display_name": "Tendon",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/tendon_segment",
+		"tags": []
+	},
+	"alexsmobs:terrapin": {
+		"id": "alexsmobs:terrapin",
+		"display_name": "Terrapin",
+		"classification": "WATER_AMBIENT",
+		"base_health": 10.0,
+		"base_speed": 0.10000000149011612,
+		"loot_table": "alexsmobs:entities/terrapin",
+		"tags": [
+			"alexsmobs:caiman_targets",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"alexsmobs:tiger": {
+		"id": "alexsmobs:tiger",
+		"display_name": "Tiger",
+		"classification": "CREATURE",
+		"base_health": 50.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/tiger",
+		"tags": [
+			"alexsmobs:scatters_crows",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:neutral_land_animals",
+			"alexsmobs:crimson_mosquito_targets"
+		]
+	},
+	"alexsmobs:tossed_item": {
+		"id": "alexsmobs:tossed_item",
+		"display_name": "Tossed Item",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/tossed_item",
+		"tags": []
+	},
+	"alexsmobs:toucan": {
+		"id": "alexsmobs:toucan",
+		"display_name": "Toucan",
+		"classification": "CREATURE",
+		"base_health": 6.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/toucan",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"alexsmobs:tiger_targets",
+			"domesticationinnovation:petstore_cage_3",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:crimson_mosquito_targets"
+		]
+	},
+	"alexsmobs:triops": {
+		"id": "alexsmobs:triops",
+		"display_name": "Triops",
+		"classification": "WATER_AMBIENT",
+		"base_health": 4.0,
+		"base_speed": 0.25,
+		"loot_table": "alexsmobs:entities/triops",
+		"tags": [
+			"alexsmobs:bald_eagle_targets",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:giant_squid_targets",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:mantis_shrimp_targets",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"alexsmobs:tusklin": {
+		"id": "alexsmobs:tusklin",
+		"display_name": "Tusklin",
+		"classification": "CREATURE",
+		"base_health": 40.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/tusklin",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"ad_astra:can_survive_extreme_cold",
+			"alexsmobs:froststalker_targets"
+		]
+	},
+	"alexsmobs:underminer": {
+		"id": "alexsmobs:underminer",
+		"display_name": "Underminer",
+		"classification": "AMBIENT",
+		"base_health": 20.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/underminer",
+		"tags": []
+	},
+	"alexsmobs:vine_lasso": {
+		"id": "alexsmobs:vine_lasso",
+		"display_name": "Vine Lasso",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/vine_lasso",
+		"tags": []
+	},
+	"alexsmobs:void_portal": {
+		"id": "alexsmobs:void_portal",
+		"display_name": "Void Portal",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/void_portal",
+		"tags": [
+			"alexsmobs:void_portal_ignores"
+		]
+	},
+	"alexsmobs:void_worm": {
+		"id": "alexsmobs:void_worm",
+		"display_name": "Void Worm",
+		"classification": "MONSTER",
+		"base_health": 160.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "alexsmobs:entities/void_worm",
+		"tags": [
+			"supplementaries:capture_blacklist"
+		]
+	},
+	"alexsmobs:void_worm_part": {
+		"id": "alexsmobs:void_worm_part",
+		"display_name": "Void Worm",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "alexsmobs:entities/void_worm_part",
+		"tags": []
+	},
+	"alexsmobs:void_worm_shot": {
+		"id": "alexsmobs:void_worm_shot",
+		"display_name": "Void Crystal",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "alexsmobs:entities/void_worm_shot",
+		"tags": []
+	},
+	"alexsmobs:warped_mosco": {
+		"id": "alexsmobs:warped_mosco",
+		"display_name": "Warped Mosco",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "alexsmobs:entities/warped_mosco",
+		"tags": [
+			"alexsmobs:warped_toad_targets"
+		]
+	},
+	"alexsmobs:warped_toad": {
+		"id": "alexsmobs:warped_toad",
+		"display_name": "Warped Toad",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "alexsmobs:entities/warped_toad",
+		"tags": [
+			"supplementaries:cage_baby_catchable"
+		]
+	}
+}

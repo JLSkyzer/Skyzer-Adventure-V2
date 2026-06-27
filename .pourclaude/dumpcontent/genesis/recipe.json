@@ -1,0 +1,402 @@
+{
+	"genesis:void_core": {
+		"id": "genesis:void_core",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:void_core",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:dead_moon_coral_block"
+			},
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:void_shard"
+			},
+			{
+				"item": "genesis:void_shard"
+			}
+		]
+	},
+	"genesis:aluminum_ingot_from_blasting_anorthite_crystal": {
+		"id": "genesis:aluminum_ingot_from_blasting_anorthite_crystal",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:anorthite_crystal"
+			}
+		]
+	},
+	"genesis:moon_stone_from_smelting_hallow_moon_stone": {
+		"id": "genesis:moon_stone_from_smelting_hallow_moon_stone",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:moon_stone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:hallow_moon_stone"
+			}
+		]
+	},
+	"genesis:void_engine_interface": {
+		"id": "genesis:void_engine_interface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:void_engine_interface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:repeater"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			}
+		]
+	},
+	"genesis:void_engine_viewport": {
+		"id": "genesis:void_engine_viewport",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:void_engine_viewport",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "minecraft:tinted_glass"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "minecraft:tinted_glass"
+			},
+			[],
+			{
+				"item": "minecraft:tinted_glass"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "minecraft:tinted_glass"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			}
+		]
+	},
+	"genesis:glass_from_smelting_moon_sand": {
+		"id": "genesis:glass_from_smelting_moon_sand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:glass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:moon_sand"
+			}
+		]
+	},
+	"genesis:aluminum_ingot_from_smelting_anorthite_crystal": {
+		"id": "genesis:aluminum_ingot_from_smelting_anorthite_crystal",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:anorthite_crystal"
+			}
+		]
+	},
+	"genesis:nav_projector": {
+		"id": "genesis:nav_projector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:nav_projector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/lapis"
+			},
+			{
+				"item": "genesis:void_engine_viewport"
+			},
+			{
+				"tag": "forge:storage_blocks/lapis"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			}
+		]
+	},
+	"genesis:void_engine_frame": {
+		"id": "genesis:void_engine_frame",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:void_engine_frame",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "minecraft:obsidian"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			}
+		]
+	},
+	"genesis:aluminum_ingot_from_blasting_anorthite": {
+		"id": "genesis:aluminum_ingot_from_blasting_anorthite",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:anorthite"
+			}
+		]
+	},
+	"genesis:void_focus": {
+		"id": "genesis:void_focus",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:void_focus",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "genesis:verdite_cluster"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			}
+		]
+	},
+	"genesis:void_core_reflector_panel": {
+		"id": "genesis:void_core_reflector_panel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:void_core_reflector_panel",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "zps:void_caution_block"
+			},
+			{
+				"item": "zps:void_caution_block"
+			},
+			{
+				"item": "zps:void_caution_block"
+			}
+		]
+	},
+	"genesis:tulcite_catalyzer": {
+		"id": "genesis:tulcite_catalyzer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "genesis:tulcite_catalyzer_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "zps:space_metal_mesh"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			},
+			{
+				"tag": "forge:ingots/space_metal"
+			}
+		]
+	},
+	"genesis:tinted_glass_from_smelting_dark_moon_sand": {
+		"id": "genesis:tinted_glass_from_smelting_dark_moon_sand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:tinted_glass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:dark_moon_sand"
+			}
+		]
+	},
+	"genesis:aluminum_ingot_from_smelting_anorthite": {
+		"id": "genesis:aluminum_ingot_from_smelting_anorthite",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "genesis:anorthite"
+			}
+		]
+	}
+}

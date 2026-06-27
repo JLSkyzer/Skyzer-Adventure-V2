@@ -1,0 +1,1923 @@
+{
+	"createaddition:pressing/lead_ingot": {
+		"id": "createaddition:pressing/lead_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_lead",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/lead"
+			}
+		]
+	},
+	"createaddition:charging/cut_copper_slab": {
+		"id": "createaddition:charging/cut_copper_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:crafting/rolling_mill": {
+		"id": "createaddition:crafting/rolling_mill",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:rolling_mill",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createaddition:compat/immersiveengineering/fabric_sail": {
+		"id": "createaddition:compat/immersiveengineering/fabric_sail",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:white_sail",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"createaddition:charging/weathered_cut_copper_slab": {
+		"id": "createaddition:charging/weathered_cut_copper_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:weathered_cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/iron_ingot": {
+		"id": "createaddition:rolling/iron_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:stick_iron",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"createaddition:compat/immersiveengineering/crushing/steel_ingot": {
+		"id": "createaddition:compat/immersiveengineering/crushing/steel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:dust_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createaddition:mixing/netherrack": {
+		"id": "createaddition:mixing/netherrack",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:netherrack",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:cobblestone"
+			},
+			{
+				"item": "create:cinder_flour"
+			}
+		]
+	},
+	"createaddition:charging/cut_copper_stairs": {
+		"id": "createaddition:charging/cut_copper_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:pressing/electrum_ingot": {
+		"id": "createaddition:pressing/electrum_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_electrum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/electrum"
+			}
+		]
+	},
+	"createaddition:mixing/bioethanol": {
+		"id": "createaddition:mixing/bioethanol",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "create:cinder_flour"
+			},
+			{
+				"item": "createaddition:biomass"
+			},
+			{
+				"item": "createaddition:biomass"
+			}
+		]
+	},
+	"createaddition:charging/weathered_copper_shingles": {
+		"id": "createaddition:charging/weathered_copper_shingles",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:weathered_copper_shingles",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/exposed_copper_shingle_stairs": {
+		"id": "createaddition:charging/exposed_copper_shingle_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:exposed_copper_shingle_stairs",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/aluminum_plate": {
+		"id": "createaddition:rolling/aluminum_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_aluminum",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/aluminum"
+			}
+		]
+	},
+	"createaddition:charging/exposed_copper_shingles": {
+		"id": "createaddition:charging/exposed_copper_shingles",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:exposed_copper_shingles",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:mixing/biomass_from_saplings": {
+		"id": "createaddition:mixing/biomass_from_saplings",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:saplings"
+			},
+			{
+				"tag": "minecraft:saplings"
+			},
+			{
+				"tag": "minecraft:saplings"
+			}
+		]
+	},
+	"createaddition:liquid_burning/biofuel": {
+		"id": "createaddition:liquid_burning/biofuel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:mechanical_crafting/alternator": {
+		"id": "createaddition:mechanical_crafting/alternator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:alternator",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			[],
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:rods/iron"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "createaddition:capacitor"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"createaddition:pressing/steel_ingot": {
+		"id": "createaddition:pressing/steel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createaddition:crafting/electrum": {
+		"id": "createaddition:crafting/electrum",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_electrum",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/electrum"
+			}
+		]
+	},
+	"createaddition:crafting/copper_spool": {
+		"id": "createaddition:crafting/copper_spool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:copper_spool",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:wires/copper"
+			},
+			[],
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"item": "createaddition:spool"
+			},
+			{
+				"tag": "forge:wires/copper"
+			},
+			[],
+			{
+				"tag": "forge:wires/copper"
+			},
+			[]
+		]
+	},
+	"createaddition:rolling/brass_ingot": {
+		"id": "createaddition:rolling/brass_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:brass_rod",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/brass"
+			}
+		]
+	},
+	"createaddition:crafting/barbed_wire": {
+		"id": "createaddition:crafting/barbed_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:barbed_wire",
+			"count": 2
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:wires/iron"
+			},
+			[],
+			{
+				"tag": "forge:wires/iron"
+			},
+			[],
+			{
+				"tag": "forge:wires/iron"
+			},
+			[],
+			{
+				"tag": "forge:wires/iron"
+			},
+			[]
+		]
+	},
+	"createaddition:filling/treated_wood_planks": {
+		"id": "createaddition:filling/treated_wood_planks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:treated_wood_horizontal",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"createaddition:rolling/copper_ingot": {
+		"id": "createaddition:rolling/copper_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:copper_rod",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"createaddition:crafting/electrum_spool": {
+		"id": "createaddition:crafting/electrum_spool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:electrum_spool",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:wires/electrum"
+			},
+			[],
+			{
+				"tag": "forge:wires/electrum"
+			},
+			{
+				"item": "createaddition:spool"
+			},
+			{
+				"tag": "forge:wires/electrum"
+			},
+			[],
+			{
+				"tag": "forge:wires/electrum"
+			},
+			[]
+		]
+	},
+	"createaddition:rolling/straw": {
+		"id": "createaddition:rolling/straw",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:straw",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:bamboo"
+			}
+		]
+	},
+	"createaddition:liquid_burning/creosote": {
+		"id": "createaddition:liquid_burning/creosote",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:liquid_burning/gasoline": {
+		"id": "createaddition:liquid_burning/gasoline",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:crafting/modular_accumulator_gold": {
+		"id": "createaddition:crafting/modular_accumulator_gold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:modular_accumulator",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/copper"
+			},
+			[],
+			{
+				"item": "createaddition:capacitor"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "createaddition:capacitor"
+			},
+			[],
+			{
+				"tag": "forge:wires/gold"
+			},
+			[]
+		]
+	},
+	"createaddition:mixing/biomass_from_crops": {
+		"id": "createaddition:mixing/biomass_from_crops",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:crops"
+			},
+			{
+				"tag": "forge:crops"
+			}
+		]
+	},
+	"createaddition:charging/copper_shingles": {
+		"id": "createaddition:charging/copper_shingles",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:copper_shingles",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:compat/immersiveengineering/crushing/coal_coke": {
+		"id": "createaddition:compat/immersiveengineering/crushing/coal_coke",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:dust_coke",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/coal_coke"
+			}
+		]
+	},
+	"createaddition:pressing/constantan_ingot": {
+		"id": "createaddition:pressing/constantan_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_constantan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/constantan"
+			}
+		]
+	},
+	"createaddition:mixing/electrum": {
+		"id": "createaddition:mixing/electrum",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_electrum",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/silver"
+			}
+		]
+	},
+	"createaddition:charging/weathered_copper": {
+		"id": "createaddition:charging/weathered_copper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:weathered_copper",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/iron_plate": {
+		"id": "createaddition:rolling/iron_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:iron_wire",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createaddition:mixing/biomass_from_sticks": {
+		"id": "createaddition:mixing/biomass_from_sticks",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"createaddition:compat/immersiveengineering/item_application/leaded_concrete": {
+		"id": "createaddition:compat/immersiveengineering/item_application/leaded_concrete",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:concrete_leaded",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "immersiveengineering:concrete"
+			},
+			{
+				"tag": "forge:plates/lead"
+			}
+		]
+	},
+	"createaddition:rolling/lead_plate": {
+		"id": "createaddition:rolling/lead_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_lead",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/lead"
+			}
+		]
+	},
+	"createaddition:liquid_burning/lava": {
+		"id": "createaddition:liquid_burning/lava",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:crafting/electrum_amulet": {
+		"id": "createaddition:crafting/electrum_amulet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:electrum_amulet",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:wires/electrum"
+			},
+			{
+				"tag": "forge:wires/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:wires/electrum"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			[]
+		]
+	},
+	"createaddition:mixing/biomass_from_flowers": {
+		"id": "createaddition:mixing/biomass_from_flowers",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:flowers"
+			},
+			{
+				"tag": "minecraft:flowers"
+			}
+		]
+	},
+	"createaddition:crafting/biomass_pellet": {
+		"id": "createaddition:crafting/biomass_pellet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass_pellet",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:biomass_pellet_block"
+			}
+		]
+	},
+	"createaddition:liquid_burning/ethanol": {
+		"id": "createaddition:liquid_burning/ethanol",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:crafting/modular_accumulator_electrum": {
+		"id": "createaddition:crafting/modular_accumulator_electrum",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:modular_accumulator",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/copper"
+			},
+			[],
+			{
+				"item": "createaddition:capacitor"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "createaddition:capacitor"
+			},
+			[],
+			{
+				"tag": "forge:wires/electrum"
+			},
+			[]
+		]
+	},
+	"createaddition:charging/weathered_cut_copper": {
+		"id": "createaddition:charging/weathered_cut_copper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:weathered_cut_copper",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:filling/chocolate_cake": {
+		"id": "createaddition:filling/chocolate_cake",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:chocolate_cake",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:cake_base_baked"
+			}
+		]
+	},
+	"createaddition:pressing/zinc_ingot": {
+		"id": "createaddition:pressing/zinc_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:zinc_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"createaddition:pressing/nickel_ingot": {
+		"id": "createaddition:pressing/nickel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_nickel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/nickel"
+			}
+		]
+	},
+	"createaddition:crafting/large_connector_gold": {
+		"id": "createaddition:crafting/large_connector_gold",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:large_connector",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/gold"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:slimeballs"
+			}
+		]
+	},
+	"createaddition:charging/exposed_cut_copper_slab": {
+		"id": "createaddition:charging/exposed_cut_copper_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:exposed_cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/aluminum_ingot": {
+		"id": "createaddition:rolling/aluminum_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:stick_aluminum",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/aluminum"
+			}
+		]
+	},
+	"createaddition:filling/honey_cake": {
+		"id": "createaddition:filling/honey_cake",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:honey_cake",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:cake_base_baked"
+			}
+		]
+	},
+	"createaddition:liquid_burning/biodiesel": {
+		"id": "createaddition:liquid_burning/biodiesel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:compacting/cake_base": {
+		"id": "createaddition:compacting/cake_base",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:cake_base",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:eggs"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "minecraft:sugar"
+			},
+			{
+				"item": "create:dough"
+			}
+		]
+	},
+	"createaddition:mixing/biomass_from_honeycomb": {
+		"id": "createaddition:mixing/biomass_from_honeycomb",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:honeycomb"
+			}
+		]
+	},
+	"createaddition:rolling/copper_plate": {
+		"id": "createaddition:rolling/copper_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_copper",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"createaddition:mixing/biomass_from_plants": {
+		"id": "createaddition:mixing/biomass_from_plants",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createaddition:plants"
+			},
+			{
+				"tag": "createaddition:plants"
+			},
+			{
+				"tag": "createaddition:plants"
+			}
+		]
+	},
+	"createaddition:charging/copper_shingle_slab": {
+		"id": "createaddition:charging/copper_shingle_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:copper_shingle_slab",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/channeling": {
+		"id": "createaddition:charging/channeling",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:enchanted_book",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/exposed_copper": {
+		"id": "createaddition:charging/exposed_copper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:exposed_copper",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:filling/cake": {
+		"id": "createaddition:filling/cake",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:cake",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:cake_base_baked"
+			}
+		]
+	},
+	"createaddition:compat/immersiveengineering/item_application/kiln_brick": {
+		"id": "createaddition:compat/immersiveengineering/item_application/kiln_brick",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:alloybrick",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:sandstone"
+			},
+			{
+				"item": "minecraft:brick"
+			}
+		]
+	},
+	"createaddition:crafting/large_connector_electrum": {
+		"id": "createaddition:crafting/large_connector_electrum",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:large_connector",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/electrum"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:slimeballs"
+			}
+		]
+	},
+	"createaddition:rolling/gold_ingot": {
+		"id": "createaddition:rolling/gold_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:gold_rod",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"createaddition:charging/copper_block": {
+		"id": "createaddition:charging/copper_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:copper_block",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:compat/immersiveengineering/crushing/coke_block": {
+		"id": "createaddition:compat/immersiveengineering/crushing/coke_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:dust_coke",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:coal_coke"
+			}
+		]
+	},
+	"createaddition:crafting/small_light_connector": {
+		"id": "createaddition:crafting/small_light_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:small_light_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"item": "createaddition:connector"
+			}
+		]
+	},
+	"createaddition:liquid_burning/crude_oil": {
+		"id": "createaddition:liquid_burning/crude_oil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:crafting/portable_energy_interface": {
+		"id": "createaddition:crafting/portable_energy_interface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:portable_energy_interface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:chute"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			}
+		]
+	},
+	"createaddition:rolling/steel_ingot": {
+		"id": "createaddition:rolling/steel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:stick_steel",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"createaddition:charging/copper_shingle_stairs": {
+		"id": "createaddition:charging/copper_shingle_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:copper_shingle_stairs",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:compat/immersiveengineering/constantan": {
+		"id": "createaddition:compat/immersiveengineering/constantan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_constantan",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/nickel"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"createaddition:crafting/electrum_block": {
+		"id": "createaddition:crafting/electrum_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:storage_electrum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			},
+			{
+				"tag": "forge:ingots/electrum"
+			}
+		]
+	},
+	"createaddition:mixing/biomass_from_plant_foods": {
+		"id": "createaddition:mixing/biomass_from_plant_foods",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "createaddition:plant_foods"
+			},
+			{
+				"tag": "createaddition:plant_foods"
+			}
+		]
+	},
+	"createaddition:charging/weathered_copper_shingle_stairs": {
+		"id": "createaddition:charging/weathered_copper_shingle_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:weathered_copper_shingle_stairs",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/electrum_plate": {
+		"id": "createaddition:rolling/electrum_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_electrum",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/electrum"
+			}
+		]
+	},
+	"createaddition:crafting/gold_spool": {
+		"id": "createaddition:crafting/gold_spool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:gold_spool",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:wires/gold"
+			},
+			[],
+			{
+				"tag": "forge:wires/gold"
+			},
+			{
+				"item": "createaddition:spool"
+			},
+			{
+				"tag": "forge:wires/gold"
+			},
+			[],
+			{
+				"tag": "forge:wires/gold"
+			},
+			[]
+		]
+	},
+	"createaddition:liquid_burning/plantoil": {
+		"id": "createaddition:liquid_burning/plantoil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:mixing/biomass_from_leaves": {
+		"id": "createaddition:mixing/biomass_from_leaves",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:leaves"
+			},
+			{
+				"tag": "minecraft:leaves"
+			},
+			{
+				"tag": "minecraft:leaves"
+			}
+		]
+	},
+	"createaddition:crafting/capacitor_2": {
+		"id": "createaddition:crafting/capacitor_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:capacitor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			}
+		]
+	},
+	"createaddition:crafting/capacitor_1": {
+		"id": "createaddition:crafting/capacitor_1",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:capacitor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			}
+		]
+	},
+	"createaddition:mechanical_crafting/tesla_coil": {
+		"id": "createaddition:mechanical_crafting/tesla_coil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:tesla_coil",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "createaddition:capacitor"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "createaddition:capacitor"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"tag": "forge:plates/brass"
+			}
+		]
+	},
+	"createaddition:mechanical_crafting/electric_motor": {
+		"id": "createaddition:mechanical_crafting/electric_motor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:electric_motor",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			[],
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:rods/iron"
+			},
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "createaddition:capacitor"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[]
+		]
+	},
+	"createaddition:compat/immersiveengineering/item_application/reinforced_blast_brick": {
+		"id": "createaddition:compat/immersiveengineering/item_application/reinforced_blast_brick",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:blastbrick_reinforced",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "immersiveengineering:blastbrick"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"createaddition:compat/mekanism/rose_quartz_metallurgic_infusing": {
+		"id": "createaddition:compat/mekanism/rose_quartz_metallurgic_infusing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:rose_quartz",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/weathered_cut_copper_stairs": {
+		"id": "createaddition:charging/weathered_cut_copper_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:weathered_cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/exposed_cut_copper": {
+		"id": "createaddition:charging/exposed_cut_copper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:exposed_cut_copper",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/gold_plate": {
+		"id": "createaddition:rolling/gold_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:gold_wire",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/gold"
+			}
+		]
+	},
+	"createaddition:crafting/festive_spool": {
+		"id": "createaddition:crafting/festive_spool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:festive_spool",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:copper_spool"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "createaddition:biomass"
+			}
+		]
+	},
+	"createaddition:liquid_burning/diesel": {
+		"id": "createaddition:liquid_burning/diesel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:pressing/silver_ingot": {
+		"id": "createaddition:pressing/silver_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_silver",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/silver"
+			}
+		]
+	},
+	"createaddition:crafting/diamond_grit_sandpaper": {
+		"id": "createaddition:crafting/diamond_grit_sandpaper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:diamond_grit_sandpaper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"tag": "forge:dusts/diamond"
+			}
+		]
+	},
+	"createaddition:compacting/biomass_pellet": {
+		"id": "createaddition:compacting/biomass_pellet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass_pellet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:biomass"
+			}
+		]
+	},
+	"createaddition:crushing/diamond": {
+		"id": "createaddition:crushing/diamond",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mekanism:dust_diamond",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			}
+		]
+	},
+	"createaddition:crafting/biomass_pellet_block": {
+		"id": "createaddition:crafting/biomass_pellet_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:biomass_pellet_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			},
+			{
+				"item": "createaddition:biomass_pellet"
+			}
+		]
+	},
+	"createaddition:compacting/seed_oil": {
+		"id": "createaddition:compacting/seed_oil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "forge:seeds"
+			}
+		]
+	},
+	"createaddition:pressing/aluminum_ingot": {
+		"id": "createaddition:pressing/aluminum_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_aluminum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/aluminum"
+			}
+		]
+	},
+	"createaddition:pressing/uranium_ingot": {
+		"id": "createaddition:pressing/uranium_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:plate_uranium",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/uranium"
+			}
+		]
+	},
+	"createaddition:crafting/electrum_nugget": {
+		"id": "createaddition:crafting/electrum_nugget",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:nugget_electrum",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/electrum"
+			}
+		]
+	},
+	"createaddition:rolling/steel_plate": {
+		"id": "createaddition:rolling/steel_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_steel",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"createaddition:charging/exposed_cut_copper_stairs": {
+		"id": "createaddition:charging/exposed_cut_copper_stairs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:exposed_cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:crafting/redstone_relay": {
+		"id": "createaddition:crafting/redstone_relay",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:redstone_relay",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"item": "createaddition:connector"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "createaddition:connector"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"createaddition:compat/immersiveengineering/sphalerite": {
+		"id": "createaddition:compat/immersiveengineering/sphalerite",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"createaddition:crafting/spool": {
+		"id": "createaddition:crafting/spool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:spool",
+			"count": 16
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"createaddition:compat/mekanism/rose_quartz_enriching": {
+		"id": "createaddition:compat/mekanism/rose_quartz_enriching",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:polished_rose_quartz",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/cut_copper_block": {
+		"id": "createaddition:charging/cut_copper_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:cut_copper",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:crafting/small_connector_copper": {
+		"id": "createaddition:crafting/small_connector_copper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:connector",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:slimeballs"
+			}
+		]
+	},
+	"createaddition:crafting/electrum_ingot": {
+		"id": "createaddition:crafting/electrum_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_electrum",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			},
+			{
+				"tag": "forge:nuggets/electrum"
+			}
+		]
+	},
+	"createaddition:smoking/cake_base_baked": {
+		"id": "createaddition:smoking/cake_base_baked",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:cake_base_baked",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "createaddition:cake_base"
+			}
+		]
+	},
+	"createaddition:charging/weathered_copper_shingle_slab": {
+		"id": "createaddition:charging/weathered_copper_shingle_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:weathered_copper_shingle_slab",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:charging/exposed_copper_shingle_slab": {
+		"id": "createaddition:charging/exposed_copper_shingle_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:exposed_copper_shingle_slab",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"createaddition:rolling/electrum_ingot": {
+		"id": "createaddition:rolling/electrum_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "createaddition:electrum_rod",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/electrum"
+			}
+		]
+	}
+}

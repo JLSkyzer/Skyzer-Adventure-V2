@@ -1,0 +1,44 @@
+{
+	"integrated_stronghold:disc_fragment_sight": {
+		"id": "integrated_stronghold:disc_fragment_sight",
+		"display_name": "Disc Fragment",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"integrated_stronghold:music_disc_forlorn": {
+		"id": "integrated_stronghold:music_disc_forlorn",
+		"display_name": "Music Disc",
+		"max_stack_size": 1,
+		"tags": [
+			"botania:loonium_blacklist",
+			"minecraft:music_discs"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"integrated_stronghold:music_disc_sight": {
+		"id": "integrated_stronghold:music_disc_sight",
+		"display_name": "Music Disc",
+		"max_stack_size": 1,
+		"tags": [
+			"botania:loonium_blacklist",
+			"minecraft:music_discs"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

@@ -1,0 +1,1501 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "combat_debut"
+	group: "1008000000000000"
+	icon: {
+		Count: 1
+		id: "minecraft:diamond_sword"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "202D000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Combat in Skyzer is more intense and strategic than vanilla Minecraft."
+				""
+				"Enemies are tougher, bosses have attack patterns, and weapons are far more varied."
+				""
+				"Master the art of combat — your survival depends on it."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "302D000000000001"
+			rewards: [{
+				id: "502D000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "402D000000000001"
+				item: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "§c✦ The Art of Combat"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"Kill 50 zombies to start mastering combat."
+				""
+				"Zombies drop Rotten Flesh, Iron Ingots, and sometimes armor."
+				""
+				"Every mob killed may permanently increase your max HP (Scaling Health)!"
+			]
+			id: "302D000000000002"
+			rewards: [{
+				id: "502D000000000002"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "402D000000000002"
+				type: "kill"
+				value: 50L
+			}]
+			title: "Baptism by Fire"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"Kill 25 Skeletons and collect their drops."
+				""
+				"Bones can be crafted into Bone Meal — useful for your crops."
+				""
+				"A skeleton with a bow can be dangerous at range — approach carefully!"
+			]
+			id: "302D000000000003"
+			rewards: [
+				{
+					id: "502D000000000003"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 64
+					id: "502D000000000004"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:skeleton"
+				id: "402D000000000003"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Skeleton Archers"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"Kill 25 Creepers for gunpowder."
+				""
+				"Gunpowder is needed for TNT, Fireworks, and various potions."
+				""
+				"Sneak up from behind or use a bow — let a Creeper explode and you get nothing!"
+			]
+			id: "302D000000000004"
+			rewards: [
+				{
+					id: "502D000000000005"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 16
+					id: "502D000000000006"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "402D000000000004"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Careful — Creepers!"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"A Shield blocks most melee and projectile attacks."
+				""
+				"Right-click to raise it. Perfect timing blocks a Creeper charge and stuns it."
+				""
+				"Upgrade it with Apotheosis for protective enchantments."
+			]
+			id: "302D000000000005"
+			rewards: [
+				{
+					id: "502D000000000007"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "502D000000000008"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "402D000000000005"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Shield Up"
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"Kill 20 Spiders for their silk and eyes."
+				""
+				"Spider Eyes are a brewing ingredient (Awkward Potion base)."
+				"Spider String is the only source of String — craft bows, fishing rods, and leads."
+				""
+				"Cave Spiders are even more dangerous — they inflict poison!"
+			]
+			id: "302D000000000012"
+			rewards: [
+				{
+					count: 16
+					id: "502D000000000030"
+					item: "minecraft:string"
+					type: "item"
+				}
+				{
+					id: "502D000000000031"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "minecraft:spider"
+				id: "402D000000000012"
+				type: "kill"
+				value: 20L
+			}]
+			title: "Spider Silk"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"The Witch lives in swamps and throws Splash Potions — Slowness, Poison, Weakness."
+				""
+				"It regenerates health with Instant Health potions between attacks."
+				"Kill it before it heals — burst it down with Strength potion for reliable kills."
+				""
+				"Witch drops include Glowstone Dust, Sugar, and Gunpowder — brewing essentials."
+			]
+			id: "302D000000000013"
+			rewards: [
+				{
+					count: 8
+					id: "502D000000000032"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "502D000000000033"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				entity: "minecraft:witch"
+				id: "402D000000000013"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Witch Hunt"
+			x: 4.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["302D000000000003"]
+			description: [
+				"The Bow is your most important ranged weapon in Skyzer."
+				""
+				"Craft it from 3 String and 3 Sticks. Enchant with Power IV for devastating damage."
+				"Infinity enchantment lets you fire infinitely with just one arrow in your inventory."
+				""
+				"Master the bow — many boss fights require ranged attacks for phase transitions."
+			]
+			id: "302D000000000014"
+			rewards: [
+				{
+					id: "502D000000000034"
+					item: {
+						Count: 1
+						id: "minecraft:bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "502D000000000035"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "502D000000000036"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "402D000000000014"
+				item: {
+					Count: 1
+					id: "minecraft:bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Master Archer"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D000000000005"]
+			description: [
+				"A full set of Iron Armor is the minimum for safe combat in Skyzer."
+				""
+				"Craft all four pieces: Helmet, Chestplate, Leggings, Boots."
+				"Enchant each piece with Protection or specific resistances from Apotheosis."
+				""
+				"Iron Armor + Shield = the survival combo that gets you through early boss fights."
+			]
+			id: "302D000000000015"
+			rewards: [{
+				id: "502D000000000037"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "402D000000000015"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "402D000000000016"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "402D000000000017"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "402D000000000018"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Iron Warrior"
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["302D000000000015"]
+			description: [
+				"Diamond Armor is the pre-Netherite gold standard for protection."
+				""
+				"Collect 24 Diamonds and craft the full suit."
+				"Enchant with Protection IV on each piece for maximum absorption."
+				""
+				"Diamond Armor is required before attempting Wither or Mutant Monster boss fights."
+			]
+			id: "302D000000000016"
+			rewards: [{
+				id: "502D000000000038"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [
+				{
+					id: "402D000000000019"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "402D00000000001A"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "402D00000000001B"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "402D00000000001C"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Diamond Knight"
+			x: 8.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["302D000000000016"]
+			description: [
+				"Netherite Armor surpasses Diamond in every way — and it doesn't burn in lava."
+				""
+				"Craft Netherite Ingots by combining 4 Gold Ingots + 4 Netherite Scraps."
+				"Scrap comes from smelting Ancient Debris found deep in the Nether (Y 8–22)."
+				""
+				"A full Netherite suit + enchantments makes you the most durable warrior in Skyzer."
+			]
+			id: "302D000000000017"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D000000000039"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "502D00000000003A"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "402D00000000001D"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Netherite Warrior"
+			x: 12.0d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"302D000000000002"
+				"302D000000000014"
+			]
+			description: [
+				"Combat potions are a massive advantage in difficult fights."
+				""
+				"Brew a Strength Potion (Awkward + Blaze Powder) for +3 attack damage."
+				"Brew a Regeneration Potion for steady healing during long fights."
+				"Extend them with Redstone or amplify with Glowstone."
+				""
+				"A Strength II + Regen II combo lets you defeat bosses you couldn't otherwise beat."
+			]
+			id: "302D000000000018"
+			rewards: [
+				{
+					count: 3
+					id: "502D00000000003B"
+					item: "minecraft:potion"
+					type: "item"
+				}
+				{
+					id: "502D00000000003C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "402D00000000001E"
+					item: "minecraft:potion"
+					type: "item"
+				}
+				{
+					id: "402D00000000001F"
+					item: "minecraft:potion"
+					type: "item"
+				}
+			]
+			title: "Combat Potions"
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["302D000000000004"]
+			description: [
+				"Kill 10 Phantoms — winged undead that spawn after 3+ sleepless nights."
+				""
+				"They dive-bomb from above and can set you on fire at night."
+				"Use a bow to shoot them out of the sky, or a sword when they dive."
+				""
+				"Phantom Membranes are required to repair Elytra with an Anvil."
+			]
+			id: "302D000000000019"
+			rewards: [
+				{
+					count: 4
+					id: "502D00000000003D"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					id: "502D00000000003E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				entity: "minecraft:phantom"
+				id: "402D000000000020"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Phantom Slayer"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["302D000000000004"]
+			description: [
+				"A Village Raid begins when you enter a village with the Bad Omen effect."
+				""
+				"Multiple waves of Illagers attack: Vindicators, Pillagers, Ravagers, Evokers."
+				"Kill the Ravager — a massive beast that charges through the village."
+				""
+				"Complete a raid to earn the Hero of the Village effect and massive discounts from villagers."
+			]
+			id: "302D00000000001A"
+			rewards: [
+				{
+					id: "502D00000000003F"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "502D000000000040"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ravager"
+				id: "402D000000000021"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Raid Boss — Ravager"
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["302D000000000002"]
+			description: [
+				"The Mutant Zombie is four times larger than a normal zombie."
+				""
+				"It hits incredibly hard, throws blocks at you, and is highly resistant to arrows."
+				""
+				"Prepare armor, potions, and a strong sword before engaging it!"
+			]
+			id: "302D000000000006"
+			rewards: [
+				{
+					id: "502D000000000009"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "502D00000000000A"
+					item: "mutantmonsters:chemical_x"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_zombie"
+				id: "402D000000000006"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mutant Zombie!"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["302D000000000003"]
+			description: [
+				"The Mutant Skeleton fires bursts of arrows and leaps high into the air."
+				""
+				"It's even more dangerous than the Mutant Zombie because of its range."
+				"Use a shield to block arrow volleys and move in for melee between shots."
+				""
+				"Its skull is a rare trophy — it can be placed as a decoration."
+			]
+			id: "302D000000000007"
+			rewards: [
+				{
+					id: "502D00000000000B"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "502D00000000000C"
+					item: {
+						Count: 1
+						id: "mutantmonsters:mutant_skeleton_skull"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_skeleton"
+				id: "402D000000000007"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mutant Skeleton!"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D000000000004"]
+			description: [
+				"The Mutant Creeper is gigantic and has three distinct explosion types."
+				""
+				"Lightning, electric blasts, and a mega-explosion on death."
+				"Fight it outdoors with plenty of room — and away from your base!"
+				""
+				"Its shards can be crafted into a special item."
+			]
+			id: "302D000000000008"
+			rewards: [
+				{
+					id: "502D00000000000D"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 4
+					id: "502D00000000000E"
+					item: {
+						Count: 1
+						id: "mutantmonsters:creeper_shard"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "mutantmonsters:mutant_creeper"
+				id: "402D000000000008"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mutant Creeper!"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["302D000000000005"]
+			description: [
+				"The Mutant Enderman can teleport rapidly, inflicts Blindness, and throws blocks."
+				""
+				"Do NOT make eye contact — it will trigger an instant rage phase."
+				"Use a pumpkin on your head to prevent accidental eye contact."
+				""
+				"The Mutant Enderman is optional — but defeating it grants significant XP."
+			]
+			id: "302D000000000009"
+			optional: true
+			rewards: [{
+				id: "502D00000000000F"
+				type: "xp"
+				xp: 600
+			}]
+			tasks: [{
+				entity: "mutantmonsters:mutant_enderman"
+				id: "402D000000000009"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Mutant Enderman (Optional)"
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["302D000000000001"]
+			description: [
+				"Kill 10 Blazes in Nether Fortresses."
+				""
+				"Blazes float and fire volleys of fireballs — fire resistance potion highly recommended."
+				"They drop Blaze Rods: needed for Blaze Powder, Eyes of Ender, and Create's Blaze Burner."
+				""
+				"Blaze Rods are one of the most important Nether resources in Skyzer."
+			]
+			id: "302D00000000001B"
+			rewards: [
+				{
+					count: 8
+					id: "502D000000000041"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "502D000000000042"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				entity: "minecraft:blaze"
+				id: "402D000000000022"
+				type: "kill"
+				value: 10L
+			}]
+			title: "Blaze Hunter"
+			x: 12.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["302D00000000001B"]
+			description: [
+				"The Ghast is a flying jellyfish that launches explosive fireballs."
+				""
+				"Hit the fireball back with a sword to deflect it — and potentially one-shot the Ghast!"
+				"Or use a bow to shoot it from range."
+				""
+				"Ghast Tears are rare and needed to craft End Crystals and Botania's Mana Pool."
+			]
+			id: "302D00000000001C"
+			rewards: [
+				{
+					count: 4
+					id: "502D000000000043"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+				{
+					id: "502D000000000044"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "minecraft:ghast"
+				id: "402D000000000023"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Ghast Slayer"
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["302D00000000001B"]
+			description: [
+				"Piglin Brutes are armored Piglins that guard Bastion Remnants."
+				""
+				"Unlike regular Piglins, Brutes are ALWAYS hostile — gold armor doesn't help."
+				"They drop nothing special, but protecting yourself from them is crucial for Bastion loot."
+				""
+				"Kill Brutes with Strength potions and a sharp diamond sword."
+			]
+			id: "302D00000000001D"
+			rewards: [{
+				id: "502D000000000045"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				entity: "minecraft:piglin_brute"
+				id: "402D000000000024"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Piglin Brute"
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"302D000000000006"
+				"302D000000000007"
+			]
+			description: [
+				"Mowzie's Mobs adds epic bosses with complex attack patterns."
+				""
+				"Frostmaw is an ice colossus that lives in snowy tundras."
+				"It can freeze you in place and exhale an ice blast cone."
+				""
+				"Defeat it to claim its Ice Crystal — a powerful magic artifact."
+			]
+			id: "302D00000000000A"
+			rewards: [
+				{
+					id: "502D000000000010"
+					type: "xp"
+					xp: 750
+				}
+				{
+					count: 4
+					id: "502D000000000011"
+					item: {
+						Count: 1
+						id: "mowziesmobs:ice_crystal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "mowziesmobs:frostmaw"
+				id: "402D00000000000A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Frostmaw Defeated!"
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"302D000000000006"
+				"302D000000000008"
+			]
+			description: [
+				"Naga is Mowzie's Mobs's desert snake boss. It lives in desert temples."
+				""
+				"It fires venom projectiles and can poison your inventory of items."
+				"Claim its Venom Scepter — a powerful ranged weapon."
+			]
+			id: "302D00000000000B"
+			rewards: [
+				{
+					id: "502D000000000012"
+					type: "xp"
+					xp: 750
+				}
+				{
+					count: 4
+					id: "502D000000000013"
+					item: "mowziesmobs:naga_fang"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "mowziesmobs:naga"
+				id: "402D00000000000B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Naga Defeated!"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["302D00000000000A"]
+			description: [
+				"Barakoa are mask-wearing warriors that wander in savanna biomes."
+				""
+				"They use powerful melee attacks and work in teams."
+				"Defeat their chief to obtain the War Dance enchantment book."
+			]
+			id: "302D00000000000C"
+			optional: true
+			rewards: [{
+				id: "502D000000000014"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				entity: "mowziesmobs:barakoa"
+				id: "402D00000000000C"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Barakoa Warriors (Optional)"
+			x: 16.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D00000000000B"]
+			description: [
+				"The Foliaath is a carnivorous plant that hides in jungles."
+				""
+				"It burrows underground until a player walks over it, then snaps them up."
+				"Kill one and collect Foliaath Seeds — they can grow into their own plant."
+			]
+			id: "302D00000000000D"
+			optional: true
+			rewards: [
+				{
+					id: "502D000000000015"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "502D000000000016"
+					item: "mowziesmobs:foliaath_seed"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "mowziesmobs:foliaath"
+				id: "402D00000000000D"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Foliaath (Optional)"
+			x: 16.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"302D00000000000A"
+				"302D00000000000B"
+			]
+			description: [
+				"Kill 500 hostile mobs — the count covers all mob types."
+				""
+				"Scaling Health's permanent HP bonus from kills stacks up significantly at this count."
+				"By 500 kills you should have +10 or more hearts above vanilla maximum."
+				""
+				"Use mob farms, dungeons, and tower defenses to rack up kills efficiently."
+			]
+			id: "302D00000000001E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D000000000046"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "502D000000000047"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "402D000000000025"
+				type: "kill"
+				value: 500L
+			}]
+			title: "500 Mob Kills"
+			x: 16.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"302D00000000000A"
+				"302D00000000000B"
+			]
+			description: [
+				"Wither Skeleton Skulls are needed to summon the Wither."
+				""
+				"Farm Wither Skeletons in Nether Fortresses to collect 3 skulls."
+				"Warning: Wither Skeletons hit hard and inflict Wither (black hearts)."
+				""
+				"Looting III sword significantly improves skull drop chance."
+			]
+			id: "302D00000000000E"
+			rewards: [{
+				id: "502D000000000017"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [{
+				count: 3L
+				id: "402D00000000000E"
+				item: "minecraft:wither_skeleton_skull"
+				type: "item"
+			}]
+			title: "Wither Skulls"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["302D00000000000E"]
+			description: [
+				"The Wither is one of the hardest bosses in Skyzer."
+				""
+				"It fires explosive Wither Skulls, destroys blocks, and has two phases."
+				"In phase 2 it becomes immune to projectiles — melee only!"
+				""
+				"Reward: the Nether Star — required to craft the Beacon."
+			]
+			id: "302D00000000000F"
+			min_width: 300
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D000000000018"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "502D000000000019"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "03D7435B0A531A69"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "402D00000000000F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Wither Slain!"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["302D00000000000F"]
+			description: [
+				"Place the Nether Star in a Beacon — it projects powerful status effects in a radius."
+				""
+				"Haste II near your mining area, Regeneration II near your base, Strength II in your arena."
+				"A 4-layer Beacon (requires 81 Iron/Gold/Diamond/Netherite blocks) covers 50 blocks range."
+				""
+				"Multiple Beacons in different configurations = the ultimate home base fortification."
+			]
+			id: "302D00000000001F"
+			rewards: [{
+				id: "502D000000000048"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				id: "402D000000000026"
+				item: "minecraft:beacon"
+				type: "item"
+			}]
+			title: "Beacon"
+			x: 24.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D00000000000F"]
+			description: [
+				"The Ender Dragon is Minecraft's original boss — but in Skyzer she is no pushover."
+				""
+				"Destroy the End Crystals on the pillars first to prevent her from regenerating."
+				"Dodge the acid breath and Dragon Charge attacks — they deal massive damage."
+				""
+				"Reward: Dragon's Breath + Dragon Egg + access to the Outer End."
+			]
+			id: "302D000000000010"
+			min_width: 300
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D00000000001A"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "502D00000000001B"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "502D00000000001E"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "402D000000000010"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ender Dragon Slain!"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["302D000000000010"]
+			description: [
+				"Shulkers lurk in End Cities and fire homing projectiles that inflict Levitation."
+				""
+				"A shulker hit will send you floating helplessly into the void."
+				"Block their projectiles with a shield and kill them before they close their shell."
+				""
+				"Shulker Shells craft into Shulker Boxes — portable chests that keep items on death."
+			]
+			id: "302D000000000020"
+			rewards: [
+				{
+					count: 4
+					id: "502D000000000049"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+				{
+					id: "502D00000000004A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				entity: "minecraft:shulker"
+				id: "402D000000000027"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Shulker Hunters"
+			x: 28.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D000000000010"]
+			description: [
+				"Kill 1000 hostile mobs to become a true warrior of Skyzer."
+				""
+				"At 1000 kills, Scaling Health has granted you significant extra HP from passive bonuses."
+				"Your combat stats are noticeably higher than a new player."
+				""
+				"The ancient warriors of the lost civilization earned their legendary status through bloodshed."
+			]
+			id: "302D000000000021"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D00000000004B"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "502D00000000004C"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "402D000000000028"
+				type: "kill"
+				value: 25L
+			}]
+			title: "1000 Mob Kills (Optional)"
+			x: 32.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["302D00000000000A"]
+			description: [
+				"Pillager Outposts are tall watchtowers guarded by Pillagers — crossbow-wielding bandits."
+				""
+				"They spawn endlessly from a Pillager spawner at the top."
+				"Kill the Pillager Captain inside — it gives you the Bad Omen effect."
+				""
+				"Walk into a village with Bad Omen to trigger a Raid — waves of Pillagers, Ravagers,"
+				"and Evokers attack the village. Defend it for amazing loot including Totems of Undying."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000022"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D00000000004D"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "502D00000000004E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				entity: "minecraft:pillager"
+				id: "402D000000000029"
+				type: "kill"
+				value: 20L
+			}]
+			title: "Pillager Outpost"
+			x: 28.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["302D000000000022"]
+			description: [
+				"Winning a Village Raid earns you the Hero of the Village effect and incredible loot."
+				""
+				"Waves include Pillagers, Vindicators, Evokers, Ravagers, and Witches."
+				"Evokers are the most dangerous — they summon Vexes that phase through walls."
+				""
+				"Reward: Totem of Undying from Evokers — it saves you from death once."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000023"
+			optional: true
+			rewards: [
+				{
+					id: "502D00000000004F"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "502D000000000050"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [{
+				entity: "minecraft:evoker"
+				id: "402D00000000002A"
+				type: "kill"
+				value: 3L
+			}]
+			title: "Raid Victory!"
+			x: 32.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["302D000000000010"]
+			description: [
+				"The Elder Guardian is the boss of the Ocean Monument — a giant spiked Guardian."
+				""
+				"It inflicts Mining Fatigue III on nearby players — drink Milk to cure it."
+				"Bring Water Breathing and Night Vision potions before diving in."
+				""
+				"It drops a Sponge and Wet Sponge — useful for draining the monument."
+				"Three Elder Guardians spawn per monument."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000024"
+			optional: true
+			rewards: [
+				{
+					id: "502D000000000051"
+					item: "minecraft:sponge"
+					type: "item"
+				}
+				{
+					id: "502D000000000052"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "402D00000000002B"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Elder Guardian"
+			x: 36.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["302D00000000000A"]
+			description: [
+				"Blazes are Nether mobs that drop Blaze Rods — essential for Brewing Stands."
+				""
+				"Found in Nether Fortresses, they float and fire fireballs in volleys of 3."
+				"Bring Snow Balls — each one deals 3 damage to Blazes."
+				""
+				"Looting III sword improves Blaze Rod drops significantly."
+				"Kill 10 to stock up on Blaze Powder for your potions."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000025"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "502D000000000053"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "502D000000000054"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "minecraft:blaze"
+				id: "402D00000000002C"
+				type: "kill"
+				value: 10L
+			}]
+			title: "Blaze Hunters"
+			x: 28.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["302D00000000000B"]
+			description: [
+				"Phantoms spawn at night when you haven't slept for 3 or more days."
+				""
+				"They dive-bomb from the sky and deal significant damage."
+				"Their Membrane drops are needed to repair Elytra using an Anvil."
+				""
+				"Kill Phantoms at night from a rooftop — they're easy targets while swooping."
+				"In Skyzer with Apotheosis, some Phantoms may have dangerous affixes."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000026"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "502D000000000055"
+					item: "minecraft:phantom_membrane"
+					type: "item"
+				}
+				{
+					id: "502D000000000056"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "minecraft:phantom"
+				id: "402D00000000002D"
+				type: "kill"
+				value: 5L
+			}]
+			title: "Phantom Hunters"
+			x: 32.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["302D00000000000A"]
+			description: [
+				"Apotheosis Affix Mobs are elite variants of normal mobs with powerful modifiers."
+				""
+				"They glow in different colors depending on their difficulty tier:"
+				"• Yellow — Common • Green — Uncommon • Blue — Rare • Purple — Epic • Orange — Legendary"
+				""
+				"Each affix mob drops a gear piece with matching enchantments."
+				"Legendary mobs drop the best loot in Skyzer — hunt them aggressively."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000027"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D000000000057"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "502D000000000058"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "402D00000000002E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Affix Elite Kill"
+			x: 20.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["302D000000000010"]
+			description: [
+				"Scaling Health grants you a small permanent HP bonus for every mob you kill."
+				""
+				"After 200 kills you may have +4 extra hearts. After 500 kills, +8 or more."
+				"The total HP gain depends on your configured scaling multiplier."
+				""
+				"Track your kills — each mob defeated makes you permanently harder to kill."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "302D000000000028"
+			optional: true
+			rewards: [{
+				id: "502D000000000059"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "402D00000000002F"
+				type: "kill"
+				value: 10L
+			}]
+			title: "Scaling Health"
+			x: 36.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["302D000000000010"]
+			description: [
+				"You are a seasoned warrior of Skyzer."
+				""
+				"Mutant monsters, Mowzie's bosses, the Wither, the Dragon — all defeated."
+				"You've earned extra hearts from Scaling Health and mastered combat potions."
+				""
+				"Greater challenges await in the dimensions beyond. Prepare yourself."
+			]
+			icon: "minecraft:nether_star"
+			id: "302D000000000011"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "502D00000000001C"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "502D00000000001D"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "502D00000000001F"
+					type: "xp"
+					xp: 4000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "402D000000000011"
+				item: {
+					Count: 1
+					id: "minecraft:netherite_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "§c Combat Legend"
+			x: 32.0d
+			y: 0.0d
+		}
+	]
+	title: "§c✦ Combat  Adventure"
+}

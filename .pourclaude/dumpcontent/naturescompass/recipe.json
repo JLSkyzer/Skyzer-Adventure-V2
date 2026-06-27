@@ -1,0 +1,57 @@
+{
+	"naturescompass:natures_compass": {
+		"id": "naturescompass:natures_compass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "naturescompass:naturescompass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:saplings"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:saplings"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"item": "minecraft:compass"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:saplings"
+			},
+			{
+				"tag": "minecraft:logs"
+			},
+			{
+				"tag": "minecraft:saplings"
+			}
+		]
+	},
+	"naturescompass:repair_natures_compass": {
+		"id": "naturescompass:repair_natures_compass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "naturescompass:naturescompass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "naturescompass:naturescompass"
+			},
+			{
+				"item": "minecraft:compass"
+			}
+		]
+	}
+}

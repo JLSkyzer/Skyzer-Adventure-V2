@@ -1,0 +1,190 @@
+{
+	"quark:crab": {
+		"id": "quark:crab",
+		"display_name": "Crab",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "quark:entities/crab",
+		"tags": [
+			"supplementaries:jar_catchable",
+			"supplementaries:cage_catchable",
+			"botania:cocoon/common_aquatic"
+		]
+	},
+	"quark:dyed_item_frame": {
+		"id": "quark:dyed_item_frame",
+		"display_name": "Dyed Item Frame",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/dyed_item_frame",
+		"tags": []
+	},
+	"quark:flamerang": {
+		"id": "quark:flamerang",
+		"display_name": "entity.quark.flamerang",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/flamerang",
+		"tags": []
+	},
+	"quark:forgotten": {
+		"id": "quark:forgotten",
+		"display_name": "Forgotten",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.3,
+		"loot_table": "quark:entities/forgotten",
+		"tags": []
+	},
+	"quark:foxhound": {
+		"id": "quark:foxhound",
+		"display_name": "Foxhound",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "quark:entities/foxhound",
+		"tags": [
+			"supplementaries:cage_catchable"
+		]
+	},
+	"quark:glass_frame": {
+		"id": "quark:glass_frame",
+		"display_name": "Glass Item Frame",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/glass_frame",
+		"tags": []
+	},
+	"quark:gravisand": {
+		"id": "quark:gravisand",
+		"display_name": "Floating Gravisand",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/gravisand",
+		"tags": []
+	},
+	"quark:parrot_egg": {
+		"id": "quark:parrot_egg",
+		"display_name": "entity.quark.parrot_egg",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/parrot_egg",
+		"tags": []
+	},
+	"quark:pickarang": {
+		"id": "quark:pickarang",
+		"display_name": "Pickarang",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/pickarang",
+		"tags": []
+	},
+	"quark:quark_boat": {
+		"id": "quark:quark_boat",
+		"display_name": "Boat",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/quark_boat",
+		"tags": []
+	},
+	"quark:quark_chest_boat": {
+		"id": "quark:quark_chest_boat",
+		"display_name": "Boat with Chest",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/quark_chest_boat",
+		"tags": []
+	},
+	"quark:shiba": {
+		"id": "quark:shiba",
+		"display_name": "Shiba",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "quark:entities/shiba",
+		"tags": []
+	},
+	"quark:skull_pike": {
+		"id": "quark:skull_pike",
+		"display_name": "entity.quark.skull_pike",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/skull_pike",
+		"tags": []
+	},
+	"quark:soul_bead": {
+		"id": "quark:soul_bead",
+		"display_name": "Soul Bead",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/soul_bead",
+		"tags": []
+	},
+	"quark:stoneling": {
+		"id": "quark:stoneling",
+		"display_name": "Stoneling",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "quark:entities/stoneling",
+		"tags": [
+			"supplementaries:cage_catchable"
+		]
+	},
+	"quark:stool": {
+		"id": "quark:stool",
+		"display_name": "entity.quark.stool",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/stool",
+		"tags": []
+	},
+	"quark:torch_arrow": {
+		"id": "quark:torch_arrow",
+		"display_name": "entity.quark.torch_arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/torch_arrow",
+		"tags": []
+	},
+	"quark:toretoise": {
+		"id": "quark:toretoise",
+		"display_name": "Oretoise",
+		"classification": "CREATURE",
+		"base_health": 60.0,
+		"base_speed": 0.08,
+		"loot_table": "quark:entities/toretoise",
+		"tags": []
+	},
+	"quark:totem": {
+		"id": "quark:totem",
+		"display_name": "Totem of Holding",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "quark:entities/totem",
+		"tags": []
+	},
+	"quark:wraith": {
+		"id": "quark:wraith",
+		"display_name": "Wraith",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.28,
+		"loot_table": "quark:entities/wraith",
+		"tags": []
+	}
+}

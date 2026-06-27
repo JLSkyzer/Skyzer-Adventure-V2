@@ -1,0 +1,41 @@
+{
+	"illagerinvasion:imbuing_table": {
+		"id": "illagerinvasion:imbuing_table",
+		"display_name": "Imbuing Table",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"illagerinvasion:magic_fire": {
+		"id": "illagerinvasion:magic_fire",
+		"display_name": "Magic Fire",
+		"max_stack_size": null,
+		"tags": [
+			"alexsmobs:froststalker_fears",
+			"minecraft:dragon_immune",
+			"create:passive_boiler_heaters",
+			"ad_astra:destroyed_in_space",
+			"minecraft:dragon_transparent",
+			"supplementaries:lights_gunpowder",
+			"minecraft:fire",
+			"botania:unwandable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

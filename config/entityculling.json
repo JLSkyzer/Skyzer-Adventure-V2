@@ -13,7 +13,11 @@
   "entityWhitelist": [
     "botania:mana_burst",
     "drg_flares:drg_flares",
-    "quark:soul_bead"
+    "quark:soul_bead",
+    "mts:builder_existing",
+    "mts:builder_rendering",
+    "mts:builder_seat",
+    "mtr:rendering"
   ],
   "tracingDistance": 128,
   "debugMode": false,
@@ -66,7 +70,8 @@
     "minecraft:pale_oak_chest_boat",
     "minecraft:bamboo_chest_raft",
     "minecraft:mangrove_chest_boat",
-    "voidscape:corrupted_pawn"
+    "voidscape:corrupted_pawn",
+    "mtr:rendering"
   ],
   "disableF3": false,
   "skipEntityCulling": false,

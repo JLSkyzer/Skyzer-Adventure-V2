@@ -1,0 +1,468 @@
+{
+	"immersivepetroleum:crudeoil_fluid_block": {
+		"id": "immersivepetroleum:crudeoil_fluid_block",
+		"display_name": "block.immersivepetroleum.crudeoil_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:diesel_sulfur_fluid_block": {
+		"id": "immersivepetroleum:diesel_sulfur_fluid_block",
+		"display_name": "block.immersivepetroleum.diesel_sulfur_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:diesel_fluid_block": {
+		"id": "immersivepetroleum:diesel_fluid_block",
+		"display_name": "block.immersivepetroleum.diesel_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:lubricant_fluid_block": {
+		"id": "immersivepetroleum:lubricant_fluid_block",
+		"display_name": "block.immersivepetroleum.lubricant_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:gasoline_fluid_block": {
+		"id": "immersivepetroleum:gasoline_fluid_block",
+		"display_name": "block.immersivepetroleum.gasoline_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:naphtha_fluid_block": {
+		"id": "immersivepetroleum:naphtha_fluid_block",
+		"display_name": "block.immersivepetroleum.naphtha_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:benzol_fluid_block": {
+		"id": "immersivepetroleum:benzol_fluid_block",
+		"display_name": "block.immersivepetroleum.benzol_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:petroleum_gas_fluid_block": {
+		"id": "immersivepetroleum:petroleum_gas_fluid_block",
+		"display_name": "block.immersivepetroleum.petroleum_gas_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:kerosene_fluid_block": {
+		"id": "immersivepetroleum:kerosene_fluid_block",
+		"display_name": "block.immersivepetroleum.kerosene_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:napalm_fluid_block": {
+		"id": "immersivepetroleum:napalm_fluid_block",
+		"display_name": "block.immersivepetroleum.napalm_fluid_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:seismic_survey": {
+		"id": "immersivepetroleum:seismic_survey",
+		"display_name": "Seismic Survey Tool",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:gas_generator": {
+		"id": "immersivepetroleum:gas_generator",
+		"display_name": "Portable Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:auto_lubricator": {
+		"id": "immersivepetroleum:auto_lubricator",
+		"display_name": "Automatic Lubricator",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:needs_stone_tool",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:flarestack": {
+		"id": "immersivepetroleum:flarestack",
+		"display_name": "Flarestack",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:asphalt": {
+		"id": "immersivepetroleum:asphalt",
+		"display_name": "Asphalt Concrete",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"forge:asphalt",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:asphalt_slab": {
+		"id": "immersivepetroleum:asphalt_slab",
+		"display_name": "Asphalt Concrete Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"minecraft:needs_stone_tool",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:asphalt_stair": {
+		"id": "immersivepetroleum:asphalt_stair",
+		"display_name": "Asphalt Concrete Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:petcoke_block": {
+		"id": "immersivepetroleum:petcoke_block",
+		"display_name": "Block of Petcoke",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"forge:storage_blocks/petcoke",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:needs_stone_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:well": {
+		"id": "immersivepetroleum:well",
+		"display_name": "block.immersivepetroleum.well",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:well_pipe": {
+		"id": "immersivepetroleum:well_pipe",
+		"display_name": "block.immersivepetroleum.well_pipe",
+		"max_stack_size": null,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:paraffin_wax_block": {
+		"id": "immersivepetroleum:paraffin_wax_block",
+		"display_name": "Block of Paraffin Wax",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/wax",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"immersiveengineering:mineable/drill",
+			"forge:storage_blocks/wax/paraffin",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.4
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"immersivepetroleum:distillation_tower": {
+		"id": "immersivepetroleum:distillation_tower",
+		"display_name": "Distillation Tower",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:pumpjack": {
+		"id": "immersivepetroleum:pumpjack",
+		"display_name": "Pumpjack",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:coker_unit": {
+		"id": "immersivepetroleum:coker_unit",
+		"display_name": "Coker",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:hydrotreater": {
+		"id": "immersivepetroleum:hydrotreater",
+		"display_name": "High-Pressure Refinery Unit",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:derrick": {
+		"id": "immersivepetroleum:derrick",
+		"display_name": "Derrick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"immersivepetroleum:oiltank": {
+		"id": "immersivepetroleum:oiltank",
+		"display_name": "Oil Tank",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

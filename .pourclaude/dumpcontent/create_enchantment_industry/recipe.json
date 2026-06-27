@@ -1,0 +1,284 @@
+{
+	"create_enchantment_industry:mixing/ink": {
+		"id": "create_enchantment_industry:mixing/ink",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"tag": "create_enchantment_industry:ink_ingredient"
+			}
+		]
+	},
+	"create_enchantment_industry:crafting/experience_rotor": {
+		"id": "create_enchantment_industry:crafting/experience_rotor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:experience_rotor",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			[],
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:experience_nugget"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			[],
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			[]
+		]
+	},
+	"create_enchantment_industry:emptying/experience_bottle_emptying": {
+		"id": "create_enchantment_industry:emptying/experience_bottle_emptying",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:glass_bottle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:experience_bottle"
+			}
+		]
+	},
+	"create_enchantment_industry:compat/mob_grinding_utils/mixing/experience_conversion": {
+		"id": "create_enchantment_industry:compat/mob_grinding_utils/mixing/experience_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:experience_rotor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry:experience_rotor"
+			}
+		]
+	},
+	"create_enchantment_industry:compat/sophisticatedcore/mixing/experience_conversion": {
+		"id": "create_enchantment_industry:compat/sophisticatedcore/mixing/experience_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:experience_rotor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry:experience_rotor"
+			}
+		]
+	},
+	"create_enchantment_industry:disenchanting/experience_nugget": {
+		"id": "create_enchantment_industry:disenchanting/experience_nugget",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "create:experience_nugget"
+			}
+		]
+	},
+	"create_enchantment_industry:compacting/experience_block_from_honeycomb": {
+		"id": "create_enchantment_industry:compacting/experience_block_from_honeycomb",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:experience_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:honeycomb"
+			}
+		]
+	},
+	"create_enchantment_industry:compat/mysticalagriculture/disenchanting/experience_droplet": {
+		"id": "create_enchantment_industry:compat/mysticalagriculture/disenchanting/experience_droplet",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "mysticalagriculture:experience_droplet"
+			}
+		]
+	},
+	"create_enchantment_industry:disenchanting/experience_block": {
+		"id": "create_enchantment_industry:disenchanting/experience_block",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "create:experience_block"
+			}
+		]
+	},
+	"create_enchantment_industry:disenchanting/enchanted_golden_apple": {
+		"id": "create_enchantment_industry:disenchanting/enchanted_golden_apple",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:golden_apple",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:enchanted_golden_apple"
+			}
+		]
+	},
+	"create_enchantment_industry:mixing/hyper_experience": {
+		"id": "create_enchantment_industry:mixing/hyper_experience",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "minecraft:glow_ink_sac"
+			},
+			{
+				"tag": "forge:gems/lapis"
+			}
+		]
+	},
+	"create_enchantment_industry:filling/experience_bottle_filling": {
+		"id": "create_enchantment_industry:filling/experience_bottle_filling",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:experience_bottle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass_bottle"
+			}
+		]
+	},
+	"create_enchantment_industry:emptying/hyper_experience_bottle_emptying": {
+		"id": "create_enchantment_industry:emptying/hyper_experience_bottle_emptying",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:glass_bottle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry:hyper_experience_bottle"
+			}
+		]
+	},
+	"create_enchantment_industry:crafting/printer": {
+		"id": "create_enchantment_industry:crafting/printer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:printer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:copper_casing"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"create_enchantment_industry:compat/cyclic/mixing/experience_conversion": {
+		"id": "create_enchantment_industry:compat/cyclic/mixing/experience_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:experience_rotor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_enchantment_industry:experience_rotor"
+			}
+		]
+	},
+	"create_enchantment_industry:compacting/experience_block_from_slime_ball": {
+		"id": "create_enchantment_industry:compacting/experience_block_from_slime_ball",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create:experience_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:slime_ball"
+			}
+		]
+	},
+	"create_enchantment_industry:crafting/disenchanter": {
+		"id": "create_enchantment_industry:crafting/disenchanter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:disenchanter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "create:sandpaper"
+			},
+			{
+				"item": "create:copper_casing"
+			}
+		]
+	},
+	"create_enchantment_industry:crafting/enchanting_guide": {
+		"id": "create_enchantment_industry:crafting/enchanting_guide",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:enchanting_guide",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/obsidian"
+			},
+			{
+				"item": "minecraft:book"
+			}
+		]
+	},
+	"create_enchantment_industry:filling/hyper_experience_bottle_filling": {
+		"id": "create_enchantment_industry:filling/hyper_experience_bottle_filling",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_enchantment_industry:hyper_experience_bottle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass_bottle"
+			}
+		]
+	}
+}

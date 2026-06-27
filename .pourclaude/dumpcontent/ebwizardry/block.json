@@ -1,0 +1,944 @@
+{
+	"ebwizardry:acacia_bookshelf": {
+		"id": "ebwizardry:acacia_bookshelf",
+		"display_name": "Acacia Bookshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:acacia_lectern": {
+		"id": "ebwizardry:acacia_lectern",
+		"display_name": "Acacia Lectern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:arcane_workbench": {
+		"id": "ebwizardry:arcane_workbench",
+		"display_name": "Arcane Workbench",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:birch_bookshelf": {
+		"id": "ebwizardry:birch_bookshelf",
+		"display_name": "Birch Bookshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:birch_lectern": {
+		"id": "ebwizardry:birch_lectern",
+		"display_name": "Birch Lectern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_earth": {
+		"id": "ebwizardry:crystal_block_earth",
+		"display_name": "Earth Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_fire": {
+		"id": "ebwizardry:crystal_block_fire",
+		"display_name": "Fire Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_healing": {
+		"id": "ebwizardry:crystal_block_healing",
+		"display_name": "Healing Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_ice": {
+		"id": "ebwizardry:crystal_block_ice",
+		"display_name": "Ice Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_lightning": {
+		"id": "ebwizardry:crystal_block_lightning",
+		"display_name": "Lightning Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_magic": {
+		"id": "ebwizardry:crystal_block_magic",
+		"display_name": "Magic Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_necromancy": {
+		"id": "ebwizardry:crystal_block_necromancy",
+		"display_name": "Necromancy Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_block_sorcery": {
+		"id": "ebwizardry:crystal_block_sorcery",
+		"display_name": "Sorcery Crystal Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_flower": {
+		"id": "ebwizardry:crystal_flower",
+		"display_name": "Crystal Flower",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:crystal_ore": {
+		"id": "ebwizardry:crystal_ore",
+		"display_name": "Crystal Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:dark_oak_bookshelf": {
+		"id": "ebwizardry:dark_oak_bookshelf",
+		"display_name": "Dark Oak Bookshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:dark_oak_lectern": {
+		"id": "ebwizardry:dark_oak_lectern",
+		"display_name": "Dark Oak Lectern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:deepslate_crystal_ore": {
+		"id": "ebwizardry:deepslate_crystal_ore",
+		"display_name": "Deepslate Crystal Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:earth_runestone": {
+		"id": "ebwizardry:earth_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:earth_runestone_pedestal": {
+		"id": "ebwizardry:earth_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:fire_runestone": {
+		"id": "ebwizardry:fire_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:fire_runestone_pedestal": {
+		"id": "ebwizardry:fire_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:gilded_acacia_wood": {
+		"id": "ebwizardry:gilded_acacia_wood",
+		"display_name": "Gilded Acacia Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"ebwizardry:gilded_wood",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:gilded_birch_wood": {
+		"id": "ebwizardry:gilded_birch_wood",
+		"display_name": "Gilded Birch Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"ebwizardry:gilded_wood",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:gilded_dark_oak_wood": {
+		"id": "ebwizardry:gilded_dark_oak_wood",
+		"display_name": "Gilded Dark Oak Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"ebwizardry:gilded_wood",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:gilded_jungle_wood": {
+		"id": "ebwizardry:gilded_jungle_wood",
+		"display_name": "Gilded Jungle Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"ebwizardry:gilded_wood",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:gilded_oak_wood": {
+		"id": "ebwizardry:gilded_oak_wood",
+		"display_name": "Gilded Oak Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"ebwizardry:gilded_wood",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:gilded_spruce_wood": {
+		"id": "ebwizardry:gilded_spruce_wood",
+		"display_name": "Gilded Spruce Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"ebwizardry:gilded_wood",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:healing_runestone": {
+		"id": "ebwizardry:healing_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:healing_runestone_pedestal": {
+		"id": "ebwizardry:healing_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:ice_runestone": {
+		"id": "ebwizardry:ice_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:ice_runestone_pedestal": {
+		"id": "ebwizardry:ice_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:imbuement_altar": {
+		"id": "ebwizardry:imbuement_altar",
+		"display_name": "Imbuement Altar",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6000000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:jungle_bookshelf": {
+		"id": "ebwizardry:jungle_bookshelf",
+		"display_name": "Jungle Bookshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:jungle_lectern": {
+		"id": "ebwizardry:jungle_lectern",
+		"display_name": "Jungle Lectern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:lightning_runestone": {
+		"id": "ebwizardry:lightning_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:lightning_runestone_pedestal": {
+		"id": "ebwizardry:lightning_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:necromancy_runestone": {
+		"id": "ebwizardry:necromancy_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:necromancy_runestone_pedestal": {
+		"id": "ebwizardry:necromancy_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:oak_bookshelf": {
+		"id": "ebwizardry:oak_bookshelf",
+		"display_name": "Oak Bookshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:oak_lectern": {
+		"id": "ebwizardry:oak_lectern",
+		"display_name": "Oak Lectern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:obsidian_crust": {
+		"id": "ebwizardry:obsidian_crust",
+		"display_name": "Obsidian Crust",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:permafrost": {
+		"id": "ebwizardry:permafrost",
+		"display_name": "block.ebwizardry.permafrost",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:potted_crystal_flower": {
+		"id": "ebwizardry:potted_crystal_flower",
+		"display_name": "block.ebwizardry.potted_crystal_flower",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:receptacle": {
+		"id": "ebwizardry:receptacle",
+		"display_name": "Receptacle",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:sorcery_runestone": {
+		"id": "ebwizardry:sorcery_runestone",
+		"display_name": "Runestone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:sorcery_runestone_pedestal": {
+		"id": "ebwizardry:sorcery_runestone_pedestal",
+		"display_name": "Runestone Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:spruce_bookshelf": {
+		"id": "ebwizardry:spruce_bookshelf",
+		"display_name": "Spruce Bookshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:spruce_lectern": {
+		"id": "ebwizardry:spruce_lectern",
+		"display_name": "Spruce Lectern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"ebwizardry:vanishing_cobweb": {
+		"id": "ebwizardry:vanishing_cobweb",
+		"display_name": "block.ebwizardry.vanishing_cobweb",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"ebwizardry:wall_receptacle": {
+		"id": "ebwizardry:wall_receptacle",
+		"display_name": "Wall Receptacle",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

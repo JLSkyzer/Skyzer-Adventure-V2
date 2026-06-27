@@ -1,0 +1,50 @@
+{
+	"vschunkloader:ammo_assembler": {
+		"id": "vschunkloader:ammo_assembler",
+		"display_name": "Ammo Assembler",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"vschunkloader:ammo_manager": {
+		"id": "vschunkloader:ammo_manager",
+		"display_name": "Ammo Manager",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"vschunkloader:chunk_loader": {
+		"id": "vschunkloader:chunk_loader",
+		"display_name": "Chunk Loader",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"vschunkloader:chunk_loader_weak": {
+		"id": "vschunkloader:chunk_loader_weak",
+		"display_name": "Weak Chunk Loader",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

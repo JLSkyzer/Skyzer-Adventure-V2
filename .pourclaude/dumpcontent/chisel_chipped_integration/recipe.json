@@ -1,0 +1,330 @@
+{
+	"chisel_chipped_integration:crafting/tyrian": {
+		"id": "chisel_chipped_integration:crafting/tyrian",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chisel_chipped_integration:tyrian_disordered_metal_bits",
+			"count": 24
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"chisel_chipped_integration:convert/emerald_metal_to_gem": {
+		"id": "chisel_chipped_integration:convert/emerald_metal_to_gem",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:emerald",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:gems/emerald"
+			}
+		]
+	},
+	"chisel_chipped_integration:crafting/laboratory_block": {
+		"id": "chisel_chipped_integration:crafting/laboratory_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chisel_chipped_integration:laboratory_white_panel",
+			"count": 24
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"chisel_chipped_integration:chipped/alchemy_bench": {
+		"id": "chisel_chipped_integration:chipped/alchemy_bench",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chisel_chipped_integration:chipped/mason_table": {
+		"id": "chisel_chipped_integration:chipped/mason_table",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chisel_chipped_integration:crafting/ender_offset_wand": {
+		"id": "chisel_chipped_integration:crafting/ender_offset_wand",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chisel_chipped_integration:ender_offset_wand",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:stick"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"chisel_chipped_integration:convert/gold_metal_to_ingot": {
+		"id": "chisel_chipped_integration:convert/gold_metal_to_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:gold_ingot",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:metals/gold_blocks"
+			}
+		]
+	},
+	"chisel_chipped_integration:convert/diamond_metal_to_gem": {
+		"id": "chisel_chipped_integration:convert/diamond_metal_to_gem",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:diamond",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:gems/diamond"
+			}
+		]
+	},
+	"chisel_chipped_integration:crafting/futura_block": {
+		"id": "chisel_chipped_integration:crafting/futura_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chisel_chipped_integration:futura_gray_screen",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"chisel_chipped_integration:chipped/tinkering_table": {
+		"id": "chisel_chipped_integration:chipped/tinkering_table",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"chisel_chipped_integration:convert/iron_metal_to_ingot": {
+		"id": "chisel_chipped_integration:convert/iron_metal_to_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:iron_ingot",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:metals/iron_blocks"
+			}
+		]
+	},
+	"chisel_chipped_integration:convert/copper_metal_to_ingot": {
+		"id": "chisel_chipped_integration:convert/copper_metal_to_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:copper_ingot",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:metals/copper_blocks"
+			}
+		]
+	},
+	"chisel_chipped_integration:convert/lapis_metal_to_gem": {
+		"id": "chisel_chipped_integration:convert/lapis_metal_to_gem",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:lapis_lazuli",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:gems/lapis"
+			}
+		]
+	},
+	"chisel_chipped_integration:convert/redstone_metal_to_gem": {
+		"id": "chisel_chipped_integration:convert/redstone_metal_to_gem",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:redstone",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "chisel_chipped_integration:gems/redstone"
+			}
+		]
+	},
+	"chisel_chipped_integration:crafting/factory_block": {
+		"id": "chisel_chipped_integration:crafting/factory_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chisel_chipped_integration:factory_dotted_rusty_plate",
+			"count": 24
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	},
+	"chisel_chipped_integration:crafting/technical_block": {
+		"id": "chisel_chipped_integration:crafting/technical_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "chisel_chipped_integration:technical_caution_framed_plates",
+			"count": 24
+		},
+		"ingredients": [
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:stone"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:stone"
+			}
+		]
+	}
+}

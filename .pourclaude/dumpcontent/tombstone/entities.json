@@ -1,0 +1,44 @@
+{
+	"tombstone:cloud": {
+		"id": "tombstone:cloud",
+		"display_name": "Cloud",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "tombstone:entities/cloud",
+		"tags": []
+	},
+	"tombstone:grave_guardian": {
+		"id": "tombstone:grave_guardian",
+		"display_name": "Grave Guardian",
+		"classification": "CREATURE",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "tombstone:entities/grave_guardian",
+		"tags": [
+			"tombstone:unhandled_tamable_undeads",
+			"tombstone:unhandled_tamable"
+		]
+	},
+	"tombstone:spectral_bite": {
+		"id": "tombstone:spectral_bite",
+		"display_name": "Spectral Bite",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "tombstone:entities/spectral_bite",
+		"tags": []
+	},
+	"tombstone:spectral_wolf": {
+		"id": "tombstone:spectral_wolf",
+		"display_name": "Spectral Wolf",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.3,
+		"loot_table": "tombstone:entities/spectral_wolf",
+		"tags": [
+			"tombstone:unhandled_tamable_undeads",
+			"tombstone:unhandled_tamable"
+		]
+	}
+}

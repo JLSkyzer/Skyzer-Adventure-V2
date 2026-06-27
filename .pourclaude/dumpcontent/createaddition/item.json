@@ -1,0 +1,637 @@
+{
+	"createaddition:alternator": {
+		"id": "createaddition:alternator",
+		"display_name": "Alternator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:barbed_wire": {
+		"id": "createaddition:barbed_wire",
+		"display_name": "Barbed Wire",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:bioethanol_bucket": {
+		"id": "createaddition:bioethanol_bucket",
+		"display_name": "Bucket of Biofuel",
+		"max_stack_size": 1,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:biomass": {
+		"id": "createaddition:biomass",
+		"display_name": "Biomass",
+		"max_stack_size": 16,
+		"tags": [
+			"forge:fuels",
+			"forge:fuels/bio"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:biomass_pellet": {
+		"id": "createaddition:biomass_pellet",
+		"display_name": "Biomass Pellet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:biomass_pellet_block": {
+		"id": "createaddition:biomass_pellet_block",
+		"display_name": "Biomass Pallet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:brass_rod": {
+		"id": "createaddition:brass_rod",
+		"display_name": "Brass Rod",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rods",
+			"forge:rods/brass",
+			"forge:rods/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:cake_base": {
+		"id": "createaddition:cake_base",
+		"display_name": "Cake Base",
+		"max_stack_size": 64,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:cake_base_baked": {
+		"id": "createaddition:cake_base_baked",
+		"display_name": "Baked Cake Base",
+		"max_stack_size": 64,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:capacitor": {
+		"id": "createaddition:capacitor",
+		"display_name": "Capacitor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:chocolate_cake": {
+		"id": "createaddition:chocolate_cake",
+		"display_name": "Chocolate Cake",
+		"max_stack_size": 64,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:connector": {
+		"id": "createaddition:connector",
+		"display_name": "Small Connector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:copper_rod": {
+		"id": "createaddition:copper_rod",
+		"display_name": "Copper Rod",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rods",
+			"forge:rods/copper",
+			"forge:rods/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:copper_spool": {
+		"id": "createaddition:copper_spool",
+		"display_name": "Copper Spool",
+		"max_stack_size": 64,
+		"tags": [
+			"createaddition:spools"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:copper_wire": {
+		"id": "createaddition:copper_wire",
+		"display_name": "Copper Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires/all_metal",
+			"forge:wires",
+			"immersiveengineering:circuits/solder",
+			"forge:wires/copper"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:creative_energy": {
+		"id": "createaddition:creative_energy",
+		"display_name": "Creative Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:diamond_grit": {
+		"id": "createaddition:diamond_grit",
+		"display_name": "Diamond Grit",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:dusts",
+			"supplementaries:hourglass_dusts",
+			"forge:dusts/diamond"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:diamond_grit_sandpaper": {
+		"id": "createaddition:diamond_grit_sandpaper",
+		"display_name": "Diamond Grit Sandpaper",
+		"max_stack_size": 1,
+		"tags": [
+			"create:sandpaper"
+		],
+		"properties": {
+			"max_damage": 8,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:digital_adapter": {
+		"id": "createaddition:digital_adapter",
+		"display_name": "Digital Adapter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:electric_motor": {
+		"id": "createaddition:electric_motor",
+		"display_name": "Electric Motor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:electrum_amulet": {
+		"id": "createaddition:electrum_amulet",
+		"display_name": "Pale Gold Amulet",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:electrum_block": {
+		"id": "createaddition:electrum_block",
+		"display_name": "Electrum Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/electrum",
+			"forge:storage_blocks"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:electrum_ingot": {
+		"id": "createaddition:electrum_ingot",
+		"display_name": "Electrum Ingot",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:ingots/electrum",
+			"minecraft:beacon_payment_items",
+			"forge:ingots",
+			"balm:ingots"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:electrum_nugget": {
+		"id": "createaddition:electrum_nugget",
+		"display_name": "Electrum Nugget",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets",
+			"forge:nuggets/electrum",
+			"balm:nuggets"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:electrum_rod": {
+		"id": "createaddition:electrum_rod",
+		"display_name": "Electrum Rod",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rods",
+			"forge:rods/electrum",
+			"forge:rods/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:electrum_sheet": {
+		"id": "createaddition:electrum_sheet",
+		"display_name": "Electrum Sheet",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:plates",
+			"forge:plates/electrum"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:electrum_spool": {
+		"id": "createaddition:electrum_spool",
+		"display_name": "Electrum Spool",
+		"max_stack_size": 64,
+		"tags": [
+			"createaddition:spools"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:electrum_wire": {
+		"id": "createaddition:electrum_wire",
+		"display_name": "Electrum Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires/electrum",
+			"forge:wires",
+			"forge:wires/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:festive_spool": {
+		"id": "createaddition:festive_spool",
+		"display_name": "Copper Spool with Festive Lights",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:gold_rod": {
+		"id": "createaddition:gold_rod",
+		"display_name": "Gold Rod",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rods/gold",
+			"forge:rods",
+			"forge:rods/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:gold_spool": {
+		"id": "createaddition:gold_spool",
+		"display_name": "Gold Spool",
+		"max_stack_size": 64,
+		"tags": [
+			"createaddition:spools"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:gold_wire": {
+		"id": "createaddition:gold_wire",
+		"display_name": "Gold Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires/gold",
+			"forge:wires",
+			"forge:wires/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:honey_cake": {
+		"id": "createaddition:honey_cake",
+		"display_name": "Honey Cake",
+		"max_stack_size": 64,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:iron_rod": {
+		"id": "createaddition:iron_rod",
+		"display_name": "Iron Rod",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rods/all_metal",
+			"ad_astra:iron_rods",
+			"forge:rods",
+			"forge:rods/iron"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:iron_wire": {
+		"id": "createaddition:iron_wire",
+		"display_name": "Iron Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires/iron",
+			"forge:wires",
+			"forge:wires/all_metal"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:large_connector": {
+		"id": "createaddition:large_connector",
+		"display_name": "Large Connector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:modular_accumulator": {
+		"id": "createaddition:modular_accumulator",
+		"display_name": "Accumulator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:portable_energy_interface": {
+		"id": "createaddition:portable_energy_interface",
+		"display_name": "Portable Energy Interface",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:redstone_relay": {
+		"id": "createaddition:redstone_relay",
+		"display_name": "Redstone Relay",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:rolling_mill": {
+		"id": "createaddition:rolling_mill",
+		"display_name": "Rolling Mill",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:seed_oil_bucket": {
+		"id": "createaddition:seed_oil_bucket",
+		"display_name": "Bucket of Seed Oil",
+		"max_stack_size": 1,
+		"tags": [
+			"create:upright_on_belt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"createaddition:small_light_connector": {
+		"id": "createaddition:small_light_connector",
+		"display_name": "Small Connector With Light",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:spool": {
+		"id": "createaddition:spool",
+		"display_name": "Empty Spool",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:straw": {
+		"id": "createaddition:straw",
+		"display_name": "Straw",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:tesla_coil": {
+		"id": "createaddition:tesla_coil",
+		"display_name": "Tesla Coil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"createaddition:zinc_sheet": {
+		"id": "createaddition:zinc_sheet",
+		"display_name": "Zinc Sheet",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:plates",
+			"forge:plates/zinc"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"maophone_trial:charging_station": {
+		"id": "maophone_trial:charging_station",
+		"display_name": "Charging Station",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

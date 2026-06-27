@@ -1,0 +1,121 @@
+{
+	"camera:image_frame": {
+		"id": "camera:image_frame",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "camera:image_frame",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:leather"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			},
+			{
+				"tag": "forge:rods/wooden"
+			}
+		]
+	},
+	"camera:image_cloning": {
+		"id": "camera:image_cloning",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "camera:image",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "camera:image"
+			},
+			{
+				"tag": "camera:image_paper"
+			}
+		]
+	},
+	"camera:camera": {
+		"id": "camera:camera",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "camera:camera",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:stone_button"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:glass_panes/colorless"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"camera:album": {
+		"id": "camera:album",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "camera:album",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:leather"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	}
+}

@@ -1,0 +1,23 @@
+{
+	"blocks": {
+		"car:drivable_blocks": [
+			"car:asphalt",
+			"car:asphalt_slab",
+			"car:asphalt_slope",
+			"car:asphalt_slope_flat_upper",
+			"car:asphalt_slope_flat_lower"
+		]
+	},
+	"fluids": {
+		"car:gas_station": [
+			"car:bio_diesel"
+		],
+		"car:generator": [
+			"car:bio_diesel"
+		],
+		"car:blinding": [
+			"car:methanol",
+			"car:methanol_flowing"
+		]
+	}
+}

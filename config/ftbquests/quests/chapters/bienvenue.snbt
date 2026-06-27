@@ -1,0 +1,1389 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "bienvenue"
+	group: ""
+	icon: "minecraft:book"
+	id: "2001000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Welcome to §6Skyzer: Adventures Beyond§r."
+				""
+				"You have discovered the ruins of a lost ancient civilization —"
+				"one that mastered both §aprimordial natural magic§r and §bhighly advanced technology§r."
+				""
+				"Your quest: §eRessurect this lost civilization§r by reclaiming its two fundamental pillars."
+				""
+				"§7The journey of a thousand dimensions begins with a single block."
+			]
+			icon: "minecraft:nether_star"
+			id: "3001000000000001"
+			rewards: [
+				{
+					id: "5001000000000001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 5
+					id: "5001000000000002"
+					item: "minecraft:bread"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 3.0d
+			tasks: [{
+				id: "4001000000000001"
+				item: "minecraft:grass_block"
+				type: "item"
+			}]
+			title: "§6✦ Welcome to Skyzer!"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"The ancient civilization that once ruled these lands built wonders"
+				"unlike anything seen in your world."
+				""
+				"Their cities rose into the clouds. Their machines moved mountains."
+				"Their mages grew forests overnight and tamed the elements themselves."
+				""
+				"Then they vanished. Their cities crumbled. Their knowledge was lost."
+				"All that remains are scattered ruins — and you."
+			]
+			id: "3001000000000002"
+			rewards: [{
+				id: "5001000000000003"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4001000000000002"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "The Lost Civilization"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"The ancient civilization was built on two great pillars:"
+				""
+				"§a✦ Natural Magic§r — the art of growing mana, cultivating magical plants,"
+				"and bending the forces of nature. Botania is the key to this pillar."
+				""
+				"§b✦ Advanced Technology§r — mechanical automation, energy generation,"
+				"and industrial production. Create and Mekanism are the keys to this pillar."
+				""
+				"You must master both to ressurect what was lost."
+			]
+			id: "3001000000000003"
+			rewards: [{
+				id: "5001000000000004"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4001000000000003"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "The Two Pillars"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"Wood is the foundation of everything."
+				""
+				"Punch a tree with your bare hands to gather logs."
+				"A single oak tree gives you enough wood to begin crafting."
+				""
+				"You'll need wood for crafting tables, tools, and your first shelter —"
+				"don't stop at 4 logs. Get at least 16 to start comfortably."
+			]
+			id: "3001000000000004"
+			rewards: [
+				{
+					count: 16
+					id: "5001000000000005"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "5001000000000006"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4001000000000004"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			title: "First Wood"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000004"]
+			description: [
+				"The Crafting Table opens the crafting grid to 3×3."
+				""
+				"Every recipe in Skyzer that isn't made in a 2×2 grid"
+				"requires a Crafting Table."
+				""
+				"Place one and open it — from here, everything is possible."
+			]
+			id: "3001000000000005"
+			rewards: [{
+				id: "5001000000000007"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4001000000000005"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "Crafting Table"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000005"]
+			description: [
+				"The Furnace converts raw materials into usable resources."
+				""
+				"Smelt ores into ingots, cook raw meat into food,"
+				"and process stone into smooth stone for stronger builds."
+				""
+				"Fuel it with any wood, coal, or charcoal. Coal is the most efficient."
+			]
+			id: "3001000000000006"
+			rewards: [{
+				id: "5001000000000008"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4001000000000006"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			title: "First Furnace"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3001000000000005"]
+			description: [
+				"A Stone Pickaxe mines significantly faster than a wooden one"
+				"and is required to mine iron and coal ore."
+				""
+				"Mine cobblestone from any cave or hillside — 3 pieces is all you need."
+				"Stone tools last longer and give you your first real mining capability."
+			]
+			id: "3001000000000007"
+			rewards: [
+				{
+					count: 4
+					id: "5001000000000009"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "500100000000000A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "4001000000000007"
+				item: {
+					Count: 1
+					id: "minecraft:stone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Stone Tools"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3001000000000005"]
+			description: [
+				"A Bed lets you skip the night and set your spawn point."
+				""
+				"Kill 3 sheep for wool, collect any 3 planks, and you're set."
+				"Always sleep on the first night — the creatures that spawn in Skyzer"
+				"are much more dangerous than in vanilla Minecraft."
+			]
+			id: "3001000000000008"
+			rewards: [{
+				id: "500100000000000B"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4001000000000008"
+				item: "minecraft:white_bed"
+				type: "item"
+			}]
+			title: "Your First Shelter"
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3001000000000006"]
+			description: [
+				"Cooked food restores far more hunger and saturation than raw food."
+				""
+				"Kill a cow or pig, place the raw meat in a furnace,"
+				"and cook it for a proper meal."
+				""
+				"In Skyzer, keeping your hunger bar full is critical — it affects"
+				"your regeneration rate and your ability to sprint in combat."
+			]
+			id: "3001000000000009"
+			rewards: [
+				{
+					count: 8
+					id: "500100000000000C"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "500100000000000D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "4001000000000009"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			title: "First Meal"
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3001000000000005"]
+			description: [
+				"Torches are your most important early-game item."
+				""
+				"They illuminate caves and bases, preventing hostile mob spawns indoors."
+				"Without torches, your base will spawn zombies and skeletons at night."
+				""
+				"Craft 32 torches early — you'll go through them quickly mining."
+			]
+			id: "300100000000000A"
+			rewards: [{
+				id: "500100000000000E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 32L
+				id: "400100000000000A"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "Light the Darkness"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000007"]
+			description: [
+				"A Stone Sword deals more damage than your fists and lasts much longer."
+				""
+				"Always carry a sword. The first night in Skyzer brings enhanced mobs"
+				"from Apotheosis and Scaling Health — they hit harder than vanilla."
+				""
+				"Craft your sword before sunset on day 1."
+			]
+			id: "300100000000000B"
+			rewards: [{
+				id: "500100000000000F"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400100000000000B"
+				item: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "First Sword"
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["300100000000000B"]
+			description: [
+				"A Shield is essential in Skyzer — enemies are buffed by Apotheosis"
+				"and many have modifiers that make them deadlier than vanilla."
+				""
+				"Right-click to raise your shield and block incoming attacks."
+				"Perfect timing against a Creeper actually stuns it and prevents the explosion."
+			]
+			id: "300100000000000C"
+			rewards: [
+				{
+					id: "5001000000000010"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5001000000000011"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400100000000000C"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Shield Up"
+			x: 16.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3001000000000009"]
+			description: [
+				"Iron is the backbone of early-game progression."
+				""
+				"Mine between Y=0 and Y=64 for iron ore."
+				"You'll need a lot of it — iron is used in tools, armor, machines,"
+				"and hundreds of crafting recipes throughout the game."
+				""
+				"A good first session underground should yield at least 32 iron ingots."
+			]
+			id: "300100000000000D"
+			rewards: [
+				{
+					count: 16
+					id: "5001000000000012"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "5001000000000013"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "400100000000000D"
+				item: "minecraft:iron_ore"
+				type: "item"
+			}]
+			title: "The Iron Age"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300100000000000D"]
+			description: [
+				"Smelt your iron ore in the Furnace to get Iron Ingots."
+				""
+				"Iron Ingots unlock iron tools, iron armor, minecarts, iron doors,"
+				"and are the primary crafting material for dozens of early-game recipes."
+				""
+				"Aim to always have a stack of ingots in your inventory."
+			]
+			id: "300100000000000E"
+			rewards: [
+				{
+					count: 8
+					id: "5001000000000014"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "5001000000000015"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "400100000000000E"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "Iron Smelting"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300100000000000E"]
+			description: [
+				"An Iron Pickaxe is required to mine gold, diamond, redstone, and lapis lazuli."
+				""
+				"It also mines stone significantly faster than a stone pickaxe."
+				"Upgrade to iron tools as soon as you have enough ingots —"
+				"the efficiency gain makes mining much more enjoyable."
+			]
+			id: "300100000000000F"
+			rewards: [{
+				id: "5001000000000016"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400100000000000F"
+				item: {
+					Count: 1
+					id: "minecraft:iron_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Iron Pickaxe"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300100000000000E"]
+			description: [
+				"Iron Armor is a major defensive upgrade from no armor."
+				""
+				"A full iron set significantly reduces damage from most early-game threats."
+				"Combined with a Shield, you can survive most encounters you'll face"
+				"in the first few days of Skyzer."
+				""
+				"Craft all four pieces before exploring far from your base."
+			]
+			id: "3001000000000010"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5001000000000017"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5001000000000018"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4001000000000010"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4001000000000011"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4001000000000012"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4001000000000013"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Iron Armor"
+			x: 24.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"JourneyMap is an always-on minimap and world map that records"
+				"every area you've explored."
+				""
+				"Press [J] to open the full world map."
+				"Add waypoints to mark important locations: your base, villages, rare structures."
+				""
+				"In Skyzer's vast world with continents and exotic biomes, the map is essential."
+			]
+			id: "3001000000000011"
+			rewards: [{
+				id: "5001000000000019"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4001000000000014"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "World Map"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3001000000000011"]
+			description: [
+				"Waystones are teleportation stones that let you fast-travel between locations."
+				""
+				"Each waystone has a unique name and can be activated by right-clicking it."
+				"Once activated, you can teleport back to any previously visited waystone for free."
+				""
+				"Place one near your base immediately — it becomes your home teleport point."
+			]
+			id: "3001000000000012"
+			rewards: [
+				{
+					id: "500100000000001A"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "500100000000001B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4001000000000015"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Waystone"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3001000000000012"]
+			description: [
+				"The more waystones you activate, the better your fast-travel network."
+				""
+				"Waystones can be found at villages, outposts, and some generated structures."
+				"Activate every waystone you find while exploring — it costs nothing"
+				"and gives you a permanent fast-travel point."
+				""
+				"Place your second waystone at an important resource location."
+			]
+			id: "3001000000000013"
+			rewards: [
+				{
+					id: "500100000000001C"
+					item: "waystones:waystone"
+					type: "item"
+				}
+				{
+					id: "500100000000001D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "4001000000000016"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Waystone Network"
+			x: 8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"Jade provides detailed information about any block or entity you look at."
+				""
+				"Simply look at a block or mob — Jade displays its name, mod source,"
+				"and useful metadata like chest contents, furnace progress, or mob HP."
+				""
+				"It's an essential quality-of-life mod for understanding the world around you."
+			]
+			id: "3001000000000014"
+			rewards: [{
+				id: "500100000000001E"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4001000000000017"
+				item: "minecraft:spyglass"
+				type: "item"
+			}]
+			title: "Jade Info"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300100000000000E"]
+			description: [
+				"Sophisticated Backpacks give you expandable portable storage."
+				""
+				"A Basic Backpack adds a 3×3 grid of extra inventory space."
+				"Upgrade it with Copper, Iron, Gold, Diamond, or Netherite upgrades"
+				"for more slots."
+				""
+				"Install upgrade modules: Auto-Pickup, Smelting, Restocking, and more."
+			]
+			id: "3001000000000015"
+			rewards: [
+				{
+					id: "500100000000001F"
+					item: "sophisticatedbackpacks:backpack"
+					type: "item"
+				}
+				{
+					id: "5001000000000020"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4001000000000018"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Sophisticated Backpack"
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["300100000000000F"]
+			description: [
+				"Diamonds are found at Y=-58 to Y=-64 (deep below bedrock level)."
+				""
+				"In Skyzer with modded generation, diamonds may be slightly rarer —"
+				"but Create and Mekanism's Digital Miner will solve that problem later."
+				""
+				"For now, branch mine at Y=-58 or find them in deep caves."
+				"Every diamond counts — don't waste them on tools if swords are the priority."
+			]
+			id: "3001000000000016"
+			rewards: [
+				{
+					count: 2
+					id: "5001000000000021"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "5001000000000022"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 3L
+				id: "4001000000000019"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "§bDiamond!"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000016"]
+			description: [
+				"The Diamond Pickaxe is the best vanilla pickaxe for mining."
+				""
+				"It's required to mine Obsidian (for your Nether Portal) and Ancient Debris."
+				"Enchant it with Efficiency V and Fortune III to maximize your mining yield."
+				""
+				"With a Diamond Pickaxe, no resource in the overworld is out of reach."
+			]
+			id: "3001000000000017"
+			rewards: [{
+				id: "5001000000000023"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400100000000001A"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Diamond Pickaxe"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000016"]
+			description: [
+				"A Diamond Sword is a major damage upgrade from Iron."
+				""
+				"Combined with Apotheosis enchantments, a Diamond Sword becomes one"
+				"of the most powerful early-game weapons in Skyzer."
+				""
+				"Craft one as soon as you have 2 diamonds — it's worth prioritizing."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000018"
+			optional: true
+			rewards: [{
+				id: "5001000000000024"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400100000000001B"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Diamond Sword"
+			x: 32.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3001000000000017"]
+			description: [
+				"The Nether is your gateway to the next stage of progression."
+				""
+				"Mine 10 blocks of Obsidian with your Diamond Pickaxe (you need the tool)"
+				"and build a 4-wide by 5-tall frame."
+				"Light it with Flint and Steel."
+				""
+				"Warning: The Nether in Skyzer has enhanced mobs from Apotheosis."
+				"Go in armored and prepared."
+			]
+			id: "3001000000000019"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5001000000000025"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5001000000000026"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "400100000000001C"
+				item: {
+					Count: 1
+					id: "minecraft:flint_and_steel"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Gateway to the Nether"
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3001000000000005"]
+			description: [
+				"Dungeons, Strongholds, Mineshafts, Temples, Villages —"
+				"the world of Skyzer is full of structures to explore."
+				""
+				"Yung's Better structures mod revamps every vanilla structure."
+				"Dungeons Arise adds massive new palaces, castles, and ruins."
+				""
+				"Find your first dungeon and claim its loot. Check the chest for rare drops!"
+			]
+			id: "300100000000001A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5001000000000027"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5001000000000028"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400100000000001D"
+				item: "minecraft:bone"
+				type: "item"
+			}]
+			title: "Dungeon Explorer"
+			x: 4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300100000000001A"]
+			description: [
+				"Villages in Skyzer are revamped by Better Village and Guard Villagers."
+				""
+				"Villages now have guards that protect villagers from hostile mobs."
+				"Trade with villagers for rare enchantment books, tools, and resources."
+				""
+				"Locate the librarian — they sell enchantment books that might include"
+				"rare Apotheosis enchantments unavailable elsewhere."
+			]
+			id: "300100000000001B"
+			rewards: [
+				{
+					count: 10
+					id: "5001000000000029"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "500100000000002A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400100000000001E"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "Village Found"
+			x: 8.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300100000000001B"]
+			description: [
+				"Dungeons Arise adds massive multi-floor structures across the world —"
+				"Abandoned Cities, Infested Temples, Warlord's Towers, and more."
+				""
+				"These structures contain rare loot not found anywhere else:"
+				"enchanted gear, unique weapons, Boss Spawners, and lore scrolls."
+				""
+				"When you see a structure on the horizon that looks different — explore it."
+			]
+			id: "300100000000001C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500100000000002B"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500100000000002C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400100000000001F"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Ancient Ruins Found"
+			x: 12.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300100000000000E"]
+			description: [
+				"A Bow lets you fight enemies from a safe distance."
+				""
+				"Craft a Bow and stock up on Arrows."
+				"In Skyzer, ranged combat is often safer than melee — especially against"
+				"Apotheosis affix mobs that have dangerous close-range modifiers."
+				""
+				"An Infinity-enchanted bow (from Apotheosis) never runs out of arrows."
+			]
+			id: "300100000000001D"
+			rewards: [
+				{
+					count: 64
+					id: "500100000000002D"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "500100000000002E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4001000000000020"
+				item: {
+					Count: 1
+					id: "minecraft:bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Ranged Combat"
+			x: 20.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3001000000000010"]
+			description: [
+				"Your first enchantment is a major milestone."
+				""
+				"Build an Enchanting Table with 4 Obsidian, 2 Diamonds, and 1 Book."
+				"Surround it with Bookshelves for higher-level enchantments."
+				""
+				"In Skyzer with Apotheosis, the enchanting system goes far beyond vanilla."
+				"Even a basic enchant on your iron sword is a meaningful boost."
+			]
+			id: "300100000000001E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500100000000002F"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5001000000000030"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4001000000000021"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "First Enchantment"
+			x: 28.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3001000000000017"]
+			description: [
+				"A Shield blocks melee attacks, arrow shots, and some projectiles entirely."
+				""
+				"Craft one from 1 Iron Ingot + 6 Wood Planks."
+				"Right-click to raise it — you stop most attacks while the shield is up."
+				""
+				"An enchanted shield (Unbreaking III) is one of the best defensive items in Skyzer."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000021"
+			optional: true
+			rewards: [
+				{
+					id: "5001000000000034"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5001000000000035"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4001000000000024"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Shield Up!"
+			x: 36.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3001000000000019"]
+			description: [
+				"The Brewing Stand is your gateway to potions — permanent combat upgrades."
+				""
+				"Craft it from 1 Blaze Rod + 3 Cobblestone."
+				"You'll need Blaze Powder (from the Nether) to power it."
+				""
+				"First potions to brew: Awkward (Nether Wart) + Water Breathing, Fire Resistance, Strength."
+			]
+			id: "3001000000000022"
+			rewards: [
+				{
+					id: "5001000000000036"
+					item: "minecraft:brewing_stand"
+					type: "item"
+				}
+				{
+					id: "5001000000000037"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4001000000000025"
+				item: "minecraft:brewing_stand"
+				type: "item"
+			}]
+			title: "Brewing Stand"
+			x: 40.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3001000000000022"]
+			description: [
+				"Fire Resistance is the most important potion for Nether exploration."
+				""
+				"Brew: Nether Wart (Awkward Potion) + Magma Cream = 3 minutes of Fire Resistance."
+				"You become immune to lava and fire — essential for exploring Nether terrain safely."
+				""
+				"In Skyzer, Apotheosis Blaze variants may push you into lava. This potion saves your run."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000023"
+			optional: true
+			rewards: [{
+				id: "5001000000000038"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4001000000000026"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Fire Resistance Potion"
+			x: 44.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"Fishing provides a reliable source of food and rare loot."
+				""
+				"Craft a Fishing Rod from 3 Sticks + 2 String."
+				"Wait for the bobber to dip, then reel it in."
+				""
+				"Enchant with Luck of the Sea III to catch treasure: saddles, enchanted books, name tags."
+				"In Skyzer, fishing spots near ocean biomes yield higher-tier drops."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000024"
+			optional: true
+			rewards: [
+				{
+					id: "5001000000000039"
+					item: {
+						Count: 1
+						id: "minecraft:fishing_rod"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "500100000000003A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4001000000000027"
+				item: {
+					Count: 1
+					id: "minecraft:fishing_rod"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "First Fishing Rod"
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3001000000000016"]
+			description: [
+				"The Smithing Table is needed to upgrade Diamond gear to Netherite."
+				""
+				"Craft it from 2 Iron Ingots + 4 Wood Planks."
+				"Place it and combine Diamond gear + Netherite Ingot + Smithing Template for Netherite gear."
+				""
+				"Netherite items float in lava and are stronger and more durable than Diamond."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000025"
+			optional: true
+			rewards: [{
+				id: "500100000000003B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4001000000000028"
+				item: "minecraft:smithing_table"
+				type: "item"
+			}]
+			title: "Smithing Table"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3001000000000025"]
+			description: [
+				"The Anvil lets you repair, rename, and enchant items using enchanted books."
+				""
+				"Combine two damaged items to repair them while preserving enchantments."
+				"Add an enchantment book to an item to apply the enchantment directly."
+				""
+				"Anvils in Skyzer are used heavily with Apotheosis — it adds dozens of new enchantments."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000026"
+			optional: true
+			rewards: [{
+				id: "500100000000003C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4001000000000029"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "Anvil"
+			x: 20.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"Wool is used for beds, carpets, and decoration — and the sheep provide String for bows."
+				""
+				"Shear a sheep with Shears for 1-3 blocks of Wool without killing it."
+				"The sheep will regrow its wool if it eats grass — a renewable resource."
+				""
+				"Collect 4 colors of wool to make a bed: a critical item for resetting your spawn point."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000027"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "500100000000003D"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					id: "500100000000003E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400100000000002A"
+				item: {
+					Count: 1
+					id: "minecraft:shears"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Shear a Sheep"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3001000000000001"]
+			description: [
+				"Waystones let you teleport between activated locations instantly."
+				""
+				"Right-click a Waystone to activate it (sets your spawn and registers the waypoint)."
+				"Craft a Warp Stone to teleport to any registered Waystone from anywhere."
+				""
+				"Build a Waystone network between your bases to eliminate travel time."
+				"JourneyMap shows waystone locations on your minimap automatically."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3001000000000028"
+			optional: true
+			rewards: [{
+				id: "500100000000003F"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400100000000002B"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "First Waystone"
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			dependencies: [
+				"3001000000000002"
+				"3001000000000003"
+			]
+			description: [
+				"Act 1 — The Magic Awakening:"
+				"Botania grows mana, Mystical Agriculture farms resources, Apotheosis enhances combat."
+				""
+				"Act 2 — The Technology Revolution:"
+				"Create automates everything, Mekanism generates massive energy, factories rise."
+				""
+				"Act 3 — The Supreme Fusion:"
+				"Magic + Technology merge, megastructures are built, and space becomes accessible."
+				""
+				"Your journey follows all three acts. The ancient civilization's legacy awaits."
+			]
+			id: "300100000000001F"
+			rewards: [{
+				id: "5001000000000031"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4001000000000022"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "The Three Acts"
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3001000000000019"
+				"300100000000001C"
+			]
+			description: [
+				"You've crossed the early-game threshold."
+				""
+				"Diamond tools in hand, the Nether behind you, ancient ruins plundered —"
+				"you're ready to begin the real journey of Skyzer."
+				""
+				"Two paths await you:"
+				"§a✦ Natural Magic§r → Start with Botania"
+				"§b✦ Technology§r → Start with Create"
+				""
+				"You don't have to choose — pursue both simultaneously!"
+			]
+			icon: "minecraft:nether_star"
+			id: "3001000000000020"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5001000000000032"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5001000000000033"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4001000000000023"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "§6Ready for Everything"
+			x: 40.0d
+			y: 0.0d
+		}
+	]
+	title: "§6✦ Welcome to Skyzer"
+}

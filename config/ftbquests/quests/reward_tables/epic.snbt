@@ -1,0 +1,112 @@
+{
+	icon: "minecraft:nether_star"
+	id: "0A00000000000004"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ count: 2, item: "minecraft:netherite_ingot", random_bonus: 2, weight: 8.0f }
+		{ count: 2, item: "minecraft:ancient_debris", random_bonus: 2, weight: 5.0f }
+		{ count: 2, item: "minecraft:diamond_block", random_bonus: 2, weight: 8.0f }
+		{ count: 2, item: "minecraft:emerald_block", weight: 5.0f }
+		{ count: 4, item: "mysticalagriculture:supremium_essence", weight: 5.0f }
+		{ count: 4, item: "botania:terrasteel_ingot", random_bonus: 4, weight: 8.0f }
+		{ count: 2, item: "botania:gaia_ingot", random_bonus: 2, weight: 5.0f }
+		{ count: 4, item: "botania:dragonstone", random_bonus: 4, weight: 5.0f }
+		{ count: 4, item: "botania:elementium_ingot", random_bonus: 4, weight: 8.0f }
+		{ count: 2, item: "mekanism:alloy_atomic", weight: 4.0f }
+		{ item: "mekanism:elite_tier_installer", weight: 3.0f }
+		{ item: "mekanism:ultimate_tier_installer", weight: 2.0f }
+		{ count: 4, item: "mekanism:upgrade_speed", weight: 5.0f }
+		{ item: "create:creative_motor" }
+		{ count: 8, item: "apotheosis:gem_dust", random_bonus: 8, weight: 10.0f }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:sharpness"
+						lvl: 5s
+					}]
+				}
+			}
+			weight: 5.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:protection"
+						lvl: 4s
+					}]
+				}
+			}
+			weight: 5.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:mending"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 8.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:fortune"
+						lvl: 3s
+					}]
+				}
+			}
+			weight: 6.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:looting"
+						lvl: 3s
+					}]
+				}
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			item: {
+				Count: 1
+				id: "waystones:warp_stone"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 5.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "constructionwand:diamond_wand"
+				tag: {
+					Damage: 0
+					wand_options: { }
+				}
+			}
+			weight: 3.0f
+		}
+	]
+	title: "Epic Loot"
+	use_title: true
+}

@@ -1,0 +1,111 @@
+{
+	"structure_gel:blue_gel": {
+		"id": "structure_gel:blue_gel",
+		"display_name": "Blue Gel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:cyan_gel": {
+		"id": "structure_gel:cyan_gel",
+		"display_name": "Cyan Gel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:data_handler": {
+		"id": "structure_gel:data_handler",
+		"display_name": "Data Handler",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wither_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:dynamic_spawner": {
+		"id": "structure_gel:dynamic_spawner",
+		"display_name": "Dynamic Spawner",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"minecraft:features_cannot_replace",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:green_gel": {
+		"id": "structure_gel:green_gel",
+		"display_name": "Green Gel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:orange_gel": {
+		"id": "structure_gel:orange_gel",
+		"display_name": "Orange Gel",
+		"max_stack_size": 50,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:red_gel": {
+		"id": "structure_gel:red_gel",
+		"display_name": "Red Gel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"structure_gel:yellow_gel": {
+		"id": "structure_gel:yellow_gel",
+		"display_name": "Yellow Gel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

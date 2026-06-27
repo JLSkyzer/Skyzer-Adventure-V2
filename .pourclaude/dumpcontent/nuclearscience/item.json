@@ -1,0 +1,1124 @@
+{
+	"nuclearscience:actinium225": {
+		"id": "nuclearscience:actinium225",
+		"display_name": "Actinium-225",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/actinium225"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:actiniumoxide": {
+		"id": "nuclearscience:actiniumoxide",
+		"display_name": "Actinium Trioxide",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:oxide/actinium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:antidote": {
+		"id": "nuclearscience:antidote",
+		"display_name": "Antidote",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cures_radiation"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:atomicassembler": {
+		"id": "nuclearscience:atomicassembler",
+		"display_name": "Atomic Assembler",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:canisterlead": {
+		"id": "nuclearscience:canisterlead",
+		"display_name": "Lead-Lined Canister",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:cellantimatterlarge": {
+		"id": "nuclearscience:cellantimatterlarge",
+		"display_name": "Anti-Matter Cell (4 g)",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/anti_matter_large"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:cellantimattersmall": {
+		"id": "nuclearscience:cellantimattersmall",
+		"display_name": "Anti-Matter Cell (500 mg)",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/anti_matter_small"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:cellantimatterverylarge": {
+		"id": "nuclearscience:cellantimatterverylarge",
+		"display_name": "Anti-Matter Cell (12 g)",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/anti_matter_very_large"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:celldarkmatter": {
+		"id": "nuclearscience:celldarkmatter",
+		"display_name": "Dark Matter Cell",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:cells/dark_matter"
+		],
+		"properties": {
+			"max_damage": 12,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:celldeuterium": {
+		"id": "nuclearscience:celldeuterium",
+		"display_name": "Deuterium Cell",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/deuterium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:cellelectromagnetic": {
+		"id": "nuclearscience:cellelectromagnetic",
+		"display_name": "Electromagnetic Cell",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:cellempty": {
+		"id": "nuclearscience:cellempty",
+		"display_name": "Empty Cell",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/empty"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:cellheavywater": {
+		"id": "nuclearscience:cellheavywater",
+		"display_name": "Heavy Water Cell",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/heavywater"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:celltritium": {
+		"id": "nuclearscience:celltritium",
+		"display_name": "Tritium Cell",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cells/tritium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:chemicalextractor": {
+		"id": "nuclearscience:chemicalextractor",
+		"display_name": "Chemical Extractor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:chunkloader": {
+		"id": "nuclearscience:chunkloader",
+		"display_name": "Chunkloader",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:cloudchamber": {
+		"id": "nuclearscience:cloudchamber",
+		"display_name": "Cloud Chamber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:controlrodmodule": {
+		"id": "nuclearscience:controlrodmodule",
+		"display_name": "Control Rod Module",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:electromagnet": {
+		"id": "nuclearscience:electromagnet",
+		"display_name": "Electromagnet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:electromagneticbooster": {
+		"id": "nuclearscience:electromagneticbooster",
+		"display_name": "Electromagnetic Booster",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:electromagneticdiode": {
+		"id": "nuclearscience:electromagneticdiode",
+		"display_name": "Electromagnetic Diode",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:electromagneticgateway": {
+		"id": "nuclearscience:electromagneticgateway",
+		"display_name": "Electromagnetic Gateway",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:electromagneticglass": {
+		"id": "nuclearscience:electromagneticglass",
+		"display_name": "Electromagnetic Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:electromagneticswitch": {
+		"id": "nuclearscience:electromagneticswitch",
+		"display_name": "Electromagnetic Switch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:falloutscrubber": {
+		"id": "nuclearscience:falloutscrubber",
+		"display_name": "Fallout Scrubber",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fissiledust": {
+		"id": "nuclearscience:fissiledust",
+		"display_name": "Fissile Dust",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:dusts/fissile"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fissilesalt": {
+		"id": "nuclearscience:fissilesalt",
+		"display_name": "Fissile Salt",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:salts/fissile"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:fissioncontrolrod": {
+		"id": "nuclearscience:fissioncontrolrod",
+		"display_name": "Fission Control Rod",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fissioninterface": {
+		"id": "nuclearscience:fissioninterface",
+		"display_name": "Fission Interface",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fissionreactorcore": {
+		"id": "nuclearscience:fissionreactorcore",
+		"display_name": "Fission Reactor Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:flinak": {
+		"id": "nuclearscience:flinak",
+		"display_name": "FLiNaK Salt",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/flinak"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:freezeplug": {
+		"id": "nuclearscience:freezeplug",
+		"display_name": "MSR Freeze Plug",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:frequencycard": {
+		"id": "nuclearscience:frequencycard",
+		"display_name": "Frequency Card",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fuelheuo2": {
+		"id": "nuclearscience:fuelheuo2",
+		"display_name": "Highly Enriched Fuel Rod",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:fuel_rods/leuo2"
+		],
+		"properties": {
+			"max_damage": 24000,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fuelleuo2": {
+		"id": "nuclearscience:fuelleuo2",
+		"display_name": "Enriched Fuel Rod",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:fuel_rods/heuo2"
+		],
+		"properties": {
+			"max_damage": 26000,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fuelplutonium": {
+		"id": "nuclearscience:fuelplutonium",
+		"display_name": "Plutonium Fuel Rod",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:fuel_rods/plutonium"
+		],
+		"properties": {
+			"max_damage": 120000,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fuelreprocessor": {
+		"id": "nuclearscience:fuelreprocessor",
+		"display_name": "Fuel Reprocessor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fuelspent": {
+		"id": "nuclearscience:fuelspent",
+		"display_name": "Spent Fuel Rod",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:fuel_rods/spent"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:fusioninterface": {
+		"id": "nuclearscience:fusioninterface",
+		"display_name": "Fusion Interface",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:fusionreactorcore": {
+		"id": "nuclearscience:fusionreactorcore",
+		"display_name": "Fusion Reactor Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:gascentrifuge": {
+		"id": "nuclearscience:gascentrifuge",
+		"display_name": "Gas Centrifuge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:geigercounter": {
+		"id": "nuclearscience:geigercounter",
+		"display_name": "Geiger Counter",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:hazmatboots": {
+		"id": "nuclearscience:hazmatboots",
+		"display_name": "Hazmat Boots",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 26000,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:hazmathelmet": {
+		"id": "nuclearscience:hazmathelmet",
+		"display_name": "Hazmat Hood",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 26000,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:hazmatlegs": {
+		"id": "nuclearscience:hazmatlegs",
+		"display_name": "Hazmat Leggings",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 26000,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:hazmatplate": {
+		"id": "nuclearscience:hazmatplate",
+		"display_name": "Hazmat Shroud",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 26000,
+			"armor_points": 2,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:heatexchanger": {
+		"id": "nuclearscience:heatexchanger",
+		"display_name": "Heat Exchanger",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:iodinetablet": {
+		"id": "nuclearscience:iodinetablet",
+		"display_name": "Iodine Tablet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:irradiatedblockgrass": {
+		"id": "nuclearscience:irradiatedblockgrass",
+		"display_name": "Irradiated Grass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:irradiatedblockpetrifiedwood": {
+		"id": "nuclearscience:irradiatedblockpetrifiedwood",
+		"display_name": "Petrified Wood",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:irradiatedblocksoil": {
+		"id": "nuclearscience:irradiatedblocksoil",
+		"display_name": "Irradiated Soil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:lifthf4uf4": {
+		"id": "nuclearscience:lifthf4uf4",
+		"display_name": "LiF-ThF4-UF4 Salt",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/lifht4puf3"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:logisticscablebase": {
+		"id": "nuclearscience:logisticscablebase",
+		"display_name": "RL Cable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:logisticscontroller": {
+		"id": "nuclearscience:logisticscontroller",
+		"display_name": "RL Controller",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:meltedreactor": {
+		"id": "nuclearscience:meltedreactor",
+		"display_name": "Melted Reactor Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:moltensaltpipevanadiumsteelceramic": {
+		"id": "nuclearscience:moltensaltpipevanadiumsteelceramic",
+		"display_name": "VS-Ceramic Pipe",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:moltensaltsupplier": {
+		"id": "nuclearscience:moltensaltsupplier",
+		"display_name": "Molten Salt Supplier",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:monitormodule": {
+		"id": "nuclearscience:monitormodule",
+		"display_name": "Monitor Module",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:mscontrolrod": {
+		"id": "nuclearscience:mscontrolrod",
+		"display_name": "MS Control Rod",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:msinterface": {
+		"id": "nuclearscience:msinterface",
+		"display_name": "MS Interface",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:msreactorcore": {
+		"id": "nuclearscience:msreactorcore",
+		"display_name": "MS Reactor Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:msrfuelpreprocessor": {
+		"id": "nuclearscience:msrfuelpreprocessor",
+		"display_name": "MSR Fuel Pre-Processor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:nuclearboiler": {
+		"id": "nuclearscience:nuclearboiler",
+		"display_name": "Nuclear Boiler",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:particleinjector": {
+		"id": "nuclearscience:particleinjector",
+		"display_name": "Particle Injector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:plutonium239": {
+		"id": "nuclearscience:plutonium239",
+		"display_name": "Plutonium-239",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/plutonium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:plutoniumoxide": {
+		"id": "nuclearscience:plutoniumoxide",
+		"display_name": "Plutonium Tetroxide",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:oxide/plutonium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:polonium210": {
+		"id": "nuclearscience:polonium210",
+		"display_name": "Polonium-210",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/polonium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:polonium210chunk": {
+		"id": "nuclearscience:polonium210chunk",
+		"display_name": "Polonium-210 Chunk",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:nuggets/polonium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:quantumcapacitor": {
+		"id": "nuclearscience:quantumcapacitor",
+		"display_name": "Quantum Tunnel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:radiationshieldingbase": {
+		"id": "nuclearscience:radiationshieldingbase",
+		"display_name": "Lead-lined Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:radiationshieldingdoor": {
+		"id": "nuclearscience:radiationshieldingdoor",
+		"display_name": "Lead-lined Door",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:radiationshieldingglass": {
+		"id": "nuclearscience:radiationshieldingglass",
+		"display_name": "Lead-lined Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:radiationshieldingtrapdoor": {
+		"id": "nuclearscience:radiationshieldingtrapdoor",
+		"display_name": "Lead-lined Trapdoor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:radioactiveprocessor": {
+		"id": "nuclearscience:radioactiveprocessor",
+		"display_name": "Radioactive Processor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:radioisotopegenerator": {
+		"id": "nuclearscience:radioisotopegenerator",
+		"display_name": "Radioisotope Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:reinforcedhazmatboots": {
+		"id": "nuclearscience:reinforcedhazmatboots",
+		"display_name": "Reinforced Hazmat Boots",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 130000,
+			"armor_points": 4,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:reinforcedhazmathelmet": {
+		"id": "nuclearscience:reinforcedhazmathelmet",
+		"display_name": "Reinforced Hazmat Hood",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 130000,
+			"armor_points": 4,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:reinforcedhazmatlegs": {
+		"id": "nuclearscience:reinforcedhazmatlegs",
+		"display_name": "Reinforced Hazmat Leggings",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 130000,
+			"armor_points": 4,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:reinforcedhazmatplate": {
+		"id": "nuclearscience:reinforcedhazmatplate",
+		"display_name": "Reinforced Hazmat Shroud",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 130000,
+			"armor_points": 4,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:siren": {
+		"id": "nuclearscience:siren",
+		"display_name": "Siren",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:steamfunnel": {
+		"id": "nuclearscience:steamfunnel",
+		"display_name": "Steam Funnel",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:supplymodule": {
+		"id": "nuclearscience:supplymodule",
+		"display_name": "Supply Module",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:teleporter": {
+		"id": "nuclearscience:teleporter",
+		"display_name": "Teleporter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:thermometermodule": {
+		"id": "nuclearscience:thermometermodule",
+		"display_name": "Thermometer Module",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:thorianitedust": {
+		"id": "nuclearscience:thorianitedust",
+		"display_name": "Thorianite Dust",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:dusts/thorium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:turbine": {
+		"id": "nuclearscience:turbine",
+		"display_name": "Steam Turbine",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"nuclearscience:uranium235": {
+		"id": "nuclearscience:uranium235",
+		"display_name": "Uranium-235",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/uranium235"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:uranium238": {
+		"id": "nuclearscience:uranium238",
+		"display_name": "Uranium-238",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:pellets/uranium238"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"nuclearscience:yellowcake": {
+		"id": "nuclearscience:yellowcake",
+		"display_name": "Yellowcake",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:yellow_cake_uranium"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

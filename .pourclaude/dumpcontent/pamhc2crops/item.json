@@ -1,0 +1,5489 @@
+{
+	"pamhc2crops:agaveitem": {
+		"id": "pamhc2crops:agaveitem",
+		"display_name": "Agave",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vinegar_ingredients",
+			"forge:crops/agave",
+			"forge:vinegar_ingredients/agave",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:agaveseeditem": {
+		"id": "pamhc2crops:agaveseeditem",
+		"display_name": "Agave Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/agave",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:alfalfaitem": {
+		"id": "pamhc2crops:alfalfaitem",
+		"display_name": "Alfalfa",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops",
+			"forge:crops/alfalfa"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:alfalfaseeditem": {
+		"id": "pamhc2crops:alfalfaseeditem",
+		"display_name": "Alfalfa Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/alfalfa",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:aloeitem": {
+		"id": "pamhc2crops:aloeitem",
+		"display_name": "Aloe",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/aloe",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:aloeseeditem": {
+		"id": "pamhc2crops:aloeseeditem",
+		"display_name": "Aloe Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/aloe",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:amaranthitem": {
+		"id": "pamhc2crops:amaranthitem",
+		"display_name": "Amaranth",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:grain/amaranth",
+			"forge:flour_plants",
+			"forge:crops/amaranth",
+			"forge:flour_plants/amaranth",
+			"forge:crops",
+			"forge:grain"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:amaranthseeditem": {
+		"id": "pamhc2crops:amaranthseeditem",
+		"display_name": "Amaranth Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/amaranth",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:aridgarden": {
+		"id": "pamhc2crops:aridgarden",
+		"display_name": "Arid Garden",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:arrowrootitem": {
+		"id": "pamhc2crops:arrowrootitem",
+		"display_name": "Arrowroot",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:flour_plants",
+			"forge:rootvegetables/arrowroot",
+			"forge:crops/arrowroot",
+			"forge:vegetables/arrowroot",
+			"forge:flour_plants/arrowroot"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:arrowrootseeditem": {
+		"id": "pamhc2crops:arrowrootseeditem",
+		"display_name": "Arrowroot Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/arrowroot",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:artichokeitem": {
+		"id": "pamhc2crops:artichokeitem",
+		"display_name": "Artichoke",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/artichoke",
+			"forge:vegetables",
+			"forge:crops",
+			"forge:vegetables/artichoke",
+			"forge:salad_ingredients",
+			"forge:salad_ingredients/artichoke"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:artichokeseeditem": {
+		"id": "pamhc2crops:artichokeseeditem",
+		"display_name": "Artichoke Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/artichoke",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:asparagusitem": {
+		"id": "pamhc2crops:asparagusitem",
+		"display_name": "Asparagus",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:salad_ingredients/asparagus",
+			"forge:crops",
+			"forge:vegetables/asparagus",
+			"forge:salad_ingredients",
+			"forge:crops/asparagus"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:asparagusseeditem": {
+		"id": "pamhc2crops:asparagusseeditem",
+		"display_name": "Asparagus Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/asparagus",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedarrowrootitem": {
+		"id": "pamhc2crops:bakedarrowrootitem",
+		"display_name": "Baked Arrowroot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedcassavaitem": {
+		"id": "pamhc2crops:bakedcassavaitem",
+		"display_name": "Baked Cassava",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedjicamaitem": {
+		"id": "pamhc2crops:bakedjicamaitem",
+		"display_name": "Baked Jicama",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedparsnipitem": {
+		"id": "pamhc2crops:bakedparsnipitem",
+		"display_name": "Baked Parsnip",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedrutabagaitem": {
+		"id": "pamhc2crops:bakedrutabagaitem",
+		"display_name": "Baked Rutabaga",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedsunchokeitem": {
+		"id": "pamhc2crops:bakedsunchokeitem",
+		"display_name": "Baked Sunchoke",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedsweetpotatoitem": {
+		"id": "pamhc2crops:bakedsweetpotatoitem",
+		"display_name": "Baked Sweet Potato",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedtaroitem": {
+		"id": "pamhc2crops:bakedtaroitem",
+		"display_name": "Baked Taro",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedturnipitem": {
+		"id": "pamhc2crops:bakedturnipitem",
+		"display_name": "Baked Turnip",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bakedwaterchestnutitem": {
+		"id": "pamhc2crops:bakedwaterchestnutitem",
+		"display_name": "Baked Water Chestnut",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:cookies"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:barleyitem": {
+		"id": "pamhc2crops:barleyitem",
+		"display_name": "Barley",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:carbs",
+			"forge:crops",
+			"forge:crops/barley",
+			"forge:vinegar_ingredients/barley",
+			"forge:carbs/barley",
+			"forge:grain/barley",
+			"forge:flour_plants/barley",
+			"forge:grain",
+			"forge:flour_plants",
+			"forge:vinegar_ingredients"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:barleyseeditem": {
+		"id": "pamhc2crops:barleyseeditem",
+		"display_name": "Barley Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/barley",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:barrelcactusitem": {
+		"id": "pamhc2crops:barrelcactusitem",
+		"display_name": "Barrel Cactus",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:cactus_plants/barrelcactus",
+			"forge:crops/barrelcactus",
+			"forge:crops",
+			"forge:cactus_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:barrelcactusseeditem": {
+		"id": "pamhc2crops:barrelcactusseeditem",
+		"display_name": "Barrel Cactus Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/barrelcactus",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:beanitem": {
+		"id": "pamhc2crops:beanitem",
+		"display_name": "Bean",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:grain",
+			"forge:flour_plants",
+			"supplementaries:cookies",
+			"forge:flour_plants/bean",
+			"forge:crops",
+			"forge:grain/bean",
+			"forge:crops/bean"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:beanseeditem": {
+		"id": "pamhc2crops:beanseeditem",
+		"display_name": "Bean Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/bean",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bellpepperitem": {
+		"id": "pamhc2crops:bellpepperitem",
+		"display_name": "Bellpepper",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:peppers",
+			"forge:peppers/bellpepper",
+			"forge:vegetables",
+			"forge:crops",
+			"forge:vegetables/bellpepper",
+			"forge:crops/bellpepper"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:bellpepperseeditem": {
+		"id": "pamhc2crops:bellpepperseeditem",
+		"display_name": "Bellpepper Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/bellpepper"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:blackberryitem": {
+		"id": "pamhc2crops:blackberryitem",
+		"display_name": "Blackberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/blackberry",
+			"forge:paper_plants/blackberry",
+			"forge:berries",
+			"forge:paper_plants",
+			"forge:berries/blackberry",
+			"forge:fruits/blackberries",
+			"forge:fruits/blackberry",
+			"forge:crops",
+			"forge:fruits"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:blackberryseeditem": {
+		"id": "pamhc2crops:blackberryseeditem",
+		"display_name": "Blackberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/blackberry",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:blueberryitem": {
+		"id": "pamhc2crops:blueberryitem",
+		"display_name": "Blueberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits/blueberries",
+			"forge:crops",
+			"forge:crops/blueberry",
+			"forge:fruits/blueberry",
+			"forge:fruits",
+			"forge:berries",
+			"forge:berries/blueberry"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:blueberryseeditem": {
+		"id": "pamhc2crops:blueberryseeditem",
+		"display_name": "Blueberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/blueberry",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:bokchoyitem": {
+		"id": "pamhc2crops:bokchoyitem",
+		"display_name": "Bok Choy",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:salad_ingredients",
+			"forge:crops",
+			"forge:salad_ingredients/bokchoy",
+			"forge:crops/bokchoy",
+			"forge:vegetables/bokchoy",
+			"forge:leafyvegetables",
+			"forge:leafyvegetables/bokchoy"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:bokchoyseeditem": {
+		"id": "pamhc2crops:bokchoyseeditem",
+		"display_name": "Bok Choy Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/bokchoy"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:broccoliitem": {
+		"id": "pamhc2crops:broccoliitem",
+		"display_name": "Broccoli",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/broccoli",
+			"forge:salad_ingredients/broccoli",
+			"forge:vegetables",
+			"forge:crops/broccoli",
+			"forge:crops",
+			"forge:salad_ingredients"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:broccoliseeditem": {
+		"id": "pamhc2crops:broccoliseeditem",
+		"display_name": "Broccoli Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/broccoli",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:brusselsproutitem": {
+		"id": "pamhc2crops:brusselsproutitem",
+		"display_name": "Brusselsprout",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:salad_ingredients/brusselsprout",
+			"forge:vegetables/brusselsprout",
+			"forge:vegetables",
+			"forge:crops/brusselsprout",
+			"forge:crops",
+			"forge:salad_ingredients"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:brusselsproutseeditem": {
+		"id": "pamhc2crops:brusselsproutseeditem",
+		"display_name": "Brusselsprout Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/brusselsprout",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cabbageitem": {
+		"id": "pamhc2crops:cabbageitem",
+		"display_name": "Cabbage",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:salad_ingredients/cabbage",
+			"forge:crops/cabbage",
+			"forge:vegetables/cabbage",
+			"forge:salad_ingredients",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:leafyvegetables/cabbage",
+			"forge:leafyvegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cabbageseeditem": {
+		"id": "pamhc2crops:cabbageseeditem",
+		"display_name": "Cabbage Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/cabbage",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cactusfruititem": {
+		"id": "pamhc2crops:cactusfruititem",
+		"display_name": "Cactusfruit",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits",
+			"forge:crops",
+			"forge:fruits/cactusfruit",
+			"forge:fruits/cactus_fruit",
+			"forge:crops/cactusfruit"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cactusfruitseeditem": {
+		"id": "pamhc2crops:cactusfruitseeditem",
+		"display_name": "Cactusfruit Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/cactusfruit",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:calabashitem": {
+		"id": "pamhc2crops:calabashitem",
+		"display_name": "Calabash",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/calabash",
+			"forge:vegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:calabashseeditem": {
+		"id": "pamhc2crops:calabashseeditem",
+		"display_name": "Calabash Seed",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:candleberryitem": {
+		"id": "pamhc2crops:candleberryitem",
+		"display_name": "Candleberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:berries/candleberry",
+			"forge:fruits/candleberry",
+			"forge:berries",
+			"forge:crops",
+			"forge:fruits",
+			"forge:crops/candleberry"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:candleberryseeditem": {
+		"id": "pamhc2crops:candleberryseeditem",
+		"display_name": "Candleberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/candleberry",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:canolaitem": {
+		"id": "pamhc2crops:canolaitem",
+		"display_name": "Canola",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/canola",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:canolaseeditem": {
+		"id": "pamhc2crops:canolaseeditem",
+		"display_name": "Canola Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/canola",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cantaloupeitem": {
+		"id": "pamhc2crops:cantaloupeitem",
+		"display_name": "Cantaloupe",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits",
+			"forge:crops/cantaloupe",
+			"forge:crops",
+			"forge:fruits/cantaloupe"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cantaloupeseeditem": {
+		"id": "pamhc2crops:cantaloupeseeditem",
+		"display_name": "Cantaloupe Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/cantaloupe"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cassavaitem": {
+		"id": "pamhc2crops:cassavaitem",
+		"display_name": "Cassava",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:rootvegetables/cassava",
+			"forge:crops",
+			"forge:rootvegetables",
+			"forge:flour_plants",
+			"forge:crops/cassava",
+			"forge:vegetables/cassava",
+			"forge:flour_plants/cassava"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cassavaseeditem": {
+		"id": "pamhc2crops:cassavaseeditem",
+		"display_name": "Cassava Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/cassava",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cattailitem": {
+		"id": "pamhc2crops:cattailitem",
+		"display_name": "Cattail",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants",
+			"forge:flour_plants/cattail",
+			"forge:crops",
+			"forge:crops/cattail"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cattailseeditem": {
+		"id": "pamhc2crops:cattailseeditem",
+		"display_name": "Cattail Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/cattail",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:caulifloweritem": {
+		"id": "pamhc2crops:caulifloweritem",
+		"display_name": "Cauliflower",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:crops",
+			"forge:crops/cauliflower",
+			"forge:vegetables/cauliflower",
+			"forge:salad_ingredients/cauliflower",
+			"forge:salad_ingredients"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cauliflowerseeditem": {
+		"id": "pamhc2crops:cauliflowerseeditem",
+		"display_name": "Cauliflower Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/cauliflower",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:celeryitem": {
+		"id": "pamhc2crops:celeryitem",
+		"display_name": "Celery",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/celery",
+			"forge:crops/celery",
+			"forge:crops",
+			"forge:vegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:celeryseeditem": {
+		"id": "pamhc2crops:celeryseeditem",
+		"display_name": "Celery Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/celery",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:chiaitem": {
+		"id": "pamhc2crops:chiaitem",
+		"display_name": "Chia",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/chia",
+			"forge:salad_ingredients/chia",
+			"forge:salad_ingredients",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:chiaseeditem": {
+		"id": "pamhc2crops:chiaseeditem",
+		"display_name": "Chia Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/chia",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:chickpeaitem": {
+		"id": "pamhc2crops:chickpeaitem",
+		"display_name": "Chickpea",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/chickpea",
+			"forge:flour_plants",
+			"supplementaries:cookies",
+			"forge:flour_plants/chickpea",
+			"forge:crops",
+			"forge:grain/chickpea",
+			"forge:grain"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:chickpeaseeditem": {
+		"id": "pamhc2crops:chickpeaseeditem",
+		"display_name": "Chickpea Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/chickpea",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:chilipepperitem": {
+		"id": "pamhc2crops:chilipepperitem",
+		"display_name": "Chilipepper",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/chilipepper",
+			"forge:peppers",
+			"forge:vegetables",
+			"forge:peppers/chilipepper",
+			"forge:crops",
+			"forge:crops/chilipepper"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:chilipepperseeditem": {
+		"id": "pamhc2crops:chilipepperseeditem",
+		"display_name": "Chilipepper Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/chilipepper",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cloudberryitem": {
+		"id": "pamhc2crops:cloudberryitem",
+		"display_name": "Cloudberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits/cloudberry",
+			"forge:fruits",
+			"forge:crops/cloudberry",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cloudberryseeditem": {
+		"id": "pamhc2crops:cloudberryseeditem",
+		"display_name": "Cloudberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/cloudberry"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:coffeebeanitem": {
+		"id": "pamhc2crops:coffeebeanitem",
+		"display_name": "Coffeebean",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/coffeebean",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:coffeebeanseeditem": {
+		"id": "pamhc2crops:coffeebeanseeditem",
+		"display_name": "Coffeebean Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/coffeebean",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cornitem": {
+		"id": "pamhc2crops:cornitem",
+		"display_name": "Corn",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:carbs",
+			"forge:crops",
+			"forge:flour_plants/corn",
+			"forge:carbs/corn",
+			"forge:crops/corn",
+			"forge:protein/corn",
+			"forge:grain/corn",
+			"forge:grain",
+			"forge:flour_plants",
+			"forge:protein"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cornseeditem": {
+		"id": "pamhc2crops:cornseeditem",
+		"display_name": "Corn Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/corn"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cottonitem": {
+		"id": "pamhc2crops:cottonitem",
+		"display_name": "Cotton",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/cotton",
+			"forge:fiber/cotton",
+			"forge:fiber",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cottonseeditem": {
+		"id": "pamhc2crops:cottonseeditem",
+		"display_name": "Cotton Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/cotton",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cranberryitem": {
+		"id": "pamhc2crops:cranberryitem",
+		"display_name": "Cranberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:berries",
+			"forge:berries/cranberry",
+			"forge:fruits/cranberry",
+			"forge:crops",
+			"forge:fruits",
+			"forge:crops/cranberry"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cranberryseeditem": {
+		"id": "pamhc2crops:cranberryseeditem",
+		"display_name": "Cranberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/cranberry",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:cucumberitem": {
+		"id": "pamhc2crops:cucumberitem",
+		"display_name": "Cucumber",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:crops",
+			"forge:crops/cucumber",
+			"forge:vegetables/cucumber",
+			"forge:salad_ingredients/cucumber"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:cucumberseeditem": {
+		"id": "pamhc2crops:cucumberseeditem",
+		"display_name": "Cucumber Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/cucumber",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:eggplantitem": {
+		"id": "pamhc2crops:eggplantitem",
+		"display_name": "Eggplant",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:vegetables/eggplant",
+			"forge:crops",
+			"forge:crops/eggplant"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:eggplantseeditem": {
+		"id": "pamhc2crops:eggplantseeditem",
+		"display_name": "Eggplant Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/eggplant",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:elderberryitem": {
+		"id": "pamhc2crops:elderberryitem",
+		"display_name": "Elderberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:berries",
+			"forge:crops",
+			"forge:crops/elderberry",
+			"forge:fruits/elderberry",
+			"forge:fruits",
+			"forge:berries/elderberry"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:elderberryseeditem": {
+		"id": "pamhc2crops:elderberryseeditem",
+		"display_name": "Elderberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/elderberry",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:flaxitem": {
+		"id": "pamhc2crops:flaxitem",
+		"display_name": "Flax",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/flax",
+			"forge:fiber/flax",
+			"forge:fiber",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:flaxseeditem": {
+		"id": "pamhc2crops:flaxseeditem",
+		"display_name": "Flax Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/flax",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:frostgarden": {
+		"id": "pamhc2crops:frostgarden",
+		"display_name": "Frost Garden",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:garlicitem": {
+		"id": "pamhc2crops:garlicitem",
+		"display_name": "Garlic",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables",
+			"supplementaries:cookies",
+			"forge:crops",
+			"forge:rootvegetables/garlic",
+			"forge:crops/garlic",
+			"forge:vegetables/garlic",
+			"forge:vegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:garlicseeditem": {
+		"id": "pamhc2crops:garlicseeditem",
+		"display_name": "Garlic Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/garlic",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:gingeritem": {
+		"id": "pamhc2crops:gingeritem",
+		"display_name": "Ginger",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops",
+			"forge:crops/ginger"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:gingerseeditem": {
+		"id": "pamhc2crops:gingerseeditem",
+		"display_name": "Ginger Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/ginger",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:grapeitem": {
+		"id": "pamhc2crops:grapeitem",
+		"display_name": "Grape",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits/grapes",
+			"forge:vinegar_ingredients/grapes",
+			"forge:crops",
+			"forge:vinegar_ingredients",
+			"forge:crops/grape",
+			"forge:fruits",
+			"forge:vinegar_ingredients/grape",
+			"forge:fruits/grape"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:grapeseeditem": {
+		"id": "pamhc2crops:grapeseeditem",
+		"display_name": "Grape Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/grape",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:greengrapeitem": {
+		"id": "pamhc2crops:greengrapeitem",
+		"display_name": "Green Grape",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/greengrape",
+			"forge:vinegar_ingredients",
+			"forge:fruits/greengrape",
+			"forge:vinegar_ingredients/greengrape",
+			"forge:crops",
+			"forge:fruits"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:greengrapeseeditem": {
+		"id": "pamhc2crops:greengrapeseeditem",
+		"display_name": "Green Grape Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/greengrape",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:guaranaitem": {
+		"id": "pamhc2crops:guaranaitem",
+		"display_name": "Guarana",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits/guarana",
+			"forge:fruits"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:guaranaseeditem": {
+		"id": "pamhc2crops:guaranaseeditem",
+		"display_name": "Guarana Seed",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:hotcoffeeitem": {
+		"id": "pamhc2crops:hotcoffeeitem",
+		"display_name": "Hot Coffee",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:hotnettleteaitem": {
+		"id": "pamhc2crops:hotnettleteaitem",
+		"display_name": "Hot Nettle Tea",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:hotteaitem": {
+		"id": "pamhc2crops:hotteaitem",
+		"display_name": "Hot Tea",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:huckleberryitem": {
+		"id": "pamhc2crops:huckleberryitem",
+		"display_name": "Huckleberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:berries/huckleberry",
+			"forge:berries",
+			"forge:crops/huckleberry",
+			"forge:crops",
+			"forge:fruits",
+			"forge:fruits/huckleberry"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:huckleberryseeditem": {
+		"id": "pamhc2crops:huckleberryseeditem",
+		"display_name": "Huckleberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/huckleberry",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:jicamaitem": {
+		"id": "pamhc2crops:jicamaitem",
+		"display_name": "Jicama",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables/jicama",
+			"forge:crops",
+			"supplementaries:cookies",
+			"forge:vegetables/jicama",
+			"forge:flour_plants",
+			"forge:vegetables",
+			"forge:flour_plants/jicama",
+			"forge:crops/jicama",
+			"forge:rootvegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:jicamaseeditem": {
+		"id": "pamhc2crops:jicamaseeditem",
+		"display_name": "Jicama Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/jicama",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:juniperberryitem": {
+		"id": "pamhc2crops:juniperberryitem",
+		"display_name": "Juniperberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:berries/juniperberry",
+			"forge:crops",
+			"forge:berries",
+			"forge:paper_plants/juniperberry",
+			"forge:fruits/juniperberry",
+			"forge:fruits",
+			"forge:crops/juniperberry",
+			"forge:paper_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:juniperberryseeditem": {
+		"id": "pamhc2crops:juniperberryseeditem",
+		"display_name": "Juniperberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"forge:seeds/juniperberry",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:juteitem": {
+		"id": "pamhc2crops:juteitem",
+		"display_name": "Jute",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/jute",
+			"forge:fiber/jute",
+			"forge:fiber",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:juteseeditem": {
+		"id": "pamhc2crops:juteseeditem",
+		"display_name": "Jute Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/jute",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:kaleitem": {
+		"id": "pamhc2crops:kaleitem",
+		"display_name": "Kale",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:salad_ingredients/kale",
+			"forge:salad_ingredients",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:leafyvegetables/kale",
+			"forge:leafyvegetables",
+			"forge:vegetables/kale",
+			"forge:crops/kale"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:kaleseeditem": {
+		"id": "pamhc2crops:kaleseeditem",
+		"display_name": "Kale Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/kale",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:kenafitem": {
+		"id": "pamhc2crops:kenafitem",
+		"display_name": "Kenaf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fiber/kenaf",
+			"forge:crops/kenaf",
+			"forge:fiber",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:kenafseeditem": {
+		"id": "pamhc2crops:kenafseeditem",
+		"display_name": "Kenaf Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/kenaf",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:kiwiitem": {
+		"id": "pamhc2crops:kiwiitem",
+		"display_name": "Kiwi",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vinegar_ingredients/kiwi",
+			"forge:vinegar_ingredients",
+			"forge:crops",
+			"forge:crops/kiwi",
+			"forge:fruits",
+			"forge:fruits/kiwi"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:kiwiseeditem": {
+		"id": "pamhc2crops:kiwiseeditem",
+		"display_name": "Kiwi Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/kiwi",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:kohlrabiitem": {
+		"id": "pamhc2crops:kohlrabiitem",
+		"display_name": "Kohlrabi",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables/kohlrabi",
+			"forge:vegetables",
+			"forge:vegetables/kohlrabi",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:crops/kohlrabi"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:kohlrabiseeditem": {
+		"id": "pamhc2crops:kohlrabiseeditem",
+		"display_name": "Kohlrabi Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds/kohlrabi",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:leekitem": {
+		"id": "pamhc2crops:leekitem",
+		"display_name": "Leek",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/leek",
+			"forge:vegetables",
+			"forge:crops/leek",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:rootvegetables/leek"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:leekseeditem": {
+		"id": "pamhc2crops:leekseeditem",
+		"display_name": "Leek Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/leek"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:lentilitem": {
+		"id": "pamhc2crops:lentilitem",
+		"display_name": "Lentil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/lentil",
+			"forge:flour_plants",
+			"forge:flour_plants/lentil",
+			"forge:crops",
+			"forge:grain/lentil",
+			"forge:grain"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:lentilseeditem": {
+		"id": "pamhc2crops:lentilseeditem",
+		"display_name": "Lentil Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/lentil"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:lettuceitem": {
+		"id": "pamhc2crops:lettuceitem",
+		"display_name": "Lettuce",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:salad_ingredients/lettuce",
+			"forge:salad_ingredients",
+			"forge:crops",
+			"forge:crops/lettuce",
+			"forge:vegetables/lettuce",
+			"forge:leafyvegetables",
+			"forge:leafyvegetables/lettuce"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:lettuceseeditem": {
+		"id": "pamhc2crops:lettuceseeditem",
+		"display_name": "Lettuce Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/lettuce",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:lotusitem": {
+		"id": "pamhc2crops:lotusitem",
+		"display_name": "Lotus",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables/lotus",
+			"forge:crops/lotus",
+			"forge:vegetables",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:vegetables/lotus"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:lotusseeditem": {
+		"id": "pamhc2crops:lotusseeditem",
+		"display_name": "Lotus Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/lotus"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:milletitem": {
+		"id": "pamhc2crops:milletitem",
+		"display_name": "Millet",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vinegar_ingredients",
+			"forge:flour_plants/millet",
+			"forge:crops/millet",
+			"forge:crops",
+			"forge:vinegar_ingredients/millet",
+			"forge:flour_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:milletseeditem": {
+		"id": "pamhc2crops:milletseeditem",
+		"display_name": "Millet Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/millet",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:mulberryitem": {
+		"id": "pamhc2crops:mulberryitem",
+		"display_name": "Mulberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:paper_plants/mulberry",
+			"forge:berries",
+			"forge:crops",
+			"forge:fruits/mulberry",
+			"forge:fruits",
+			"forge:crops/mulberry",
+			"forge:berries/mulberry",
+			"forge:paper_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:mulberryseeditem": {
+		"id": "pamhc2crops:mulberryseeditem",
+		"display_name": "Mulberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/mulberry",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:mustardseedsitem": {
+		"id": "pamhc2crops:mustardseedsitem",
+		"display_name": "Mustard Seeds",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/mustardseeds",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:mustardseedsseeditem": {
+		"id": "pamhc2crops:mustardseedsseeditem",
+		"display_name": "Mustard Seeds Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/mustardseeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:nettlesitem": {
+		"id": "pamhc2crops:nettlesitem",
+		"display_name": "Nettles",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:salad_ingredients/nettles",
+			"forge:crops/nettles",
+			"forge:vegetables/nettles",
+			"forge:salad_ingredients",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:leafyvegetables/nettles",
+			"forge:leafyvegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:nettlesseeditem": {
+		"id": "pamhc2crops:nettlesseeditem",
+		"display_name": "Nettles Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/nettles"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:nopalesitem": {
+		"id": "pamhc2crops:nopalesitem",
+		"display_name": "Nopales",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/nopales",
+			"forge:crops",
+			"forge:leafyvegetables/nopales",
+			"forge:salad_ingredients/nopales",
+			"forge:crops/nopales",
+			"forge:salad_ingredients",
+			"forge:vegetables",
+			"forge:cactus_plants/nopales",
+			"forge:cactus_plants",
+			"forge:leafyvegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:nopalesseeditem": {
+		"id": "pamhc2crops:nopalesseeditem",
+		"display_name": "Nopales Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/nopales"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:oatsitem": {
+		"id": "pamhc2crops:oatsitem",
+		"display_name": "Oats",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:carbs/oats",
+			"forge:grain",
+			"forge:carbs/oat",
+			"forge:crops/oat",
+			"forge:seeds/oat",
+			"forge:flour_plants/oat",
+			"forge:vinegar_ingredients",
+			"forge:vinegar_ingredients/oats",
+			"forge:grain/oat",
+			"forge:grain/oats",
+			"forge:carbs",
+			"forge:vinegar_ingredients/oat",
+			"forge:crops",
+			"forge:flour_plants",
+			"forge:flour_plants/oats",
+			"forge:crops/oats"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:oatsseeditem": {
+		"id": "pamhc2crops:oatsseeditem",
+		"display_name": "Oats Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/oats"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:okraitem": {
+		"id": "pamhc2crops:okraitem",
+		"display_name": "Okra",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:paper_plants",
+			"forge:vegetables/okra",
+			"forge:paper_plants/okra",
+			"forge:vegetables",
+			"forge:crops",
+			"forge:crops/okra"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:okraseeditem": {
+		"id": "pamhc2crops:okraseeditem",
+		"display_name": "Okra Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/okra",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:onionitem": {
+		"id": "pamhc2crops:onionitem",
+		"display_name": "Onion",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables",
+			"createdieselgenerators:fermentable",
+			"forge:onions",
+			"forge:onions/onion",
+			"forge:crops/onion",
+			"forge:rootvegetables/onion",
+			"forge:vegetables",
+			"forge:vegetables/onion",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:onionseeditem": {
+		"id": "pamhc2crops:onionseeditem",
+		"display_name": "Onion Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/onion",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:papyrusitem": {
+		"id": "pamhc2crops:papyrusitem",
+		"display_name": "Papyrus",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:paper_plants/papyrus",
+			"forge:paper_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:papyrusseeditem": {
+		"id": "pamhc2crops:papyrusseeditem",
+		"display_name": "Papyrus Seed",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:parsnipitem": {
+		"id": "pamhc2crops:parsnipitem",
+		"display_name": "Parsnip",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:crops/parsnip",
+			"forge:vegetables/parsnip",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:rootvegetables/parsnip"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:parsnipseeditem": {
+		"id": "pamhc2crops:parsnipseeditem",
+		"display_name": "Parsnip Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/parsnip",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:peanutitem": {
+		"id": "pamhc2crops:peanutitem",
+		"display_name": "Peanut",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:protein",
+			"forge:flour_plants",
+			"forge:nuts",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:nuts/peanut",
+			"forge:flour_plants/peanut",
+			"forge:crops/peanut",
+			"forge:rootvegetables/peanut",
+			"forge:vegetables",
+			"forge:vegetables/peanut",
+			"forge:protein/peanut"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:peanutseeditem": {
+		"id": "pamhc2crops:peanutseeditem",
+		"display_name": "Peanut Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/peanut",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:peasitem": {
+		"id": "pamhc2crops:peasitem",
+		"display_name": "Peas",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants",
+			"forge:seeds/pea",
+			"forge:salad_ingredients",
+			"forge:vegetables/pea",
+			"forge:vegetables/peas",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:salad_ingredients/pea",
+			"forge:flour_plants/peas",
+			"forge:flour_plants/pea",
+			"forge:crops/peas",
+			"forge:salad_ingredients/peas",
+			"forge:crops/pea"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:peasseeditem": {
+		"id": "pamhc2crops:peasseeditem",
+		"display_name": "Peas Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/peas",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:pineappleitem": {
+		"id": "pamhc2crops:pineappleitem",
+		"display_name": "Pineapple",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/pineapple",
+			"forge:paper_plants",
+			"forge:crops",
+			"forge:fruits",
+			"forge:fruits/pineapple",
+			"forge:paper_plants/pineapple"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:pineappleseeditem": {
+		"id": "pamhc2crops:pineappleseeditem",
+		"display_name": "Pineapple Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/pineapple",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:quinoaitem": {
+		"id": "pamhc2crops:quinoaitem",
+		"display_name": "Quinoa",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants/quinoa",
+			"forge:protein/quinoa",
+			"forge:crops/quinoa",
+			"forge:crops",
+			"forge:protein",
+			"forge:flour_plants",
+			"forge:grain/quinoa",
+			"forge:grain"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:quinoaseeditem": {
+		"id": "pamhc2crops:quinoaseeditem",
+		"display_name": "Quinoa Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/quinoa",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:radishitem": {
+		"id": "pamhc2crops:radishitem",
+		"display_name": "Radish",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/radish",
+			"forge:rootvegetables/radish",
+			"forge:vegetables",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:vegetables/radish"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:radishseeditem": {
+		"id": "pamhc2crops:radishseeditem",
+		"display_name": "Radish Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/radish",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:raspberryitem": {
+		"id": "pamhc2crops:raspberryitem",
+		"display_name": "Raspberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vinegar_ingredients/raspberries",
+			"forge:vinegar_ingredients",
+			"forge:crops/raspberry",
+			"forge:paper_plants/raspberry",
+			"forge:crops",
+			"forge:fruits/raspberries",
+			"forge:berries/raspberry",
+			"forge:vinegar_ingredients/raspberry",
+			"forge:berries",
+			"forge:paper_plants",
+			"forge:fruits/raspberry",
+			"forge:fruits"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:raspberryseeditem": {
+		"id": "pamhc2crops:raspberryseeditem",
+		"display_name": "Raspberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds/raspberry",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:rhubarbitem": {
+		"id": "pamhc2crops:rhubarbitem",
+		"display_name": "Rhubarb",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/rhubarb",
+			"forge:vegetables",
+			"forge:crops",
+			"forge:rootvegetables",
+			"forge:rootvegetables/rhubarb",
+			"forge:crops/rhubarb"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:rhubarbseeditem": {
+		"id": "pamhc2crops:rhubarbseeditem",
+		"display_name": "Rhubarb Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/rhubarb"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:riceitem": {
+		"id": "pamhc2crops:riceitem",
+		"display_name": "Rice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:protein",
+			"forge:grain/rice",
+			"forge:vinegar_ingredients/rice",
+			"forge:carbs/rice",
+			"forge:grain",
+			"forge:crops/rice",
+			"forge:flour_plants",
+			"forge:vinegar_ingredients",
+			"forge:flour_plants/rice",
+			"alexsmobs:shrimp_rice_fryables",
+			"forge:carbs",
+			"forge:crops",
+			"forge:protein/rice",
+			"forge:paper_plants/rice",
+			"forge:paper_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:riceseeditem": {
+		"id": "pamhc2crops:riceseeditem",
+		"display_name": "Rice Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/rice",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedgarlicitem": {
+		"id": "pamhc2crops:roastedgarlicitem",
+		"display_name": "Roasted Garlic",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedkohlrabiitem": {
+		"id": "pamhc2crops:roastedkohlrabiitem",
+		"display_name": "Roasted Kohlrabi",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedleekitem": {
+		"id": "pamhc2crops:roastedleekitem",
+		"display_name": "Roasted Leek",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedmushroomitem": {
+		"id": "pamhc2crops:roastedmushroomitem",
+		"display_name": "Roasted Mushroom",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:cookies"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedonionitem": {
+		"id": "pamhc2crops:roastedonionitem",
+		"display_name": "Roasted Onion",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedpeanutitem": {
+		"id": "pamhc2crops:roastedpeanutitem",
+		"display_name": "Roasted Peanut",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedradishitem": {
+		"id": "pamhc2crops:roastedradishitem",
+		"display_name": "Roasted Radish",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedrhubarbitem": {
+		"id": "pamhc2crops:roastedrhubarbitem",
+		"display_name": "Roasted Rhubarb",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:roastedscallionitem": {
+		"id": "pamhc2crops:roastedscallionitem",
+		"display_name": "Roasted Scallion",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 5,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:rutabagaitem": {
+		"id": "pamhc2crops:rutabagaitem",
+		"display_name": "Rutabaga",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants/rutabaga",
+			"forge:vegetables/rutabaga",
+			"forge:rootvegetables",
+			"forge:crops/rutabaga",
+			"forge:rootvegetables/rutabaga",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:flour_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:rutabagaseeditem": {
+		"id": "pamhc2crops:rutabagaseeditem",
+		"display_name": "Rutabaga Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"forge:seeds/rutabaga",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:ryeitem": {
+		"id": "pamhc2crops:ryeitem",
+		"display_name": "Rye",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:carbs",
+			"forge:crops",
+			"forge:crops/rye",
+			"forge:flour_plants/rye",
+			"forge:grain/rye",
+			"forge:grain",
+			"forge:flour_plants",
+			"forge:carbs/rye",
+			"forge:vinegar_ingredients",
+			"forge:vinegar_ingredients/rye"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:ryeseeditem": {
+		"id": "pamhc2crops:ryeseeditem",
+		"display_name": "Rye Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/rye",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:scallionitem": {
+		"id": "pamhc2crops:scallionitem",
+		"display_name": "Scallion",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:onions",
+			"forge:vegetables",
+			"forge:vegetables/scallion",
+			"forge:crops/scallion",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:rootvegetables/scallion",
+			"forge:onions/scallion"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:scallionseeditem": {
+		"id": "pamhc2crops:scallionseeditem",
+		"display_name": "Scallion Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds/scallion",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:sesameseedsitem": {
+		"id": "pamhc2crops:sesameseedsitem",
+		"display_name": "Sesame Seeds",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/sesameseeds",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sesameseedsseeditem": {
+		"id": "pamhc2crops:sesameseedsseeditem",
+		"display_name": "Sesame Seeds Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/sesameseeds",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:shadedgarden": {
+		"id": "pamhc2crops:shadedgarden",
+		"display_name": "Shaded Garden",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sisalitem": {
+		"id": "pamhc2crops:sisalitem",
+		"display_name": "Sisal",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fiber/sisal",
+			"forge:fiber",
+			"forge:crops/sisal",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sisalseeditem": {
+		"id": "pamhc2crops:sisalseeditem",
+		"display_name": "Sisal Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/sisal",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:soggygarden": {
+		"id": "pamhc2crops:soggygarden",
+		"display_name": "Soggy Garden",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sorghumitem": {
+		"id": "pamhc2crops:sorghumitem",
+		"display_name": "Sorghum",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:grain/sorghum",
+			"forge:grain",
+			"forge:crops",
+			"forge:crops/sorghum"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sorghumseeditem": {
+		"id": "pamhc2crops:sorghumseeditem",
+		"display_name": "Sorghum Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/sorghum",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:soybeanitem": {
+		"id": "pamhc2crops:soybeanitem",
+		"display_name": "Soybean",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/soybean",
+			"forge:flour_plants",
+			"forge:crops",
+			"forge:flour_plants/soybean",
+			"forge:grain/soybean",
+			"forge:grain"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:soybeanseeditem": {
+		"id": "pamhc2crops:soybeanseeditem",
+		"display_name": "Soybean Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/soybean",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:spiceleafitem": {
+		"id": "pamhc2crops:spiceleafitem",
+		"display_name": "Spiceleaf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:paper_plants/spiceleaf",
+			"forge:crops/spiceleaf",
+			"forge:paper_plants",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:spiceleafseeditem": {
+		"id": "pamhc2crops:spiceleafseeditem",
+		"display_name": "Spiceleaf Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/spiceleaf"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:spinachitem": {
+		"id": "pamhc2crops:spinachitem",
+		"display_name": "Spinach",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops",
+			"forge:vegetables",
+			"forge:salad_ingredients",
+			"forge:vegetables/spinach",
+			"forge:leafyvegetables/spinach",
+			"forge:salad_ingredients/spinach",
+			"forge:crops/spinach",
+			"forge:leafyvegetables",
+			"forge:protein/spinach",
+			"forge:protein"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:spinachseeditem": {
+		"id": "pamhc2crops:spinachseeditem",
+		"display_name": "Spinach Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/spinach",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:strawberryitem": {
+		"id": "pamhc2crops:strawberryitem",
+		"display_name": "Strawberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fruits/strawberry",
+			"forge:fruits/strawberries",
+			"forge:crops",
+			"forge:crops/strawberry",
+			"forge:berries/strawberry",
+			"forge:fruits",
+			"forge:berries"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:strawberryseeditem": {
+		"id": "pamhc2crops:strawberryseeditem",
+		"display_name": "Strawberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/strawberry",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:sunchokeitem": {
+		"id": "pamhc2crops:sunchokeitem",
+		"display_name": "Sunchoke",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants",
+			"forge:crops/sunchoke",
+			"forge:rootvegetables/sunchoke",
+			"forge:flour_plants/sunchoke",
+			"forge:rootvegetables",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sunchokeseeditem": {
+		"id": "pamhc2crops:sunchokeseeditem",
+		"display_name": "Sunchoke Seed",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sweetpotatoitem": {
+		"id": "pamhc2crops:sweetpotatoitem",
+		"display_name": "Sweet Potato",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables/sweetpotato",
+			"forge:vegetables/sweetpotato",
+			"forge:rootvegetables",
+			"forge:vegetables/sweet_potato",
+			"forge:vegetables",
+			"forge:rootvegetables/sweet_potato",
+			"forge:carbs/sweetpotato",
+			"forge:crops/sweetpotato",
+			"forge:protein/sweetpotato",
+			"forge:protein/sweet_potato",
+			"forge:crops",
+			"forge:carbs",
+			"forge:protein",
+			"forge:seeds/sweet_potato",
+			"forge:crops/sweet_potato",
+			"forge:carbs/sweet_potato"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:sweetpotatoseeditem": {
+		"id": "pamhc2crops:sweetpotatoseeditem",
+		"display_name": "Sweet Potato Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"forge:seeds/sweetpotato",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:taroitem": {
+		"id": "pamhc2crops:taroitem",
+		"display_name": "Taro",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:flour_plants/taro",
+			"forge:vegetables/taro",
+			"forge:crops/taro",
+			"forge:rootvegetables/taro",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:flour_plants"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:taroseeditem": {
+		"id": "pamhc2crops:taroseeditem",
+		"display_name": "Taro Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/taro",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:tealeafitem": {
+		"id": "pamhc2crops:tealeafitem",
+		"display_name": "Tealeaf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops",
+			"forge:crops/tealeaf"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:tealeafseeditem": {
+		"id": "pamhc2crops:tealeafseeditem",
+		"display_name": "Tealeaf Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"forge:seeds/tealeaf",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:tomatilloitem": {
+		"id": "pamhc2crops:tomatilloitem",
+		"display_name": "Tomatillo",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/tomatillo",
+			"forge:crops/tomatillo",
+			"forge:vegetables",
+			"forge:crops",
+			"forge:salad_ingredients",
+			"forge:salad_ingredients/tomatillo"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:tomatilloseeditem": {
+		"id": "pamhc2crops:tomatilloseeditem",
+		"display_name": "Tomatillo Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"tombstone:seeds",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"forge:seeds/tomatillo",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:tomatoitem": {
+		"id": "pamhc2crops:tomatoitem",
+		"display_name": "Tomato",
+		"max_stack_size": 64,
+		"tags": [
+			"createdieselgenerators:fermentable",
+			"forge:vegetables/tomato",
+			"forge:vinegar_ingredients/tomato",
+			"forge:crops/tomato",
+			"forge:vegetables",
+			"forge:salad_ingredients/tomato",
+			"forge:crops",
+			"forge:salad_ingredients",
+			"forge:vinegar_ingredients"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:tomatoseeditem": {
+		"id": "pamhc2crops:tomatoseeditem",
+		"display_name": "Tomato Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/tomato"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:tropicalgarden": {
+		"id": "pamhc2crops:tropicalgarden",
+		"display_name": "Tropical Garden",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:truffleitem": {
+		"id": "pamhc2crops:truffleitem",
+		"display_name": "Truffle",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/truffle",
+			"biomeswevegone:mushrooms",
+			"forge:mushrooms",
+			"forge:crops",
+			"quark:seed_pouch_holdable",
+			"supplementaries:flower_box_plantable",
+			"forge:mushrooms/truffle"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:truffleseeditem": {
+		"id": "pamhc2crops:truffleseeditem",
+		"display_name": "Truffle Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/truffle"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:turnipitem": {
+		"id": "pamhc2crops:turnipitem",
+		"display_name": "Turnip",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:vegetables/turnip",
+			"forge:rootvegetables",
+			"forge:crops",
+			"forge:crops/turnip",
+			"forge:rootvegetables/turnip"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:turnipseeditem": {
+		"id": "pamhc2crops:turnipseeditem",
+		"display_name": "Turnip Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/turnip",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:waterchestnutitem": {
+		"id": "pamhc2crops:waterchestnutitem",
+		"display_name": "Waterchestnut",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:rootvegetables/waterchestnut",
+			"forge:rootvegetables",
+			"supplementaries:cookies",
+			"forge:crops",
+			"forge:vegetables",
+			"forge:crops/waterchestnut",
+			"forge:vegetables/waterchestnut"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:waterchestnutseeditem": {
+		"id": "pamhc2crops:waterchestnutseeditem",
+		"display_name": "Waterchestnut Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/waterchestnut",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:whitemushroomitem": {
+		"id": "pamhc2crops:whitemushroomitem",
+		"display_name": "White Mushroom",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops",
+			"forge:mushrooms",
+			"supplementaries:flower_box_plantable",
+			"quark:seed_pouch_holdable",
+			"forge:crops/whitemushroom",
+			"forge:vegetables",
+			"biomeswevegone:mushrooms",
+			"forge:vegetables/whitemushroom",
+			"forge:mushrooms/whitemushroom"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 1,
+				"saturation_modifier": 0.3,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:whitemushroomseeditem": {
+		"id": "pamhc2crops:whitemushroomseeditem",
+		"display_name": "White Mushroom Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/whitemushroom",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:windygarden": {
+		"id": "pamhc2crops:windygarden",
+		"display_name": "Windy Garden",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:wintersquashitem": {
+		"id": "pamhc2crops:wintersquashitem",
+		"display_name": "Winter Squash",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables/wintersquash",
+			"forge:crops/wintersquash",
+			"forge:crops",
+			"forge:vegetables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:wintersquashseeditem": {
+		"id": "pamhc2crops:wintersquashseeditem",
+		"display_name": "Winter Squash Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds",
+			"forge:seeds/wintersquash"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:wolfberryitem": {
+		"id": "pamhc2crops:wolfberryitem",
+		"display_name": "Wolfberry",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/wolfberry",
+			"forge:fruits",
+			"forge:fruits/wolfberry",
+			"forge:crops"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 2,
+				"saturation_modifier": 0.1,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:wolfberryseeditem": {
+		"id": "pamhc2crops:wolfberryseeditem",
+		"display_name": "Wolfberry Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:seeds/wolfberry",
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:yuccaitem": {
+		"id": "pamhc2crops:yuccaitem",
+		"display_name": "Yucca",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:crops/yucca",
+			"forge:fiber",
+			"forge:crops",
+			"forge:fiber/yucca"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:yuccaseeditem": {
+		"id": "pamhc2crops:yuccaseeditem",
+		"display_name": "Yucca Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/yucca",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	},
+	"pamhc2crops:zucchiniitem": {
+		"id": "pamhc2crops:zucchiniitem",
+		"display_name": "Zucchini",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:vegetables",
+			"forge:vegetables/zucchini",
+			"forge:crops",
+			"forge:salad_ingredients/zucchini",
+			"forge:salad_ingredients",
+			"forge:crops/zucchini"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": false
+	},
+	"pamhc2crops:zucchiniseeditem": {
+		"id": "pamhc2crops:zucchiniseeditem",
+		"display_name": "Zucchini Seed",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:jerboa_begs_for",
+			"alexsmobs:blue_jay_foodstuffs",
+			"alexsmobs:crow_foodstuffs",
+			"forge:seeds/zucchini",
+			"quark:seed_pouch_holdable",
+			"alexsmobs:blue_jay_alert_foods",
+			"tombstone:seeds",
+			"botania:seed_apothecary_reagent",
+			"forge:seeds"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": {
+				"nutrition": 3,
+				"saturation_modifier": 0.6,
+				"is_meat": false,
+				"can_always_eat": false,
+				"is_fast_food": false
+			}
+		},
+		"has_recipe": true
+	}
+}

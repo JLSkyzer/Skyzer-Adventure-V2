@@ -1,0 +1,23 @@
+{
+	"minecraft:overworld": {
+		"id": "minecraft:overworld",
+		"has_skylight": true,
+		"has_ceiling": false,
+		"ultrawarm": false,
+		"coordinate_scale": 1.0
+	},
+	"minecraft:the_end": {
+		"id": "minecraft:the_end",
+		"has_skylight": false,
+		"has_ceiling": false,
+		"ultrawarm": false,
+		"coordinate_scale": 1.0
+	},
+	"minecraft:the_nether": {
+		"id": "minecraft:the_nether",
+		"has_skylight": false,
+		"has_ceiling": true,
+		"ultrawarm": true,
+		"coordinate_scale": 8.0
+	}
+}

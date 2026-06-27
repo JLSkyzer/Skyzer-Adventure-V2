@@ -1,0 +1,2099 @@
+{
+	"powergrid:crafting/wire_connector": {
+		"id": "powergrid:crafting/wire_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:wire_connector",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			}
+		]
+	},
+	"powergrid:sequenced_assembly/bjt_pnp": {
+		"id": "powergrid:sequenced_assembly/bjt_pnp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:bjt_pnp",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/contactor": {
+		"id": "powergrid:crafting/contactor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:contactor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/vertical_generator_housing_from_conversion": {
+		"id": "powergrid:crafting/vertical_generator_housing_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:vertical_generator_housing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:generator_housing"
+			}
+		]
+	},
+	"powergrid:crafting/multimeter": {
+		"id": "powergrid:crafting/multimeter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:multimeter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"item": "powergrid:electrical_gizmo"
+			},
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"item": "powergrid:current_gauge"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"item": "powergrid:voltage_gauge"
+			}
+		]
+	},
+	"powergrid:crafting/diode": {
+		"id": "powergrid:crafting/diode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:diode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:polished_rose_quartz"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"powergrid:sequenced_assembly/bjt_npn": {
+		"id": "powergrid:sequenced_assembly/bjt_npn",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:bjt_npn",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/alarm_bell": {
+		"id": "powergrid:crafting/alarm_bell",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:alarm_bell",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"tag": "forge:plates/brass"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/brass"
+			},
+			[],
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/generator_commutator": {
+		"id": "powergrid:mechanical_crafting/generator_commutator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_commutator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			{
+				"item": "create:andesite_casing"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/capacitor": {
+		"id": "powergrid:crafting/capacitor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:capacitor",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/growth_lamp": {
+		"id": "powergrid:crafting/growth_lamp",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:growth_lamp",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"item": "minecraft:quartz"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"powergrid:pressing/zinc_sheet": {
+		"id": "powergrid:pressing/zinc_sheet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:zinc_sheet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"powergrid:crafting/resistive_coil": {
+		"id": "powergrid:crafting/resistive_coil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:resistive_coil",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"powergrid:crafting/cord_junction": {
+		"id": "powergrid:crafting/cord_junction",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:cord_junction",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:crafting/varistor": {
+		"id": "powergrid:crafting/varistor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:varistor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"powergrid:crafting/spark_gap": {
+		"id": "powergrid:crafting/spark_gap",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:spark_gap",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"item": "create:andesite_casing"
+			},
+			[]
+		]
+	},
+	"powergrid:item_application/conductive_casing": {
+		"id": "powergrid:item_application/conductive_casing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:conductive_casing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/generator_induction_rotor": {
+		"id": "powergrid:mechanical_crafting/generator_induction_rotor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_induction_rotor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"powergrid:crafting/thermometer": {
+		"id": "powergrid:crafting/thermometer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:thermometer",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:compass"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:mixing/etched_circuit_board": {
+		"id": "powergrid:mixing/etched_circuit_board",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:incomplete_circuit",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:unetched_circuit"
+			}
+		]
+	},
+	"powergrid:crafting/redstone_relay": {
+		"id": "powergrid:crafting/redstone_relay",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:redstone_relay",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:relay"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"powergrid:deploying/string_light_cord": {
+		"id": "powergrid:deploying/string_light_cord",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:string_light_cord",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:copper_cord"
+			},
+			{
+				"item": "powergrid:light_bulb"
+			}
+		]
+	},
+	"powergrid:crafting/barretter_tube": {
+		"id": "powergrid:crafting/barretter_tube",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:barretter_tube",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:quartz"
+			},
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:sequenced_assembly/transformer_core": {
+		"id": "powergrid:sequenced_assembly/transformer_core",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:transformer_core",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/resistor": {
+		"id": "powergrid:crafting/resistor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:resistor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"tag": "minecraft:coals"
+			}
+		]
+	},
+	"powergrid:crafting/generator_vertical_commutator_from_conversion": {
+		"id": "powergrid:crafting/generator_vertical_commutator_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_vertical_commutator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:generator_commutator"
+			}
+		]
+	},
+	"powergrid:crafting/variac": {
+		"id": "powergrid:crafting/variac",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:variac",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "powergrid:transformer_core"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:copper_coils"
+			}
+		]
+	},
+	"powergrid:cutting/gold_wire_cutting": {
+		"id": "powergrid:cutting/gold_wire_cutting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:golden_wire",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/gold"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/integrated_circuit": {
+		"id": "powergrid:mechanical_crafting/integrated_circuit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:integrated_circuit",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:gems/lapis"
+			},
+			[],
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "create:rose_quartz"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/vfet": {
+		"id": "powergrid:crafting/vfet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:vfet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:polished_rose_quartz"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:crafting/lv_button": {
+		"id": "powergrid:crafting/lv_button",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:lv_button",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:stone_button"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			}
+		]
+	},
+	"powergrid:crafting/socket": {
+		"id": "powergrid:crafting/socket",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:socket",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:plates/brass"
+			}
+		]
+	},
+	"powergrid:sequenced_assembly/punch_card": {
+		"id": "powergrid:sequenced_assembly/punch_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:punch_card",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/grounding_rod": {
+		"id": "powergrid:crafting/grounding_rod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:grounding_rod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"powergrid:crafting/portable_battery": {
+		"id": "powergrid:crafting/portable_battery",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:portable_battery",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "powergrid:device_connector"
+			},
+			[],
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"item": "powergrid:electrical_gizmo"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"item": "powergrid:battery"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			}
+		]
+	},
+	"powergrid:crafting/fuse_holder": {
+		"id": "powergrid:crafting/fuse_holder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:fuse_holder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"powergrid:crafting/relay": {
+		"id": "powergrid:crafting/relay",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:relay",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/carbon_pile_coil": {
+		"id": "powergrid:mechanical_crafting/carbon_pile_coil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:carbon_pile_coil",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			[],
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			[]
+		]
+	},
+	"powergrid:deploying/schematic_copy": {
+		"id": "powergrid:deploying/schematic_copy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:circuit_schematic",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:empty_schematic"
+			},
+			{
+				"item": "powergrid:circuit_schematic"
+			}
+		]
+	},
+	"powergrid:crafting/copper_cord": {
+		"id": "powergrid:crafting/copper_cord",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:copper_cord",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:insulated_copper_wire"
+			},
+			{
+				"item": "powergrid:insulated_copper_wire"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			}
+		]
+	},
+	"powergrid:crafting/circuit_design_table": {
+		"id": "powergrid:crafting/circuit_design_table",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:circuit_design_table",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create:empty_schematic"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			},
+			{
+				"tag": "minecraft:planks"
+			}
+		]
+	},
+	"powergrid:crafting/light_bulb": {
+		"id": "powergrid:crafting/light_bulb",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:light_bulb",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"tag": "forge:wires/iron"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/potato_battery": {
+		"id": "powergrid:crafting/potato_battery",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:potato_battery",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:potato"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"powergrid:mixing/acid": {
+		"id": "powergrid:mixing/acid",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": [
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:blaze_powder"
+			}
+		]
+	},
+	"powergrid:crafting/device_connector": {
+		"id": "powergrid:crafting/device_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:device_connector",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/zinc"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"powergrid:crafting/copper_coil": {
+		"id": "powergrid:crafting/copper_coil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:copper_coil",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"item": "minecraft:stick"
+			}
+		]
+	},
+	"powergrid:crafting/regulator_tube": {
+		"id": "powergrid:crafting/regulator_tube",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:regulator_tube",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"item": "minecraft:glowstone_dust"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:sequenced_assembly/electrical_gizmo": {
+		"id": "powergrid:sequenced_assembly/electrical_gizmo",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:electrical_gizmo",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/plotter": {
+		"id": "powergrid:crafting/plotter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:plotter",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "powergrid:voltage_gauge"
+			},
+			[],
+			{
+				"item": "create:andesite_casing"
+			}
+		]
+	},
+	"powergrid:crafting/generator_housing": {
+		"id": "powergrid:crafting/generator_housing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_housing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:crafting/hv_breaker": {
+		"id": "powergrid:crafting/hv_breaker",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:hv_breaker",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			[]
+		]
+	},
+	"powergrid:mechanical_crafting/crt": {
+		"id": "powergrid:mechanical_crafting/crt",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:crt",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			[],
+			{
+				"item": "minecraft:glowstone_dust"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			[],
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			[],
+			[],
+			{
+				"item": "create:electron_tube"
+			},
+			[],
+			[]
+		]
+	},
+	"powergrid:cutting/iron_wire_cutting": {
+		"id": "powergrid:cutting/iron_wire_cutting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:iron_wire",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/punch_card_reader": {
+		"id": "powergrid:mechanical_crafting/punch_card_reader",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:punch_card_reader",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			[],
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			[]
+		]
+	},
+	"powergrid:sequenced_assembly/battery": {
+		"id": "powergrid:sequenced_assembly/battery",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:battery",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/voltage_gauge": {
+		"id": "powergrid:crafting/voltage_gauge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:voltage_gauge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:compass"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			}
+		]
+	},
+	"powergrid:crafting/lv_switch": {
+		"id": "powergrid:crafting/lv_switch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:lv_switch",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:lever"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			}
+		]
+	},
+	"powergrid:crafting/heating_coil": {
+		"id": "powergrid:crafting/heating_coil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:heating_coil",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:cutting/copper_wire_cutting": {
+		"id": "powergrid:cutting/copper_wire_cutting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:wire_copper",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"powergrid:crafting/current_gauge_from_conversion": {
+		"id": "powergrid:crafting/current_gauge_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:current_gauge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:voltage_gauge"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/electrobaton": {
+		"id": "powergrid:mechanical_crafting/electrobaton",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:electrobaton",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "powergrid:electrical_gizmo"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"powergrid:crafting/power_gauge": {
+		"id": "powergrid:crafting/power_gauge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:power_gauge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:voltage_gauge"
+			},
+			{
+				"item": "powergrid:current_gauge"
+			}
+		]
+	},
+	"powergrid:crafting/constant_speed_motor": {
+		"id": "powergrid:crafting/constant_speed_motor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:constant_speed_motor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:electric_motor"
+			},
+			{
+				"item": "create:precision_mechanism"
+			}
+		]
+	},
+	"powergrid:crafting/mv_switch": {
+		"id": "powergrid:crafting/mv_switch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:mv_switch",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:lever"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"powergrid:crafting/light_fixture": {
+		"id": "powergrid:crafting/light_fixture",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:light_fixture",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "forge:plates/zinc"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			}
+		]
+	},
+	"powergrid:magnetization/iron_ingot": {
+		"id": "powergrid:magnetization/iron_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:magnet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"powergrid:cutting/empty_circuit_slabs": {
+		"id": "powergrid:cutting/empty_circuit_slabs",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:empty_circuit",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wooden_slabs"
+			}
+		]
+	},
+	"powergrid:crafting/generator_clutch": {
+		"id": "powergrid:crafting/generator_clutch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_clutch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:clutch"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	},
+	"powergrid:magnetization/crushed_raw_iron": {
+		"id": "powergrid:magnetization/crushed_raw_iron",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:iron_nugget",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "create:crushed_raw_iron"
+			}
+		]
+	},
+	"powergrid:sequenced_assembly/unetched_circuit_board": {
+		"id": "powergrid:sequenced_assembly/unetched_circuit_board",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:unetched_circuit",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/rheostat": {
+		"id": "powergrid:crafting/rheostat",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:rheostat",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"item": "create:shaft"
+			},
+			[],
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			}
+		]
+	},
+	"powergrid:crafting/power_resistor": {
+		"id": "powergrid:crafting/power_resistor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:power_resistor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:storage_blocks/coal"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/lv_light_bulb": {
+		"id": "powergrid:crafting/lv_light_bulb",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:lv_light_bulb",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"powergrid:mechanical_crafting/electric_motor": {
+		"id": "powergrid:mechanical_crafting/electric_motor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:electric_motor",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"item": "powergrid:magnet"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "powergrid:magnet"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			[],
+			[]
+		]
+	},
+	"powergrid:mechanical_crafting/basin_heater": {
+		"id": "powergrid:mechanical_crafting/basin_heater",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:basin_heater",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			{
+				"item": "powergrid:resistive_coil"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/electric_fan": {
+		"id": "powergrid:crafting/electric_fan",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:electric_fan",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:electric_motor"
+			},
+			{
+				"item": "create:encased_fan"
+			}
+		]
+	},
+	"powergrid:crafting/voltage_gauge_from_conversion": {
+		"id": "powergrid:crafting/voltage_gauge_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:voltage_gauge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:current_gauge"
+			}
+		]
+	},
+	"powergrid:crafting/insulated_copper_wire": {
+		"id": "powergrid:crafting/insulated_copper_wire",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:insulated_copper_wire",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:wires/copper"
+			},
+			{
+				"item": "minecraft:dried_kelp"
+			}
+		]
+	},
+	"powergrid:crafting/hv_switch": {
+		"id": "powergrid:crafting/hv_switch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:hv_switch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			[],
+			{
+				"item": "create:andesite_casing"
+			},
+			{
+				"item": "create:cogwheel"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:crafting/wire_cutter": {
+		"id": "powergrid:crafting/wire_cutter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:wire_cutter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:crafting/generator_commutator_from_conversion": {
+		"id": "powergrid:crafting/generator_commutator_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_commutator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:generator_vertical_commutator"
+			}
+		]
+	},
+	"powergrid:crafting/heavy_wire_connector": {
+		"id": "powergrid:crafting/heavy_wire_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:heavy_wire_connector",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:terracotta"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			[],
+			{
+				"item": "minecraft:terracotta"
+			},
+			[]
+		]
+	},
+	"powergrid:crafting/string_light_cord_pattern": {
+		"id": "powergrid:crafting/string_light_cord_pattern",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:string_light_cord",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"powergrid:crafting/generator_housing_from_conversion": {
+		"id": "powergrid:crafting/generator_housing_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:generator_housing",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:vertical_generator_housing"
+			}
+		]
+	},
+	"powergrid:crafting/potentiometer": {
+		"id": "powergrid:crafting/potentiometer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:potentiometer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			{
+				"tag": "minecraft:coals"
+			}
+		]
+	},
+	"powergrid:mechanical_crafting/electrozapper": {
+		"id": "powergrid:mechanical_crafting/electrozapper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:electrozapper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:electrical_gizmo"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"tag": "forge:ingots/zinc"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"tag": "forge:nuggets/copper"
+			},
+			[],
+			{
+				"item": "create:andesite_alloy"
+			},
+			[],
+			[],
+			[],
+			[]
+		]
+	},
+	"powergrid:crafting/servo": {
+		"id": "powergrid:crafting/servo",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:servo",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "powergrid:electric_motor"
+			},
+			{
+				"item": "powergrid:electrical_gizmo"
+			},
+			{
+				"item": "create:precision_mechanism"
+			}
+		]
+	},
+	"powergrid:crafting/neon_bulb": {
+		"id": "powergrid:crafting/neon_bulb",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:neon_bulb",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass"
+			},
+			{
+				"item": "minecraft:glowstone_dust"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"powergrid:crafting/electromagnet": {
+		"id": "powergrid:crafting/electromagnet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:electromagnet",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "powergrid:conductive_casing"
+			},
+			[],
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:copper_coils"
+			}
+		]
+	},
+	"powergrid:crafting/relay_dpdt": {
+		"id": "powergrid:crafting/relay_dpdt",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "powergrid:relay_dpdt",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:copper_coils"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:andesite_alloy"
+			}
+		]
+	}
+}

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<title>Skyzer Adventures Beyond — titre transparent</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;display=swap');</style>
+
+<!-- Motif hexagonal gauche -->
+<g transform="translate(108,150)">
+  <polygon points="0,-50 43,-25 43,25 0,50 -43,25 -43,-25" fill="none" stroke="#1D9E75" stroke-width="1.8"/>
+  <polygon points="0,-50 43,-25 43,25 0,50 -43,25 -43,-25" fill="none" stroke="#7F77DD" stroke-width="1.2" transform="rotate(30)" opacity="0.7"/>
+  <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-24" fill="#1D9E75" opacity="0.18"/>
+  <circle cx="0" cy="0" r="4" fill="#FAC775" opacity="0.9"/>
+  <circle cx="0" cy="-50" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="43" cy="-25" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="43" cy="25" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="0" cy="50" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="-43" cy="25" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="-43" cy="-25" r="2" fill="#c9850a" opacity="0.7"/>
+</g>
+
+<!-- Motif hexagonal droit -->
+<g transform="translate(1092,150)">
+  <polygon points="0,-50 43,-25 43,25 0,50 -43,25 -43,-25" fill="none" stroke="#1D9E75" stroke-width="1.8"/>
+  <polygon points="0,-50 43,-25 43,25 0,50 -43,25 -43,-25" fill="none" stroke="#7F77DD" stroke-width="1.2" transform="rotate(30)" opacity="0.7"/>
+  <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-24" fill="#1D9E75" opacity="0.18"/>
+  <circle cx="0" cy="0" r="4" fill="#FAC775" opacity="0.9"/>
+  <circle cx="0" cy="-50" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="43" cy="-25" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="43" cy="25" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="0" cy="50" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="-43" cy="25" r="2" fill="#c9850a" opacity="0.7"/>
+  <circle cx="-43" cy="-25" r="2" fill="#c9850a" opacity="0.7"/>
+</g>
+
+<!-- Lignes horizontales décoratives -->
+<line x1="172" y1="148" x2="360" y2="148" stroke="#c9850a" stroke-width="1" opacity="0.5"/>
+<line x1="172" y1="152" x2="360" y2="152" stroke="#c9850a" stroke-width="0.4" opacity="0.3"/>
+<line x1="840" y1="148" x2="1028" y2="148" stroke="#c9850a" stroke-width="1" opacity="0.5"/>
+<line x1="840" y1="152" x2="1028" y2="152" stroke="#c9850a" stroke-width="0.4" opacity="0.3"/>
+
+<!-- Losanges aux extrémités des lignes -->
+<polygon points="172,148 178,142 184,148 178,154" fill="#c9850a" opacity="0.8"/>
+<polygon points="354,148 360,142 366,148 360,154" fill="#c9850a" opacity="0.8"/>
+<polygon points="834,148 840,142 846,148 840,154" fill="#c9850a" opacity="0.8"/>
+<polygon points="1022,148 1028,142 1034,148 1028,154" fill="#c9850a" opacity="0.8"/>
+
+<!-- "SKYZER" — couches de halo (glow sans filtre) -->
+<text x="600" y="176" text-anchor="middle" font-family="'Cinzel',Georgia,serif" font-size="152" font-weight="700" fill="#FAC775" opacity="0.04" letter-spacing="6">SKYZER</text>
+<text x="600" y="176" text-anchor="middle" font-family="'Cinzel',Georgia,serif" font-size="146" font-weight="700" fill="#c9850a" opacity="0.07" letter-spacing="6">SKYZER</text>
+<text x="600" y="176" text-anchor="middle" font-family="'Cinzel',Georgia,serif" font-size="142" font-weight="700" fill="#FAC775" opacity="0.1" letter-spacing="6">SKYZER</text>
+<!-- Texte principal -->
+<text x="600" y="176" text-anchor="middle" font-family="'Cinzel',Georgia,serif" font-size="138" font-weight="700" fill="#c9850a" letter-spacing="6">SKYZER</text>
+<!-- Reflet discret sous le texte -->
+<text x="600" y="182" text-anchor="middle" font-family="'Cinzel',Georgia,serif" font-size="138" font-weight="700" fill="#FAC775" opacity="0.08" letter-spacing="6">SKYZER</text>
+
+<!-- Séparateur fin entre titre et sous-titre -->
+<line x1="420" y1="196" x2="780" y2="196" stroke="#5DCAA5" stroke-width="0.6" opacity="0.5"/>
+<circle cx="420" cy="196" r="2" fill="#5DCAA5" opacity="0.6"/>
+<circle cx="780" cy="196" r="2" fill="#5DCAA5" opacity="0.6"/>
+<circle cx="600" cy="196" r="2.5" fill="#5DCAA5" opacity="0.8"/>
+
+<!-- Sous-titre -->
+<text x="600" y="232" text-anchor="middle" font-family="'Cinzel',Georgia,serif" font-size="26" fill="#5DCAA5" letter-spacing="12" opacity="0.95">ADVENTURES BEYOND</text>
+
+<!-- Étoiles / accents décoratifs -->
+<circle cx="380" cy="82" r="2" fill="#FAC775" opacity="0.7"/>
+<circle cx="420" cy="65" r="1.2" fill="#FAC775" opacity="0.5"/>
+<circle cx="455" cy="88" r="1.5" fill="#c9850a" opacity="0.5"/>
+<circle cx="600" cy="55" r="2.5" fill="#FAC775" opacity="0.65"/>
+<circle cx="640" cy="72" r="1.2" fill="#FAC775" opacity="0.4"/>
+<circle cx="748" cy="78" r="2" fill="#FAC775" opacity="0.6"/>
+<circle cx="790" cy="60" r="1.2" fill="#FAC775" opacity="0.5"/>
+<circle cx="820" cy="88" r="1.5" fill="#c9850a" opacity="0.5"/>
+<circle cx="560" cy="258" r="1.5" fill="#5DCAA5" opacity="0.4"/>
+<circle cx="640" cy="262" r="1.2" fill="#5DCAA5" opacity="0.35"/>
+
+<!-- Ligne de bas de page -->
+<line x1="300" y1="272" x2="900" y2="272" stroke="#c9850a" stroke-width="0.5" opacity="0.25"/>
+</svg>

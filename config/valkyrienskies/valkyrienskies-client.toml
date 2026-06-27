@@ -1,20 +1,20 @@
 #The way ships are rendered by default
 #Allowed Values: VANILLA, FLYWHEEL
-defaultRenderer = "VANILLA"
+defaultRenderer = "FLYWHEEL"
 #Recommend ship slugs in mc commands where player names could be used ex. /tp ship-name wich could pollute user autocomplete
 recommendSlugsInMcCommands = true
 #Renders the VS2 debug HUD with TPS
 renderDebugText = false
 #Grace period before a player's camera is no longer considered to be within a sealed area
-sealedAreaCameraGracePeriod = 2
+sealedAreaCameraGracePeriod = 4
 
 ["Block Tint"]
 	#Partly fixes the block tinting issue with blocks on ships
-	fixBlockTinting = false
+	fixBlockTinting = true
 
 [Connectivity]
 	#Enable client connectivity; increases client load, but allows for client-sided sealed space visuals, like occluding water in a submarine.
-	enableClientConnectivity = false
+	enableClientConnectivity = true
 
 [SoundEffect]
 	#Doppler effect scaler. 1.0 for realistic; smaller value results in weaker doppler effect

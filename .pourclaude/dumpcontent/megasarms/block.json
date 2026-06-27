@@ -1,0 +1,77 @@
+{
+	"megasarms:forge_block": {
+		"id": "megasarms:forge_block",
+		"display_name": "Forge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"megasarms:nether_forge_block": {
+		"id": "megasarms:nether_forge_block",
+		"display_name": "Nether Forge",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"megasarms:steel_block": {
+		"id": "megasarms:steel_block",
+		"display_name": "Block of Steel",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 7.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"megasarms:workbench_block": {
+		"id": "megasarms:workbench_block",
+		"display_name": "Workbench",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

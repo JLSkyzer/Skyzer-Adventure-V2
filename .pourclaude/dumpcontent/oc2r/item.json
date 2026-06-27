@@ -1,0 +1,741 @@
+{
+	"oc2r:block_operations_module": {
+		"id": "oc2r:block_operations_module",
+		"display_name": "Block Operations Module",
+		"max_stack_size": 1,
+		"tags": [
+			"oc2r:devices/robot_module",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": 2500,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:bus_cable": {
+		"id": "oc2r:bus_cable",
+		"display_name": "Bus Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:cables"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:bus_interface": {
+		"id": "oc2r:bus_interface",
+		"display_name": "Bus Interface",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:charger": {
+		"id": "oc2r:charger",
+		"display_name": "Charger",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:circuit_board": {
+		"id": "oc2r:circuit_board",
+		"display_name": "Circuit Board",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:computer": {
+		"id": "oc2r:computer",
+		"display_name": "Computer",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:cpu_tier_1": {
+		"id": "oc2r:cpu_tier_1",
+		"display_name": "CPU Tier 1 (25 MHz)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/cpu",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:cpu_tier_2": {
+		"id": "oc2r:cpu_tier_2",
+		"display_name": "CPU Tier 2 (50 MHz)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/cpu",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:cpu_tier_3": {
+		"id": "oc2r:cpu_tier_3",
+		"display_name": "CPU Tier 3 (100 MHz)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/cpu",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:cpu_tier_4": {
+		"id": "oc2r:cpu_tier_4",
+		"display_name": "CPU Tier 4 (200 MHz)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/cpu",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:cpu_tier_inf": {
+		"id": "oc2r:cpu_tier_inf",
+		"display_name": "item.oc2r.cpu_tier_inf (1000 MHz)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/cpu",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:creative_energy": {
+		"id": "oc2r:creative_energy",
+		"display_name": "Infinite Energy Cube",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:disk_drive": {
+		"id": "oc2r:disk_drive",
+		"display_name": "Disk Drive",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:file_import_export_card": {
+		"id": "oc2r:file_import_export_card",
+		"display_name": "File Import/Export Card",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/card",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:flash_memory": {
+		"id": "oc2r:flash_memory",
+		"display_name": "Flash Memory (12MB)",
+		"max_stack_size": 1,
+		"tags": [
+			"oc2r:devices/flash_memory",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:flash_memory_custom": {
+		"id": "oc2r:flash_memory_custom",
+		"display_name": "Flash Memory (Minux)",
+		"max_stack_size": 1,
+		"tags": [
+			"oc2r:devices/flash_memory",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:flash_memory_flasher": {
+		"id": "oc2r:flash_memory_flasher",
+		"display_name": "Flash Memory Flasher",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:floppy": {
+		"id": "oc2r:floppy",
+		"display_name": "Floppy Disk (512KB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/floppy",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:floppy_modern": {
+		"id": "oc2r:floppy_modern",
+		"display_name": "Modern Floppy Disk (1MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/floppy",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:hard_drive_extra_large": {
+		"id": "oc2r:hard_drive_extra_large",
+		"display_name": "Hard Drive (32MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/hard_drive",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:hard_drive_large": {
+		"id": "oc2r:hard_drive_large",
+		"display_name": "Hard Drive (8MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/hard_drive",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:hard_drive_medium": {
+		"id": "oc2r:hard_drive_medium",
+		"display_name": "Hard Drive (4MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/hard_drive",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:hard_drive_small": {
+		"id": "oc2r:hard_drive_small",
+		"display_name": "Hard Drive (2MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/hard_drive",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:internet_card": {
+		"id": "oc2r:internet_card",
+		"display_name": "Internet Card",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/card",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:internet_gateway": {
+		"id": "oc2r:internet_gateway",
+		"display_name": "Internet Gateway",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:inventory_operations_module": {
+		"id": "oc2r:inventory_operations_module",
+		"display_name": "Inventory Operations Module",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/robot_module",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:keyboard": {
+		"id": "oc2r:keyboard",
+		"display_name": "Keyboard",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:device_needs_reboot"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:manual": {
+		"id": "oc2r:manual",
+		"display_name": "The Computerist's Handbook",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:memory_extra_large": {
+		"id": "oc2r:memory_extra_large",
+		"display_name": "Memory (16MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/memory",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:memory_large": {
+		"id": "oc2r:memory_large",
+		"display_name": "Memory (8MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/memory",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:memory_medium": {
+		"id": "oc2r:memory_medium",
+		"display_name": "Memory (4MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/memory",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:memory_small": {
+		"id": "oc2r:memory_small",
+		"display_name": "Memory (2MB)",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/memory",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:monitor": {
+		"id": "oc2r:monitor",
+		"display_name": "Monitor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:network_cable": {
+		"id": "oc2r:network_cable",
+		"display_name": "Network Cable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:network_connector": {
+		"id": "oc2r:network_connector",
+		"display_name": "Network Connector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:network_hub": {
+		"id": "oc2r:network_hub",
+		"display_name": "Network Hub",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:network_interface_card": {
+		"id": "oc2r:network_interface_card",
+		"display_name": "Network Interface Card",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/card",
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:network_tunnel_card": {
+		"id": "oc2r:network_tunnel_card",
+		"display_name": "Network Tunnel Card",
+		"max_stack_size": 1,
+		"tags": [
+			"oc2r:devices",
+			"oc2r:devices/network_tunnel",
+			"oc2r:devices/card",
+			"oc2r:device_needs_reboot"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:network_tunnel_module": {
+		"id": "oc2r:network_tunnel_module",
+		"display_name": "Network Tunnel Module",
+		"max_stack_size": 1,
+		"tags": [
+			"oc2r:devices",
+			"oc2r:devices/network_tunnel",
+			"oc2r:devices/robot_module",
+			"oc2r:device_needs_reboot"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:pci_card_cage": {
+		"id": "oc2r:pci_card_cage",
+		"display_name": "block.oc2r.pci_card_cage",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:projector": {
+		"id": "oc2r:projector",
+		"display_name": "Projector",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:device_needs_reboot",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:raw_silicon_wafer": {
+		"id": "oc2r:raw_silicon_wafer",
+		"display_name": "Raw Silicon Wafer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:redstone_interface": {
+		"id": "oc2r:redstone_interface",
+		"display_name": "Redstone Interface",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:redstone_interface_card": {
+		"id": "oc2r:redstone_interface_card",
+		"display_name": "Redstone Interface Card",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/card",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:robot": {
+		"id": "oc2r:robot",
+		"display_name": "Robot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:silicon": {
+		"id": "oc2r:silicon",
+		"display_name": "Silicon",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:silicon"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:silicon_blend": {
+		"id": "oc2r:silicon_blend",
+		"display_name": "Silicon Blend",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:silicon_wafer": {
+		"id": "oc2r:silicon_wafer",
+		"display_name": "Silicon Wafer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:sound_card": {
+		"id": "oc2r:sound_card",
+		"display_name": "Sound Card",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:devices/card",
+			"oc2r:devices"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:transistor": {
+		"id": "oc2r:transistor",
+		"display_name": "Transistor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"oc2r:vxlan_hub": {
+		"id": "oc2r:vxlan_hub",
+		"display_name": "block.oc2r.vxlan_hub",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"oc2r:wrench": {
+		"id": "oc2r:wrench",
+		"display_name": "Scrench",
+		"max_stack_size": 64,
+		"tags": [
+			"oc2r:wrenches"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

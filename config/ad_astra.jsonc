@@ -7,7 +7,7 @@
      * The random tick speed for breaking plants, torches, freezing water, etc. on planets.
      * Type: Integer
      */
-    "planetRandomTickSpeed": 20,
+    "planetRandomTickSpeed": 10,
     // Always tick every planet chunk for things like freezing water, breaking plants, etc., regardless of whether the chunk can tick randomly or not. This has a small performance impact.
     "forcePlanetTick": false,
     /*
@@ -24,7 +24,7 @@
     // Uses normal gravity for all planets.
     "disableGravity": false,
     // An Air Vortex is created when an oxygenated structure breaks its seal, causing every entity inside to rapidly get sucked out. This setting disables that.
-    "disableAirVortexes": false,
+    "disableAirVortexes": true,
     "cryoFreezer": {
         // Type: Long
         "ironTierMaxEnergyInOut": 100,

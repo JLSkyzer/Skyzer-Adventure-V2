@@ -1,0 +1,72 @@
+{
+	"torchmaster:dreadlamp": {
+		"id": "torchmaster:dreadlamp",
+		"display_name": "Dread Lamp",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"torchmaster:feral_flare_lantern": {
+		"id": "torchmaster:feral_flare_lantern",
+		"display_name": "Feral Flare Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"torchmaster:invisible_light": {
+		"id": "torchmaster:invisible_light",
+		"display_name": "Invisible Light",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"torchmaster:megatorch": {
+		"id": "torchmaster:megatorch",
+		"display_name": "Mega Torch",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

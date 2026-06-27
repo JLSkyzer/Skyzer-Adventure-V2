@@ -1,0 +1,1851 @@
+{
+	"arphex:abyss_explosive": {
+		"id": "arphex:abyss_explosive",
+		"display_name": "entity.arphex.abyss_explosive",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/abyss_explosive",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ai_controller": {
+		"id": "arphex:ai_controller",
+		"display_name": "Ai Controller",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/ai_controller",
+		"tags": []
+	},
+	"arphex:ai_to_ride": {
+		"id": "arphex:ai_to_ride",
+		"display_name": "AI To Ride",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/ai_to_ride",
+		"tags": []
+	},
+	"arphex:ant_arsonist": {
+		"id": "arphex:ant_arsonist",
+		"display_name": "Ant Arsonist",
+		"classification": "MONSTER",
+		"base_health": 2.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/ant_arsonist",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ant_arsonist_alate_queen": {
+		"id": "arphex:ant_arsonist_alate_queen",
+		"display_name": "Ant Arsonist Alate",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/ant_arsonist_alate_queen",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ant_arsonist_drone": {
+		"id": "arphex:ant_arsonist_drone",
+		"display_name": "Ant Arsonist Drone",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/ant_arsonist_drone",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ant_arsonist_soldier": {
+		"id": "arphex:ant_arsonist_soldier",
+		"display_name": "Ant Arsonist Soldier",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.22,
+		"loot_table": "arphex:entities/ant_arsonist_soldier",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ant_arsonist_worker": {
+		"id": "arphex:ant_arsonist_worker",
+		"display_name": "Ant Arsonist Worker",
+		"classification": "MONSTER",
+		"base_health": 35.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/ant_arsonist_worker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:any_dimension_spawner": {
+		"id": "arphex:any_dimension_spawner",
+		"display_name": "Random overworld surface ArPhEx mob",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/any_dimension_spawner",
+		"tags": []
+	},
+	"arphex:ao_eflame": {
+		"id": "arphex:ao_eflame",
+		"display_name": "entity.arphex.ao_eflame",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/ao_eflame",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ao_eflame_2": {
+		"id": "arphex:ao_eflame_2",
+		"display_name": "entity.arphex.ao_eflame_2",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/ao_eflame_2",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:arachnoid_shadow_clone": {
+		"id": "arphex:arachnoid_shadow_clone",
+		"display_name": "Arachnoid Shadow Clone",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/arachnoid_shadow_clone",
+		"tags": []
+	},
+	"arphex:arachnoid_time_clone": {
+		"id": "arphex:arachnoid_time_clone",
+		"display_name": "Arachnoid Trisector Time Clone",
+		"classification": "MONSTER",
+		"base_health": 5.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/arachnoid_time_clone",
+		"tags": []
+	},
+	"arphex:arachnoid_trisector": {
+		"id": "arphex:arachnoid_trisector",
+		"display_name": "Arachnoid Trisector",
+		"classification": "MONSTER",
+		"base_health": 650.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/arachnoid_trisector",
+		"tags": []
+	},
+	"arphex:arthropleura_abomination": {
+		"id": "arphex:arthropleura_abomination",
+		"display_name": "Arthropleura Abomination",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/arthropleura_abomination",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:ascend_sphere_anim": {
+		"id": "arphex:ascend_sphere_anim",
+		"display_name": "Ascended Sphere Anim",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/ascend_sphere_anim",
+		"tags": []
+	},
+	"arphex:ascendant_arrow": {
+		"id": "arphex:ascendant_arrow",
+		"display_name": "entity.arphex.ascendant_arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/ascendant_arrow",
+		"tags": []
+	},
+	"arphex:beetle_bulwark": {
+		"id": "arphex:beetle_bulwark",
+		"display_name": "Beetle Bulwark",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.27,
+		"loot_table": "arphex:entities/beetle_bulwark",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:beetle_tick_mite": {
+		"id": "arphex:beetle_tick_mite",
+		"display_name": "Beetle Tick Mite",
+		"classification": "MONSTER",
+		"base_health": 2.0,
+		"base_speed": 0.1,
+		"loot_table": "arphex:entities/beetle_tick_mite",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:block_test": {
+		"id": "arphex:block_test",
+		"display_name": "Block Test",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/block_test",
+		"tags": []
+	},
+	"arphex:blood_projectile": {
+		"id": "arphex:blood_projectile",
+		"display_name": "entity.arphex.blood_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/blood_projectile",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:blood_worm": {
+		"id": "arphex:blood_worm",
+		"display_name": "Bloodworm",
+		"classification": "MONSTER",
+		"base_health": 5.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/blood_worm",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:bloodthirsty_tendril": {
+		"id": "arphex:bloodthirsty_tendril",
+		"display_name": "entity.arphex.bloodthirsty_tendril",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/bloodthirsty_tendril",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:butterfly_bewitcher": {
+		"id": "arphex:butterfly_bewitcher",
+		"display_name": "Butterfly Bewitcher",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/butterfly_bewitcher",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:butterfly_bewitcher_giant": {
+		"id": "arphex:butterfly_bewitcher_giant",
+		"display_name": "Butterfly Bewitcher Giant",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/butterfly_bewitcher_giant",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:cave_web": {
+		"id": "arphex:cave_web",
+		"display_name": "Cave Web",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/cave_web",
+		"tags": []
+	},
+	"arphex:centipede_evictor": {
+		"id": "arphex:centipede_evictor",
+		"display_name": "Centipede Evictor",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.2,
+		"loot_table": "arphex:entities/centipede_evictor",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:centipede_evictor_larvae": {
+		"id": "arphex:centipede_evictor_larvae",
+		"display_name": "Centipede Evictor Larvae",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/centipede_evictor_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:centipede_stalker": {
+		"id": "arphex:centipede_stalker",
+		"display_name": "Centipede Stalker",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/centipede_stalker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:chrono_shot": {
+		"id": "arphex:chrono_shot",
+		"display_name": "entity.arphex.chrono_shot",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/chrono_shot",
+		"tags": []
+	},
+	"arphex:chrono_spear_shot": {
+		"id": "arphex:chrono_spear_shot",
+		"display_name": "entity.arphex.chrono_spear_shot",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/chrono_spear_shot",
+		"tags": []
+	},
+	"arphex:crab_constrictor": {
+		"id": "arphex:crab_constrictor",
+		"display_name": "Crab Constrictor",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.5,
+		"loot_table": "arphex:entities/crab_constrictor",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:crab_larvae": {
+		"id": "arphex:crab_larvae",
+		"display_name": "Crab Constrictor Larvae",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/crab_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:crawling_random": {
+		"id": "arphex:crawling_random",
+		"display_name": "Random crawling dimension ArPhEx mob",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/crawling_random",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:diabolos_decimator": {
+		"id": "arphex:diabolos_decimator",
+		"display_name": "Diabolos Decimator",
+		"classification": "MONSTER",
+		"base_health": 750.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/diabolos_decimator",
+		"tags": []
+	},
+	"arphex:diabolos_decimator_clone": {
+		"id": "arphex:diabolos_decimator_clone",
+		"display_name": "Diabolos Decimator Clone",
+		"classification": "MONSTER",
+		"base_health": 750.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/diabolos_decimator_clone",
+		"tags": []
+	},
+	"arphex:diabolos_shadow_clone": {
+		"id": "arphex:diabolos_shadow_clone",
+		"display_name": "Diabolos Shadow Clone",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/diabolos_shadow_clone",
+		"tags": []
+	},
+	"arphex:disappear_invisible": {
+		"id": "arphex:disappear_invisible",
+		"display_name": "entity.arphex.disappear_invisible",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/disappear_invisible",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:dracon_fire": {
+		"id": "arphex:dracon_fire",
+		"display_name": "entity.arphex.dracon_fire",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/dracon_fire",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:draconic_clone": {
+		"id": "arphex:draconic_clone",
+		"display_name": "Draconic Voidlasher",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/draconic_clone",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:draconic_fly_stalk": {
+		"id": "arphex:draconic_fly_stalk",
+		"display_name": "Draconic Voidlasher",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/draconic_fly_stalk",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:draconic_voidlasher": {
+		"id": "arphex:draconic_voidlasher",
+		"display_name": "Draconic Voidlasher",
+		"classification": "MONSTER",
+		"base_health": 500.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/draconic_voidlasher",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:dragonfly_dreadnought": {
+		"id": "arphex:dragonfly_dreadnought",
+		"display_name": "Dragonfly Dreadnought",
+		"classification": "MONSTER",
+		"base_health": 75.0,
+		"base_speed": 0.5,
+		"loot_table": "arphex:entities/dragonfly_dreadnought",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:dungeon_trigger": {
+		"id": "arphex:dungeon_trigger",
+		"display_name": "Dungeon Trigger",
+		"classification": "MONSTER",
+		"base_health": 5.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/dungeon_trigger",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:dweller_sleep_spawner": {
+		"id": "arphex:dweller_sleep_spawner",
+		"display_name": "Moth Sleep Spawner",
+		"classification": "MONSTER",
+		"base_health": 350.0,
+		"base_speed": 1.0,
+		"loot_table": "arphex:entities/dweller_sleep_spawner",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:enormous_spider_hallucination": {
+		"id": "arphex:enormous_spider_hallucination",
+		"display_name": "Enormous Spider Hallucination",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/enormous_spider_hallucination",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:entropy_conduit": {
+		"id": "arphex:entropy_conduit",
+		"display_name": "Entropy Conduit",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/entropy_conduit",
+		"tags": []
+	},
+	"arphex:fly_festerer": {
+		"id": "arphex:fly_festerer",
+		"display_name": "Fly Festerer",
+		"classification": "MONSTER",
+		"base_health": 3.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/fly_festerer",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:flytrap": {
+		"id": "arphex:flytrap",
+		"display_name": "Venus Flytrap Cutting",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/flytrap",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:genesis_shot": {
+		"id": "arphex:genesis_shot",
+		"display_name": "entity.arphex.genesis_shot",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/genesis_shot",
+		"tags": []
+	},
+	"arphex:giant_enemy_spider": {
+		"id": "arphex:giant_enemy_spider",
+		"display_name": "Giant Enemy Spider (april fools mob)",
+		"classification": "CREATURE",
+		"base_health": 1024.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/giant_enemy_spider",
+		"tags": []
+	},
+	"arphex:giant_web": {
+		"id": "arphex:giant_web",
+		"display_name": "Giant Web",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/giant_web",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:graviton_shot": {
+		"id": "arphex:graviton_shot",
+		"display_name": "entity.arphex.graviton_shot",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/graviton_shot",
+		"tags": []
+	},
+	"arphex:hitbox_expander": {
+		"id": "arphex:hitbox_expander",
+		"display_name": "Spider Moth",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/hitbox_expander",
+		"tags": []
+	},
+	"arphex:homing_spark": {
+		"id": "arphex:homing_spark",
+		"display_name": "entity.arphex.homing_spark",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/homing_spark",
+		"tags": []
+	},
+	"arphex:homing_voidseeker": {
+		"id": "arphex:homing_voidseeker",
+		"display_name": "entity.arphex.homing_voidseeker",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/homing_voidseeker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:hornet_harbinger": {
+		"id": "arphex:hornet_harbinger",
+		"display_name": "Hornet Harbinger",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/hornet_harbinger",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:hornet_harbinger_giant": {
+		"id": "arphex:hornet_harbinger_giant",
+		"display_name": "Hornet Harbinger Giant",
+		"classification": "MONSTER",
+		"base_health": 45.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/hornet_harbinger_giant",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:hornet_projectile": {
+		"id": "arphex:hornet_projectile",
+		"display_name": "Hornet Projectile",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/hornet_projectile",
+		"tags": []
+	},
+	"arphex:insane_mode_spawns": {
+		"id": "arphex:insane_mode_spawns",
+		"display_name": "Random Insanity Mode Spawn",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/insane_mode_spawns",
+		"tags": []
+	},
+	"arphex:invisible_arrow": {
+		"id": "arphex:invisible_arrow",
+		"display_name": "entity.arphex.invisible_arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/invisible_arrow",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:invisible_stalker": {
+		"id": "arphex:invisible_stalker",
+		"display_name": "Invisible Stalker",
+		"classification": "MONSTER",
+		"base_health": 1000.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/invisible_stalker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:judgement_blast": {
+		"id": "arphex:judgement_blast",
+		"display_name": "entity.arphex.judgement_blast",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/judgement_blast",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:locust_landscourge": {
+		"id": "arphex:locust_landscourge",
+		"display_name": "Locust Landscourge",
+		"classification": "MONSTER",
+		"base_health": 8.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/locust_landscourge",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:long_legs": {
+		"id": "arphex:long_legs",
+		"display_name": "Long Legs",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/long_legs",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:long_legs_fly": {
+		"id": "arphex:long_legs_fly",
+		"display_name": "Long Legs Fly",
+		"classification": "MONSTER",
+		"base_health": 12.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/long_legs_fly",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:long_legs_tiny": {
+		"id": "arphex:long_legs_tiny",
+		"display_name": "Long Legs Tiny",
+		"classification": "MONSTER",
+		"base_health": 3.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/long_legs_tiny",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:maggot_larvae": {
+		"id": "arphex:maggot_larvae",
+		"display_name": "Maggot Larvae",
+		"classification": "MONSTER",
+		"base_health": 2.0,
+		"base_speed": 0.03,
+		"loot_table": "arphex:entities/maggot_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:mantis_mutilator": {
+		"id": "arphex:mantis_mutilator",
+		"display_name": "Mantis Mutilator",
+		"classification": "MONSTER",
+		"base_health": 120.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/mantis_mutilator",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:millipede_marauder": {
+		"id": "arphex:millipede_marauder",
+		"display_name": "Millipede Marauder",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/millipede_marauder",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:miniature_core": {
+		"id": "arphex:miniature_core",
+		"display_name": "entity.arphex.miniature_core",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/miniature_core",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:mosquito_morbidity": {
+		"id": "arphex:mosquito_morbidity",
+		"display_name": "Mosquito Morbidity",
+		"classification": "MONSTER",
+		"base_health": 2.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/mosquito_morbidity",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:moth_moontracker": {
+		"id": "arphex:moth_moontracker",
+		"display_name": "Moth Moontracker",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/moth_moontracker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:moth_shadow_clone": {
+		"id": "arphex:moth_shadow_clone",
+		"display_name": "Moth Shadow Clone",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/moth_shadow_clone",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:nemesis_projectile": {
+		"id": "arphex:nemesis_projectile",
+		"display_name": "Nemesis Projectile",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/nemesis_projectile",
+		"tags": []
+	},
+	"arphex:opal_arrow": {
+		"id": "arphex:opal_arrow",
+		"display_name": "entity.arphex.opal_arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/opal_arrow",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:power_hook": {
+		"id": "arphex:power_hook",
+		"display_name": "entity.arphex.power_hook",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/power_hook",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:projectile_spider_brood": {
+		"id": "arphex:projectile_spider_brood",
+		"display_name": "entity.arphex.projectile_spider_brood",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/projectile_spider_brood",
+		"tags": []
+	},
+	"arphex:pure_stalking": {
+		"id": "arphex:pure_stalking",
+		"display_name": "Spider Moth stalking hallucination",
+		"classification": "MONSTER",
+		"base_health": 350.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/pure_stalking",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:random_ar_ph_ex": {
+		"id": "arphex:random_ar_ph_ex",
+		"display_name": "Random Overworld Surface ArPhEx Mob",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/random_ar_ph_ex",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:random_termite": {
+		"id": "arphex:random_termite",
+		"display_name": "Random Termite",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/random_termite",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:repellant": {
+		"id": "arphex:repellant",
+		"display_name": "Repellant",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/repellant",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:roach_riverspawn": {
+		"id": "arphex:roach_riverspawn",
+		"display_name": "Roach Riverspawn",
+		"classification": "MONSTER",
+		"base_health": 5.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/roach_riverspawn",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:rush_scare": {
+		"id": "arphex:rush_scare",
+		"display_name": "Spider Moth Rush Hallucination",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/rush_scare",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scarab_summon": {
+		"id": "arphex:scarab_summon",
+		"display_name": "Scarab Summon",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/scarab_summon",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpioid_bloodluster": {
+		"id": "arphex:scorpioid_bloodluster",
+		"display_name": "Scorpioid Bloodluster",
+		"classification": "MONSTER",
+		"base_health": 450.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/scorpioid_bloodluster",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpioid_chaser_hallucination": {
+		"id": "arphex:scorpioid_chaser_hallucination",
+		"display_name": "Chaser Scorpioid Hallucination",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/scorpioid_chaser_hallucination",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpioid_clone": {
+		"id": "arphex:scorpioid_clone",
+		"display_name": "Scorpioid Bloodluster Clone",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/scorpioid_clone",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpioid_initial": {
+		"id": "arphex:scorpioid_initial",
+		"display_name": "Scorpioid Initial",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/scorpioid_initial",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpioid_shadow_clone": {
+		"id": "arphex:scorpioid_shadow_clone",
+		"display_name": "Scorpioid Shadow Clone",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/scorpioid_shadow_clone",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpion_larvae": {
+		"id": "arphex:scorpion_larvae",
+		"display_name": "Scorpion Larvae",
+		"classification": "MONSTER",
+		"base_health": 5.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/scorpion_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:scorpion_striker": {
+		"id": "arphex:scorpion_striker",
+		"display_name": "Scorpion Striker",
+		"classification": "MONSTER",
+		"base_health": 65.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/scorpion_striker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:segmented_body": {
+		"id": "arphex:segmented_body",
+		"display_name": "Arthropleura Abomination Body",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/segmented_body",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:silverfish_spectre": {
+		"id": "arphex:silverfish_spectre",
+		"display_name": "Silverfish Spectre",
+		"classification": "MONSTER",
+		"base_health": 12.0,
+		"base_speed": 0.18,
+		"loot_table": "arphex:entities/silverfish_spectre",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:sky_stalker": {
+		"id": "arphex:sky_stalker",
+		"display_name": "Sky Stalker",
+		"classification": "MONSTER",
+		"base_health": 1000.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/sky_stalker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:slow_look_test": {
+		"id": "arphex:slow_look_test",
+		"display_name": "Diabolos Laser",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/slow_look_test",
+		"tags": []
+	},
+	"arphex:small_torment_sphere": {
+		"id": "arphex:small_torment_sphere",
+		"display_name": "Small Tormentor Sphere",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/small_torment_sphere",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:small_web": {
+		"id": "arphex:small_web",
+		"display_name": "Small Web",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/small_web",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:solifuge_skulker": {
+		"id": "arphex:solifuge_skulker",
+		"display_name": "Solifuge Skulker",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/solifuge_skulker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spacetime_anchor": {
+		"id": "arphex:spacetime_anchor",
+		"display_name": "entity.arphex.spacetime_anchor",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/spacetime_anchor",
+		"tags": []
+	},
+	"arphex:sphere_anim": {
+		"id": "arphex:sphere_anim",
+		"display_name": "Sphere Anim",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/sphere_anim",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_ambusher": {
+		"id": "arphex:spider_ambusher",
+		"display_name": "Spider Ambusher",
+		"classification": "MONSTER",
+		"base_health": 120.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/spider_ambusher",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_brood": {
+		"id": "arphex:spider_brood",
+		"display_name": "Spider Brood",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/spider_brood",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_chaser_hallucination": {
+		"id": "arphex:spider_chaser_hallucination",
+		"display_name": "Chaser Spider Hallucination",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/spider_chaser_hallucination",
+		"tags": []
+	},
+	"arphex:spider_chaser_hallucination_2": {
+		"id": "arphex:spider_chaser_hallucination_2",
+		"display_name": "Chaser Spider Hallucination 2",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/spider_chaser_hallucination_2",
+		"tags": []
+	},
+	"arphex:spider_chaser_hallucination_3": {
+		"id": "arphex:spider_chaser_hallucination_3",
+		"display_name": "Chaser Spider Hallucination 3",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.38,
+		"loot_table": "arphex:entities/spider_chaser_hallucination_3",
+		"tags": []
+	},
+	"arphex:spider_flat": {
+		"id": "arphex:spider_flat",
+		"display_name": "Spider Flat",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.38,
+		"loot_table": "arphex:entities/spider_flat",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_funnel": {
+		"id": "arphex:spider_funnel",
+		"display_name": "Spider Funnel",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.33,
+		"loot_table": "arphex:entities/spider_funnel",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_goliath": {
+		"id": "arphex:spider_goliath",
+		"display_name": "Spider Goliath",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/spider_goliath",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_infestor": {
+		"id": "arphex:spider_infestor",
+		"display_name": "Spider Infestor",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.37,
+		"loot_table": "arphex:entities/spider_infestor",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_jump": {
+		"id": "arphex:spider_jump",
+		"display_name": "Spider Jump",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.22,
+		"loot_table": "arphex:entities/spider_jump",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_larvae": {
+		"id": "arphex:spider_larvae",
+		"display_name": "Spider Larvae",
+		"classification": "MONSTER",
+		"base_health": 3.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/spider_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_larvae_tiny": {
+		"id": "arphex:spider_larvae_tiny",
+		"display_name": "Spider Larvae Tiny",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/spider_larvae_tiny",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_lunger": {
+		"id": "arphex:spider_lunger",
+		"display_name": "Spider Lunger",
+		"classification": "MONSTER",
+		"base_health": 150.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/spider_lunger",
+		"tags": []
+	},
+	"arphex:spider_lurker": {
+		"id": "arphex:spider_lurker",
+		"display_name": "Spider Lurker",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.5,
+		"loot_table": "arphex:entities/spider_lurker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_matriarch": {
+		"id": "arphex:spider_matriarch",
+		"display_name": "Spider Matriarch",
+		"classification": "MONSTER",
+		"base_health": 350.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/spider_matriarch",
+		"tags": []
+	},
+	"arphex:spider_matriarch_larvae": {
+		"id": "arphex:spider_matriarch_larvae",
+		"display_name": "Spider Matriarch Larvae",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.22,
+		"loot_table": "arphex:entities/spider_matriarch_larvae",
+		"tags": []
+	},
+	"arphex:spider_moth": {
+		"id": "arphex:spider_moth",
+		"display_name": "Spider Moth",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.21,
+		"loot_table": "arphex:entities/spider_moth",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_moth_larvae": {
+		"id": "arphex:spider_moth_larvae",
+		"display_name": "Spider Moth Larvae",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/spider_moth_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_moth_summon": {
+		"id": "arphex:spider_moth_summon",
+		"display_name": "Spider Moth Summon",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.31,
+		"loot_table": "arphex:entities/spider_moth_summon",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_moth_summon_larvae": {
+		"id": "arphex:spider_moth_summon_larvae",
+		"display_name": "Spider Moth Summon Larvae",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/spider_moth_summon_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_obstructer": {
+		"id": "arphex:spider_obstructer",
+		"display_name": "Spider Obstructer",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.37,
+		"loot_table": "arphex:entities/spider_obstructer",
+		"tags": []
+	},
+	"arphex:spider_prowler": {
+		"id": "arphex:spider_prowler",
+		"display_name": "Spider Prowler",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/spider_prowler",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_reaper": {
+		"id": "arphex:spider_reaper",
+		"display_name": "Spider Reaper",
+		"classification": "MONSTER",
+		"base_health": 275.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/spider_reaper",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spider_recluse": {
+		"id": "arphex:spider_recluse",
+		"display_name": "Spider Recluse",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/spider_recluse",
+		"tags": []
+	},
+	"arphex:spider_recluse_display": {
+		"id": "arphex:spider_recluse_display",
+		"display_name": "Spider Recluse Display",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.28,
+		"loot_table": "arphex:entities/spider_recluse_display",
+		"tags": []
+	},
+	"arphex:spider_sinker": {
+		"id": "arphex:spider_sinker",
+		"display_name": "Spider Sinker",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.22,
+		"loot_table": "arphex:entities/spider_sinker",
+		"tags": []
+	},
+	"arphex:spider_snatcher": {
+		"id": "arphex:spider_snatcher",
+		"display_name": "Spider Snatcher",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.29,
+		"loot_table": "arphex:entities/spider_snatcher",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:spinpartitest": {
+		"id": "arphex:spinpartitest",
+		"display_name": "entity.arphex.spinpartitest",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/spinpartitest",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:stick_bug": {
+		"id": "arphex:stick_bug",
+		"display_name": "Stickbug",
+		"classification": "MONSTER",
+		"base_health": 5.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/stick_bug",
+		"tags": []
+	},
+	"arphex:summon_sun_blast": {
+		"id": "arphex:summon_sun_blast",
+		"display_name": "Summon Sun Blast",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/summon_sun_blast",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tamed_tarantula": {
+		"id": "arphex:tamed_tarantula",
+		"display_name": "Tamed Tarantula",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.2,
+		"loot_table": "arphex:entities/tamed_tarantula",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:teleport_ghost": {
+		"id": "arphex:teleport_ghost",
+		"display_name": "Moth Teleporter",
+		"classification": "MONSTER",
+		"base_health": 6.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/teleport_ghost",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:termite_tunneler_alate": {
+		"id": "arphex:termite_tunneler_alate",
+		"display_name": "Termite Tunneler Alate",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/termite_tunneler_alate",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:termite_tunneler_king": {
+		"id": "arphex:termite_tunneler_king",
+		"display_name": "Termite Tunneler King",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/termite_tunneler_king",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:termite_tunneler_queen": {
+		"id": "arphex:termite_tunneler_queen",
+		"display_name": "Termite Tunneler Queen",
+		"classification": "MONSTER",
+		"base_health": 350.0,
+		"base_speed": 0.25,
+		"loot_table": "arphex:entities/termite_tunneler_queen",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:termite_tunneler_soldier": {
+		"id": "arphex:termite_tunneler_soldier",
+		"display_name": "Termite Tunneler Soldier",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/termite_tunneler_soldier",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:termite_tunneler_worker": {
+		"id": "arphex:termite_tunneler_worker",
+		"display_name": "Termite Tunneler Worker",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.2,
+		"loot_table": "arphex:entities/termite_tunneler_worker",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:time_distortion_wave": {
+		"id": "arphex:time_distortion_wave",
+		"display_name": "Time Distortion Wave",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/time_distortion_wave",
+		"tags": []
+	},
+	"arphex:tiny_centipede_breacher": {
+		"id": "arphex:tiny_centipede_breacher",
+		"display_name": "Tiny Centipede Breacher",
+		"classification": "MONSTER",
+		"base_health": 3.0,
+		"base_speed": 0.35,
+		"loot_table": "arphex:entities/tiny_centipede_breacher",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:torment_blast": {
+		"id": "arphex:torment_blast",
+		"display_name": "entity.arphex.torment_blast",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/torment_blast",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:torment_explosive": {
+		"id": "arphex:torment_explosive",
+		"display_name": "entity.arphex.torment_explosive",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/torment_explosive",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:torment_rifle": {
+		"id": "arphex:torment_rifle",
+		"display_name": "entity.arphex.torment_rifle",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/torment_rifle",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor": {
+		"id": "arphex:tormentor",
+		"display_name": "§cTORMENTOR",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_caterpillar": {
+		"id": "arphex:tormentor_caterpillar",
+		"display_name": "Tormented Caterpillar",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/tormentor_caterpillar",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_flash_anim": {
+		"id": "arphex:tormentor_flash_anim",
+		"display_name": "Tormentor Flash Animation Renderer",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_flash_anim",
+		"tags": []
+	},
+	"arphex:tormentor_hitbox": {
+		"id": "arphex:tormentor_hitbox",
+		"display_name": "Tormentor Hitbox",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_hitbox",
+		"tags": []
+	},
+	"arphex:tormentor_initial": {
+		"id": "arphex:tormentor_initial",
+		"display_name": "TORMENTOR",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_initial",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_larvae": {
+		"id": "arphex:tormentor_larvae",
+		"display_name": "Tormentor Larvae",
+		"classification": "MONSTER",
+		"base_health": 150.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/tormentor_larvae",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_laser": {
+		"id": "arphex:tormentor_laser",
+		"display_name": "Tormentor Laser",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_laser",
+		"tags": []
+	},
+	"arphex:tormentor_low_display": {
+		"id": "arphex:tormentor_low_display",
+		"display_name": "Tormentor Low Health Renderer",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_low_display",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_low_display_anim": {
+		"id": "arphex:tormentor_low_display_anim",
+		"display_name": "Tormentor Low Health Animation Renderer",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_low_display_anim",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_moth_summon": {
+		"id": "arphex:tormentor_moth_summon",
+		"display_name": "Tormented Spider Moth",
+		"classification": "MONSTER",
+		"base_health": 350.0,
+		"base_speed": 0.21,
+		"loot_table": "arphex:entities/tormentor_moth_summon",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_scorpioid_summon": {
+		"id": "arphex:tormentor_scorpioid_summon",
+		"display_name": "Tormented Scorpioid Bloodluster",
+		"classification": "MONSTER",
+		"base_health": 450.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_scorpioid_summon",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_shield": {
+		"id": "arphex:tormentor_shield",
+		"display_name": "Tormentor Shield",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/tormentor_shield",
+		"tags": []
+	},
+	"arphex:tormentor_sphere": {
+		"id": "arphex:tormentor_sphere",
+		"display_name": "Tormentor Sphere",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/tormentor_sphere",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_summon": {
+		"id": "arphex:tormentor_summon",
+		"display_name": "Tormentor Summon",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.31,
+		"loot_table": "arphex:entities/tormentor_summon",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_t_2": {
+		"id": "arphex:tormentor_t_2",
+		"display_name": "Tormentor Animation Renderer T2",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_t_2",
+		"tags": []
+	},
+	"arphex:tormentor_t_3": {
+		"id": "arphex:tormentor_t_3",
+		"display_name": "Tormentor Animation Renderer T3",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_t_3",
+		"tags": []
+	},
+	"arphex:tormentor_t_4": {
+		"id": "arphex:tormentor_t_4",
+		"display_name": "Tormentor Animation Renderer T4",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_t_4",
+		"tags": []
+	},
+	"arphex:tormentor_t_5": {
+		"id": "arphex:tormentor_t_5",
+		"display_name": "Tormentor Animation Renderer T5",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_t_5",
+		"tags": []
+	},
+	"arphex:tormentor_tendril": {
+		"id": "arphex:tormentor_tendril",
+		"display_name": "Tendril",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_tendril",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:tormentor_test": {
+		"id": "arphex:tormentor_test",
+		"display_name": "Tormentor Animation Renderer",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/tormentor_test",
+		"tags": []
+	},
+	"arphex:tormentor_voidlasher_summon": {
+		"id": "arphex:tormentor_voidlasher_summon",
+		"display_name": "Tormented Draconic Voidlasher",
+		"classification": "MONSTER",
+		"base_health": 500.0,
+		"base_speed": 0.15,
+		"loot_table": "arphex:entities/tormentor_voidlasher_summon",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:venus_flytrap": {
+		"id": "arphex:venus_flytrap",
+		"display_name": "Venus Flytrap",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/venus_flytrap",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:void_spear": {
+		"id": "arphex:void_spear",
+		"display_name": "entity.arphex.void_spear",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/void_spear",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:voidlasher_shadow_clone": {
+		"id": "arphex:voidlasher_shadow_clone",
+		"display_name": "Voidlasher Shadow Clone",
+		"classification": "MONSTER",
+		"base_health": 1.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/voidlasher_shadow_clone",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:vortex_blast": {
+		"id": "arphex:vortex_blast",
+		"display_name": "entity.arphex.vortex_blast",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/vortex_blast",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:warp_staff_direction": {
+		"id": "arphex:warp_staff_direction",
+		"display_name": "Warp Staff Direction",
+		"classification": "MONSTER",
+		"base_health": 1024.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/warp_staff_direction",
+		"tags": []
+	},
+	"arphex:wasp_nemesis": {
+		"id": "arphex:wasp_nemesis",
+		"display_name": "Wasp Nemesis",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.0,
+		"loot_table": "arphex:entities/wasp_nemesis",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:web_funnel": {
+		"id": "arphex:web_funnel",
+		"display_name": "Web Funnel",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/web_funnel",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:web_harness": {
+		"id": "arphex:web_harness",
+		"display_name": "Web Harness",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "arphex:entities/web_harness",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:web_harness_down": {
+		"id": "arphex:web_harness_down",
+		"display_name": "Web Harness Down",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.2,
+		"loot_table": "arphex:entities/web_harness_down",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:web_hook": {
+		"id": "arphex:web_hook",
+		"display_name": "entity.arphex.web_hook",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/web_hook",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:web_rope": {
+		"id": "arphex:web_rope",
+		"display_name": "entity.arphex.web_rope",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/web_rope",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:webbed_arrow": {
+		"id": "arphex:webbed_arrow",
+		"display_name": "entity.arphex.webbed_arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/webbed_arrow",
+		"tags": [
+			"arphex:arphex"
+		]
+	},
+	"arphex:widow_arrow": {
+		"id": "arphex:widow_arrow",
+		"display_name": "entity.arphex.widow_arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "arphex:entities/widow_arrow",
+		"tags": [
+			"arphex:arphex"
+		]
+	}
+}

@@ -2,9 +2,9 @@
 enabled = true
 #Optimization profile.
 #Allowed Values: QUALITY, BALANCED, PERFORMANCE
-profile = "BALANCED"
+profile = "PERFORMANCE"
 #Show the GpuShift diagnostic overlay.
-overlayEnabled = true
+overlayEnabled = false
 #Tighten render budgets when average frame time is high.
 adaptiveMode = true
 #Compatibility mode. AUTO keeps detected render-stack behavior.
@@ -19,7 +19,7 @@ particleBudgetScale = 0.65
 #Range: 16 ~ 512
 entityCullDistance = 96
 #Whether the first-run quick setup screen has already been shown on this client.
-quickSetupShown = false
+quickSetupShown = true
 #Add a GpuShift page to Sodium or Embeddium options when Sodium Options API is installed.
 sodiumOptionsPageEnabled = true
 #Use Governor v2 smart entity culling with importance checks and hysteresis.
@@ -53,5 +53,5 @@ uiBackgroundBlurEnabled = true
 #Range: 1 ~ 6
 uiMaxOpenWindows = 4
 #Saved draggable desktop window positions.
-uiWindowPositions = ""
+uiWindowPositions = "settings=197,6,460,445"
 

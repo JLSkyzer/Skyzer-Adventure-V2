@@ -1,0 +1,28 @@
+{
+	"maophone_trial:charging_station": {
+		"id": "maophone_trial:charging_station",
+		"display_name": "Charging Station",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"maophone_trial:maophone": {
+		"id": "maophone_trial:maophone",
+		"display_name": "MaoPhone",
+		"max_stack_size": 1,
+		"tags": [
+			"maophone_trial:phone"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

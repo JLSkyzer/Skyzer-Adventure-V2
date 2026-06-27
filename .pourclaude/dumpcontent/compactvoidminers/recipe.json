@@ -1,0 +1,405 @@
+{
+	"compactvoidminers:filters/green_filter": {
+		"id": "compactvoidminers:filters/green_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_crop",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:green_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/orange_filter": {
+		"id": "compactvoidminers:filters/orange_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_seed",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:orange_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/gray_filter": {
+		"id": "compactvoidminers:filters/gray_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_ore",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:gray_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/red_filter": {
+		"id": "compactvoidminers:filters/red_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_dust",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:red_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/cyan_filter": {
+		"id": "compactvoidminers:filters/cyan_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_glass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:cyan_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/blue_filter": {
+		"id": "compactvoidminers:filters/blue_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_rod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:blue_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/brown_filter": {
+		"id": "compactvoidminers:filters/brown_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_logs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:brown_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/magenta_filter": {
+		"id": "compactvoidminers:filters/magenta_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_plastic",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:magenta_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/purple_filter": {
+		"id": "compactvoidminers:filters/purple_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_misc",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:purple_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/pink_filter": {
+		"id": "compactvoidminers:filters/pink_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_nugget",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:pink_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/light_blue_filter": {
+		"id": "compactvoidminers:filters/light_blue_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_plate",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:light_blue_dye"
+			}
+		]
+	},
+	"compactvoidminers:void_miner": {
+		"id": "compactvoidminers:void_miner",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:void_miner",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mekanism:ultimate_universal_cable"
+			},
+			{
+				"item": "mekanism:oredictionificator"
+			},
+			{
+				"item": "mekanism:ultimate_universal_cable"
+			},
+			{
+				"item": "mekanism:ultimate_logistical_transporter"
+			},
+			{
+				"item": "mekanism:digital_miner"
+			},
+			{
+				"item": "mekanism:ultimate_logistical_transporter"
+			},
+			{
+				"item": "mekanism:laser"
+			},
+			{
+				"tag": "forge:storage_blocks/diamond"
+			},
+			{
+				"item": "mekanism:laser_tractor_beam"
+			}
+		]
+	},
+	"compactvoidminers:filters/lime_filter": {
+		"id": "compactvoidminers:filters/lime_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_gem",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:lime_dye"
+			}
+		]
+	},
+	"compactvoidminers:blank_filter": {
+		"id": "compactvoidminers:blank_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:blank_filter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mekanism:alloy_atomic"
+			},
+			{
+				"item": "mekanism:ultimate_control_circuit"
+			},
+			{
+				"item": "mekanism:alloy_atomic"
+			},
+			{
+				"item": "mekanism:ultimate_control_circuit"
+			},
+			{
+				"item": "minecraft:glass_pane"
+			},
+			{
+				"item": "mekanism:ultimate_control_circuit"
+			},
+			{
+				"item": "mekanism:alloy_atomic"
+			},
+			{
+				"item": "mekanism:ultimate_control_circuit"
+			},
+			{
+				"item": "mekanism:alloy_atomic"
+			}
+		]
+	},
+	"compactvoidminers:filters/clear_filter": {
+		"id": "compactvoidminers:filters/clear_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:blank_filter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "compactvoidminers:tag_filter"
+			},
+			{
+				"item": "minecraft:water_bucket"
+			}
+		]
+	},
+	"compactvoidminers:filters/yellow_filter": {
+		"id": "compactvoidminers:filters/yellow_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_dye",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:yellow_dye"
+			}
+		]
+	},
+	"compactvoidminers:void_pump": {
+		"id": "compactvoidminers:void_pump",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:void_pump",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mekanism:rotary_condensentrator"
+			},
+			{
+				"item": "mekanism:ultimate_fluid_tank"
+			},
+			{
+				"item": "mekanism:fluidic_plenisher"
+			},
+			{
+				"item": "mekanism:ultimate_mechanical_pipe"
+			},
+			{
+				"item": "compactvoidminers:void_miner"
+			},
+			{
+				"item": "mekanism:ultimate_mechanical_pipe"
+			},
+			{
+				"item": "mekanism:block_refined_obsidian"
+			},
+			{
+				"item": "mekanism:electric_pump"
+			},
+			{
+				"item": "mekanism:block_refined_obsidian"
+			}
+		]
+	},
+	"compactvoidminers:filters/light_gray_filter": {
+		"id": "compactvoidminers:filters/light_gray_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_ingot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:light_gray_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/black_filter": {
+		"id": "compactvoidminers:filters/black_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_stone",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:black_dye"
+			}
+		]
+	},
+	"compactvoidminers:filters/white_filter": {
+		"id": "compactvoidminers:filters/white_filter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "compactvoidminers:tag_filter_storage_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "compactvoidminers:blank_filter"
+			},
+			{
+				"item": "minecraft:white_dye"
+			}
+		]
+	}
+}

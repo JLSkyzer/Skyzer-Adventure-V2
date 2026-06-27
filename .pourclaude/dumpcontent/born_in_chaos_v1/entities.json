@@ -1,0 +1,958 @@
+{
+	"born_in_chaos_v1:baby_skeleton": {
+		"id": "born_in_chaos_v1:baby_skeleton",
+		"display_name": "Baby Skeleton",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.31,
+		"loot_table": "born_in_chaos_v1:entities/baby_skeleton",
+		"tags": []
+	},
+	"born_in_chaos_v1:baby_skeleton_minion": {
+		"id": "born_in_chaos_v1:baby_skeleton_minion",
+		"display_name": "Baby Skeleton",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/baby_skeleton_minion",
+		"tags": []
+	},
+	"born_in_chaos_v1:baby_spider": {
+		"id": "born_in_chaos_v1:baby_spider",
+		"display_name": "Baby Spider",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/baby_spider",
+		"tags": []
+	},
+	"born_in_chaos_v1:baby_spider_controlled": {
+		"id": "born_in_chaos_v1:baby_spider_controlled",
+		"display_name": "Baby Spider",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/baby_spider_controlled",
+		"tags": []
+	},
+	"born_in_chaos_v1:barrel_zombie": {
+		"id": "born_in_chaos_v1:barrel_zombie",
+		"display_name": "Barrel Zombie",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/barrel_zombie",
+		"tags": []
+	},
+	"born_in_chaos_v1:bloody_gadfly": {
+		"id": "born_in_chaos_v1:bloody_gadfly",
+		"display_name": "Bloody Gadfly",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.28,
+		"loot_table": "born_in_chaos_v1:entities/bloody_gadfly",
+		"tags": []
+	},
+	"born_in_chaos_v1:bone_imp": {
+		"id": "born_in_chaos_v1:bone_imp",
+		"display_name": "Bone Imp",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.31,
+		"loot_table": "born_in_chaos_v1:entities/bone_imp",
+		"tags": []
+	},
+	"born_in_chaos_v1:bone_imp_minion": {
+		"id": "born_in_chaos_v1:bone_imp_minion",
+		"display_name": "Bone Imp",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/bone_imp_minion",
+		"tags": []
+	},
+	"born_in_chaos_v1:bonescaller": {
+		"id": "born_in_chaos_v1:bonescaller",
+		"display_name": "Bonescaller",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/bonescaller",
+		"tags": []
+	},
+	"born_in_chaos_v1:bonescaller_not_despawn": {
+		"id": "born_in_chaos_v1:bonescaller_not_despawn",
+		"display_name": "Bonescaller",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/bonescaller_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:controlled_baby_skeleton": {
+		"id": "born_in_chaos_v1:controlled_baby_skeleton",
+		"display_name": "Controlled Baby Skeleton",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/controlled_baby_skeleton",
+		"tags": []
+	},
+	"born_in_chaos_v1:controlled_spiritual_assistant": {
+		"id": "born_in_chaos_v1:controlled_spiritual_assistant",
+		"display_name": "Controlled Baby Skeleton",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/controlled_spiritual_assistant",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:corpse_fish": {
+		"id": "born_in_chaos_v1:corpse_fish",
+		"display_name": "Corpse Fish",
+		"classification": "WATER_CREATURE",
+		"base_health": 12.0,
+		"base_speed": 0.7,
+		"loot_table": "born_in_chaos_v1:entities/corpse_fish",
+		"tags": []
+	},
+	"born_in_chaos_v1:corpse_fly": {
+		"id": "born_in_chaos_v1:corpse_fly",
+		"display_name": "Corpse Fly",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.29,
+		"loot_table": "born_in_chaos_v1:entities/corpse_fly",
+		"tags": []
+	},
+	"born_in_chaos_v1:dark_vortex": {
+		"id": "born_in_chaos_v1:dark_vortex",
+		"display_name": "Dark Vortex",
+		"classification": "MONSTER",
+		"base_health": 35.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/dark_vortex",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:decaying_zombie": {
+		"id": "born_in_chaos_v1:decaying_zombie",
+		"display_name": "Decaying Zombie",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/decaying_zombie",
+		"tags": []
+	},
+	"born_in_chaos_v1:decaying_zombie_not_despawn": {
+		"id": "born_in_chaos_v1:decaying_zombie_not_despawn",
+		"display_name": "Decaying Zombie",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/decaying_zombie_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:decrepit_skeleton": {
+		"id": "born_in_chaos_v1:decrepit_skeleton",
+		"display_name": "Decrepit Skeleton",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.23,
+		"loot_table": "born_in_chaos_v1:entities/decrepit_skeleton",
+		"tags": []
+	},
+	"born_in_chaos_v1:diamond_termite": {
+		"id": "born_in_chaos_v1:diamond_termite",
+		"display_name": "Diamond Termite",
+		"classification": "MONSTER",
+		"base_health": 14.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/diamond_termite",
+		"tags": []
+	},
+	"born_in_chaos_v1:dire_hound_leader": {
+		"id": "born_in_chaos_v1:dire_hound_leader",
+		"display_name": "Dire Hound Leader",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.34,
+		"loot_table": "born_in_chaos_v1:entities/dire_hound_leader",
+		"tags": []
+	},
+	"born_in_chaos_v1:door_knight": {
+		"id": "born_in_chaos_v1:door_knight",
+		"display_name": "Door Knight",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.21,
+		"loot_table": "born_in_chaos_v1:entities/door_knight",
+		"tags": []
+	},
+	"born_in_chaos_v1:door_knight_not_despawn": {
+		"id": "born_in_chaos_v1:door_knight_not_despawn",
+		"display_name": "Door Knight",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.21,
+		"loot_table": "born_in_chaos_v1:entities/door_knight_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:dread_hound": {
+		"id": "born_in_chaos_v1:dread_hound",
+		"display_name": "Dread Hound",
+		"classification": "MONSTER",
+		"base_health": 17.0,
+		"base_speed": 0.34,
+		"loot_table": "born_in_chaos_v1:entities/dread_hound",
+		"tags": []
+	},
+	"born_in_chaos_v1:dread_hound_not_despawn": {
+		"id": "born_in_chaos_v1:dread_hound_not_despawn",
+		"display_name": "Dread Hound",
+		"classification": "MONSTER",
+		"base_health": 17.0,
+		"base_speed": 0.34,
+		"loot_table": "born_in_chaos_v1:entities/dread_hound_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:fallen_chaos_knight": {
+		"id": "born_in_chaos_v1:fallen_chaos_knight",
+		"display_name": "Fallen Chaos Knight",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.32,
+		"loot_table": "born_in_chaos_v1:entities/fallen_chaos_knight",
+		"tags": []
+	},
+	"born_in_chaos_v1:felsteed": {
+		"id": "born_in_chaos_v1:felsteed",
+		"display_name": "Felsteed",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.36,
+		"loot_table": "born_in_chaos_v1:entities/felsteed",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:firelight": {
+		"id": "born_in_chaos_v1:firelight",
+		"display_name": "Firelight",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/firelight",
+		"tags": []
+	},
+	"born_in_chaos_v1:firelight_not_despawn": {
+		"id": "born_in_chaos_v1:firelight_not_despawn",
+		"display_name": "Firelight",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/firelight_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:glutton_fish": {
+		"id": "born_in_chaos_v1:glutton_fish",
+		"display_name": "Glutton Fish",
+		"classification": "WATER_CREATURE",
+		"base_health": 90.0,
+		"base_speed": 0.7,
+		"loot_table": "born_in_chaos_v1:entities/glutton_fish",
+		"tags": []
+	},
+	"born_in_chaos_v1:infernal_spirit": {
+		"id": "born_in_chaos_v1:infernal_spirit",
+		"display_name": "Infernal Spirit",
+		"classification": "MONSTER",
+		"base_health": 90.0,
+		"base_speed": 0.22,
+		"loot_table": "born_in_chaos_v1:entities/infernal_spirit",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:intoxicatind_bomb_projectile": {
+		"id": "born_in_chaos_v1:intoxicatind_bomb_projectile",
+		"display_name": "entity.born_in_chaos_v1.intoxicatind_bomb_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/intoxicatind_bomb_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:krampus": {
+		"id": "born_in_chaos_v1:krampus",
+		"display_name": "Krampus",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.26,
+		"loot_table": "born_in_chaos_v1:entities/krampus",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:krampus_henchman": {
+		"id": "born_in_chaos_v1:krampus_henchman",
+		"display_name": "Krampus Henchman",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.29,
+		"loot_table": "born_in_chaos_v1:entities/krampus_henchman",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:lifestealer": {
+		"id": "born_in_chaos_v1:lifestealer",
+		"display_name": "Lifestealer",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.26,
+		"loot_table": "born_in_chaos_v1:entities/lifestealer",
+		"tags": []
+	},
+	"born_in_chaos_v1:lifestealer_true_form": {
+		"id": "born_in_chaos_v1:lifestealer_true_form",
+		"display_name": "Lifestealer",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.28,
+		"loot_table": "born_in_chaos_v1:entities/lifestealer_true_form",
+		"tags": []
+	},
+	"born_in_chaos_v1:lord_pumpkinhead": {
+		"id": "born_in_chaos_v1:lord_pumpkinhead",
+		"display_name": "§aLord Pumpkinhead",
+		"classification": "MONSTER",
+		"base_health": 666.0,
+		"base_speed": 0.36,
+		"loot_table": "born_in_chaos_v1:entities/lord_pumpkinhead",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:lord_pumpkinhead_head": {
+		"id": "born_in_chaos_v1:lord_pumpkinhead_head",
+		"display_name": "§aLord Pumpkinhead",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.33,
+		"loot_table": "born_in_chaos_v1:entities/lord_pumpkinhead_head",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:lord_pumpkinhead_withouta_horse": {
+		"id": "born_in_chaos_v1:lord_pumpkinhead_withouta_horse",
+		"display_name": "§aLord Pumpkinhead",
+		"classification": "MONSTER",
+		"base_health": 400.0,
+		"base_speed": 0.27,
+		"loot_table": "born_in_chaos_v1:entities/lord_pumpkinhead_withouta_horse",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:lord_the_headless": {
+		"id": "born_in_chaos_v1:lord_the_headless",
+		"display_name": "§aLord The Headless",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/lord_the_headless",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:lords_felsteed": {
+		"id": "born_in_chaos_v1:lords_felsteed",
+		"display_name": "§aLord's Felsteed",
+		"classification": "MONSTER",
+		"base_health": 260.0,
+		"base_speed": 0.36,
+		"loot_table": "born_in_chaos_v1:entities/lords_felsteed",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:maggot": {
+		"id": "born_in_chaos_v1:maggot",
+		"display_name": "Corpse Maggot",
+		"classification": "MONSTER",
+		"base_health": 6.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/maggot",
+		"tags": []
+	},
+	"born_in_chaos_v1:missionary_charge": {
+		"id": "born_in_chaos_v1:missionary_charge",
+		"display_name": "entity.born_in_chaos_v1.missionary_charge",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/missionary_charge",
+		"tags": []
+	},
+	"born_in_chaos_v1:missionary_raider": {
+		"id": "born_in_chaos_v1:missionary_raider",
+		"display_name": "Missionary",
+		"classification": "MONSTER",
+		"base_health": 150.0,
+		"base_speed": 0.24,
+		"loot_table": "born_in_chaos_v1:entities/missionary_raider",
+		"tags": [
+			"minecraft:raiders",
+			"tombstone:increase_alignment",
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:missioner": {
+		"id": "born_in_chaos_v1:missioner",
+		"display_name": "Missionary",
+		"classification": "MONSTER",
+		"base_health": 150.0,
+		"base_speed": 0.24,
+		"loot_table": "born_in_chaos_v1:entities/missioner",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:monstrous_easter_egg_projectile": {
+		"id": "born_in_chaos_v1:monstrous_easter_egg_projectile",
+		"display_name": "entity.born_in_chaos_v1.monstrous_easter_egg_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/monstrous_easter_egg_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:mother_spider": {
+		"id": "born_in_chaos_v1:mother_spider",
+		"display_name": "Spiders Mother",
+		"classification": "MONSTER",
+		"base_health": 90.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/mother_spider",
+		"tags": []
+	},
+	"born_in_chaos_v1:mr_pumpkin": {
+		"id": "born_in_chaos_v1:mr_pumpkin",
+		"display_name": "Mr. Pumpkin",
+		"classification": "MONSTER",
+		"base_health": 12.0,
+		"base_speed": 0.35,
+		"loot_table": "born_in_chaos_v1:entities/mr_pumpkin",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:mr_pumpkin_controlled": {
+		"id": "born_in_chaos_v1:mr_pumpkin_controlled",
+		"display_name": "Mr. Pumpkin",
+		"classification": "MONSTER",
+		"base_health": 26.0,
+		"base_speed": 0.36,
+		"loot_table": "born_in_chaos_v1:entities/mr_pumpkin_controlled",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:mrs_pumpkin": {
+		"id": "born_in_chaos_v1:mrs_pumpkin",
+		"display_name": "Mrs Pumpkin",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/mrs_pumpkin",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:nightmare_stalker": {
+		"id": "born_in_chaos_v1:nightmare_stalker",
+		"display_name": "Nightmare Stalker",
+		"classification": "MONSTER",
+		"base_health": 70.0,
+		"base_speed": 0.28,
+		"loot_table": "born_in_chaos_v1:entities/nightmare_stalker",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:phantom_bomb_entity": {
+		"id": "born_in_chaos_v1:phantom_bomb_entity",
+		"display_name": "Phantom Bomb",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.1,
+		"loot_table": "born_in_chaos_v1:entities/phantom_bomb_entity",
+		"tags": []
+	},
+	"born_in_chaos_v1:phantom_bomb_projectile": {
+		"id": "born_in_chaos_v1:phantom_bomb_projectile",
+		"display_name": "entity.born_in_chaos_v1.phantom_bomb_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/phantom_bomb_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:phantom_creeper": {
+		"id": "born_in_chaos_v1:phantom_creeper",
+		"display_name": "Phantom Creeper",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "born_in_chaos_v1:entities/phantom_creeper",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:phantom_creeper_copy": {
+		"id": "born_in_chaos_v1:phantom_creeper_copy",
+		"display_name": "Phantom Creeper",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "born_in_chaos_v1:entities/phantom_creeper_copy",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:pumpkin_bomb": {
+		"id": "born_in_chaos_v1:pumpkin_bomb",
+		"display_name": "Pumpkin Bomb",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.0,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_bomb",
+		"tags": []
+	},
+	"born_in_chaos_v1:pumpkin_bruiser": {
+		"id": "born_in_chaos_v1:pumpkin_bruiser",
+		"display_name": "Pumpkin Bruiser",
+		"classification": "MONSTER",
+		"base_health": 90.0,
+		"base_speed": 0.26,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_bruiser",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:pumpkin_dunce": {
+		"id": "born_in_chaos_v1:pumpkin_dunce",
+		"display_name": "Pumpkin Dunce",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.26,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_dunce",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:pumpkin_pistol_2_projectile": {
+		"id": "born_in_chaos_v1:pumpkin_pistol_2_projectile",
+		"display_name": "entity.born_in_chaos_v1.pumpkin_pistol_2_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_pistol_2_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:pumpkin_pistol_projectile": {
+		"id": "born_in_chaos_v1:pumpkin_pistol_projectile",
+		"display_name": "entity.born_in_chaos_v1.pumpkin_pistol_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_pistol_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:pumpkin_spirit": {
+		"id": "born_in_chaos_v1:pumpkin_spirit",
+		"display_name": "Pumpkin Spirit",
+		"classification": "MONSTER",
+		"base_health": 66.0,
+		"base_speed": 0.22,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_spirit",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:pumpkin_staff_2_projectile": {
+		"id": "born_in_chaos_v1:pumpkin_staff_2_projectile",
+		"display_name": "entity.born_in_chaos_v1.pumpkin_staff_2_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_staff_2_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:pumpkin_staff_projectile": {
+		"id": "born_in_chaos_v1:pumpkin_staff_projectile",
+		"display_name": "entity.born_in_chaos_v1.pumpkin_staff_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/pumpkin_staff_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:pumpkinhead": {
+		"id": "born_in_chaos_v1:pumpkinhead",
+		"display_name": "Pumpkinhead",
+		"classification": "MONSTER",
+		"base_health": 65.0,
+		"base_speed": 0.33,
+		"loot_table": "born_in_chaos_v1:entities/pumpkinhead",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:restless_spirit": {
+		"id": "born_in_chaos_v1:restless_spirit",
+		"display_name": "Restless Spirit",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/restless_spirit",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:riding_felsteed": {
+		"id": "born_in_chaos_v1:riding_felsteed",
+		"display_name": "Felsteed",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/riding_felsteed",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:riding_lords_felsteed": {
+		"id": "born_in_chaos_v1:riding_lords_felsteed",
+		"display_name": "Felsteed",
+		"classification": "MONSTER",
+		"base_health": 90.0,
+		"base_speed": 0.31,
+		"loot_table": "born_in_chaos_v1:entities/riding_lords_felsteed",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:rotten_easter_egg_projectile": {
+		"id": "born_in_chaos_v1:rotten_easter_egg_projectile",
+		"display_name": "entity.born_in_chaos_v1.rotten_easter_egg_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/rotten_easter_egg_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:scarlet_persecutor": {
+		"id": "born_in_chaos_v1:scarlet_persecutor",
+		"display_name": "Scarlet Persecutor",
+		"classification": "MONSTER",
+		"base_health": 35.0,
+		"base_speed": 0.6,
+		"loot_table": "born_in_chaos_v1:entities/scarlet_persecutor",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:seared_spirit": {
+		"id": "born_in_chaos_v1:seared_spirit",
+		"display_name": "Seared Spirit",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.23,
+		"loot_table": "born_in_chaos_v1:entities/seared_spirit",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:seared_spirit_not_despawn": {
+		"id": "born_in_chaos_v1:seared_spirit_not_despawn",
+		"display_name": "Seared Spirit",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.23,
+		"loot_table": "born_in_chaos_v1:entities/seared_spirit_not_despawn",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:senor_pumpkin": {
+		"id": "born_in_chaos_v1:senor_pumpkin",
+		"display_name": "Senor Pumpkin",
+		"classification": "MONSTER",
+		"base_health": 35.0,
+		"base_speed": 0.5,
+		"loot_table": "born_in_chaos_v1:entities/senor_pumpkin",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:siamese_skeletons": {
+		"id": "born_in_chaos_v1:siamese_skeletons",
+		"display_name": "Siamese Skeletons",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/siamese_skeletons",
+		"tags": []
+	},
+	"born_in_chaos_v1:siamese_skeletonsleft": {
+		"id": "born_in_chaos_v1:siamese_skeletonsleft",
+		"display_name": "Siamese Skeleton",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/siamese_skeletonsleft",
+		"tags": []
+	},
+	"born_in_chaos_v1:siamese_skeletonsright": {
+		"id": "born_in_chaos_v1:siamese_skeletonsright",
+		"display_name": "Siamese Skeleton",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/siamese_skeletonsright",
+		"tags": []
+	},
+	"born_in_chaos_v1:sir_pumpkinhead": {
+		"id": "born_in_chaos_v1:sir_pumpkinhead",
+		"display_name": "Sir Pumpkinhead",
+		"classification": "MONSTER",
+		"base_health": 160.0,
+		"base_speed": 0.36,
+		"loot_table": "born_in_chaos_v1:entities/sir_pumpkinhead",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:sir_pumpkinhead_without_horse": {
+		"id": "born_in_chaos_v1:sir_pumpkinhead_without_horse",
+		"display_name": "Sir Pumpkinhead",
+		"classification": "MONSTER",
+		"base_health": 120.0,
+		"base_speed": 0.25,
+		"loot_table": "born_in_chaos_v1:entities/sir_pumpkinhead_without_horse",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:sir_the_headless": {
+		"id": "born_in_chaos_v1:sir_the_headless",
+		"display_name": "Sir The Headless",
+		"classification": "MONSTER",
+		"base_health": 70.0,
+		"base_speed": 0.26,
+		"loot_table": "born_in_chaos_v1:entities/sir_the_headless",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:skeleton_demoman": {
+		"id": "born_in_chaos_v1:skeleton_demoman",
+		"display_name": "Skeleton Demoman",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.22,
+		"loot_table": "born_in_chaos_v1:entities/skeleton_demoman",
+		"tags": []
+	},
+	"born_in_chaos_v1:skeleton_thrasher": {
+		"id": "born_in_chaos_v1:skeleton_thrasher",
+		"display_name": "Skeleton Thrasher",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.21,
+		"loot_table": "born_in_chaos_v1:entities/skeleton_thrasher",
+		"tags": []
+	},
+	"born_in_chaos_v1:skeleton_thrasher_not_despawn": {
+		"id": "born_in_chaos_v1:skeleton_thrasher_not_despawn",
+		"display_name": "Skeleton Thrasher",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.21,
+		"loot_table": "born_in_chaos_v1:entities/skeleton_thrasher_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:spirit_guide": {
+		"id": "born_in_chaos_v1:spirit_guide",
+		"display_name": "Spirit Guide",
+		"classification": "MONSTER",
+		"base_health": 32.0,
+		"base_speed": 0.22,
+		"loot_table": "born_in_chaos_v1:entities/spirit_guide",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:spirit_guide_assistant": {
+		"id": "born_in_chaos_v1:spirit_guide_assistant",
+		"display_name": "Spirit Guide Assistant",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/spirit_guide_assistant",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:spiritof_chaos": {
+		"id": "born_in_chaos_v1:spiritof_chaos",
+		"display_name": "Spirit of Chaos",
+		"classification": "MONSTER",
+		"base_health": 15.0,
+		"base_speed": 0.3,
+		"loot_table": "born_in_chaos_v1:entities/spiritof_chaos",
+		"tags": [
+			"forge:spirit"
+		]
+	},
+	"born_in_chaos_v1:spiritual_easter_egg_projectile": {
+		"id": "born_in_chaos_v1:spiritual_easter_egg_projectile",
+		"display_name": "entity.born_in_chaos_v1.spiritual_easter_egg_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/spiritual_easter_egg_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:staffof_blindness_projectile": {
+		"id": "born_in_chaos_v1:staffof_blindness_projectile",
+		"display_name": "entity.born_in_chaos_v1.staffof_blindness_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/staffof_blindness_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:staffof_magic_arrows_2_projectile": {
+		"id": "born_in_chaos_v1:staffof_magic_arrows_2_projectile",
+		"display_name": "entity.born_in_chaos_v1.staffof_magic_arrows_2_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/staffof_magic_arrows_2_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:staffof_magic_arrows_projectile": {
+		"id": "born_in_chaos_v1:staffof_magic_arrows_projectile",
+		"display_name": "entity.born_in_chaos_v1.staffof_magic_arrows_projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/staffof_magic_arrows_projectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:stimulating_bombprojectile": {
+		"id": "born_in_chaos_v1:stimulating_bombprojectile",
+		"display_name": "entity.born_in_chaos_v1.stimulating_bombprojectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "born_in_chaos_v1:entities/stimulating_bombprojectile",
+		"tags": []
+	},
+	"born_in_chaos_v1:supreme_bonescaller": {
+		"id": "born_in_chaos_v1:supreme_bonescaller",
+		"display_name": "Supreme Bonescaller",
+		"classification": "MONSTER",
+		"base_health": 65.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/supreme_bonescaller",
+		"tags": []
+	},
+	"born_in_chaos_v1:supreme_bonescaller_not_despawn": {
+		"id": "born_in_chaos_v1:supreme_bonescaller_not_despawn",
+		"display_name": "Supreme Bonescaller",
+		"classification": "MONSTER",
+		"base_health": 65.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/supreme_bonescaller_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:supreme_bonescaller_stage_2": {
+		"id": "born_in_chaos_v1:supreme_bonescaller_stage_2",
+		"display_name": "Supreme Bonescaller",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/supreme_bonescaller_stage_2",
+		"tags": []
+	},
+	"born_in_chaos_v1:swarmer": {
+		"id": "born_in_chaos_v1:swarmer",
+		"display_name": "Swarmer",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/swarmer",
+		"tags": []
+	},
+	"born_in_chaos_v1:thornshell_crab": {
+		"id": "born_in_chaos_v1:thornshell_crab",
+		"display_name": "Thornshell Crab",
+		"classification": "CREATURE",
+		"base_health": 25.0,
+		"base_speed": 0.25,
+		"loot_table": "born_in_chaos_v1:entities/thornshell_crab",
+		"tags": []
+	},
+	"born_in_chaos_v1:zombie_bruiser": {
+		"id": "born_in_chaos_v1:zombie_bruiser",
+		"display_name": "Zombie Bruiser",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.26,
+		"loot_table": "born_in_chaos_v1:entities/zombie_bruiser",
+		"tags": []
+	},
+	"born_in_chaos_v1:zombie_clown": {
+		"id": "born_in_chaos_v1:zombie_clown",
+		"display_name": "Zombie Clown",
+		"classification": "MONSTER",
+		"base_health": 35.0,
+		"base_speed": 0.21,
+		"loot_table": "born_in_chaos_v1:entities/zombie_clown",
+		"tags": []
+	},
+	"born_in_chaos_v1:zombie_clown_not_despawn": {
+		"id": "born_in_chaos_v1:zombie_clown_not_despawn",
+		"display_name": "Zombie Clown",
+		"classification": "MONSTER",
+		"base_health": 60.0,
+		"base_speed": 0.21,
+		"loot_table": "born_in_chaos_v1:entities/zombie_clown_not_despawn",
+		"tags": []
+	},
+	"born_in_chaos_v1:zombie_fisherman": {
+		"id": "born_in_chaos_v1:zombie_fisherman",
+		"display_name": "Zombie Fisherman",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/zombie_fisherman",
+		"tags": []
+	},
+	"born_in_chaos_v1:zombie_lumberjack": {
+		"id": "born_in_chaos_v1:zombie_lumberjack",
+		"display_name": "Zombie Lumberjack",
+		"classification": "MONSTER",
+		"base_health": 25.0,
+		"base_speed": 0.2,
+		"loot_table": "born_in_chaos_v1:entities/zombie_lumberjack",
+		"tags": []
+	}
+}

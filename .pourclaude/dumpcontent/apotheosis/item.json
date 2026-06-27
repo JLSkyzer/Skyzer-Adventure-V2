@@ -1,0 +1,913 @@
+{
+	"apotheosis:ancient_material": {
+		"id": "apotheosis:ancient_material",
+		"display_name": "Manifestation of Infinity",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:rarity_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:augmenting_table": {
+		"id": "apotheosis:augmenting_table",
+		"display_name": "Augmenting Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:beeshelf": {
+		"id": "apotheosis:beeshelf",
+		"display_name": "Beeshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:blazing_hellshelf": {
+		"id": "apotheosis:blazing_hellshelf",
+		"display_name": "Blazing Hellshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:boots_tome": {
+		"id": "apotheosis:boots_tome",
+		"display_name": "Tome of Boots",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:boss_summoner": {
+		"id": "apotheosis:boss_summoner",
+		"display_name": "Apothic Boss Summoner",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:bow_tome": {
+		"id": "apotheosis:bow_tome",
+		"display_name": "Tome of the Archers",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:broadhead_arrow": {
+		"id": "apotheosis:broadhead_arrow",
+		"display_name": "Broadhead Arrow",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:arrows",
+			"botania:loonium_offhand_equipment"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:chestplate_tome": {
+		"id": "apotheosis:chestplate_tome",
+		"display_name": "Tome of Chestplates",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:common_material": {
+		"id": "apotheosis:common_material",
+		"display_name": "Mysterious Scrap Metal",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:rarity_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:crystal_seashelf": {
+		"id": "apotheosis:crystal_seashelf",
+		"display_name": "Crystalline Seashelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:deepshelf": {
+		"id": "apotheosis:deepshelf",
+		"display_name": "Deepshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:infused_shelves"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:diamond_mining_arrow": {
+		"id": "apotheosis:diamond_mining_arrow",
+		"display_name": "Diamond Mining Arrow",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:arrows",
+			"botania:loonium_offhand_equipment"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:dormant_deepshelf": {
+		"id": "apotheosis:dormant_deepshelf",
+		"display_name": "Dormant Deepshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:draconic_endshelf": {
+		"id": "apotheosis:draconic_endshelf",
+		"display_name": "Draconic Endshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:echoing_deepshelf": {
+		"id": "apotheosis:echoing_deepshelf",
+		"display_name": "Echoing Deepshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:echoing_sculkshelf": {
+		"id": "apotheosis:echoing_sculkshelf",
+		"display_name": "Echoing Sculkshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:ender_lead": {
+		"id": "apotheosis:ender_lead",
+		"display_name": "Ender Lead",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 15,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:ender_library": {
+		"id": "apotheosis:ender_library",
+		"display_name": "Library of Alexandria",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:endshelf": {
+		"id": "apotheosis:endshelf",
+		"display_name": "Endshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:epic_material": {
+		"id": "apotheosis:epic_material",
+		"display_name": "Arcane Sands",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:rarity_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:explosive_arrow": {
+		"id": "apotheosis:explosive_arrow",
+		"display_name": "Explosive Arrow",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:arrows",
+			"botania:loonium_offhand_equipment"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:extraction_tome": {
+		"id": "apotheosis:extraction_tome",
+		"display_name": "Tome of Extraction",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:filtering_shelf": {
+		"id": "apotheosis:filtering_shelf",
+		"display_name": "Seashelf of Aquatic Filtration",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:fishing_tome": {
+		"id": "apotheosis:fishing_tome",
+		"display_name": "Tome of the Fishers",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:gem": {
+		"id": "apotheosis:gem",
+		"display_name": "item.apotheosis.gem",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:gem_cutting_table": {
+		"id": "apotheosis:gem_cutting_table",
+		"display_name": "Gem Cutting Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:gem_dust": {
+		"id": "apotheosis:gem_dust",
+		"display_name": "Gem Dust",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:gem_fused_slate": {
+		"id": "apotheosis:gem_fused_slate",
+		"display_name": "Gem-Fused Slate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:glowing_hellshelf": {
+		"id": "apotheosis:glowing_hellshelf",
+		"display_name": "Glowing Hellshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:heart_seashelf": {
+		"id": "apotheosis:heart_seashelf",
+		"display_name": "Heart-Forged Seashelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:hellshelf": {
+		"id": "apotheosis:hellshelf",
+		"display_name": "Hellshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:helmet_tome": {
+		"id": "apotheosis:helmet_tome",
+		"display_name": "Tome of Helmets",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:improved_scrap_tome": {
+		"id": "apotheosis:improved_scrap_tome",
+		"display_name": "Tome of Superior Scrapping",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:inert_trident": {
+		"id": "apotheosis:inert_trident",
+		"display_name": "Inert Trident",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:infused_breath": {
+		"id": "apotheosis:infused_breath",
+		"display_name": "Infused Dragon's Breath",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:infused_hellshelf": {
+		"id": "apotheosis:infused_hellshelf",
+		"display_name": "Infused Hellshelf",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:infused_shelves"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:infused_seashelf": {
+		"id": "apotheosis:infused_seashelf",
+		"display_name": "Infused Seashelf",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:infused_shelves"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:iron_mining_arrow": {
+		"id": "apotheosis:iron_mining_arrow",
+		"display_name": "Iron Mining Arrow",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:arrows",
+			"botania:loonium_offhand_equipment"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:leggings_tome": {
+		"id": "apotheosis:leggings_tome",
+		"display_name": "Tome of Legplates",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:library": {
+		"id": "apotheosis:library",
+		"display_name": "Enchantment Library",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:lucky_foot": {
+		"id": "apotheosis:lucky_foot",
+		"display_name": "Lucky Rabbit's Foot",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:melonshelf": {
+		"id": "apotheosis:melonshelf",
+		"display_name": "Melonshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:mythic_material": {
+		"id": "apotheosis:mythic_material",
+		"display_name": "Godforged Pearl",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:rarity_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:obsidian_arrow": {
+		"id": "apotheosis:obsidian_arrow",
+		"display_name": "Obsidian Arrow",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:arrows",
+			"botania:loonium_offhand_equipment"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:other_tome": {
+		"id": "apotheosis:other_tome",
+		"display_name": "Tome of the Others",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:pearl_endshelf": {
+		"id": "apotheosis:pearl_endshelf",
+		"display_name": "Pearlescent Endshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:pickaxe_tome": {
+		"id": "apotheosis:pickaxe_tome",
+		"display_name": "Tome of the Miners",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:potion_charm": {
+		"id": "apotheosis:potion_charm",
+		"display_name": "Charm of Invisibility",
+		"max_stack_size": 1,
+		"tags": [
+			"curios:charm"
+		],
+		"properties": {
+			"max_damage": 192,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:prismatic_web": {
+		"id": "apotheosis:prismatic_web",
+		"display_name": "Prismatic Cobweb",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:rare_material": {
+		"id": "apotheosis:rare_material",
+		"display_name": "Luminous Crystal Shard",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:rarity_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:rectifier": {
+		"id": "apotheosis:rectifier",
+		"display_name": "Shelf of Seabound Rectification",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:rectifier_t2": {
+		"id": "apotheosis:rectifier_t2",
+		"display_name": "Shelf of Hellbound Rectification",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:rectifier_t3": {
+		"id": "apotheosis:rectifier_t3",
+		"display_name": "Shelf of End-Fused Rectification",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:reforging_table": {
+		"id": "apotheosis:reforging_table",
+		"display_name": "Reforging Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:salvaging_table": {
+		"id": "apotheosis:salvaging_table",
+		"display_name": "Salvaging Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:scrap_tome": {
+		"id": "apotheosis:scrap_tome",
+		"display_name": "Tome of Scrapping",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:seashelf": {
+		"id": "apotheosis:seashelf",
+		"display_name": "Seashelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sightshelf": {
+		"id": "apotheosis:sightshelf",
+		"display_name": "Hellshelf of Sight",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sightshelf_t2": {
+		"id": "apotheosis:sightshelf_t2",
+		"display_name": "Hellshelf of Masterful Sight",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sigil_of_enhancement": {
+		"id": "apotheosis:sigil_of_enhancement",
+		"display_name": "Sigil of Enhancement",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sigil_of_rebirth": {
+		"id": "apotheosis:sigil_of_rebirth",
+		"display_name": "Sigil of Rebirth",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sigil_of_socketing": {
+		"id": "apotheosis:sigil_of_socketing",
+		"display_name": "Sigil of Socketing",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sigil_of_unnaming": {
+		"id": "apotheosis:sigil_of_unnaming",
+		"display_name": "Sigil of Unnaming",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:sigil_of_withdrawal": {
+		"id": "apotheosis:sigil_of_withdrawal",
+		"display_name": "Sigil of Withdrawal",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:simple_reforging_table": {
+		"id": "apotheosis:simple_reforging_table",
+		"display_name": "Simple Reforging Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:soul_touched_deepshelf": {
+		"id": "apotheosis:soul_touched_deepshelf",
+		"display_name": "Soul-Touched Deepshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:soul_touched_sculkshelf": {
+		"id": "apotheosis:soul_touched_sculkshelf",
+		"display_name": "Soul-Touched Sculkshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:stoneshelf": {
+		"id": "apotheosis:stoneshelf",
+		"display_name": "Stoneshelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:treasure_shelf": {
+		"id": "apotheosis:treasure_shelf",
+		"display_name": "Deepshelf of Arcane Treasures",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"apotheosis:uncommon_material": {
+		"id": "apotheosis:uncommon_material",
+		"display_name": "Timeworn Fabric",
+		"max_stack_size": 64,
+		"tags": [
+			"apotheosis:rarity_materials"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:warden_tendril": {
+		"id": "apotheosis:warden_tendril",
+		"display_name": "Warden Tendril",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"apotheosis:weapon_tome": {
+		"id": "apotheosis:weapon_tome",
+		"display_name": "Tome of Weaponry",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

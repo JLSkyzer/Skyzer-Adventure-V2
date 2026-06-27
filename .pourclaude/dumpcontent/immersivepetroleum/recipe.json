@@ -1,0 +1,1178 @@
+{
+	"immersivepetroleum:fuels/diesel_sulfur": {
+		"id": "immersivepetroleum:fuels/diesel_sulfur",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:weathered_cut_copper_slab_paraffin_waxed": {
+		"id": "immersivepetroleum:weathered_cut_copper_slab_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_weathered_cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:weathered_cut_copper_slab"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:arcfurnace/steel": {
+		"id": "immersivepetroleum:arcfurnace/steel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_steel",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"immersivepetroleum:copper_block_paraffin_waxed": {
+		"id": "immersivepetroleum:copper_block_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_copper_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:hydrotreater/lubricant_cracking": {
+		"id": "immersivepetroleum:hydrotreater/lubricant_cracking",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:asphalt": {
+		"id": "immersivepetroleum:asphalt",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:asphalt",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:sand"
+			},
+			{
+				"item": "immersivepetroleum:bitumen"
+			},
+			{
+				"tag": "forge:sand"
+			},
+			{
+				"tag": "forge:gravel"
+			},
+			{
+				"tag": "minecraft:water",
+				"amount": 1000.0,
+				"type": "immersiveengineering:fluid"
+			},
+			{
+				"tag": "forge:gravel"
+			},
+			{
+				"tag": "forge:sand"
+			},
+			{
+				"item": "immersivepetroleum:bitumen"
+			},
+			{
+				"tag": "forge:sand"
+			}
+		]
+	},
+	"immersivepetroleum:molotov_fabric": {
+		"id": "immersivepetroleum:molotov_fabric",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:molotov",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"item": "immersivepetroleum:gasoline_bottle"
+			}
+		]
+	},
+	"immersivepetroleum:toolupgrade_drill_lube": {
+		"id": "immersivepetroleum:toolupgrade_drill_lube",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:toolupgrade_drill_lube",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:lubricant",
+				"amount": 1000.0,
+				"type": "immersiveengineering:fluid"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "immersiveengineering:fluid_pipe"
+			}
+		]
+	},
+	"immersivepetroleum:refinery/gasoline": {
+		"id": "immersivepetroleum:refinery/gasoline",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:candle": {
+		"id": "immersivepetroleum:candle",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:candle",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:asphalt2": {
+		"id": "immersivepetroleum:asphalt2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:asphalt",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "immersivepetroleum:asphalt_slab"
+			},
+			{
+				"item": "immersivepetroleum:asphalt_slab"
+			}
+		]
+	},
+	"immersivepetroleum:distillationtower/oil": {
+		"id": "immersivepetroleum:distillationtower/oil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:bitumen",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"immersivepetroleum:speedboat": {
+		"id": "immersivepetroleum:speedboat",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:speedboat",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:treated_wood"
+			},
+			{
+				"item": "immersiveengineering:component_iron"
+			},
+			{
+				"item": "immersiveengineering:light_engineering"
+			},
+			{
+				"tag": "forge:treated_wood"
+			},
+			{
+				"tag": "forge:treated_wood"
+			},
+			{
+				"tag": "forge:treated_wood"
+			}
+		]
+	},
+	"immersivepetroleum:ersatz_leather": {
+		"id": "immersivepetroleum:ersatz_leather",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ersatz_leather",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			},
+			{
+				"tag": "forge:fabric_hemp"
+			}
+		]
+	},
+	"immersivepetroleum:oxidized_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:oxidized_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_oxidized_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:oxidized_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:hydrotreater/naphtha_cracking": {
+		"id": "immersivepetroleum:hydrotreater/naphtha_cracking",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:upgrade_paddles": {
+		"id": "immersivepetroleum:upgrade_paddles",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:upgrade_paddles",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:rods/treated_wood"
+			},
+			[],
+			{
+				"tag": "forge:rods/treated_wood"
+			},
+			{
+				"tag": "forge:rods/treated_wood"
+			},
+			[],
+			{
+				"tag": "forge:rods/treated_wood"
+			},
+			{
+				"tag": "forge:treated_wood"
+			},
+			[],
+			{
+				"tag": "forge:treated_wood"
+			}
+		]
+	},
+	"immersivepetroleum:paraffin_wax_block_to_items": {
+		"id": "immersivepetroleum:paraffin_wax_block_to_items",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:paraffin_wax",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:mixer/napalm": {
+		"id": "immersivepetroleum:mixer/napalm",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:upgrade_reinforced_hull": {
+		"id": "immersivepetroleum:upgrade_reinforced_hull",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:upgrade_reinforced_hull",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:storage_blocks/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"immersivepetroleum:hydrotreater/sulfur_recovery": {
+		"id": "immersivepetroleum:hydrotreater/sulfur_recovery",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:oxidized_cut_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:oxidized_cut_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_oxidized_cut_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:oxidized_cut_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:reservoirs/aquifer": {
+		"id": "immersivepetroleum:reservoirs/aquifer",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:molotov_wool": {
+		"id": "immersivepetroleum:molotov_wool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:molotov",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "immersivepetroleum:gasoline_bottle"
+			}
+		]
+	},
+	"immersivepetroleum:bottling/gasoline_bottle": {
+		"id": "immersivepetroleum:bottling/gasoline_bottle",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:gasoline_bottle",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"immersivepetroleum:exposed_cut_copper_slab_paraffin_waxed": {
+		"id": "immersivepetroleum:exposed_cut_copper_slab_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_exposed_cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:exposed_cut_copper_slab"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:crusher/petcoke_block": {
+		"id": "immersivepetroleum:crusher/petcoke_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:petcoke_dust",
+			"count": 9
+		},
+		"ingredients": []
+	},
+	"immersivepetroleum:asphalt_slab": {
+		"id": "immersivepetroleum:asphalt_slab",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:asphalt_slab",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:asphalt"
+			},
+			{
+				"tag": "forge:asphalt"
+			},
+			{
+				"tag": "forge:asphalt"
+			}
+		]
+	},
+	"immersivepetroleum:weathered_cut_copper_stairs_paraffin_waxed": {
+		"id": "immersivepetroleum:weathered_cut_copper_stairs_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_weathered_cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:weathered_cut_copper_stairs"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:upgrade_icebreaker": {
+		"id": "immersivepetroleum:upgrade_icebreaker",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:upgrade_icebreaker",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:storage_blocks/steel"
+			}
+		]
+	},
+	"immersivepetroleum:blastfurnace/fuel_petcoke_block": {
+		"id": "immersivepetroleum:blastfurnace/fuel_petcoke_block",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:distillationtower/kerosene": {
+		"id": "immersivepetroleum:distillationtower/kerosene",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:exposed_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:exposed_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_exposed_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:exposed_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:blastfurnace/fuel_petcoke": {
+		"id": "immersivepetroleum:blastfurnace/fuel_petcoke",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:auto_lubricator": {
+		"id": "immersivepetroleum:auto_lubricator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:auto_lubricator",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:glass"
+			},
+			[],
+			{
+				"tag": "forge:glass"
+			},
+			[],
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:treated_wood"
+			},
+			{
+				"item": "immersiveengineering:fluid_pipe"
+			},
+			{
+				"tag": "forge:treated_wood"
+			}
+		]
+	},
+	"immersivepetroleum:crusher/petcoke": {
+		"id": "immersivepetroleum:crusher/petcoke",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:petcoke_dust",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"immersivepetroleum:refinery/phenol": {
+		"id": "immersivepetroleum:refinery/phenol",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:oxidized_cut_copper_stairs_paraffin_waxed": {
+		"id": "immersivepetroleum:oxidized_cut_copper_stairs_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_oxidized_cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:oxidized_cut_copper_stairs"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:asphalt_stair": {
+		"id": "immersivepetroleum:asphalt_stair",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:asphalt_stair",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:asphalt"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:asphalt"
+			},
+			{
+				"tag": "forge:asphalt"
+			},
+			[],
+			{
+				"tag": "forge:asphalt"
+			},
+			{
+				"tag": "forge:asphalt"
+			},
+			{
+				"tag": "forge:asphalt"
+			}
+		]
+	},
+	"immersivepetroleum:fuels/kerosene": {
+		"id": "immersivepetroleum:fuels/kerosene",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:paraffin_wax_to_block": {
+		"id": "immersivepetroleum:paraffin_wax_to_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:paraffin_wax_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:refinery/acetaldehyde": {
+		"id": "immersivepetroleum:refinery/acetaldehyde",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:flarestack": {
+		"id": "immersivepetroleum:flarestack",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:flarestack",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "minecraft:flint_and_steel"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "immersiveengineering:component_steel"
+			},
+			{
+				"item": "immersiveengineering:fluid_placer"
+			},
+			{
+				"item": "immersiveengineering:component_steel"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "immersiveengineering:fluid_pipe"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"immersivepetroleum:petcoke_block_to_items": {
+		"id": "immersivepetroleum:petcoke_block_to_items",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:petcoke",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/petcoke"
+			}
+		]
+	},
+	"immersivepetroleum:projector": {
+		"id": "immersivepetroleum:projector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:projector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "immersiveengineering:lantern"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:treated_wood"
+			}
+		]
+	},
+	"immersivepetroleum:cut_copper_slab_paraffin_waxed": {
+		"id": "immersivepetroleum:cut_copper_slab_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cut_copper_slab"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:seismic_survey_tool": {
+		"id": "immersivepetroleum:seismic_survey_tool",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:seismic_survey",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "immersiveengineering:steel_scaffolding_standard"
+			},
+			{
+				"item": "immersiveengineering:gunpart_barrel"
+			},
+			{
+				"item": "immersiveengineering:gunpart_hammer"
+			},
+			{
+				"item": "immersiveengineering:steel_scaffolding_standard"
+			},
+			{
+				"item": "immersiveengineering:gunpart_barrel"
+			},
+			{
+				"item": "immersiveengineering:steel_scaffolding_standard"
+			},
+			{
+				"item": "immersiveengineering:component_iron"
+			},
+			{
+				"item": "immersiveengineering:light_engineering"
+			},
+			{
+				"item": "immersiveengineering:component_iron"
+			}
+		]
+	},
+	"immersivepetroleum:coking/petcoke": {
+		"id": "immersivepetroleum:coking/petcoke",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:squeezer/graphite_dust": {
+		"id": "immersivepetroleum:squeezer/graphite_dust",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:dust_hop_graphite",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"immersivepetroleum:weathered_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:weathered_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_weathered_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:weathered_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:reservoirs/lava": {
+		"id": "immersivepetroleum:reservoirs/lava",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:fuels/diesel": {
+		"id": "immersivepetroleum:fuels/diesel",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:gas_generator": {
+		"id": "immersivepetroleum:gas_generator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:gas_generator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "immersiveengineering:generator"
+			},
+			{
+				"item": "immersiveengineering:capacitor_lv"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"immersivepetroleum:cut_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:cut_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_cut_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cut_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:exposed_cut_copper_stairs_paraffin_waxed": {
+		"id": "immersivepetroleum:exposed_cut_copper_stairs_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_exposed_cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:exposed_cut_copper_stairs"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:upgrade_tank": {
+		"id": "immersivepetroleum:upgrade_tank",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:upgrade_tank",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "immersiveengineering:metal_barrel"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"immersivepetroleum:reservoirs/oil": {
+		"id": "immersivepetroleum:reservoirs/oil",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"immersivepetroleum:oxidized_cut_copper_slab_paraffin_waxed": {
+		"id": "immersivepetroleum:oxidized_cut_copper_slab_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_oxidized_cut_copper_slab",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:oxidized_cut_copper_slab"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:exposed_cut_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:exposed_cut_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_exposed_cut_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:exposed_cut_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:cut_copper_stairs_paraffin_waxed": {
+		"id": "immersivepetroleum:cut_copper_stairs_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_cut_copper_stairs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:cut_copper_stairs"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	},
+	"immersivepetroleum:petcoke_items_to_block": {
+		"id": "immersivepetroleum:petcoke_items_to_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:petcoke_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			},
+			{
+				"tag": "forge:coal_petcoke"
+			}
+		]
+	},
+	"immersivepetroleum:oil_can": {
+		"id": "immersivepetroleum:oil_can",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:oil_can",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:dyes/red"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "minecraft:bucket"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"immersivepetroleum:upgrade_rudders": {
+		"id": "immersivepetroleum:upgrade_rudders",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersivepetroleum:upgrade_rudders",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:rods/iron"
+			},
+			{
+				"tag": "forge:rods/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"immersivepetroleum:weathered_cut_copper_paraffin_waxed": {
+		"id": "immersivepetroleum:weathered_cut_copper_paraffin_waxed",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:waxed_weathered_cut_copper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:weathered_cut_copper"
+			},
+			{
+				"tag": "forge:wax/paraffin"
+			}
+		]
+	}
+}

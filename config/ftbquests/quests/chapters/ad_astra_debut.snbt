@@ -1,0 +1,1460 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "ad_astra_debut"
+	group: "1009000000000000"
+	icon: "ad_astra:tier_1_rocket"
+	id: "2033000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"The Lost Civilization didn't just master the land — they conquered the stars."
+				""
+				"Ad Astra lets you leave the overworld entirely and travel to other planets."
+				"The Moon, Mars, Venus, Mercury, Glacio, and beyond are all reachable."
+				""
+				"Space travel requires preparation: a Space Suit, a Rocket, and Cryo Fuel."
+				"The cosmos is dangerous — but the resources and vistas are worth it."
+			]
+			icon: "ad_astra:tier_1_rocket"
+			id: "3033000000000001"
+			rewards: [{
+				id: "5033000000000001"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4033000000000001"
+				item: "ad_astra:tier_1_rocket"
+				type: "item"
+			}]
+			title: "§9✦ Ad Astra: Among the Stars"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000001"]
+			description: [
+				"The Space Suit protects you in the vacuum of space and other hostile atmospheres."
+				""
+				"Without it, you'll suffocate in seconds on any planet without breathable air."
+				"The suit provides oxygen (auto-refilling near Oxygen Distributors) and thermal protection."
+				""
+				"Craft all four pieces: Helmet, Chestplate, Leggings, Boots."
+				"Materials: Iron, Copper, and special Ad Astra components."
+			]
+			id: "3033000000000002"
+			rewards: [{
+				id: "5033000000000002"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					id: "4033000000000002"
+					item: {
+						Count: 1
+						id: "ad_astra:space_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4033000000000003"
+					item: {
+						Count: 1
+						id: "ad_astra:space_suit"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4033000000000004"
+					item: {
+						Count: 1
+						id: "ad_astra:space_pants"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4033000000000005"
+					item: {
+						Count: 1
+						id: "ad_astra:space_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Space Suit"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000002"]
+			description: [
+				"The Space Suit has a limited oxygen supply that depletes in airless environments."
+				""
+				"Refill your oxygen by:"
+				"• Standing near an Oxygen Distributor (builds up an oxygen zone)"
+				"• Breathing in the Overworld or other oxygen-atmosphere planets"
+				""
+				"Always check your oxygen bar before venturing far from your base."
+				"Running out of oxygen kills you — no Tomb Stone protection in space."
+			]
+			id: "3033000000000003"
+			rewards: [{
+				id: "5033000000000003"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "46B8EC60D9068CE3"
+				item: {
+					Count: 1
+					id: "ad_astra:space_suit"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Oxygen System"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3033000000000002"]
+			description: [
+				"The Oxygen Distributor creates a breathable oxygen bubble in space."
+				""
+				"Place it in your Moon base and connect it to a power source."
+				"It gradually fills a sphere of air around it — you can remove your helmet inside."
+				""
+				"Build a sealed structure and place an Oxygen Distributor inside for a permanent habitat."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000004"
+			optional: true
+			rewards: [{
+				id: "5033000000000004"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "20D456ABF246FE44"
+				item: "ad_astra:oxygen_distributor"
+				type: "item"
+			}]
+			title: "Oxygen Distributor"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000002"]
+			description: [
+				"Aluminum is the primary lightweight metal used in Ad Astra."
+				""
+				"Smelt Aluminum Ore (found in the overworld) to get Aluminum Ingots."
+				"Alternatively, Mekanism can produce Aluminum from Bauxite or Aluminum Ore."
+				""
+				"You'll need large amounts of Aluminum for rockets and space equipment."
+				"Set up a dedicated Aluminum mining and processing line before starting your rocket."
+			]
+			id: "3033000000000005"
+			rewards: [
+				{
+					count: 16
+					id: "5033000000000005"
+					item: "immersiveengineering:ingot_aluminum"
+					type: "item"
+				}
+				{
+					id: "5033000000000006"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "6C646F7FB6CECD82"
+				item: "immersiveengineering:ingot_aluminum"
+				type: "item"
+			}]
+			title: "Aluminum Ingots"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000005"]
+			description: [
+				"Steel Ingots are produced by smelting iron with coal in the right setup."
+				""
+				"In Ad Astra, Steel is produced in the Ad Astra Coal Generator or with Mekanism's Enrichment Chamber."
+				"Mekanism Steel Ingots (if installed together) work interchangeably for most recipes."
+				""
+				"Stock up — rockets and space equipment require both Aluminum and Steel."
+			]
+			id: "3033000000000006"
+			rewards: [
+				{
+					count: 16
+					id: "5033000000000007"
+					item: "ad_astra:steel_ingot"
+					type: "item"
+				}
+				{
+					id: "5033000000000008"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4033000000000006"
+				item: "ad_astra:steel_ingot"
+				type: "item"
+			}]
+			title: "Steel Ingots"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000006"]
+			description: [
+				"Compressed Steel Sheet is a processed material used in rocket components."
+				""
+				"Craft it from Steel Ingots in the Ad Astra Compressor."
+				"You'll need many sheets for the Tier 1 Rocket and Launch Pad."
+				""
+				"The Compressor also produces Compressed Copper Sheet, Compressed Iron Sheet,"
+				"and other compressed materials for advanced space equipment."
+			]
+			id: "3033000000000007"
+			rewards: [
+				{
+					count: 8
+					id: "5033000000000009"
+					item: "ad_astra:steel_plate"
+					type: "item"
+				}
+				{
+					id: "500330000000000A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4033000000000007"
+				item: "ad_astra:steel_plate"
+				type: "item"
+			}]
+			title: "Compressed Steel"
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000005"]
+			description: [
+				"Cryo Fuel is the standard rocket propellant in Ad Astra."
+				""
+				"Produce it in the Cryo Freezer using water and energy."
+				"You need enough Cryo Fuel Buckets to fill a Fuel Loader connected to your rocket."
+				""
+				"Each planet requires a certain amount of fuel to reach."
+				"The Moon requires less than Mars — stock up before each journey."
+			]
+			id: "3033000000000008"
+			rewards: [
+				{
+					count: 4
+					id: "500330000000000B"
+					item: "ad_astra:cryo_fuel_bucket"
+					type: "item"
+				}
+				{
+					id: "500330000000000C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4033000000000008"
+				item: "ad_astra:cryo_fuel_bucket"
+				type: "item"
+			}]
+			title: "Cryo Fuel"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3033000000000008"]
+			description: [
+				"The Cryo Freezer produces Cryo Fuel from water and energy."
+				""
+				"Connect it to a power source (Mekanism Generator or Create Generator)."
+				"Pipe in water from a Water Generator or aqueduct."
+				""
+				"A Mekanism Wind Generator or Create Water Wheel provides adequate early-game power."
+				"For faster production, use a Gas-Burning Generator or Nuclear Reactor."
+			]
+			id: "3033000000000009"
+			rewards: [{
+				id: "500330000000000D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4033000000000009"
+				item: "ad_astra:cryo_freezer"
+				type: "item"
+			}]
+			title: "Cryo Freezer"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"3033000000000007"
+				"3033000000000009"
+			]
+			description: [
+				"The Launch Pad is the platform your rocket launches from."
+				""
+				"It's a multi-block structure: place the Launch Pad blocks in a pattern"
+				"then place your Rocket on top."
+				""
+				"Build it somewhere flat and clear of obstacles above."
+				"The rocket launches vertically — nothing should be in the way."
+				"Place the Fuel Loader beside the pad to connect and fill your rocket."
+			]
+			id: "300330000000000A"
+			rewards: [{
+				id: "500330000000000E"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400330000000000A"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
+			title: "Launch Pad"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000A"]
+			description: [
+				"The Tier 1 Rocket is your first spacecraft — capable of reaching the Moon."
+				""
+				"Craft it from Compressed Steel, Aluminum Plates, and other components"
+				"in the Ad Astra crafting system."
+				""
+				"Place it on your Launch Pad. Right-click to open the fuel interface."
+				"Fill it with Cryo Fuel using the Fuel Loader connected to the pad."
+			]
+			id: "300330000000000B"
+			rewards: [
+				{
+					id: "500330000000000F"
+					item: "ad_astra:tier_1_rocket"
+					type: "item"
+				}
+				{
+					id: "5033000000000010"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "400330000000000B"
+				item: "ad_astra:tier_1_rocket"
+				type: "item"
+			}]
+			title: "§9Tier 1 Rocket"
+			x: 20.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000B"]
+			description: [
+				"The Fuel Loader connects to your Launch Pad and fills your rocket."
+				""
+				"Pipe Cryo Fuel into the Fuel Loader from your Cryo Freezer storage."
+				"Right-click the Fuel Loader to see the fill status."
+				""
+				"Once your rocket is fully fueled, enter it, then press Space to launch."
+				"The planet selection screen will appear — choose the Moon for your first destination."
+			]
+			id: "300330000000000C"
+			rewards: [{
+				id: "5033000000000011"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400330000000000C"
+				item: "ad_astra:fuel_refinery"
+				type: "item"
+			}]
+			title: "Fuel Loader"
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000C"]
+			description: [
+				"The moment you've prepared for — launch your rocket into space!"
+				""
+				"Enter the rocket (right-click), select the Moon as your destination,"
+				"then press Space. You'll fly through the atmosphere and enter orbit."
+				""
+				"The launch sequence is spectacular."
+				"The Lost Civilization launched here generations ago."
+				"Now it's your turn."
+			]
+			id: "300330000000000D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5033000000000012"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "5033000000000013"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				id: "400330000000000D"
+				item: "ad_astra:tier_1_rocket"
+				type: "item"
+			}]
+			title: "§9✦ First Launch!"
+			x: 28.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000D"]
+			description: [
+				"The Moon is your first extraterrestrial destination."
+				""
+				"It has no atmosphere — your Space Suit's oxygen supply depletes immediately."
+				"No gravity changes (the mod abstracts this), but the terrain is alien and stunning."
+				""
+				"Land carefully, secure a landing zone, and immediately start building a habitat"
+				"with an Oxygen Distributor so you have a safe base of operations."
+			]
+			id: "300330000000000E"
+			rewards: [
+				{
+					count: 16
+					id: "5033000000000014"
+					item: "ad_astra:moon_stone"
+					type: "item"
+				}
+				{
+					id: "5033000000000015"
+					type: "xp"
+					xp: 750
+				}
+			]
+			tasks: [{
+				dimension: "ad_astra:moon"
+				id: "400330000000000E"
+				type: "dimension"
+			}]
+			title: "§9One Small Step"
+			x: 32.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000E"]
+			description: [
+				"Moon Stone is the primary building material on the Moon."
+				""
+				"It has several variants: Moon Stone, Moon Stone Bricks, Polished Moon Stone."
+				"Perfect for building a permanent Moon habitat — it fits the aesthetic of the surface."
+				""
+				"Mine Moon Stone while exploring to stock up building materials for your Moon base."
+			]
+			id: "300330000000000F"
+			rewards: [
+				{
+					count: 32
+					id: "5033000000000016"
+					item: "ad_astra:moon_stone_bricks"
+					type: "item"
+				}
+				{
+					id: "5033000000000017"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "400330000000000F"
+				item: "ad_astra:moon_stone"
+				type: "item"
+			}]
+			title: "Moon Stone"
+			x: 36.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000F"]
+			description: [
+				"Ice Shards are found in ice deposits on the Moon's polar regions."
+				""
+				"They're used in crafting advanced fuel and cooling systems."
+				"Ice Shards are also needed for the Cryo Fuel upgrade path."
+				""
+				"Explore the Moon surface thoroughly — lunar ore deposits are scattered"
+				"across the terrain in mineral-rich pockets."
+			]
+			id: "3033000000000010"
+			rewards: [
+				{
+					count: 16
+					id: "5033000000000018"
+					item: "ad_astra:ice_shard"
+					type: "item"
+				}
+				{
+					id: "5033000000000019"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4033000000000010"
+				item: "ad_astra:ice_shard"
+				type: "item"
+			}]
+			title: "Ice Shard"
+			x: 40.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000000E"]
+			description: [
+				"A Moon base provides a permanent outpost between the Overworld and deeper space."
+				""
+				"Build a sealed structure on the Moon surface with:"
+				"• Walls and roof from Moon Stone Bricks"
+				"• An Oxygen Distributor inside for breathable air"
+				"• Storage for lunar resources"
+				"• A Fuel Loader and second rocket for returning"
+				""
+				"Having a Moon base makes Mars and Venus expeditions far more manageable."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000011"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500330000000001A"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500330000000001B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400330000000001A"
+				item: "ad_astra:oxygen_distributor"
+				type: "item"
+			}]
+			title: "Moon Base"
+			x: 36.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["300330000000000E"]
+			description: [
+				"A Space Station is an orbital platform above the Overworld."
+				""
+				"Build it in orbit by launching a special Space Station item into space."
+				"It serves as a refueling depot and staging area between planets."
+				""
+				"Space Stations can be expanded with modules: storage, oxygen, energy, and living quarters."
+				"The ultimate endgame space infrastructure item."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000012"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500330000000001C"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500330000000001D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				id: "400330000000001B"
+				item: "ad_astra:steel_plating"
+				type: "item"
+			}]
+			title: "Space Station"
+			x: 40.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3033000000000010"]
+			description: [
+				"Mars is the next planet in the solar system — farther, more dangerous, and richer."
+				""
+				"Mars has a thin atmosphere but is not breathable."
+				"Your Space Suit still provides oxygen, but be careful of the harsh terrain."
+				""
+				"Bring extra Cryo Fuel — Mars requires more fuel to reach than the Moon."
+				"And bring tools — Desh ore requires at minimum a Diamond Pickaxe to mine."
+			]
+			id: "3033000000000013"
+			rewards: [
+				{
+					count: 8
+					id: "500330000000001E"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "500330000000001F"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				dimension: "ad_astra:mars"
+				id: "400330000000001C"
+				type: "dimension"
+			}]
+			title: "§cConquest of Mars"
+			x: 44.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000013"]
+			description: [
+				"Desh is the primary ore of Mars — a rust-colored metal unique to the red planet."
+				""
+				"Mine Desh Ore from Mars underground caves and surface deposits."
+				"Smelt it into Desh Ingots."
+				""
+				"Desh is needed for:"
+				"• Desh Armor (stronger than Diamond, specialized for planetary environments)"
+				"• Tier 2 Rocket components for reaching further planets"
+				"• Various Ad Astra machine recipes"
+			]
+			id: "3033000000000014"
+			rewards: [
+				{
+					count: 16
+					id: "5033000000000020"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "5033000000000021"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				count: 32L
+				id: "4033000000000014"
+				item: "ad_astra:desh_ingot"
+				type: "item"
+			}]
+			title: "Desh Ore"
+			x: 48.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000014"]
+			description: [
+				"Desh is the primary metal of Mars — tough, heat-resistant, and essential"
+				"for building the infrastructure of your planetary base."
+				""
+				"Craft Desh Blocks for your base walls, Desh Panels for flooring,"
+				"and a Desh Engine to power your Martian machines."
+				""
+				"Building with native Martian materials reduces the need for constant resupply."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000015"
+			optional: true
+			rewards: [{
+				id: "5033000000000022"
+				type: "xp"
+				xp: 400
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "4033000000000015"
+					item: "ad_astra:desh_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4033000000000016"
+					item: "ad_astra:desh_panel"
+					type: "item"
+				}
+				{
+					id: "4033000000000018"
+					item: "ad_astra:desh_engine"
+					type: "item"
+				}
+			]
+			title: "Desh Base Building"
+			x: 52.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3033000000000013"]
+			description: [
+				"Ostrum is a rare ore found deep in the Mars underground."
+				""
+				"It's needed for Tier 2 Rocket construction and advanced Ad Astra machines."
+				"Mine deep on Mars — Ostrum spawns at lower layers than Desh."
+				""
+				"Bring powerful tools: a Fortune III Netherite Pickaxe maximizes yield."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000016"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5033000000000023"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+				{
+					id: "5033000000000024"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "0DC151465E123B11"
+				item: "ad_astra:ostrum_ingot"
+				type: "item"
+			}]
+			title: "Ostrum Ore"
+			x: 48.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3033000000000013"]
+			description: [
+				"Mars Petroleum is a liquid resource found in underground pockets on Mars."
+				""
+				"Extract it with a Pump or Fluid Extractor."
+				"Petroleum is refined into Fuel Oil — a more energy-dense rocket fuel than Cryo Fuel."
+				""
+				"A Petroleum source on Mars dramatically reduces the fuel cost of interplanetary travel."
+				"Set up an automated pump before building your Mars base."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000017"
+			optional: true
+			rewards: [{
+				id: "5033000000000025"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "58A27F5C9409688E"
+				item: "ad_astra:oil_bucket"
+				type: "item"
+			}]
+			title: "Mars Petroleum"
+			x: 52.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000014"]
+			description: [
+				"Venus is the most hostile planet in Ad Astra."
+				""
+				"Its surface temperature is extreme and the atmosphere is toxic."
+				"Standard Space Suit protection is insufficient — you need enhanced thermal protection."
+				""
+				"Venus contains Calorite, a heat-resistant metal found only here."
+				"Calorite is required for the most advanced Ad Astra equipment."
+				"Prepare thoroughly before visiting — Venus punishes the unprepared."
+			]
+			id: "3033000000000018"
+			rewards: [
+				{
+					count: 8
+					id: "5033000000000026"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					id: "5033000000000027"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				dimension: "ad_astra:venus"
+				id: "3DE42DEA62B43502"
+				type: "dimension"
+			}]
+			title: "§cHell of Venus"
+			x: 56.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000018"]
+			description: [
+				"Calorite is a heat-resistant metal exclusive to Venus."
+				""
+				"Mine Calorite Ore from the Venus surface and underground."
+				"Smelt it into Calorite Ingots — used for high-tier Ad Astra recipes."
+				""
+				"Calorite Ingots are needed for:"
+				"• Calorite Engine (for Tier 2 Rocket)"
+				"• Heat-resistant suit upgrades"
+				"• Advanced space infrastructure"
+			]
+			id: "3033000000000019"
+			rewards: [
+				{
+					count: 16
+					id: "5033000000000028"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					id: "5033000000000029"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4033000000000019"
+				item: "ad_astra:calorite_ingot"
+				type: "item"
+			}]
+			title: "Calorite Ingots"
+			x: 60.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3033000000000019"]
+			description: [
+				"The Tier 2 Rocket is capable of reaching the outer solar system."
+				""
+				"It requires Calorite Engine components and Ostrum materials —"
+				"resources only obtainable from Mars and Venus."
+				""
+				"The Tier 2 Rocket opens access to Mercury, Glacio, and Proxima B."
+				"Build one and the entire solar system becomes accessible."
+			]
+			id: "300330000000001A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500330000000002A"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "500330000000002B"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5F4AAE589D0D055D"
+				item: "ad_astra:tier_2_rocket"
+				type: "item"
+			}]
+			title: "§9Tier 2 Rocket"
+			x: 64.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000001A"]
+			description: [
+				"Mercury is the planet closest to the sun — extreme heat on one side, extreme cold on the other."
+				""
+				"It contains Mercurium, a unique heavy metal used in advanced electronics."
+				"Only Tier 2 Rockets have enough thrust to reach Mercury's orbit."
+				""
+				"Mercurium is required for the most advanced Ad Astra machines"
+				"and some Mekanism advanced crafting recipes."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300330000000001B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500330000000002C"
+					item: "ad_astra:mercury_stone"
+					type: "item"
+				}
+				{
+					id: "500330000000002D"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				dimension: "ad_astra:mercury"
+				id: "648A31133335357B"
+				type: "dimension"
+			}]
+			title: "§6Mercury"
+			x: 68.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["300330000000001A"]
+			description: [
+				"Glacio is an ice world — a frozen planet in the outer solar system."
+				""
+				"It contains Glacian Stone and unique cold-based resources."
+				"The landscape is beautiful but hostile — prepare for extreme cold."
+				""
+				"Glacio resources are used in cryogenic technology for advanced fuel production."
+				"Some resources here can only be found on Glacio."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300330000000001C"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500330000000002E"
+					item: "ad_astra:glacio_stone"
+					type: "item"
+				}
+				{
+					id: "500330000000002F"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				id: "008872EB6B1F6FD6"
+				type: "dimension"
+			}]
+			title: "§bGlacio — Ice World"
+			x: 68.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300330000000001A"]
+			description: [
+				"Proxima B is the furthest planet in Ad Astra — a world orbiting a distant star."
+				""
+				"It's the ultimate space exploration milestone in the mod."
+				"Reaching it requires a Tier 2 Rocket with maximum fuel."
+				""
+				"Proxima B contains unique materials not found anywhere else in the solar system."
+				"The Lost Civilization had outposts here. Can you find them?"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300330000000001D"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5033000000000030"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "5033000000000031"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			tasks: [{
+				dimension: "ad_astra:proxima_b"
+				id: "400330000000001D"
+				type: "dimension"
+			}]
+			title: "§9Proxima B — Distant Star"
+			x: 68.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3033000000000006"]
+			description: [
+				"The Ad Astra Compressor presses metal ingots into flat sheets and plates."
+				""
+				"Most rocket components require compressed materials — Steel Plates, Copper Plates,"
+				"Aluminum Plates — all made in the Compressor."
+				""
+				"Build your Compressor early and keep it running continuously."
+				"You'll need many plates before your first rocket is ready for launch."
+			]
+			id: "300330000000001F"
+			rewards: [
+				{
+					id: "5033000000000035"
+					item: "ad_astra:compressor"
+					type: "item"
+				}
+				{
+					id: "5033000000000036"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400330000000001F"
+				item: "ad_astra:compressor"
+				type: "item"
+			}]
+			title: "Ad Astra Compressor"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000001"]
+			description: [
+				"The Coal Generator is Ad Astra's early-game power source for space machines."
+				""
+				"Burn coal, charcoal, or any solid fuel to generate Forge Energy (FE)."
+				"Use it to power your Cryo Freezer and Compressor before you have Mekanism generators."
+				""
+				"It's not efficient — but it gets your space program off the ground."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000020"
+			optional: true
+			rewards: [
+				{
+					id: "5033000000000037"
+					item: "ad_astra:coal_generator"
+					type: "item"
+				}
+				{
+					id: "5033000000000038"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4033000000000020"
+				item: "ad_astra:coal_generator"
+				type: "item"
+			}]
+			title: "Coal Generator"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3033000000000014"]
+			description: [
+				"Desh Tools are stronger than Diamond and ideal for mining on Mars."
+				""
+				"A Desh Pickaxe mines faster in the Martian rock, and a Desh Sword deals bonus"
+				"damage against Martian creatures."
+				""
+				"Craft them from Desh Ingots — you'll find them invaluable during extended Mars expeditions."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000021"
+			optional: true
+			rewards: [{
+				id: "5033000000000039"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "4033000000000021"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4033000000000022"
+					item: "ad_astra:desh_plate"
+					type: "item"
+				}
+			]
+			title: "Desh Materials"
+			x: 52.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000019"]
+			description: [
+				"Calorite Armor is the first tier of heat-resistant space armor."
+				""
+				"It grants thermal protection against Venus's extreme temperatures and fire immunity."
+				"Far stronger than Desh Armor — wear this before attempting Venus base construction."
+				""
+				"A full set marks you as a true interplanetary explorer."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000022"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500330000000003A"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "500330000000003B"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "4033000000000023"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					id: "4033000000000024"
+					item: "ad_astra:calorite_engine"
+					type: "item"
+				}
+			]
+			title: "Calorite Processing"
+			x: 60.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000018"]
+			description: [
+				"Astrodite is the rarest resource on Venus — a crystalline metal formed by extreme heat."
+				""
+				"Mine Astrodite Ore deep in the Venus underground."
+				"It's required for the most advanced Ad Astra components."
+				""
+				"Prepare before mining: Calorite Armor is mandatory in Venus's lower layers."
+				"Fortune III greatly increases Astrodite yield."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000023"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500330000000003C"
+					item: "ad_astra:raw_calorite"
+					type: "item"
+				}
+				{
+					id: "500330000000003D"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4033000000000025"
+				item: "ad_astra:raw_calorite"
+				type: "item"
+			}]
+			title: "Astrodite — Venus Rare"
+			x: 60.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300330000000001C"]
+			description: [
+				"Gravitite is a magnetic ore found on Glacio — the ice planet."
+				""
+				"Mining it reveals a shimmering blue-green metal used in advanced levitation devices."
+				"Gravitite Ingots are needed for high-tier Ad Astra crafting."
+				""
+				"Glacio is cold — bring fire resistance and warm yourself near a campfire between dives."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000024"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500330000000003E"
+					item: "ad_astra:ice_shard"
+					type: "item"
+				}
+				{
+					id: "500330000000003F"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4033000000000026"
+				item: "ad_astra:ice_shard"
+				type: "item"
+			}]
+			title: "Gravitite — Glacio Ore"
+			x: 72.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300330000000001B"]
+			description: [
+				"Mercurium is a dense, heavy metal extracted from Mercury's rocky crust."
+				""
+				"Its extreme density makes it perfect for radiation shielding and advanced electronics."
+				"Mercurium Ingots are used in the most powerful Ad Astra technology."
+				""
+				"Mining on Mercury: stay on the terminator line (between day and night sides)."
+				"The day side is lethally hot; the night side is lethally cold."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000025"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5033000000000040"
+					item: "ad_astra:mercury_stone"
+					type: "item"
+				}
+				{
+					id: "5033000000000041"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4033000000000027"
+				item: "ad_astra:mercury_stone"
+				type: "item"
+			}]
+			title: "Mercurium — Mercury Metal"
+			x: 72.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3033000000000013"]
+			description: [
+				"A Mars Base is a permanent outpost on the red planet."
+				""
+				"Build a sealed structure from Mars Stone Bricks with:"
+				"• An Oxygen Distributor for breathable air"
+				"• A Fuel Loader and docked rocket for fast returns"
+				"• Storage for Desh, Ostrum, and Petroleum"
+				""
+				"A base on Mars makes Venus expeditions much easier to launch."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000026"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5033000000000042"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "5033000000000043"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4033000000000028"
+				item: "ad_astra:oxygen_distributor"
+				type: "item"
+			}]
+			title: "Mars Base"
+			x: 44.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3033000000000004"]
+			description: [
+				"The Oxygen Sealer monitors the integrity of a sealed room."
+				""
+				"Place it inside your habitat — it checks that every block in the structure"
+				"has no gaps where oxygen would escape."
+				""
+				"A green light means your room is airtight. A red light means there's a leak."
+				"Use it to verify Moon and Mars habitats before removing your helmet."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000027"
+			optional: true
+			rewards: [{
+				id: "5033000000000044"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4033000000000029"
+				item: "ad_astra:oxygen_sensor"
+				type: "item"
+			}]
+			title: "Oxygen Sealer"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3033000000000018"]
+			description: [
+				"A Venus Outpost requires heat-resistant construction and advanced oxygen management."
+				""
+				"Build from Calorite Bricks or Venus Stone Bricks — regular stone melts."
+				"Double-layer your oxygen system — Venus's toxic atmosphere penetrates single seals."
+				""
+				"From here, deep Venus mines yield Astrodite."
+				"The Lost Civilization had outposts on every planet. Venus was their forge world."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3033000000000028"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5033000000000045"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "5033000000000046"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				id: "400330000000002A"
+				item: {
+					Count: 1
+					id: "ad_astra:netherite_space_suit"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Venus Outpost"
+			x: 56.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"300330000000001A"
+				"3033000000000012"
+			]
+			description: [
+				"You have left the overworld behind and claimed the cosmos."
+				""
+				"Moon, Mars, and Venus have been visited."
+				"A Tier 2 Rocket carries you to the outer solar system."
+				"The Lost Civilization's space program has been resurrected."
+				""
+				"The universe awaits."
+				"DataPlanets and Immersive Space add even more worlds beyond Ad Astra."
+			]
+			icon: "ad_astra:calorite_ingot"
+			id: "300330000000001E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5033000000000032"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "5033000000000033"
+					item: "ad_astra:calorite_engine"
+					type: "item"
+				}
+				{
+					id: "5033000000000034"
+					type: "xp"
+					xp: 8000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "400330000000001E"
+				item: "ad_astra:tier_4_rocket"
+				type: "item"
+			}]
+			title: "§9Astronaut"
+			x: 72.0d
+			y: -3.5d
+		}
+	]
+	title: "§9✦ Ad Astra: Space Exploration"
+}

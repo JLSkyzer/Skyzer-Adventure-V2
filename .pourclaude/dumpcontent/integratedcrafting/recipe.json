@@ -1,0 +1,90 @@
+{
+	"integratedcrafting:crafting/part_interface_crafting_attuned": {
+		"id": "integratedcrafting:crafting/part_interface_crafting_attuned",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedcrafting:part_interface_crafting_attuned",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:gems/emerald"
+			},
+			[],
+			{
+				"item": "integratedcrafting:part_interface_crafting"
+			},
+			{
+				"item": "integrateddynamics:crystalized_chorus_block"
+			},
+			{
+				"item": "integratedcrafting:part_interface_crafting"
+			},
+			[],
+			{
+				"tag": "forge:gems/emerald"
+			},
+			[]
+		]
+	},
+	"integratedcrafting:crafting/part_interface_crafting": {
+		"id": "integratedcrafting:crafting/part_interface_crafting",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedcrafting:part_interface_crafting",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			},
+			{
+				"item": "integrateddynamics:crystalized_menril_block"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_input"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"integratedcrafting:crafting/part_crafting_writer": {
+		"id": "integratedcrafting:crafting/part_crafting_writer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "integratedcrafting:part_crafting_writer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:crafting_table"
+			},
+			{
+				"item": "integrateddynamics:variable_transformer_output"
+			},
+			{
+				"item": "minecraft:crafting_table"
+			}
+		]
+	}
+}

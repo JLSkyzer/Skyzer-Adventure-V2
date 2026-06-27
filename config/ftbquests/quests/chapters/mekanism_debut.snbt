@@ -1,0 +1,1349 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "mekanism_debut"
+	group: "1005000000000000"
+	icon: "mekanism:alloy_infused"
+	id: "2016000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Mekanism is the backbone of high-tech energy and ore processing in Skyzer."
+				""
+				"Universal Cables, Factories, Chemical production — this is the technology pillar."
+				""
+				"The ancient civilization's fusion of magic and technology begins here."
+			]
+			icon: "mekanism:alloy_infused"
+			id: "3016000000000001"
+			rewards: [
+				{
+					id: "5016000000000001"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "5016000000000002"
+					item: "mekanism:basic_control_circuit"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4016000000000001"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			title: "Welcome to Mekanism"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3016000000000001"]
+			description: [
+				"Osmium is Mekanism's core metal, found underground in significant quantities."
+				""
+				"It's used in almost every Mekanism machine and component."
+				""
+				"Mine it with any pickaxe. Process it through Mekanism's ore chain for 3x–5x yield."
+			]
+			id: "3016000000000002"
+			rewards: [
+				{
+					count: 16
+					id: "5016000000000003"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					id: "5016000000000004"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4016000000000002"
+				item: "mekanism:ingot_osmium"
+				type: "item"
+			}]
+			title: "Osmium Ore"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3016000000000002"]
+			description: [
+				"The Energy Cube stores Mekanism's Forge Energy (FE/RF)."
+				""
+				"Connect it to a generator on one side and a machine on the other."
+				""
+				"Start with a Basic Energy Cube — upgrade to Advanced, Elite, and Ultimate as power demand grows."
+			]
+			id: "3016000000000003"
+			rewards: [
+				{
+					id: "5016000000000005"
+					item: "mekanism:basic_energy_cube"
+					type: "item"
+				}
+				{
+					id: "5016000000000006"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4016000000000003"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			title: "Energy Storage"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3016000000000002"]
+			description: [
+				"Universal Cables transport Mekanism energy (Joules) between machines."
+				""
+				"They also connect to most other tech mods' energy systems (FE/RF)."
+				""
+				"Run a cable network from your generators to all your machines."
+			]
+			id: "3016000000000004"
+			rewards: [
+				{
+					count: 16
+					id: "5016000000000007"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					id: "5016000000000008"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4016000000000004"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			title: "Power Grid"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000003"]
+			description: [
+				"The Heat Generator converts lava into Mekanism energy passively."
+				""
+				"Place it and fill the sides with lava — it generates power continuously without fuel."
+				""
+				"8 Lava Buckets per side = maximum passive output. Great for your first machines."
+			]
+			id: "3016000000000005"
+			rewards: [
+				{
+					id: "5016000000000009"
+					item: "mekanismgenerators:heat_generator"
+					type: "item"
+				}
+				{
+					id: "500160000000000A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4016000000000005"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			title: "Heat Generator"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3016000000000003"]
+			description: [
+				"The Wind Generator produces power from air current — no fuel needed."
+				""
+				"Power output scales with height: the higher you place it, the more energy it generates."
+				"Place it at Y=200+ for maximum efficiency."
+				""
+				"Build a wind farm on top of a mountain for free renewable power."
+			]
+			id: "301600000000000D"
+			rewards: [
+				{
+					id: "5016000000000030"
+					item: "mekanismgenerators:wind_generator"
+					type: "item"
+				}
+				{
+					id: "5016000000000031"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401600000000000D"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			title: "Wind Generator"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3016000000000003"]
+			description: [
+				"The Solar Generator produces free energy from sunlight."
+				""
+				"It only works when the sun is visible — combine with an Energy Cube for storage."
+				"The Advanced Solar Generator produces 3x more energy."
+				""
+				"Build a rooftop solar farm to power your base during the day."
+			]
+			id: "301600000000000E"
+			rewards: [
+				{
+					id: "5016000000000032"
+					item: "mekanismgenerators:solar_generator"
+					type: "item"
+				}
+				{
+					id: "5016000000000033"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401600000000000E"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			title: "Solar Power"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3016000000000004"]
+			description: [
+				"The Enrichment Chamber converts ores to Enriched Ore Clumps — 2x yield."
+				""
+				"Feed Crushed Ores from the Crusher for 3x yield total."
+				""
+				"It's the first step of Mekanism's 5-step ore processing chain."
+			]
+			id: "3016000000000006"
+			rewards: [
+				{
+					id: "500160000000000B"
+					item: "mekanism:enrichment_chamber"
+					type: "item"
+				}
+				{
+					id: "500160000000000C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4016000000000006"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			title: "Enrichment Chamber"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"3016000000000005"
+				"3016000000000006"
+			]
+			description: [
+				"Mekanism's ore processing chain multiplies your raw ore by up to 5x."
+				""
+				"Tier 2 (3x): Crusher + Enrichment Chamber + Smelter."
+				"Build a Crusher and pair it with your Enrichment Chamber."
+				""
+				"This alone triples your metal yield compared to vanilla smelting."
+			]
+			id: "3016000000000007"
+			min_width: 350
+			rewards: [{
+				id: "500160000000000D"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [
+				{
+					id: "400160000000000E"
+					item: "mekanism:crusher"
+					type: "item"
+				}
+				{
+					id: "400160000000000F"
+					item: "mekanism:osmium_compressor"
+					type: "item"
+				}
+			]
+			title: "Ore Processing Setup"
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3016000000000007"]
+			description: [
+				"Mekanism uses gases stored in Pressurized Tubes."
+				""
+				"Oxygen, Hydrogen, Chlorine — they're produced in Chemical machines and piped around."
+				""
+				"Build your first Chemical Infuser or Electrolytic Separator to start working with gases."
+			]
+			id: "3016000000000008"
+			rewards: [
+				{
+					count: 16
+					id: "5016000000000010"
+					item: "mekanism:pressurized_tube"
+					type: "item"
+				}
+				{
+					id: "5016000000000011"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4016000000000010"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			title: "Chemical Processing"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3016000000000008"]
+			description: [
+				"The Electrolytic Separator splits water into Hydrogen and Oxygen gases."
+				""
+				"Hydrogen → Gas-Burning Generator fuel (infinite renewable power)"
+				"Oxygen → Tier 3 ore processing (Purification Chamber)"
+				""
+				"Build a Separator → Gas Tank → Gas-Burning Generator loop for self-sustaining power."
+			]
+			id: "301600000000000F"
+			rewards: [
+				{
+					id: "5016000000000034"
+					item: "mekanism:electrolytic_separator"
+					type: "item"
+				}
+				{
+					id: "5016000000000035"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "401600000000000F"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			title: "Electrolytic Separator"
+			x: 20.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["301600000000000F"]
+			description: [
+				"The Gas-Burning Generator runs on Hydrogen, Ethylene, or other gases."
+				""
+				"Feed it Hydrogen from your Electrolytic Separator — water becomes free energy."
+				"Ethylene from Rotary Condensentrator produces even more power per gas unit."
+				""
+				"This is your path to massive, self-sustaining energy production."
+			]
+			id: "3016000000000010"
+			rewards: [
+				{
+					id: "5016000000000036"
+					item: "mekanismgenerators:gas_burning_generator"
+					type: "item"
+				}
+				{
+					id: "5016000000000037"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4016000000000013"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			title: "Gas-Burning Generator"
+			x: 24.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3016000000000008"]
+			description: [
+				"The Purification Chamber uses Oxygen gas to produce Clumps from ores."
+				""
+				"This unlocks Tier 3 ore processing: Ore → Slurry → Clumps → Dirty Powder → Powder → Ingot."
+				"Tier 3 gives 4 ingots per raw ore block!"
+				""
+				"Build the full Tier 3 chain: Purification + Crusher + Enrichment + Energized Smelter."
+			]
+			id: "3016000000000011"
+			rewards: [
+				{
+					id: "5016000000000038"
+					item: "mekanism:purification_chamber"
+					type: "item"
+				}
+				{
+					id: "5016000000000039"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "4016000000000014"
+				item: "mekanism:purification_chamber"
+				type: "item"
+			}]
+			title: "Purification Chamber"
+			x: 20.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3016000000000011"]
+			description: [
+				"Tier 3 ore processing — 4 ingots per ore block!"
+				""
+				"Build: Chemical Injection Chamber + Purification Chamber + Crusher + Enrichment Chamber + Smelter."
+				"Pipe Hydrogen Chloride (HCl) from the Chemical Infuser into the Injection Chamber."
+				""
+				"This setup requires Chemical machines working in parallel. Plan your layout carefully!"
+			]
+			id: "3016000000000012"
+			min_width: 400
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500160000000003A"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500160000000003B"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "4016000000000015"
+				item: "mekanism:chemical_injection_chamber"
+				type: "item"
+			}]
+			title: "Tier 3 Processing"
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3016000000000008"]
+			description: [
+				"Alloys are Mekanism's progression materials, crafted in the Metallurgic Infuser."
+				""
+				"Infused Alloy: Iron + Redstone → unlocks intermediate machines"
+				"Reinforced Alloy: Infused Alloy + Diamond → unlocks advanced machines"
+				"Atomic Alloy: Reinforced Alloy + Refined Obsidian → unlocks endgame tier"
+				""
+				"Each tier dramatically improves machine efficiency and speed."
+			]
+			id: "3016000000000009"
+			rewards: [
+				{
+					count: 4
+					id: "5016000000000012"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "5016000000000013"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "4016000000000011"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					id: "4016000000000012"
+					item: "mekanism:metallurgic_infuser"
+					type: "item"
+				}
+			]
+			title: "Metallurgic Alloys"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000009"]
+			description: [
+				"The Logistical Transporter is Mekanism's item pipe, powered by energy."
+				""
+				"Items travel instantly to configured destinations — color-coded for routing."
+				"The Logistical Sorter pulls items from machines and directs them to the right destinations."
+				""
+				"Together they form a fully automated factory logistics network."
+			]
+			id: "3016000000000013"
+			rewards: [
+				{
+					count: 16
+					id: "500160000000003C"
+					item: "mekanism:basic_logistical_transporter"
+					type: "item"
+				}
+				{
+					id: "500160000000003D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4016000000000016"
+				item: "mekanism:basic_logistical_transporter"
+				type: "item"
+			}]
+			title: "Logistical Transporter"
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000013"]
+			description: [
+				"The Logistical Sorter connects to containers and machines via Logistical Transporters."
+				""
+				"Configure filters to pull specific items from chests and push them to specific destinations."
+				"Color-code your transport lines — red goes to furnaces, blue goes to crushers, etc."
+				""
+				"A Sorter at the end of each machine output = fully automated material flow."
+			]
+			id: "3016000000000014"
+			rewards: [
+				{
+					count: 2
+					id: "500160000000003E"
+					item: "mekanism:logistical_sorter"
+					type: "item"
+				}
+				{
+					id: "500160000000003F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4016000000000017"
+				item: "mekanism:logistical_sorter"
+				type: "item"
+			}]
+			title: "Logistical Sorter"
+			x: 24.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000009"]
+			description: [
+				"The Digital Miner is Mekanism's automated mining machine."
+				""
+				"Configure it to dig out specific ore types in a configurable radius (default 32 blocks)."
+				"Filter by item, tag, or mod — and it will pull those resources from an entire chunk."
+				""
+				"A fully configured Digital Miner + Energy Cube = autonomous mining operation."
+			]
+			id: "300160000000000A"
+			min_width: 300
+			rewards: [{
+				id: "5016000000000014"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "400160000000000A"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "Digital Miner"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3016000000000009"]
+			description: [
+				"The Formulaic Assemblicator automatically crafts items from stored ingredients."
+				""
+				"Configure a recipe, supply it with materials, and it crafts continuously."
+				"Pair with a Logistical Sorter for fully automated crafting supply chains."
+				""
+				"Use it to automate Control Circuit production — saving hours of manual crafting."
+			]
+			id: "300160000000000B"
+			rewards: [{
+				id: "5016000000000015"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400160000000000B"
+				item: "mekanism:formulaic_assemblicator"
+				type: "item"
+			}]
+			title: "Formulaic Assemblicator"
+			x: 20.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3016000000000009"]
+			description: [
+				"Factory machines process multiple items simultaneously."
+				""
+				"A Basic Enriching Factory enriches 3 items at once — more efficient than 3 separate Chambers."
+				"Upgrade to Advanced (5x) and Elite (7x) as your production needs grow."
+				""
+				"Replace single machines with Factories to triple your throughput."
+			]
+			id: "3016000000000015"
+			rewards: [
+				{
+					id: "5016000000000040"
+					item: "mekanism:basic_enriching_factory"
+					type: "item"
+				}
+				{
+					id: "5016000000000041"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4016000000000018"
+				item: "mekanism:basic_enriching_factory"
+				type: "item"
+			}]
+			title: "Factory Machines"
+			x: 24.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3016000000000009"]
+			description: [
+				"Refined Obsidian is made from Osmium Ingots + Obsidian in a Metallurgic Infuser."
+				""
+				"Process Obsidian with Osmium to create one of the toughest materials in the game."
+				"Refined Obsidian Ingots are used in Atomic Alloy — the highest tier of Mekanism alloys."
+				""
+				"A Refined Obsidian pickaxe mines faster than a Diamond pick and has incredible durability."
+			]
+			id: "3016000000000016"
+			rewards: [
+				{
+					count: 4
+					id: "5016000000000042"
+					item: "mekanism:ingot_refined_obsidian"
+					type: "item"
+				}
+				{
+					id: "5016000000000043"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4016000000000019"
+				item: "mekanism:ingot_refined_obsidian"
+				type: "item"
+			}]
+			title: "Refined Obsidian"
+			x: 20.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3016000000000016"]
+			description: [
+				"Reinforced Alloys are Mekanism's mid-tier progression material."
+				""
+				"Craft them in the Metallurgic Infuser using Infused Alloy + Diamond."
+				"They are required for: Elite machines, MekaSuit armor, and Atomic Alloy."
+				""
+				"Build 8+ Reinforced Alloys before you start upgrading your factory to Elite tier."
+			]
+			id: "3016000000000017"
+			rewards: [
+				{
+					count: 4
+					id: "5016000000000044"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					id: "5016000000000045"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400160000000001A"
+				item: "mekanism:alloy_reinforced"
+				type: "item"
+			}]
+			title: "Reinforced Alloy"
+			x: 24.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3016000000000017"]
+			description: [
+				"The Pressurized Reaction Chamber combines gas, fluid, and solid ingredients."
+				""
+				"It's used to produce Ethylene (CO + BioFuel + Water → powerful generator fuel)"
+				"and Substrate (for advanced Chemical processes)."
+				""
+				"Ethylene in a Gas-Burning Generator produces far more power than Hydrogen."
+			]
+			id: "3016000000000018"
+			rewards: [
+				{
+					id: "5016000000000046"
+					item: "mekanism:pressurized_reaction_chamber"
+					type: "item"
+				}
+				{
+					id: "5016000000000047"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400160000000001B"
+				item: "mekanism:pressurized_reaction_chamber"
+				type: "item"
+			}]
+			title: "Pressurized Reaction Chamber"
+			x: 28.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3016000000000009"]
+			description: [
+				"The Mekanism Jetpack lets you fly by consuming hydrogen fuel."
+				""
+				"Fill it at a Hydrogen Tank connected to your Electrolytic Separator."
+				"Use armor upgrades to extend flight time and improve speed."
+				""
+				"Hover mode (activated with the mode switch key) lets you float in place — perfect for building."
+			]
+			id: "3016000000000019"
+			rewards: [
+				{
+					id: "5016000000000048"
+					item: "mekanism:jetpack"
+					type: "item"
+				}
+				{
+					id: "5016000000000049"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400160000000001C"
+				item: "mekanism:jetpack"
+				type: "item"
+			}]
+			title: "Jetpack"
+			x: 20.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3016000000000019"]
+			description: [
+				"The Flamethrower fires jets of hydrogen flame at enemies."
+				""
+				"Fill with Hydrogen and hold right-click to scorch targets."
+				"It also works as a fire-starting tool and can ignite Creepers from a safe distance."
+				""
+				"Hydrogen is free from the Electrolytic Separator — infinite fuel source."
+			]
+			id: "301600000000001A"
+			optional: true
+			rewards: [
+				{
+					id: "500160000000004A"
+					item: "mekanism:flamethrower"
+					type: "item"
+				}
+				{
+					id: "500160000000004B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400160000000001D"
+				item: "mekanism:flamethrower"
+				type: "item"
+			}]
+			title: "Flamethrower"
+			x: 24.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3016000000000017"]
+			description: [
+				"The Atomic Disassembler is Mekanism's ultimate mining tool."
+				""
+				"It functions as a pickaxe, axe, and shovel simultaneously."
+				"Configure its mining mode: Normal, Slow, Fast, Vein, and Extended Vein modes."
+				""
+				"Vein mining mode breaks an entire ore vein at once — revolutionary for resource gathering."
+			]
+			id: "301600000000001B"
+			rewards: [
+				{
+					id: "500160000000004C"
+					item: "mekanism:atomic_disassembler"
+					type: "item"
+				}
+				{
+					id: "500160000000004D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400160000000001E"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			title: "Atomic Disassembler"
+			x: 28.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3016000000000017"]
+			description: [
+				"Free Runners are boots that prevent all fall damage."
+				""
+				"They use energy to cushion landings from any height — even from the sky."
+				"Step assist lets you walk up 1-block steps without jumping."
+				""
+				"Essential equipment for builders working at height and explorers entering deep caves."
+			]
+			id: "301600000000001C"
+			rewards: [
+				{
+					id: "500160000000004E"
+					item: "mekanism:free_runners"
+					type: "item"
+				}
+				{
+					id: "500160000000004F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400160000000001F"
+				item: "mekanism:free_runners"
+				type: "item"
+			}]
+			title: "Free Runners"
+			x: 24.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3016000000000017"]
+			description: [
+				"The Robit is a portable robot companion that can craft, smelt, and sort items."
+				""
+				"Right-click it to access its GUI with crafting, smelting, and inventory panels."
+				"The Robit follows you and can also act as a mobile chest."
+				""
+				"A fully charged Robit removes the need for any portable crafting table."
+			]
+			id: "301600000000001D"
+			optional: true
+			rewards: [
+				{
+					id: "5016000000000050"
+					item: "mekanism:robit"
+					type: "item"
+				}
+				{
+					id: "5016000000000051"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4016000000000020"
+				item: "mekanism:robit"
+				type: "item"
+			}]
+			title: "Robit Companion"
+			x: 28.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["3016000000000017"]
+			description: [
+				"The MekaSuit is Mekanism's ultimate tier of power armor."
+				""
+				"Each piece has upgrade slots for modules: flight, mining, radiation shielding."
+				"Start by crafting the MekaSuit Helmet — it provides integrated night vision and HUD."
+				""
+				"A full MekaSuit makes you virtually invincible and grants creative-like mobility."
+			]
+			id: "301600000000001E"
+			rewards: [
+				{
+					id: "5016000000000052"
+					item: "mekanism:mekasuit_helmet"
+					type: "item"
+				}
+				{
+					id: "5016000000000053"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				id: "4016000000000021"
+				item: "mekanism:mekasuit_helmet"
+				type: "item"
+			}]
+			title: "MekaSuit Helmet"
+			x: 32.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["301600000000001E"]
+			description: [
+				"Complete your MekaSuit by crafting the full set of armor pieces."
+				""
+				"MekaSuit Bodyarmor provides shields and module slots."
+				"MekaSuit Pants improve movement speed."
+				"MekaSuit Boots eliminate fall damage and enable sprint-fly."
+				""
+				"A fully modded MekaSuit is the most powerful armor in Skyzer."
+			]
+			id: "301600000000001F"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5016000000000054"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "5016000000000055"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			tasks: [
+				{
+					id: "4016000000000022"
+					item: "mekanism:mekasuit_bodyarmor"
+					type: "item"
+				}
+				{
+					id: "4016000000000023"
+					item: "mekanism:mekasuit_pants"
+					type: "item"
+				}
+				{
+					id: "4016000000000024"
+					item: "mekanism:mekasuit_boots"
+					type: "item"
+				}
+			]
+			title: "Full MekaSuit"
+			x: 36.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3016000000000014"]
+			description: [
+				"The Induction Matrix is Mekanism's massive energy bank."
+				""
+				"Build a multi-block structure from Induction Casings, Cells (storage), and Providers (I/O)."
+				"A fully expanded Induction Matrix can store more energy than entire modpacks generate in a day."
+				""
+				"This is the endgame energy solution for powering entire cities of machines."
+			]
+			id: "3016000000000020"
+			rewards: [{
+				id: "5016000000000056"
+				type: "xp"
+				xp: 600
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4016000000000025"
+				item: "mekanism:induction_casing"
+				type: "item"
+			}]
+			title: "Induction Matrix"
+			x: 36.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000020"]
+			description: [
+				"The Quantum Entangloporter transmits energy, fluids, and items across any dimension."
+				""
+				"Configure two Entangloporters to the same channel — one as input, one as output."
+				"Send power from your overworld base to a Moon space station."
+				""
+				"The ancient civilization built inter-dimensional networks using exactly this technology."
+			]
+			id: "3016000000000021"
+			rewards: [
+				{
+					id: "5016000000000057"
+					item: "mekanism:quantum_entangloporter"
+					type: "item"
+				}
+				{
+					id: "5016000000000058"
+					type: "xp"
+					xp: 800
+				}
+			]
+			tasks: [{
+				id: "4016000000000026"
+				item: "mekanism:quantum_entangloporter"
+				type: "item"
+			}]
+			title: "Quantum Entangloporter"
+			x: 40.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000021"]
+			description: [
+				"The Teleporter instantly transports players between linked Teleporter blocks."
+				""
+				"Build two Teleporters, set them to the same frequency, and power them."
+				"They work across dimensions — teleport from your overworld base to your Moon station."
+				""
+				"The ancient civilization had inter-dimensional teleportation. Now so do you."
+			]
+			id: "3016000000000022"
+			rewards: [
+				{
+					id: "5016000000000059"
+					item: "mekanism:teleporter"
+					type: "item"
+				}
+				{
+					id: "500160000000005A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4016000000000027"
+				item: "mekanism:teleporter"
+				type: "item"
+			}]
+			title: "Teleporter"
+			x: 44.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3016000000000020"]
+			description: [
+				"The Digital Miner automatically extracts blocks in a configurable radius."
+				""
+				"Set it to mine only diamonds, only iron ore, or any combination using filters."
+				"It replaces hundreds of hours of manual strip mining."
+				""
+				"Power it with your Induction Matrix — the Digital Miner consumes significant energy at full speed."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3016000000000023"
+			optional: true
+			rewards: [
+				{
+					id: "500160000000005B"
+					item: "mekanism:digital_miner"
+					type: "item"
+				}
+				{
+					id: "500160000000005C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4016000000000028"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			title: "Digital Miner"
+			x: 36.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3016000000000012"]
+			description: [
+				"The Chemical Dissolution Chamber dissolves ores into slurries using sulfuric acid."
+				""
+				"This unlocks Mekanism's full 5x ore processing chain:"
+				"Ore → Slurry → Clean Slurry → Crystals → Shards → Clumps → Dust → Ingot"
+				""
+				"5 ingots per ore. The ancient civilization wasted nothing — neither will you."
+			]
+			id: "3016000000000024"
+			rewards: [
+				{
+					id: "500160000000005D"
+					item: "mekanism:chemical_dissolution_chamber"
+					type: "item"
+				}
+				{
+					id: "500160000000005E"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "4016000000000029"
+				item: "mekanism:chemical_dissolution_chamber"
+				type: "item"
+			}]
+			title: "Chemical Dissolution Chamber"
+			x: 28.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3016000000000024"]
+			description: [
+				"The Chemical Crystallizer converts clean slurries back into solid crystals."
+				""
+				"This is step 3 of the 5x ore processing pipeline."
+				"Crystals are then processed into Shards by the Chemical Injection Chamber."
+				""
+				"Automate all 5 stages with Factory-tier versions for maximum industrial throughput."
+			]
+			id: "3016000000000025"
+			rewards: [
+				{
+					id: "500160000000005F"
+					item: "mekanism:chemical_crystallizer"
+					type: "item"
+				}
+				{
+					id: "5016000000000060"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "401600000000002A"
+				item: "mekanism:chemical_crystallizer"
+				type: "item"
+			}]
+			title: "Chemical Crystallizer"
+			x: 32.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3016000000000025"]
+			description: [
+				"The Chemical Injection Chamber uses hydrogen chloride to produce ore shards."
+				""
+				"Shards yield 2 ingots each — that's 4 ingots from one ore at this stage alone."
+				"Combined with Purification (step 1) you reach the full 5x yield per ore."
+				""
+				"At this stage your ore lab rivals any industrial complex of the Lost Civilization."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3016000000000026"
+			optional: true
+			rewards: [
+				{
+					id: "5016000000000061"
+					item: "mekanism:chemical_injection_chamber"
+					type: "item"
+				}
+				{
+					id: "5016000000000062"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "401600000000002B"
+				item: "mekanism:chemical_injection_chamber"
+				type: "item"
+			}]
+			title: "Chemical Injection Chamber"
+			x: 36.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3016000000000023"]
+			description: [
+				"The Laser Drill bores deep into the earth using a concentrated energy beam."
+				""
+				"Aim a Laser Amplifier down into the ground and the drill extracts rare ores"
+				"that would never appear at normal mining depth."
+				""
+				"Power consumption is enormous. Only a fully-charged Induction Matrix sustains it long-term."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3016000000000027"
+			optional: true
+			rewards: [
+				{
+					id: "5016000000000063"
+					item: "mekanism:laser"
+					type: "item"
+				}
+				{
+					id: "5016000000000064"
+					type: "xp"
+					xp: 600
+				}
+			]
+			tasks: [{
+				id: "401600000000002C"
+				item: "mekanism:laser"
+				type: "item"
+			}]
+			title: "Laser Drill"
+			x: 44.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3016000000000021"]
+			description: [
+				"The Thermal Evaporation Plant uses solar heat to produce Brine from water."
+				""
+				"Brine is then refined into Lithium — the key ingredient for Induction Matrix cells."
+				"Build it in a hot biome or the Nether for double evaporation speed."
+				""
+				"A self-sustaining lithium supply means your energy storage scales infinitely."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3016000000000028"
+			optional: true
+			rewards: [
+				{
+					id: "5016000000000065"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+				{
+					id: "5016000000000066"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "401600000000002D"
+				item: "mekanism:thermal_evaporation_controller"
+				type: "item"
+			}]
+			title: "Thermal Evaporation Plant"
+			x: 48.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"300160000000000A"
+				"300160000000000B"
+				"3016000000000012"
+			]
+			description: [
+				"You've assembled a fully automated Mekanism factory."
+				""
+				"5x ore processing, chemical gases, automated crafting, digital mining —"
+				"Your factory produces resources faster than you could ever need."
+				""
+				"Now unlock Mekanism Generators, Fusion Reactor, and the complete MekaSuit to dominate Skyzer!"
+			]
+			icon: "mekanism:alloy_reinforced"
+			id: "300160000000000C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5016000000000016"
+					table_id: 720575940379279365L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "5016000000000017"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					id: "5016000000000018"
+					type: "xp"
+					xp: 6000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "400160000000000C"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			title: "§3Tech Visionary"
+			x: 40.0d
+			y: 0.0d
+		}
+	]
+	title: "§3✦ Mekanism: Technology"
+}

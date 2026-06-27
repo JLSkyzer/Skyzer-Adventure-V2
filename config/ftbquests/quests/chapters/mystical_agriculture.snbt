@@ -1,0 +1,1294 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "mystical_agriculture"
+	group: "1002000000000000"
+	icon: {
+		Count: 1
+		id: "mysticalagriculture:infusion_crystal"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "200D000000000000"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Mystical Agriculture lets you farm virtually any resource — ores, gems, mob drops."
+				""
+				"The ancient civilization discovered how to grow crystallized seeds that yield resources."
+				""
+				"Start with Inferium Seeds and the Infusion Altar to create your first resource seeds."
+			]
+			icon: {
+				Count: 1
+				id: "mysticalagriculture:infusion_crystal"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "300D000000000001"
+			rewards: [
+				{
+					id: "500D000000000001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "500D000000000002"
+					item: "mysticalagriculture:inferium_seeds"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "400D000000000001"
+				item: "mysticalagriculture:inferium_seeds"
+				type: "item"
+			}]
+			title: "Welcome to Mystical Agriculture"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300D000000000001"]
+			description: [
+				"Inferium Essence is the most basic magical essence."
+				""
+				"Grow it from Inferium Seeds on any farmland."
+				""
+				"Upgrade seeds with Essence Fertilized Farmland for faster growth."
+			]
+			id: "300D000000000002"
+			rewards: [
+				{
+					count: 16
+					id: "500D000000000003"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "500D000000000004"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "400D000000000002"
+				item: "mysticalagriculture:inferium_essence"
+				type: "item"
+			}]
+			title: "Inferium Essence"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300D000000000002"]
+			description: [
+				"Prudentium Essence is the second tier, crafted from 4 Inferium."
+				""
+				"Continue crafting up the chain:"
+				"Inferium → Prudentium → Tertium → Imperium → Supremium → Insanium"
+				""
+				"Higher tiers unlock more powerful resource seeds."
+			]
+			id: "300D000000000003"
+			rewards: [
+				{
+					count: 8
+					id: "500D000000000005"
+					item: "mysticalagriculture:prudentium_essence"
+					type: "item"
+				}
+				{
+					id: "500D000000000006"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400D000000000003"
+				item: "mysticalagriculture:prudentium_essence"
+				type: "item"
+			}]
+			title: "Prudentium Essence"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["300D000000000003"]
+			description: [
+				"Tertium Essence is crafted from 4 Prudentium."
+				""
+				"At this tier you can craft resource seeds for Copper, Tin, and basic mob drops."
+				""
+				"Build a larger farm to keep essence flowing as you craft higher tiers."
+			]
+			id: "300D000000000004"
+			rewards: [
+				{
+					count: 4
+					id: "500D000000000007"
+					item: "mysticalagriculture:tertium_essence"
+					type: "item"
+				}
+				{
+					id: "500D000000000008"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400D000000000004"
+				item: "mysticalagriculture:tertium_essence"
+				type: "item"
+			}]
+			title: "Tertium Essence"
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["300D000000000002"]
+			description: [
+				"The Infusion Crystal is used in the Infusion Altar to craft resource seeds."
+				""
+				"It has limited durability — use an Awakening Altar to craft an Eternal Crystal"
+				"that never breaks."
+				""
+				"Keep at least 2 on hand to avoid interruptions."
+			]
+			id: "300D000000000005"
+			rewards: [
+				{
+					id: "500D000000000009"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:infusion_crystal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "500D00000000000A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400D000000000005"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:infusion_crystal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Infusion Crystal"
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["300D000000000005"]
+			description: [
+				"The Infusion Altar lets you craft Resource Seeds using essence and ingredients."
+				""
+				"Place the Altar on Crafting Pedestals — the more pedestals, the more complex seeds you can craft."
+				""
+				"A full 8-pedestal Infusion setup is the standard for all Mystical Agriculture crafting."
+			]
+			id: "300D000000000006"
+			min_width: 250
+			rewards: [{
+				id: "500D00000000000B"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "400D000000000006"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "400D000000000007"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+			]
+			title: "Infusion Altar"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D000000000007"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "500D00000000000C"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "500D00000000000D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400D000000000008"
+				item: "mysticalagriculture:iron_seeds"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D000000000008"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500D00000000000E"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					id: "500D00000000000F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400D000000000009"
+				item: "mysticalagriculture:gold_seeds"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D000000000009"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500D000000000010"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "500D000000000011"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400D00000000000A"
+				item: "mysticalagriculture:diamond_seeds"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D00000000000A"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500D000000000012"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "500D000000000013"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400D00000000000B"
+				item: "mysticalagriculture:emerald_seeds"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D00000000000B"
+			optional: true
+			rewards: [{
+				id: "500D000000000014"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400D00000000000C"
+				item: "mysticalagriculture:nether_quartz_seeds"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D00000000000C"
+			optional: true
+			rewards: [{
+				id: "500D000000000015"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400D00000000000D"
+				item: "mysticalagriculture:coal_seeds"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D00000000000D"
+			optional: true
+			rewards: [{
+				id: "500D000000000016"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400D00000000000E"
+				item: "mysticalagriculture:blaze_seeds"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D00000000000E"
+			optional: true
+			rewards: [{
+				id: "500D000000000017"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400D00000000000F"
+				item: "mysticalagriculture:skeleton_seeds"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D00000000000F"
+			optional: true
+			rewards: [{
+				id: "500D000000000018"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400D000000000010"
+				item: "mysticalagriculture:zombie_seeds"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D000000000010"
+			optional: true
+			rewards: [{
+				id: "500D000000000019"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400D000000000011"
+				item: "mysticalagriculture:creeper_seeds"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D000000000011"
+			optional: true
+			rewards: [{
+				id: "500D00000000001A"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400D000000000012"
+				item: "mysticalagriculture:spider_seeds"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			id: "300D000000000012"
+			optional: true
+			rewards: [{
+				id: "500D00000000001B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400D000000000013"
+				item: "mysticalagriculture:wither_skeleton_seeds"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["300D000000000004"]
+			description: [
+				"Imperium Essence is the 4th tier, crafted from 4 Tertium."
+				""
+				"At this tier you unlock resource seeds for Uranium, Draconium, and Mekanism resources."
+				""
+				"You'll need large farms to sustain this level of essence production."
+			]
+			id: "300D000000000013"
+			rewards: [
+				{
+					count: 2
+					id: "500D00000000001C"
+					item: "mysticalagriculture:imperium_essence"
+					type: "item"
+				}
+				{
+					id: "500D00000000001D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400D000000000014"
+				item: "mysticalagriculture:imperium_essence"
+				type: "item"
+			}]
+			title: "Imperium Essence"
+			x: 4.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300D000000000013"]
+			description: [
+				"Supremium Essence (5th tier) is crafted from 4 Imperium."
+				""
+				"Supremium unlocks armor and tools that are competitive with end-game equipment."
+				""
+				"The Supremium Sword, Pickaxe, and Armor are powerful items worth crafting."
+			]
+			id: "300D000000000014"
+			rewards: [
+				{
+					id: "500D00000000001E"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					id: "500D00000000001F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400D000000000015"
+				item: "mysticalagriculture:supremium_essence"
+				type: "item"
+			}]
+			title: "Supremium Essence"
+			x: 4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300D000000000014"]
+			description: [
+				"Supremium Armor is among the strongest armor in Mystical Agriculture."
+				""
+				"It can be augmented with charms that give special abilities: flight, speed, water breathing."
+				""
+				"Craft a full set for a powerful and modular armor system."
+			]
+			id: "300D000000000015"
+			rewards: [{
+				id: "500D000000000020"
+				type: "xp"
+				xp: 500
+			}]
+			tasks: [
+				{
+					id: "400D000000000016"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400D000000000017"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400D000000000018"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "400D000000000019"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:supremium_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Supremium Armor"
+			x: 4.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["300D000000000001"]
+			description: [
+				"Mystical Fertilizer is crafted from Inferium Essence and works like bonemeal."
+				""
+				"Apply it to Mystical Agriculture crops to instantly advance their growth stage."
+				"It doesn't use bonemeal — just essence you're already producing."
+				""
+				"Craft a stack to speed up early seed farms before getting Growth Accelerators."
+			]
+			id: "300D000000000017"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "500D000000000024"
+					item: "mysticalagriculture:mystical_fertilizer"
+					type: "item"
+				}
+				{
+					id: "500D000000000025"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "400D00000000001B"
+				item: "mysticalagriculture:mystical_fertilizer"
+				type: "item"
+			}]
+			title: "Mystical Fertilizer"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			description: [
+				"Growth Accelerators are placed directly below Mystical Agriculture crops."
+				""
+				"Each accelerator block speeds up seed growth significantly."
+				"Stack multiple accelerators below the same crop for maximum speed."
+				""
+				"Tiers: Wood → Stone → Iron → Diamond → Emerald, each faster than the last."
+				"A full stack of Diamond Accelerators is the end-game farm setup."
+			]
+			id: "300D000000000018"
+			rewards: [
+				{
+					count: 8
+					id: "500D000000000026"
+					item: "mysticalagriculture:inferium_growth_accelerator"
+					type: "item"
+				}
+				{
+					id: "500D000000000027"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400D00000000001C"
+				item: "mysticalagriculture:inferium_growth_accelerator"
+				type: "item"
+			}]
+			title: "Growth Accelerator"
+			x: 8.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300D000000000018"]
+			description: [
+				"The Diamond Growth Accelerator is among the fastest tier accelerators."
+				""
+				"Place 10+ diamond accelerators below a single seed plot"
+				"for near-instant growth on most seeds."
+				""
+				"Your farm becomes a resource production machine at this stage."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300D000000000019"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500D000000000028"
+					item: "mysticalagriculture:prudentium_growth_accelerator"
+					type: "item"
+				}
+				{
+					id: "500D000000000029"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400D00000000001D"
+				item: "mysticalagriculture:prudentium_growth_accelerator"
+				type: "item"
+			}]
+			title: "Diamond Accelerator"
+			x: 12.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			description: [
+				"Copper Seeds grow Copper Ingots — a crucial resource for Create and Mekanism."
+				""
+				"Farming Copper seeds replaces manual ore mining."
+				"Combined with Create automation, you can have infinite copper."
+				""
+				"Copper is used in Create gearboxes, Mekanism circuits, and many more recipes."
+			]
+			id: "300D00000000001A"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500D00000000002A"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "500D00000000002B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400D00000000001E"
+				item: "mysticalagriculture:copper_seeds"
+				type: "item"
+			}]
+			title: "Copper Seeds"
+			x: 14.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			description: [
+				"Enderman Seeds grow Ender Pearls — essential for End progression."
+				""
+				"Without these seeds, farming Ender Pearls requires dangerous Enderman hunts."
+				"A small Enderman seed farm keeps you stocked for teleportation and Eye of Ender."
+				""
+				"Ender Pearls are also needed for Botania's Alfheim gateway and many crafting recipes."
+			]
+			id: "300D00000000001B"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500D00000000002C"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "500D00000000002D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400D00000000001F"
+				item: "mysticalagriculture:enderman_seeds"
+				type: "item"
+			}]
+			title: "Enderman Seeds"
+			x: 15.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["300D000000000006"]
+			description: [
+				"Guardian Seeds grow Prismarine Shards and Hearts — Ocean Monument resources."
+				""
+				"Without this seed, you'd need to raid Ocean Monuments for Guardian drops."
+				"Prismarine and Sea Lanterns are beautiful building materials."
+				""
+				"Guardian Seeds also produce Sponges occasionally — useful for draining water."
+			]
+			id: "300D00000000001C"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500D00000000002E"
+					item: "minecraft:prismarine_shard"
+					type: "item"
+				}
+				{
+					id: "500D00000000002F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "400D000000000020"
+				item: "mysticalagriculture:prismarine_seeds"
+				type: "item"
+			}]
+			title: "Guardian Seeds"
+			x: 14.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["300D000000000013"]
+			description: [
+				"Osmium Seeds grow Osmium Ore — the core Mekanism metal."
+				""
+				"Osmium is required for nearly every Mekanism machine and circuit."
+				"A well-supplied Osmium seed farm is the backbone of any Mekanism factory."
+				""
+				"These seeds require Imperium Essence to craft at the Infusion Altar."
+			]
+			id: "300D00000000001E"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500D000000000032"
+					item: "mekanism:ingot_osmium"
+					type: "item"
+				}
+				{
+					id: "500D000000000033"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400D000000000022"
+				item: "mysticalagriculture:osmium_seeds"
+				type: "item"
+			}]
+			title: "Osmium Seeds"
+			x: 8.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300D000000000013"]
+			description: [
+				"Netherite Seeds grow Ancient Debris — the rarest vanilla resource."
+				""
+				"Farming Ancient Debris with seeds eliminates the need to mine"
+				"deep in the Nether at dangerous Y=16 levels."
+				""
+				"Process the debris in a Smithing Table to craft Netherite Ingots."
+			]
+			id: "300D00000000001F"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500D000000000034"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+				{
+					id: "500D000000000035"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400D000000000023"
+				item: "mysticalagriculture:netherite_seeds"
+				type: "item"
+			}]
+			title: "Netherite Seeds"
+			x: 11.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300D000000000013"]
+			description: [
+				"Wither Seeds grow Nether Stars — the drop from the Wither boss."
+				""
+				"Fighting the Wither is dangerous and destructive. These seeds bypass that entirely."
+				"Nether Stars are needed for Beacons — massive HP, strength, and speed buffs."
+				""
+				"At Imperium tier, you can finally grow Nether Stars without fighting the Wither."
+			]
+			id: "300D000000000020"
+			optional: true
+			rewards: [
+				{
+					id: "500D000000000036"
+					item: "minecraft:nether_star"
+					type: "item"
+				}
+				{
+					id: "500D000000000037"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400D000000000024"
+				item: "mysticalagriculture:wither_skeleton_seeds"
+				type: "item"
+			}]
+			title: "Wither Seeds"
+			x: 15.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300D000000000013"]
+			description: [
+				"Soulium Dust is crafted from Soulium Ore found in the Nether."
+				""
+				"It is required for crafting Soul Jars and Mob Chunks used in mob resource seeds."
+				"Without Soulium, many of the mob-drop seeds cannot be crafted."
+				""
+				"Stock up on Soulium to unlock the full range of mob resource seeds."
+			]
+			id: "300D000000000021"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500D000000000038"
+					item: "mysticalagriculture:soulium_dust"
+					type: "item"
+				}
+				{
+					id: "500D000000000039"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "400D000000000025"
+				item: "mysticalagriculture:soulium_dust"
+				type: "item"
+			}]
+			title: "Soulium Dust"
+			x: 18.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300D000000000013"]
+			description: [
+				"The Awakening Altar is the advanced crafting station of Mystical Agriculture."
+				""
+				"It crafts high-tier items like Supremium augments, essence weapons, and more."
+				"Place it surrounded by Awakening Pedestals loaded with essences."
+				""
+				"This is where you unlock the most powerful Mystical Agriculture items."
+			]
+			id: "300D000000000022"
+			rewards: [{
+				id: "500D00000000003A"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "400D000000000026"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "400D000000000027"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+			]
+			title: "Awakening Altar"
+			x: 4.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["300D000000000022"]
+			description: [
+				"The Awakening Altar can craft powerful augments for Supremium Armor."
+				""
+				"Each augment slot gives a unique bonus:"
+				"• Attack Damage — +damage to weapons"
+				"• Resistance — reduced incoming damage"
+				"• Speed — movement speed boost"
+				"• Jump Boost — higher jumps"
+				""
+				"Craft and insert augments into every armor piece for a complete combat build."
+			]
+			id: "300D000000000023"
+			optional: true
+			rewards: [{
+				id: "500D00000000003B"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400D000000000028"
+				item: "mysticalagriculture:awakening_altar"
+				type: "item"
+			}]
+			title: "First Awakening Craft"
+			x: 8.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["300D000000000014"]
+			description: [
+				"Dragon Egg Seeds grow Dragon Eggs — normally dropped only once by the Ender Dragon."
+				""
+				"Without this seed, you only ever get ONE Dragon Egg per world."
+				"These seeds let you farm as many as you need for decoration or crafting."
+				""
+				"Requires Supremium Essence — only the most advanced farmers can grow these."
+			]
+			id: "300D000000000024"
+			optional: true
+			rewards: [
+				{
+					id: "500D00000000003C"
+					item: "minecraft:dragon_egg"
+					type: "item"
+				}
+				{
+					id: "500D00000000003D"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400D000000000029"
+				item: "mysticalagriculture:dragon_egg_seeds"
+				type: "item"
+			}]
+			title: "Dragon Egg Seeds"
+			x: 12.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["300D000000000014"]
+			description: [
+				"The Supremium Sword is one of the most powerful swords in early-endgame Skyzer."
+				""
+				"Its base damage is comparable to Netherite, but it can be augmented"
+				"with special charms to add abilities like lifesteal or fire damage."
+				""
+				"Pair it with Apotheosis enchantments for a formidable weapon."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300D000000000025"
+			optional: true
+			rewards: [
+				{
+					id: "500D00000000003E"
+					item: "mysticalagriculture:supremium_sword"
+					type: "item"
+				}
+				{
+					id: "500D00000000003F"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400D00000000002A"
+				item: "mysticalagriculture:supremium_sword"
+				type: "item"
+			}]
+			title: "Supremium Sword"
+			x: 8.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["300D000000000014"]
+			description: [
+				"The Supremium Pickaxe mines as fast as Netherite and can be augmented."
+				""
+				"Add Speed or Fortune augments to make it the most efficient mining tool."
+				"With Efficiency V enchantment, it becomes lightning-fast."
+				""
+				"It can mine any ore in the game without special tricks."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300D000000000026"
+			optional: true
+			rewards: [
+				{
+					id: "500D000000000040"
+					item: "mysticalagriculture:supremium_pickaxe"
+					type: "item"
+				}
+				{
+					id: "500D000000000041"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400D00000000002B"
+				item: "mysticalagriculture:supremium_pickaxe"
+				type: "item"
+			}]
+			title: "Supremium Pickaxe"
+			x: 16.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["300D000000000014"]
+			description: [
+				"The Supremium Scythe harvests a 3x3 area of crops in a single swing."
+				""
+				"For Mystical Agriculture farms, this is the ideal harvesting tool."
+				"Plant crops in a 3x3+ grid and harvest entire sections instantly."
+				""
+				"An AoE harvester combined with Create conveyor belt automation is the endgame farm."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300D000000000027"
+			optional: true
+			rewards: [
+				{
+					id: "500D000000000042"
+					item: "mysticalagriculture:supremium_scythe"
+					type: "item"
+				}
+				{
+					id: "500D000000000043"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "400D00000000002C"
+				item: "mysticalagriculture:supremium_scythe"
+				type: "item"
+			}]
+			title: "Supremium Scythe"
+			x: 20.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["300D000000000015"]
+			description: [
+				"The Flight Augment grants permanent creative-style flight when inserted into Supremium Armor."
+				""
+				"Craft it at the Awakening Altar and insert it into the Supremium Chestplate."
+				"This gives you flight without using up an Elytra slot."
+				""
+				"Combined with Toughness and Resistance augments, the armor becomes nearly unbeatable."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300D000000000028"
+			optional: true
+			rewards: [
+				{
+					id: "500D000000000044"
+					item: "mysticalagriculture:flight_augment"
+					type: "item"
+				}
+				{
+					id: "500D000000000045"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400D00000000002D"
+				item: "mysticalagriculture:flight_augment"
+				type: "item"
+			}]
+			title: "Flight Augment"
+			x: 8.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["300D000000000015"]
+			description: [
+				"The Toughness Augment gives your Supremium Armor bonus toughness stats."
+				""
+				"Higher toughness reduces the damage from heavy hits — useful against boss attacks."
+				"Multiple augments can be inserted into different armor pieces."
+				""
+				"Max out your armor with augments to create the ultimate protective set."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300D000000000029"
+			optional: true
+			rewards: [
+				{
+					id: "500D000000000046"
+					item: "mysticalagriculture:absorption_i_augment"
+					type: "item"
+				}
+				{
+					id: "500D000000000047"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400D00000000002E"
+				item: "mysticalagriculture:absorption_i_augment"
+				type: "item"
+			}]
+			title: "Toughness Augment"
+			x: 12.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["300D000000000014"]
+			description: [
+				"Insanium Essence is the 6th and highest tier of Mystical Agriculture essence."
+				""
+				"It is crafted from 4 Supremium Essence."
+				"Insanium unlocks the most powerful seeds and tools in the mod."
+				""
+				"Reaching Insanium represents true mastery of Mystical Agriculture's progression."
+			]
+			id: "300D00000000002A"
+			rewards: [
+				{
+					id: "500D000000000048"
+					item: "mysticalagradditions:insanium_essence"
+					type: "item"
+				}
+				{
+					id: "500D000000000049"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400D00000000002F"
+				item: "mysticalagradditions:insanium_essence"
+				type: "item"
+			}]
+			title: "Insanium Essence"
+			x: 4.0d
+			y: -24.0d
+		}
+		{
+			dependencies: [
+				"300D000000000015"
+				"300D000000000012"
+			]
+			description: [
+				"Your farms produce everything — ores, mob drops, gems, magical materials."
+				""
+				"The ancient civilization never lacked for resources once they mastered resource seeds."
+				""
+				"Continue expanding — Insanium and Mystical Soil await the dedicated farmer."
+			]
+			icon: "mysticalagriculture:supremium_essence"
+			id: "300D000000000016"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500D000000000021"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "500D000000000022"
+					item: "mysticalagriculture:supremium_essence"
+					type: "item"
+				}
+				{
+					id: "500D000000000023"
+					type: "xp"
+					xp: 6000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "400D00000000001A"
+				item: "mysticalagriculture:supremium_essence"
+				type: "item"
+			}]
+			title: "Master of Mystical Agriculture"
+			x: 4.0d
+			y: -27.0d
+		}
+	]
+	title: "§a✦ Mystical Agriculture"
+}

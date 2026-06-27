@@ -1,0 +1,1380 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "nourriture"
+	group: "1003000000000000"
+	icon: "minecraft:cauldron"
+	id: "2010000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Food in Skyzer goes far beyond bread and meat."
+				""
+				"Farmer's Delight adds hundreds of recipes, cooking utensils, and crops."
+				"High-quality meals provide powerful saturation and potion-like effects."
+				""
+				"A well-fed adventurer regenerates faster, fights longer, and explores further."
+				"Master the kitchen and you'll never run low on energy."
+			]
+			icon: "minecraft:cauldron"
+			id: "3010000000000001"
+			rewards: [
+				{
+					count: 8
+					id: "5010000000000001"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "5010000000000002"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4010000000000001"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			title: "§a✦ The Art of Cooking"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000001"]
+			description: [
+				"The Cutting Board is Farmer's Delight's crafting station for food preparation."
+				""
+				"Place it down and use a sword or knife to process ingredients:"
+				"• Carve pumpkins into slices"
+				"• Fillet raw fish into pieces"
+				"• Mince meats for specific recipes"
+				"• Process vegetables into cooking-ready form"
+				""
+				"Most Farmer's Delight recipes start on the Cutting Board."
+			]
+			id: "3010000000000002"
+			rewards: [
+				{
+					id: "5010000000000003"
+					item: "minecraft:stonecutter"
+					type: "item"
+				}
+				{
+					id: "5010000000000004"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "4010000000000002"
+				item: "minecraft:stonecutter"
+				type: "item"
+			}]
+			title: "Cutting Board"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000002"]
+			description: [
+				"The Skillet is a stovetop cooking tool for quick, single-ingredient recipes."
+				""
+				"Place it over a Fire, Campfire, or Torch to heat it up."
+				"Right-click to place an ingredient and cook it directly."
+				""
+				"Best for: Fried Eggs, Bacon, Sautéed Mushrooms, and Flatbread."
+				"It cooks faster than a furnace for food items."
+			]
+			id: "3010000000000003"
+			rewards: [
+				{
+					id: "5010000000000005"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "5010000000000006"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "4010000000000003"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "Skillet"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3010000000000002"]
+			description: [
+				"The Cooking Pot is the heart of Farmer's Delight's recipe system."
+				""
+				"Place it over fire, add ingredients from the top, and put a bowl"
+				"in the output slot to collect the finished dish."
+				""
+				"The Cooking Pot unlocks soups, stews, and multi-ingredient meals"
+				"that provide powerful saturation bonuses and food effects."
+			]
+			id: "3010000000000004"
+			rewards: [
+				{
+					id: "5010000000000007"
+					item: "minecraft:cauldron"
+					type: "item"
+				}
+				{
+					id: "5010000000000008"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "4010000000000004"
+				item: "minecraft:cauldron"
+				type: "item"
+			}]
+			title: "Cooking Pot"
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3010000000000004"]
+			description: [
+				"The Kitchen Cabinet stores ingredients and shares them with adjacent Cooking Pots."
+				""
+				"Place a Cabinet next to your Cooking Pot and fill it with ingredients."
+				"The Cooking Pot can pull directly from connected Cabinets."
+				""
+				"A well-organized kitchen with multiple Cabinets makes cooking sessions"
+				"fast and automatic — no manual ingredient feeding required."
+			]
+			id: "3010000000000005"
+			rewards: [{
+				id: "5010000000000009"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4010000000000005"
+				item: "minecraft:barrel"
+				type: "item"
+			}]
+			title: "Kitchen Cabinet"
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3010000000000002"]
+			description: [
+				"Wild Crops from Farmer's Delight grow naturally in the world."
+				""
+				"You'll find Wild Tomatoes in plains and forests,"
+				"Wild Onions in plains, Wild Cabbages in cold biomes,"
+				"and Wild Rice in rivers and swamps."
+				""
+				"Collect them and replant — they don't require any special soil."
+			]
+			id: "3010000000000006"
+			rewards: [
+				{
+					count: 8
+					id: "691CFC12644882D9"
+					item: "minecraft:pumpkin_seeds"
+					type: "item"
+				}
+				{
+					id: "26EE1A54AB4D7379"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4010000000000006"
+				item: "minecraft:wheat_seeds"
+				type: "item"
+			}]
+			title: "Wild Foraging"
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3010000000000006"]
+			description: [
+				"Tomatoes are the most versatile Farmer's Delight crop."
+				""
+				"They're used in salads, soups, pasta, and as a standalone snack."
+				"Grow them on any farmland — they prefer well-lit areas."
+				""
+				"Rotten Tomatoes act as compost and can even be thrown as mild projectiles."
+			]
+			id: "3010000000000007"
+			rewards: [
+				{
+					count: 16
+					id: "4E36115B27EA182A"
+					item: "minecraft:pumpkin_seeds"
+					type: "item"
+				}
+				{
+					id: "0D6ED351EBA70971"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4010000000000007"
+				item: "minecraft:sweet_berries"
+				type: "item"
+			}]
+			title: "Tomato Harvest"
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3010000000000006"]
+			description: [
+				"Onions add flavor and saturation to Farmer's Delight soups and stews."
+				""
+				"They grow quickly and are used in many mid-tier recipes."
+				"Onions also restore a small amount of hunger directly if eaten raw."
+				""
+				"Plant a large onion field early — you'll go through them quickly once cooking."
+			]
+			id: "3010000000000008"
+			rewards: [
+				{
+					count: 16
+					id: "662D81F063A7E6F2"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+				{
+					id: "405DCC1158154100"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4010000000000008"
+				item: "minecraft:carrot"
+				type: "item"
+			}]
+			title: "Onion Farm"
+			x: 12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3010000000000006"]
+			description: [
+				"Cabbages are large vegetables used in salads, soups, and stews."
+				""
+				"They grow best in cold or snowy biomes but will grow anywhere on farmland."
+				"Cabbages provide excellent saturation — even a raw cabbage is a decent meal."
+				""
+				"They're a key ingredient in the Wild Stew — one of the best early-game foods."
+			]
+			id: "3010000000000009"
+			rewards: [
+				{
+					count: 8
+					id: "5010000000000010"
+					item: "minecraft:beetroot"
+					type: "item"
+				}
+				{
+					id: "5010000000000011"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4010000000000009"
+				item: "minecraft:beetroot"
+				type: "item"
+			}]
+			title: "Cabbage Patch"
+			x: 16.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3010000000000006"]
+			description: [
+				"Rice grows in shallow water — plant it on farmland adjacent to water blocks."
+				""
+				"Rice is the base of Noodle Soup, one of the most stat-rich early foods."
+				"It's also used in Rice Rolls and many Pam's HarvestCraft recipes."
+				""
+				"Build a paddy field near a river or lake for the most efficient rice farming."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "281627284FFEB5DA"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5010000000000012"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					id: "5010000000000013"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "2CD1FEE0451B9C1F"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			title: "Rice Paddy"
+			x: 8.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3010000000000006"]
+			description: [
+				"Mushrooms grow in dark, damp areas — caves, spruce forests, swamps."
+				""
+				"Farmer's Delight uses both Brown and Red Mushrooms in several recipes."
+				"They grow on mycelium or podzol without needing light."
+				""
+				"A mushroom farm in a dark room provides a passive, low-effort food supply."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "7F1FB265A52921DB"
+			optional: true
+			rewards: [{
+				id: "5010000000000014"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "5C39A0DA1DA5D794"
+				item: "minecraft:red_mushroom"
+				type: "item"
+			}]
+			title: "Mushroom Colony"
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3010000000000003"]
+			description: [
+				"The Fried Egg is the simplest Skillet recipe — and one of the most useful."
+				""
+				"Place a raw Egg in the heated Skillet and wait."
+				"A Fried Egg restores 3 hunger points and provides 0.8 saturation."
+				""
+				"This is a key ingredient in Bacon and Eggs — a much more powerful meal."
+			]
+			id: "04CD0B4483CC8211"
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000015"
+					item: "minecraft:cooked_chicken"
+					type: "item"
+				}
+				{
+					id: "5010000000000016"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "52D977A3AB1E4E4D"
+				item: "minecraft:cooked_chicken"
+				type: "item"
+			}]
+			title: "Fried Egg"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["300100000000000C"]
+			description: [
+				"Bacon and Eggs is an early breakfast meal with excellent saturation."
+				""
+				"Craft it on the Cutting Board using a Fried Egg and Ham (from pork ribs)."
+				"It restores 6 hunger and gives Regeneration I for a few seconds."
+				""
+				"The Regeneration effect is invaluable for recovering HP between fights."
+			]
+			id: "2E232DA5C95A1E72"
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000017"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+				{
+					id: "5010000000000018"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "37D05C72EA31932F"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			title: "Bacon and Eggs"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3010000000000004"]
+			description: [
+				"Chicken Soup is one of the first Cooking Pot recipes you'll make."
+				""
+				"Ingredients: Cooked Chicken + Carrots + Potatoes + Water Bucket."
+				"It restores 8 hunger and provides 1.2 saturation — much better than bread."
+				""
+				"The Chicken Soup also gives a brief Regeneration effect,"
+				"making it an excellent food to eat before heading into combat."
+			]
+			id: "24535B62B43313A4"
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000019"
+					item: "minecraft:rabbit_stew"
+					type: "item"
+				}
+				{
+					id: "26797666CC0E71DE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "246261906D4265B9"
+				item: "minecraft:rabbit_stew"
+				type: "item"
+			}]
+			title: "Chicken Soup"
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3010000000000004"]
+			description: [
+				"Beef Stew is a hearty Cooking Pot recipe using cooked beef and root vegetables."
+				""
+				"Ingredients: Cooked Beef + Carrots + Potatoes + Onions + Water Bucket."
+				"It restores 8 hunger, high saturation, and gives a brief Strength I effect."
+				""
+				"The Strength effect makes it one of the best pre-combat meals in the mod."
+			]
+			id: "63A7CD9EADF01880"
+			rewards: [
+				{
+					count: 4
+					id: "142820DCF582E71E"
+					item: "minecraft:mushroom_stew"
+					type: "item"
+				}
+				{
+					id: "7441624579FED458"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "2421B4B3818DA343"
+				item: "minecraft:mushroom_stew"
+				type: "item"
+			}]
+			title: "Beef Stew"
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3010000000000004"]
+			description: [
+				"Noodle Soup is a mid-tier recipe that provides excellent saturation."
+				""
+				"Ingredients: Rice + Boiled Egg + Vegetable Stew + Water Bucket."
+				"It restores 10 hunger and gives one of the highest saturation values in the mod."
+				""
+				"If you have a rice paddy and egg supply, Noodle Soup is the most"
+				"efficient food for long mining and exploring sessions."
+			]
+			id: "3010000000000010"
+			rewards: [
+				{
+					count: 4
+					id: "12365557CE0CC896"
+					item: "minecraft:suspicious_stew"
+					type: "item"
+				}
+				{
+					id: "14747A3D5A737B91"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4010000000000010"
+				item: "minecraft:suspicious_stew"
+				type: "item"
+			}]
+			title: "Noodle Soup"
+			x: 16.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3010000000000008"
+				"3010000000000007"
+			]
+			description: [
+				"Mixed Salad is a light but effective Cutting Board recipe."
+				""
+				"Ingredients: Tomato + Onion + Cabbage + any bowl."
+				"It restores 5 hunger and gives a brief Speed I effect."
+				""
+				"The Speed boost makes it very useful before exploring new areas."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000011"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5DE673442D8739E8"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					id: "5010000000000020"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4010000000000011"
+				item: "minecraft:honey_bottle"
+				type: "item"
+			}]
+			title: "Mixed Salad"
+			x: 16.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3010000000000004"]
+			description: [
+				"Pumpkin Soup is a warm, autumnal Cooking Pot recipe."
+				""
+				"Ingredients: Pumpkin + Onion + Sugar + Milk Bucket."
+				"It restores 7 hunger and gives Night Vision for 30 seconds — very useful"
+				"in dark mines and caves."
+				""
+				"Keep a stack on hand for exploring unlit underground spaces."
+			]
+			id: "3010000000000012"
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000021"
+					item: "minecraft:pumpkin_pie"
+					type: "item"
+				}
+				{
+					id: "5010000000000022"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4010000000000012"
+				item: "minecraft:pumpkin_pie"
+				type: "item"
+			}]
+			title: "Pumpkin Soup"
+			x: 20.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["300100000000000E"]
+			description: [
+				"The Roast Chicken is a centerpiece dish that feeds multiple people."
+				""
+				"Craft it by placing a Cooked Chicken on a Cutting Board and roasting it."
+				"A Roast Chicken Block can be placed like a cake and eaten in slices."
+				""
+				"Each slice gives substantial hunger restoration — the block provides 8 servings."
+				"Great for shared bases or as a long-lasting food source."
+			]
+			id: "3010000000000013"
+			rewards: [
+				{
+					count: 2
+					id: "5010000000000023"
+					item: "minecraft:cooked_chicken"
+					type: "item"
+				}
+				{
+					id: "5010000000000024"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4010000000000013"
+				item: "minecraft:cooked_chicken"
+				type: "item"
+			}]
+			title: "Roast Chicken"
+			x: 16.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3010000000000012"]
+			description: [
+				"The Stuffed Pumpkin is one of Farmer's Delight's centerpiece dishes."
+				""
+				"Fill a carved pumpkin with rice, vegetables, and mushrooms, then bake it."
+				"A placed Stuffed Pumpkin Block provides 8 slices — each restoring significant hunger."
+				""
+				"This is one of the most filling food items in Skyzer on a per-ingredient basis."
+			]
+			id: "3010000000000014"
+			rewards: [
+				{
+					count: 2
+					id: "5010000000000025"
+					item: "minecraft:carved_pumpkin"
+					type: "item"
+				}
+				{
+					id: "5010000000000026"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "4010000000000014"
+				item: "minecraft:carved_pumpkin"
+				type: "item"
+			}]
+			title: "Stuffed Pumpkin"
+			x: 24.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["300100000000000C"]
+			description: [
+				"A steady supply of eggs requires a chicken farm."
+				""
+				"Breed at least 5 chickens in an enclosed area — they drop Eggs naturally."
+				"Eggs are used in many Farmer's Delight recipes: Fried Egg, Bacon and Eggs,"
+				"Baked Eggs, and more."
+				""
+				"A hopper under the ground where chickens walk collects eggs automatically."
+			]
+			id: "3010000000000015"
+			rewards: [
+				{
+					count: 32
+					id: "5010000000000027"
+					item: "minecraft:egg"
+					type: "item"
+				}
+				{
+					id: "5010000000000028"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4010000000000015"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			title: "Chicken Coop"
+			x: 20.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["300100000000000F"]
+			description: [
+				"Cows provide both Beef and Milk — two essential cooking ingredients."
+				""
+				"Breed at least 5 cows for a sustainable beef supply."
+				"Use a Bucket on a cow to collect Milk — needed for Pumpkin Soup,"
+				"Milk Bottle recipes, and as a Nausea/Poison cure."
+				""
+				"A pen near your kitchen saves a lot of travel time."
+			]
+			id: "3010000000000016"
+			rewards: [
+				{
+					id: "5010000000000029"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+				{
+					id: "5A6EEDBFA3E51052"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4010000000000016"
+				item: "minecraft:milk_bucket"
+				type: "item"
+			}]
+			title: "Cattle Ranch"
+			x: 24.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["300100000000000D"]
+			description: [
+				"Pigs drop Pork Ribs in Farmer's Delight — a high-protein ingredient"
+				"used in Ham, Bacon, and various pork recipes."
+				""
+				"Breed 5 pigs and establish a pen near your Cutting Board."
+				"Ham is a core ingredient in Bacon and Eggs — your early combat food."
+				""
+				"Pigs also eat most foods you throw at them — great for composting excess."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000017"
+			optional: true
+			rewards: [{
+				id: "711F7DDB3EC59D83"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4010000000000017"
+				item: "minecraft:porkchop"
+				type: "item"
+			}]
+			title: "Pig Farm"
+			x: 28.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3010000000000015"]
+			description: [
+				"A steady egg supply makes cooking far more convenient."
+				""
+				"Collect 64 eggs from your chicken coop."
+				"Build a hopper-based auto-collector under a chicken breeding pen"
+				"to automate egg collection completely."
+				""
+				"64 eggs = 64 potential Fried Eggs or 8+ batches of complex recipes."
+			]
+			id: "3010000000000018"
+			rewards: [
+				{
+					count: 64
+					id: "714D5AE60B247AD9"
+					item: "minecraft:egg"
+					type: "item"
+				}
+				{
+					id: "0B6C593B68CCB587"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "4010000000000018"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			title: "Egg Supply"
+			x: 24.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3010000000000016"]
+			description: [
+				"A Milk Bucket is used in Pumpkin Soup, Baked Goods, and as a status cure."
+				""
+				"Drinking Milk removes all potion effects — including negative ones."
+				"Keep several on hand for fighting Apotheosis mobs that apply Wither or Poison."
+				""
+				"Milk is also used in Farmer's Delight cheese recipes (if installed)."
+			]
+			id: "3010000000000019"
+			rewards: [
+				{
+					count: 4
+					id: "5D5984C2CB29823F"
+					item: "minecraft:milk_bucket"
+					type: "item"
+				}
+				{
+					id: "29505DF58BC2A76A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4010000000000019"
+				item: "minecraft:milk_bucket"
+				type: "item"
+			}]
+			title: "Milk Supply"
+			x: 28.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3010000000000006"]
+			description: [
+				"Pam's HarvestCraft 2 expands the crop system with dozens of new plants."
+				""
+				"Look for seeds from dungeon loot, village farms, or natural generation."
+				"Pam's crops include: Oats, Barley, Mustard, Cinnamon, Vanilla, Sesame, and more."
+				""
+				"Each adds unique recipes that provide powerful effects not available from"
+				"Farmer's Delight alone."
+			]
+			id: "36AC36E6DD7C0BDB"
+			rewards: [{
+				id: "5010000000000030"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "20DF21DC51F04B5C"
+				item: "minecraft:wheat_seeds"
+				type: "item"
+			}]
+			title: "Pam's HarvestCraft"
+			x: 20.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300100000000001A"]
+			description: [
+				"Pam's HarvestCraft adds fruit trees that grow like oak trees"
+				"but produce fruit instead of apples."
+				""
+				"Apple Trees, Pear Trees, Lemon Trees, and more can be grown from saplings."
+				"Fruit Trees produce passively and don't need replanting."
+				""
+				"Plant a fruit orchard for a permanent, zero-effort food supplement."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "148F817C0A7448F9"
+			optional: true
+			rewards: [{
+				id: "5010000000000031"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "1DCD4F08372C2921"
+				item: "minecraft:apple"
+				type: "item"
+			}]
+			title: "Fruit Orchard"
+			x: 24.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["300100000000001A"]
+			description: [
+				"With 5 different Pam's crops in cultivation, you unlock a much wider range"
+				"of recipes and food combinations."
+				""
+				"Grow 5 different crops simultaneously in your expanded garden."
+				"Pam's crops produce high-saturation foods that are often better than"
+				"vanilla equivalents."
+				""
+				"A diverse garden keeps you well-fed through any biome or adventure."
+			]
+			id: "2FE296B028220A24"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5010000000000032"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5010000000000033"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "01B19A99336341CE"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			title: "Diversified Garden"
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3010000000000010"]
+			description: [
+				"Some Farmer's Delight foods provide Regeneration — healing HP over time."
+				""
+				"Eat a food that provides Regeneration (Chicken Soup, Bacon and Eggs,"
+				"Noodle Soup) and notice the hearts refilling."
+				""
+				"Foods with Regeneration effects are essential for combat — eat them"
+				"before fights rather than relying on natural regen between hits."
+			]
+			id: "490D6DC004B2EEF7"
+			rewards: [{
+				id: "5010000000000034"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "508DB63144D7A4D8"
+				item: "pamhc2foodcore:mashedpotatoesitem"
+				type: "item"
+			}]
+			title: "Healing Through Food"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000013"]
+			description: [
+				"Some Farmer's Delight meals provide Strength — increasing attack damage."
+				""
+				"Beef Stew provides Strength I. Higher-tier recipes may provide Strength II."
+				""
+				"A Strength-boosted attack deals significantly more damage —"
+				"eat a Beef Stew before any boss fight for a meaningful damage increase."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "7D90F521F8E0A3AD"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000035"
+					item: "minecraft:mushroom_stew"
+					type: "item"
+				}
+				{
+					id: "5010000000000036"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "24061659FA1A2160"
+				item: "pamhc2foodcore:mashedpotatoesitem"
+				type: "item"
+			}]
+			title: "Power Meal"
+			x: 20.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3010000000000011"]
+			description: [
+				"Mixed Salad and some Pam's HarvestCraft dishes provide Speed effects."
+				""
+				"Speed I from food lasts for 30–60 seconds — long enough for exploration"
+				"or getting out of a dangerous situation."
+				""
+				"Keep a stack of speed-boosting food for cave exploration and long runs."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "40BB05FDCC3FB31A"
+			optional: true
+			rewards: [{
+				id: "5010000000000037"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "62142EDECF632920"
+				item: "pamhc2foodcore:mashedpotatoesitem"
+				type: "item"
+			}]
+			title: "Speed Snack"
+			x: 20.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3010000000000009"]
+			description: [
+				"Apple Pie is a dessert recipe from Farmer's Delight."
+				""
+				"Ingredients: Dough (flour + water) + Apples + Sugar, baked in a Cooking Pot."
+				"It restores 8 hunger and gives a brief Absorption effect — extra hearts."
+				""
+				"The Absorption effect acts as a buffer against sudden damage — very useful"
+				"when exploring dangerous structures or fighting bosses."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000020"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5010000000000038"
+					item: "minecraft:pumpkin_pie"
+					type: "item"
+				}
+				{
+					id: "5010000000000039"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4010000000000020"
+				item: "minecraft:pumpkin_pie"
+				type: "item"
+			}]
+			title: "Apple Pie"
+			x: 20.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["3010000000000005"]
+			description: [
+				"A Composter converts food scraps and organic waste into Bone Meal."
+				""
+				"Throw in rotten tomatoes, excess crops, seeds, and leaves."
+				"Each item has a chance to advance the composter — 7 advances = Bone Meal."
+				""
+				"Bone Meal instantly grows crops — extremely useful when you need"
+				"a large supply of food quickly before a major expedition."
+			]
+			id: "3010000000000021"
+			rewards: [
+				{
+					count: 32
+					id: "630CCD71155333C6"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "683631A4D8B4CD24"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4010000000000021"
+				item: "minecraft:composter"
+				type: "item"
+			}]
+			title: "Composter"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3010000000000005"
+				"3010000000000003"
+				"3010000000000004"
+			]
+			description: [
+				"A complete kitchen has all the tools in one organized space."
+				""
+				"Set up your kitchen with:"
+				"• Cutting Board — for ingredient prep"
+				"• Skillet over a fire — for quick cooking"
+				"• Cooking Pot over fire — for soups and stews"
+				"• Kitchen Cabinet — for ingredient storage"
+				"• Composter — for food waste"
+				""
+				"A well-organized kitchen is a pleasure to cook in."
+			]
+			id: "3010000000000022"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0BE1687BAE8961C9"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "0100C81B2807C9B4"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "4010000000000022"
+				item: "pamhc2foodcore:bakewareitem"
+				type: "item"
+			}]
+			title: "The Full Kitchen"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000022"]
+			description: [
+				"Automate your farm with Create's Mechanical Harvester or Deployer."
+				""
+				"A Mechanical Harvester attached to a Moving Contraption will automatically"
+				"harvest and replant crops in a large area."
+				""
+				"Feed the output into a Cooking Pot via Funnels for a fully automated"
+				"food production pipeline that never needs manual intervention."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000023"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3282A651DF7A6228"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "19E8EB5AC6334D47"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4010000000000023"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "Automated Farming"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3010000000000014"
+				"300100000000001C"
+				"3010000000000018"
+				"3010000000000016"
+			]
+			description: [
+				"A Grand Feast uses the best ingredients from all your farms to create"
+				"a complete multi-course meal."
+				""
+				"Cook at least 8 different dishes using your full kitchen setup."
+				"Your farms are producing, your cabinets are stocked, and the Cooking Pot"
+				"is always bubbling — this is the Skyzer kitchen at peak efficiency."
+				""
+				"The ancient civilization's chefs would be proud."
+			]
+			id: "3010000000000024"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5010000000000040"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5010000000000041"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "4010000000000024"
+				item: "pamhc2foodcore:bakewareitem"
+				type: "item"
+			}]
+			title: "The Grand Feast"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000021"]
+			description: [
+				"Golden Carrots are the best food in vanilla Minecraft for saturation."
+				""
+				"They restore 6 hunger and 14.4 saturation — far more than most foods."
+				"High saturation means your hunger bar stays full much longer between meals."
+				""
+				"Craft them: 1 Carrot surrounded by 8 Gold Nuggets."
+				"Grow carrots from Villager trades or dungeon loot, then farm them at scale."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000026"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5010000000000045"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "5010000000000046"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "4010000000000026"
+				item: "minecraft:golden_carrot"
+				type: "item"
+			}]
+			title: "Golden Carrot"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000001"]
+			description: [
+				"Honey Bottles are produced by placing an empty bottle on a beehive full of honey."
+				""
+				"They restore 6 hunger and cure poison — making them a useful combat food."
+				"Honeycomb can be used to craft Wax blocks and preserve Copper from oxidizing."
+				""
+				"Find bee nests in flower forests or oak/birch trees, or breed bees yourself"
+				"by crafting Beehives and placing flowers nearby."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000027"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000047"
+					item: "minecraft:honey_bottle"
+					type: "item"
+				}
+				{
+					id: "5010000000000048"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4010000000000027"
+				item: "minecraft:honey_bottle"
+				type: "item"
+			}]
+			title: "Honey Bottle"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000001"]
+			description: [
+				"Suspicious Stew is a special food that gives random potion effects."
+				""
+				"Craft it using a Brown Mushroom, Red Mushroom, Bowl, and a specific flower."
+				"The flower determines the effect — Dandelion gives Saturation, Oxeye Daisy gives Regeneration."
+				""
+				"Saturation Suspicious Stew from a Dandelion is one of the most efficient foods in the game."
+				"It restores no hunger bars but gives massive Saturation — keeping you full for minutes."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3010000000000028"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5010000000000049"
+					item: "minecraft:suspicious_stew"
+					type: "item"
+				}
+				{
+					id: "500100000000004A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4010000000000028"
+				item: "minecraft:suspicious_stew"
+				type: "item"
+			}]
+			title: "Suspicious Stew"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3010000000000024"]
+			description: [
+				"You have mastered the culinary arts of Skyzer."
+				""
+				"From foraged wild crops to stuffed pumpkin centerpieces,"
+				"from scrambled eggs to noodle soups and beef stews —"
+				"your kitchen provides everything you need to fuel any adventure."
+				""
+				"A skilled cook is never hungry, never weak, and always ready for battle."
+			]
+			icon: "minecraft:cauldron"
+			id: "3010000000000025"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5010000000000042"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "5010000000000043"
+					item: "minecraft:rabbit_stew"
+					type: "item"
+				}
+				{
+					id: "5010000000000044"
+					type: "xp"
+					xp: 2000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4010000000000025"
+				item: "pamhc2foodcore:bakewareitem"
+				type: "item"
+			}]
+			title: "§aMaster Chef"
+			x: 36.0d
+			y: 0.0d
+		}
+	]
+	title: "§a✦ Food  Farming"
+}

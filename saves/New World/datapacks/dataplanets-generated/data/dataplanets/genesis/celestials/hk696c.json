@@ -1,0 +1,30 @@
+{
+  "type": "genesis:body",
+  "size": 168.96,
+  "gravity": 1.3266499161421599,
+  "r": 150.0,
+  "g": 75.0,
+  "b": 94.0,
+  "transformProvider": {
+    "orbitDistance": 8550.0,
+    "orbitTime": 1983009.313430474,
+    "dayLength": 24000.0,
+    "parentID": "genesis:sun",
+    "seed": -1217053581,
+    "type": "genesis:orbiting"
+  },
+  "properties": {
+    "atmosphere": {
+      "precipitation": false,
+      "isBreathable": false,
+      "color": {
+        "r": 150,
+        "g": 75,
+        "b": 94,
+        "type": "genesis:rgb"
+      },
+      "density": 0.94,
+      "thickness": 1.7228070175438597
+    }
+  }
+}

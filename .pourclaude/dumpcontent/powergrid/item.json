@@ -1,0 +1,1259 @@
+{
+	"powergrid:acid_bucket": {
+		"id": "powergrid:acid_bucket",
+		"display_name": "Acid Bucket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:alarm_bell": {
+		"id": "powergrid:alarm_bell",
+		"display_name": "Alarm Bell",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:barretter_tube": {
+		"id": "powergrid:barretter_tube",
+		"display_name": "Barretter Tube",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:basin_heater": {
+		"id": "powergrid:basin_heater",
+		"display_name": "Basin Heater",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:battery": {
+		"id": "powergrid:battery",
+		"display_name": "Battery",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:bjt_npn": {
+		"id": "powergrid:bjt_npn",
+		"display_name": "NPN BJT",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:bjt_pnp": {
+		"id": "powergrid:bjt_pnp",
+		"display_name": "PNP BJT",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:capacitor": {
+		"id": "powergrid:capacitor",
+		"display_name": "Capacitor",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:carbon_pile_coil": {
+		"id": "powergrid:carbon_pile_coil",
+		"display_name": "Carbon Pile Coil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:circuit_board": {
+		"id": "powergrid:circuit_board",
+		"display_name": "Circuit Board",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_schematic_holder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:circuit_design_table": {
+		"id": "powergrid:circuit_design_table",
+		"display_name": "Circuit Design Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:circuit_schematic": {
+		"id": "powergrid:circuit_schematic",
+		"display_name": "Circuit Schematic",
+		"max_stack_size": 1,
+		"tags": [
+			"powergrid:circuit_schematic_holder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:conductive_casing": {
+		"id": "powergrid:conductive_casing",
+		"display_name": "Conductive Casing",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:constant_speed_motor": {
+		"id": "powergrid:constant_speed_motor",
+		"display_name": "Constant Speed Motor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:contactor": {
+		"id": "powergrid:contactor",
+		"display_name": "Contactor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:copper_coil": {
+		"id": "powergrid:copper_coil",
+		"display_name": "Copper Coil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:coils",
+			"powergrid:circuit_component",
+			"forge:copper_coils"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:copper_cord": {
+		"id": "powergrid:copper_cord",
+		"display_name": "Copper Cord",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:cord_junction": {
+		"id": "powergrid:cord_junction",
+		"display_name": "Cord Junction",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:creative_current_source": {
+		"id": "powergrid:creative_current_source",
+		"display_name": "Creative Current Source",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:creative_resistor": {
+		"id": "powergrid:creative_resistor",
+		"display_name": "Creative Resistor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:creative_voltage_source": {
+		"id": "powergrid:creative_voltage_source",
+		"display_name": "Creative Voltage Source",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:crt": {
+		"id": "powergrid:crt",
+		"display_name": "Cathode Ray Tube",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:current_gauge": {
+		"id": "powergrid:current_gauge",
+		"display_name": "Current Gauge",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:debug": {
+		"id": "powergrid:debug",
+		"display_name": "Debug",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:device_connector": {
+		"id": "powergrid:device_connector",
+		"display_name": "Device Connector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:diode": {
+		"id": "powergrid:diode",
+		"display_name": "Diode",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:electric_fan": {
+		"id": "powergrid:electric_fan",
+		"display_name": "Electric Fan",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:electric_motor": {
+		"id": "powergrid:electric_motor",
+		"display_name": "Electric Motor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:electrical_gizmo": {
+		"id": "powergrid:electrical_gizmo",
+		"display_name": "Electrical Gizmo",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:electrobaton": {
+		"id": "powergrid:electrobaton",
+		"display_name": "Electro-Baton",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 20,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:electromagnet": {
+		"id": "powergrid:electromagnet",
+		"display_name": "Electromagnet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:electrozapper": {
+		"id": "powergrid:electrozapper",
+		"display_name": "Electro-Zapper",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 50,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:empty_circuit": {
+		"id": "powergrid:empty_circuit",
+		"display_name": "Empty Circuit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:fuse_holder": {
+		"id": "powergrid:fuse_holder",
+		"display_name": "Fuse Holder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:generator_clutch": {
+		"id": "powergrid:generator_clutch",
+		"display_name": "Generator Clutch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:generator_commutator": {
+		"id": "powergrid:generator_commutator",
+		"display_name": "Generator Commutator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:generator_housing": {
+		"id": "powergrid:generator_housing",
+		"display_name": "Generator Housing",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:generator_induction_rotor": {
+		"id": "powergrid:generator_induction_rotor",
+		"display_name": "Generator Induction Rotor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:generator_vertical_commutator": {
+		"id": "powergrid:generator_vertical_commutator",
+		"display_name": "Vertical Generator Commutator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:golden_wire": {
+		"id": "powergrid:golden_wire",
+		"display_name": "Golden Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires/gold",
+			"powergrid:light_wires",
+			"forge:wires"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:grounding_rod": {
+		"id": "powergrid:grounding_rod",
+		"display_name": "Grounding Rod",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:growth_lamp": {
+		"id": "powergrid:growth_lamp",
+		"display_name": "Growth Lamp",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:heating_coil": {
+		"id": "powergrid:heating_coil",
+		"display_name": "Heating Coil",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:heavy_wire_connector": {
+		"id": "powergrid:heavy_wire_connector",
+		"display_name": "Heavy Wire Connector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:hv_breaker": {
+		"id": "powergrid:hv_breaker",
+		"display_name": "HV Breaker",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:hv_switch": {
+		"id": "powergrid:hv_switch",
+		"display_name": "HV Switch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:incomplete_battery": {
+		"id": "powergrid:incomplete_battery",
+		"display_name": "Incomplete Battery",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:incomplete_bjt_npn": {
+		"id": "powergrid:incomplete_bjt_npn",
+		"display_name": "Incomplete NPN BJT",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:incomplete_bjt_pnp": {
+		"id": "powergrid:incomplete_bjt_pnp",
+		"display_name": "Incomplete PNP BJT",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:incomplete_circuit": {
+		"id": "powergrid:incomplete_circuit",
+		"display_name": "Incomplete Circuit",
+		"max_stack_size": 1,
+		"tags": [
+			"powergrid:circuit_schematic_holder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:incomplete_electrical_gizmo": {
+		"id": "powergrid:incomplete_electrical_gizmo",
+		"display_name": "Incomplete Electrical Gizmo",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:incomplete_punch_card": {
+		"id": "powergrid:incomplete_punch_card",
+		"display_name": "Incomplete Punch Card",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:incomplete_transformer_core": {
+		"id": "powergrid:incomplete_transformer_core",
+		"display_name": "Incomplete Transformer Core",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:incomplete_unetched_circuit": {
+		"id": "powergrid:incomplete_unetched_circuit",
+		"display_name": "Incomplete Unetched Circuit",
+		"max_stack_size": 1,
+		"tags": [
+			"powergrid:circuit_schematic_holder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:insulated_copper_wire": {
+		"id": "powergrid:insulated_copper_wire",
+		"display_name": "Insulated Copper Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires",
+			"powergrid:light_wires"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:integrated_circuit": {
+		"id": "powergrid:integrated_circuit",
+		"display_name": "Integrated Circuit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:iron_wire": {
+		"id": "powergrid:iron_wire",
+		"display_name": "Iron Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wires/iron",
+			"forge:wires",
+			"powergrid:fuse_resetting"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:light_bulb": {
+		"id": "powergrid:light_bulb",
+		"display_name": "Light Bulb",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:light_fixture": {
+		"id": "powergrid:light_fixture",
+		"display_name": "Light Fixture",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:lv_button": {
+		"id": "powergrid:lv_button",
+		"display_name": "LV Button",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:lv_light_bulb": {
+		"id": "powergrid:lv_light_bulb",
+		"display_name": "LV Light Bulb",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:lv_switch": {
+		"id": "powergrid:lv_switch",
+		"display_name": "LV Switch",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:magnet": {
+		"id": "powergrid:magnet",
+		"display_name": "Magnet",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:multimeter": {
+		"id": "powergrid:multimeter",
+		"display_name": "Multimeter",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:mv_switch": {
+		"id": "powergrid:mv_switch",
+		"display_name": "MV Switch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:neon_bulb": {
+		"id": "powergrid:neon_bulb",
+		"display_name": "Neon Bulb",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:plotter": {
+		"id": "powergrid:plotter",
+		"display_name": "Plotter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:portable_battery": {
+		"id": "powergrid:portable_battery",
+		"display_name": "Portable Battery",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:armor",
+			"forge:chestplates",
+			"bookshelf:armor",
+			"bookshelf:chestplates"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": 3,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:portable_battery_placeable": {
+		"id": "powergrid:portable_battery_placeable",
+		"display_name": "Portable Battery Placeable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:potato_battery": {
+		"id": "powergrid:potato_battery",
+		"display_name": "Potato Battery",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:potentiometer": {
+		"id": "powergrid:potentiometer",
+		"display_name": "Potentiometer",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:power_gauge": {
+		"id": "powergrid:power_gauge",
+		"display_name": "Power Gauge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:power_resistor": {
+		"id": "powergrid:power_resistor",
+		"display_name": "Power Resistor",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:punch_card": {
+		"id": "powergrid:punch_card",
+		"display_name": "Punch Card",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:punch_card_reader": {
+		"id": "powergrid:punch_card_reader",
+		"display_name": "Punch Card Reader",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:redstone_relay": {
+		"id": "powergrid:redstone_relay",
+		"display_name": "Redstone Relay",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:regulator_tube": {
+		"id": "powergrid:regulator_tube",
+		"display_name": "Regulator Tube",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:relay": {
+		"id": "powergrid:relay",
+		"display_name": "Relay",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:relay_dpdt": {
+		"id": "powergrid:relay_dpdt",
+		"display_name": "Double Pole Relay",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:resistive_coil": {
+		"id": "powergrid:resistive_coil",
+		"display_name": "Resistive Coil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:iron_coils",
+			"forge:coils"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:resistor": {
+		"id": "powergrid:resistor",
+		"display_name": "Resistor",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:rheostat": {
+		"id": "powergrid:rheostat",
+		"display_name": "Rheostat",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:servo": {
+		"id": "powergrid:servo",
+		"display_name": "Servo",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:socket": {
+		"id": "powergrid:socket",
+		"display_name": "Socket",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:spark_gap": {
+		"id": "powergrid:spark_gap",
+		"display_name": "Spark Gap",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:string_light_cord": {
+		"id": "powergrid:string_light_cord",
+		"display_name": "String Light Cord",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:thermometer": {
+		"id": "powergrid:thermometer",
+		"display_name": "Thermometer",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:transformer_core": {
+		"id": "powergrid:transformer_core",
+		"display_name": "Transformer Core",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:unetched_circuit": {
+		"id": "powergrid:unetched_circuit",
+		"display_name": "Unetched Circuit",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_schematic_holder"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:variac": {
+		"id": "powergrid:variac",
+		"display_name": "Variac",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:varistor": {
+		"id": "powergrid:varistor",
+		"display_name": "Varistor",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:vertical_generator_housing": {
+		"id": "powergrid:vertical_generator_housing",
+		"display_name": "Vertical Generator Housing",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:vfet": {
+		"id": "powergrid:vfet",
+		"display_name": "Static Induction Transistor",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:voltage_gauge": {
+		"id": "powergrid:voltage_gauge",
+		"display_name": "Voltage Gauge",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:wire": {
+		"id": "powergrid:wire",
+		"display_name": "Copper Wire",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:light_wires",
+			"forge:wires",
+			"immersiveengineering:circuits/solder",
+			"forge:wires/copper"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"powergrid:wire_connector": {
+		"id": "powergrid:wire_connector",
+		"display_name": "Wire Connector",
+		"max_stack_size": 64,
+		"tags": [
+			"powergrid:circuit_component"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:wire_cutter": {
+		"id": "powergrid:wire_cutter",
+		"display_name": "Wire Cutters",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"powergrid:zinc_sheet": {
+		"id": "powergrid:zinc_sheet",
+		"display_name": "Zinc Sheet",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:plates",
+			"forge:plates/zinc"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

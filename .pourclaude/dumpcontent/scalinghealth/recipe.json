@@ -1,0 +1,159 @@
+{
+	"scalinghealth:heart_crystal": {
+		"id": "scalinghealth:heart_crystal",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "scalinghealth:heart_crystal",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:heart_crystal_shard"
+			}
+		]
+	},
+	"scalinghealth:power_crystal": {
+		"id": "scalinghealth:power_crystal",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "scalinghealth:power_crystal",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			},
+			{
+				"item": "scalinghealth:power_crystal_shard"
+			}
+		]
+	},
+	"scalinghealth:heart_dust": {
+		"id": "scalinghealth:heart_dust",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "scalinghealth:heart_dust",
+			"count": 24
+		},
+		"ingredients": [
+			{
+				"item": "scalinghealth:heart_crystal"
+			}
+		]
+	},
+	"scalinghealth:bandages": {
+		"id": "scalinghealth:bandages",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "scalinghealth:bandages",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "scalinghealth:heart_dust"
+			},
+			{
+				"item": "scalinghealth:heart_dust"
+			},
+			{
+				"item": "scalinghealth:heart_dust"
+			}
+		]
+	},
+	"scalinghealth:medkit": {
+		"id": "scalinghealth:medkit",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "scalinghealth:medkit",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "scalinghealth:heart_dust"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "scalinghealth:heart_dust"
+			},
+			{
+				"item": "scalinghealth:bandages"
+			},
+			{
+				"item": "minecraft:glistering_melon_slice"
+			},
+			{
+				"item": "scalinghealth:bandages"
+			},
+			{
+				"item": "minecraft:terracotta"
+			},
+			{
+				"item": "minecraft:terracotta"
+			},
+			{
+				"item": "minecraft:terracotta"
+			}
+		]
+	}
+}

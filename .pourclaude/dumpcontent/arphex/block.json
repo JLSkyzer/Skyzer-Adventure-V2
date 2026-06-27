@@ -1,0 +1,824 @@
+{
+	"arphex:ant_nest": {
+		"id": "arphex:ant_nest",
+		"display_name": "Ant Nest",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:ant_shield_temporary": {
+		"id": "arphex:ant_shield_temporary",
+		"display_name": "Ant Shield Temporary",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:arphex_jigsaw": {
+		"id": "arphex:arphex_jigsaw",
+		"display_name": "Arphex Jigsaw",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:ascended_cube": {
+		"id": "arphex:ascended_cube",
+		"display_name": "§c§lASCENDED CUBE",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9999.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:bane_blossom": {
+		"id": "arphex:bane_blossom",
+		"display_name": "Bane Blossom",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:barrier_gap": {
+		"id": "arphex:barrier_gap",
+		"display_name": "Barrier Gap",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:block_of_abyssal_crystal": {
+		"id": "arphex:block_of_abyssal_crystal",
+		"display_name": "Block of Abyssal Crystal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:block_of_entropy_matrix": {
+		"id": "arphex:block_of_entropy_matrix",
+		"display_name": "Block of Entropy Matrix",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:block_of_fire_opal": {
+		"id": "arphex:block_of_fire_opal",
+		"display_name": "Block of Fire Opal",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:block_of_time_prism": {
+		"id": "arphex:block_of_time_prism",
+		"display_name": "Block of Time Prism",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:block_of_void_geode": {
+		"id": "arphex:block_of_void_geode",
+		"display_name": "Block of Void Geode",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:chitin_block": {
+		"id": "arphex:chitin_block",
+		"display_name": "Chitin Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:cobweb_passable": {
+		"id": "arphex:cobweb_passable",
+		"display_name": "Cobweb Passable",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:crawling_altar": {
+		"id": "arphex:crawling_altar",
+		"display_name": "Crawling Altar",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:crawling_barrier": {
+		"id": "arphex:crawling_barrier",
+		"display_name": "Crawling Barrier",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:crawling_clay": {
+		"id": "arphex:crawling_clay",
+		"display_name": "Crawling Clay",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/shovel",
+			"minecraft:overworld_carver_replaceables"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:crawling_compost": {
+		"id": "arphex:crawling_compost",
+		"display_name": "Crawling Compost",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:crawling_portal": {
+		"id": "arphex:crawling_portal",
+		"display_name": "Crawling Portal",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:decadent_dust": {
+		"id": "arphex:decadent_dust",
+		"display_name": "Decadent Dust",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:exquisite_ore": {
+		"id": "arphex:exquisite_ore",
+		"display_name": "Exquisite Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"forge:needs_netherite_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9999.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:funnel_web": {
+		"id": "arphex:funnel_web",
+		"display_name": "Funnel Web",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:heavy_chitin_block": {
+		"id": "arphex:heavy_chitin_block",
+		"display_name": "Heavy Chitin Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 300.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:invisible_detector_block": {
+		"id": "arphex:invisible_detector_block",
+		"display_name": "Invisible Detector Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:invisible_half_slab": {
+		"id": "arphex:invisible_half_slab",
+		"display_name": "Invisible Half Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:slabs",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:mangled_fly_flesh": {
+		"id": "arphex:mangled_fly_flesh",
+		"display_name": "Mangled Fly Flesh",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:mangled_scorpion_flesh": {
+		"id": "arphex:mangled_scorpion_flesh",
+		"display_name": "Mangled Scorpion Flesh",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:mangled_spider_flesh": {
+		"id": "arphex:mangled_spider_flesh",
+		"display_name": "Mangled Spider Flesh",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:mob_trophy": {
+		"id": "arphex:mob_trophy",
+		"display_name": "Trophy",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 99999.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:random_loot_choices": {
+		"id": "arphex:random_loot_choices",
+		"display_name": "Random Loot Choices",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:reaper_web": {
+		"id": "arphex:reaper_web",
+		"display_name": "Reaper Web",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:scorch": {
+		"id": "arphex:scorch",
+		"display_name": "Scorch",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:scorch_pillar": {
+		"id": "arphex:scorch_pillar",
+		"display_name": "Scorch Pillar",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:scorch_torch_ground": {
+		"id": "arphex:scorch_torch_ground",
+		"display_name": "Scorch Torch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:scorch_torch_wall": {
+		"id": "arphex:scorch_torch_wall",
+		"display_name": "Scorch Torch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:scorched_glass": {
+		"id": "arphex:scorched_glass",
+		"display_name": "Scorched Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"forge:needs_netherite_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:scorched_sand": {
+		"id": "arphex:scorched_sand",
+		"display_name": "Scorched Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:silken_soil": {
+		"id": "arphex:silken_soil",
+		"display_name": "Silken Soil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:silken_stone": {
+		"id": "arphex:silken_stone",
+		"display_name": "Silken Stone",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_stone_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:spider_cocoon": {
+		"id": "arphex:spider_cocoon",
+		"display_name": "Spider Cocoon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:spider_cocoon_creeper": {
+		"id": "arphex:spider_cocoon_creeper",
+		"display_name": "Spider Cocoon (Creeper Encased)",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:spider_cocoon_player": {
+		"id": "arphex:spider_cocoon_player",
+		"display_name": "Spider Cocoon (Trap)",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:spider_cocoon_skeleton": {
+		"id": "arphex:spider_cocoon_skeleton",
+		"display_name": "Spider Cocoon (Skeleton Encased)",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:spider_cocoon_villager": {
+		"id": "arphex:spider_cocoon_villager",
+		"display_name": "Spider Cocoon (Villager Encased)",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:spider_egg": {
+		"id": "arphex:spider_egg",
+		"display_name": "Spider Egg",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:structure_fill_block": {
+		"id": "arphex:structure_fill_block",
+		"display_name": "Structure Fill Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:termite_mound": {
+		"id": "arphex:termite_mound",
+		"display_name": "Termite Mound",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:tesseract_transporter": {
+		"id": "arphex:tesseract_transporter",
+		"display_name": "§6Tesseract Teleporter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"arphex:trapdoor_dirt": {
+		"id": "arphex:trapdoor_dirt",
+		"display_name": "Trapdoor Grass",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:trapdoor_grass": {
+		"id": "arphex:trapdoor_grass",
+		"display_name": "Trapdoor Grass",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:trophy": {
+		"id": "arphex:trophy",
+		"display_name": "Trophy",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:warp_manifold": {
+		"id": "arphex:warp_manifold",
+		"display_name": "Warp Manifold",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:slabs",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:web_line": {
+		"id": "arphex:web_line",
+		"display_name": "Line of Web",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"arphex:web_wall": {
+		"id": "arphex:web_wall",
+		"display_name": "Wall Web",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

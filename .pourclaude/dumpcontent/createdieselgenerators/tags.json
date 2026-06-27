@@ -1,0 +1,23 @@
+{
+	"blocks": {
+		"createdieselgenerators:oil_deposit": [
+			"minecraft:bedrock"
+		],
+		"createdieselgenerators:pumpjack_pipe": []
+	},
+	"items": {
+		"createdieselgenerators:fermentable": [
+			"minecraft:sugar",
+			"minecraft:apple",
+			"minecraft:potato",
+			"minecraft:sugar_cane",
+			"pamhc2crops:tomatoitem",
+			"pamhc2crops:onionitem"
+		]
+	},
+	"fluids": {
+		"createdieselgenerators:pumpjack_output": [
+			"createdieselgenerators:crude_oil"
+		]
+	}
+}

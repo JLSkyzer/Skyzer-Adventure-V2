@@ -1,0 +1,1448 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "survie_debut"
+	group: ""
+	icon: {
+		Count: 1
+		id: "minecraft:shield"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "2002000000000000"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Survival in Skyzer is more intense than vanilla Minecraft."
+				""
+				"Apotheosis's affix mobs spawn naturally with enhanced stats and abilities."
+				"Scaling Health makes enemies grow stronger the more HP they accumulate."
+				"Mutant Monsters roam at night as rare but terrifying threats."
+				""
+				"Learn these systems before venturing far from your base."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3002000000000001"
+			rewards: [{
+				id: "5002000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4002000000000001"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "§c✦ The Art of Survival"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"The Furnace is your primary smelting station."
+				""
+				"Smelt raw ores into ingots, cook meat, and process stone."
+				"Fuel it with wood, charcoal, or coal — coal is the most efficient."
+				""
+				"Tip: A Blast Furnace smelts ores twice as fast. A Smoker cooks food twice as fast."
+				"Build all three for a full smelting room."
+			]
+			id: "3002000000000002"
+			rewards: [{
+				id: "5002000000000002"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4002000000000002"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			title: "Furnace"
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3002000000000002"]
+			description: [
+				"The Smoker cooks all food items twice as fast as a regular furnace."
+				""
+				"It only works with food, but since you're cooking food constantly,"
+				"a dedicated Smoker in your kitchen saves significant time."
+				""
+				"Place it next to your Farmer's Delight kitchen for maximum efficiency."
+			]
+			id: "3002000000000003"
+			rewards: [{
+				id: "5002000000000003"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4002000000000003"
+				item: "minecraft:smoker"
+				type: "item"
+			}]
+			title: "Smoker"
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3002000000000002"]
+			description: [
+				"The Blast Furnace smelts all ores and metal items twice as fast."
+				""
+				"It only works with metals and ores — not fuel or food."
+				"Use it for mass iron smelting when setting up your first factory."
+				""
+				"Combined with a Mekanism Fuelwood Heater, it can smelt ore almost instantly."
+			]
+			id: "3002000000000004"
+			rewards: [{
+				id: "5002000000000004"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4002000000000004"
+				item: "minecraft:blast_furnace"
+				type: "item"
+			}]
+			title: "Blast Furnace"
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"A Shield is your most important early-game defensive item."
+				""
+				"Right-click to raise it — it blocks most melee and projectile damage."
+				"Perfect timing against a Creeper stuns it and cancels the explosion."
+				""
+				"Enchant it with Unbreaking and Mending later to make it permanent."
+				"Never leave your base without one."
+			]
+			id: "3002000000000005"
+			rewards: [
+				{
+					id: "5002000000000005"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5002000000000006"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4002000000000005"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Shield"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000005"]
+			description: [
+				"A Bow provides essential ranged combat capability."
+				""
+				"Fighting at range is often safer than melee — especially against"
+				"Apotheosis affix mobs that have dangerous close-range modifiers."
+				""
+				"Enchant it with Infinity (never run out of arrows) and Power V"
+				"for a bow that handles most combat situations without melee risk."
+			]
+			id: "3002000000000006"
+			rewards: [
+				{
+					count: 64
+					id: "5002000000000007"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "5002000000000008"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4002000000000006"
+				item: {
+					Count: 1
+					id: "minecraft:bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Bow"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000006"]
+			description: [
+				"The Crossbow fires more powerfully than a Bow but must be pre-loaded."
+				""
+				"It can fire Firework Rockets for massive area damage — excellent for groups."
+				"Enchant with Piercing for arrows that pass through multiple enemies."
+				""
+				"Keep it loaded before entering dungeons or fighting structures."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3002000000000007"
+			optional: true
+			rewards: [
+				{
+					count: 32
+					id: "5002000000000009"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "500200000000000A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4002000000000007"
+				item: {
+					Count: 1
+					id: "minecraft:crossbow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Crossbow"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000005"]
+			description: [
+				"The first night is the most dangerous time in Skyzer."
+				""
+				"Hostile mobs spawn the moment it gets dark. Affix mobs glow with"
+				"colored outlines — if you see an orange or red glow, retreat immediately."
+				""
+				"Survive by sleeping early, fighting from behind a wall, or hiding indoors."
+				"You'll get stronger — tonight, stay safe."
+			]
+			id: "3002000000000008"
+			rewards: [{
+				id: "500200000000000B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4002000000000008"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "First Night"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000008"]
+			description: [
+				"Zombies are the most common hostile mob — kill 25 to build combat experience."
+				""
+				"In Skyzer, Zombies may have Apotheosis affixes: Speed III, Knockback immune,"
+				"or Regeneration. Identify the glow color before engaging."
+				""
+				"They drop Rotten Flesh (basic food), Iron Ingots, and occasionally Armor."
+				"Every kill may increase your max HP from Scaling Health!"
+			]
+			id: "3002000000000009"
+			rewards: [{
+				id: "500200000000000C"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "400200000000000C"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Zombie Hunter"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000009"]
+			description: [
+				"Skeletons are the primary ranged threat in early Skyzer."
+				""
+				"An Apotheosis affix Skeleton with Haste III and Multishot can down you in seconds."
+				"Use your shield to block incoming arrows and close the gap quickly."
+				""
+				"Kill 25 Skeletons. They drop Bones (for farming) and Arrows — always useful."
+			]
+			id: "300200000000000A"
+			rewards: [
+				{
+					count: 64
+					id: "500200000000000D"
+					item: "minecraft:arrow"
+					type: "item"
+				}
+				{
+					id: "500200000000000E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				entity: "minecraft:skeleton"
+				id: "400200000000000D"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Skeleton Patrol"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000009"]
+			description: [
+				"Creepers are the most dangerous overworld mob in Skyzer."
+				""
+				"An Apotheosis affix Creeper may have a much larger explosion radius."
+				"Kill them with a bow from a distance — never let them get close."
+				""
+				"Kill 15 Creepers. They drop Gunpowder — needed for TNT, rockets, and potions."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300200000000000B"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "500200000000000F"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+				{
+					id: "5002000000000010"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				entity: "minecraft:creeper"
+				id: "400200000000000F"
+				type: "kill"
+				value: 25L
+			}]
+			title: "Creeper Control"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"FTB Chunks lets you claim 16×16 chunk areas as your territory."
+				""
+				"Claimed chunks:"
+				"• Protect your builds from griefing on multiplayer"
+				"• Stay loaded when you're far away (if force-loaded)"
+				"• Show on the FTB map as your territory"
+				""
+				"Open the FTB map (press M) and right-click chunks to claim them."
+			]
+			id: "300200000000000C"
+			rewards: [{
+				id: "5002000000000011"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400200000000000E"
+				item: "minecraft:map"
+				type: "item"
+			}]
+			title: "Land Claim"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300200000000000C"]
+			description: [
+				"FTB Essentials gives you a home teleport system with up to 15 named homes."
+				""
+				"• /sethome [name] — save a home location"
+				"• /home [name] — teleport back to a saved home"
+				"• /back — return to your previous location"
+				""
+				"Set your main base as 'home' immediately. Use named homes for different locations:"
+				"'/sethome mine', '/sethome nether', '/sethome farm'."
+			]
+			id: "300200000000000D"
+			rewards: [{
+				id: "5002000000000012"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "68A4AD2F9E589959"
+				item: "minecraft:white_bed"
+				type: "item"
+			}]
+			title: "Home System"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300200000000000C"]
+			description: [
+				"Tomb Stone protects your inventory when you die."
+				""
+				"When you die, a gravestone is placed at your death location"
+				"containing all your items. The stone is indestructible."
+				""
+				"Right-click the gravestone to retrieve everything."
+				"Don't panic when you die — your items are safe. Just find the stone."
+			]
+			id: "300200000000000E"
+			rewards: [{
+				id: "5002000000000013"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4002000000000010"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "Death is Not the End"
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300200000000000E"]
+			description: [
+				"Tomb Stone also saves your XP when you die."
+				""
+				"Instead of dropping XP orbs on death (which are often impossible to recover),"
+				"Tomb Stone stores your experience inside the gravestone with your items."
+				""
+				"Right-clicking the gravestone returns both your items AND your XP."
+				"This makes dying far less punishing — just find your gravestone."
+			]
+			id: "300200000000000F"
+			rewards: [{
+				id: "5002000000000014"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4002000000000011"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			title: "XP Recovery"
+			x: 16.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3002000000000009"]
+			description: [
+				"Scaling Health adds a dynamic HP system to Skyzer."
+				""
+				"Every mob you kill has a chance to drop a Heart Crystal."
+				"Consuming a Heart Crystal permanently increases your max HP by 2."
+				""
+				"Mobs in Skyzer have more HP than vanilla — the system works both ways."
+				"Kill more mobs, collect Heart Crystals, and get permanently tankier."
+			]
+			id: "3002000000000010"
+			rewards: [{
+				id: "5002000000000015"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4002000000000012"
+				item: "minecraft:book"
+				type: "item"
+			}]
+			title: "Scaling Health"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000010"]
+			description: [
+				"Kill 100 mobs to farm Heart Crystals from Scaling Health."
+				""
+				"The drop rate is not guaranteed, but with 100 kills you'll likely"
+				"collect 5–10 Heart Crystals for a meaningful HP boost."
+				""
+				"The more HP you have, the more mistakes you can survive."
+				"HP farming early makes the entire game more forgiving."
+			]
+			id: "3002000000000011"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5002000000000016"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5002000000000017"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				id: "4002000000000013"
+				type: "kill"
+				value: 100L
+			}]
+			title: "Heart Crystal Farming"
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000011"]
+			description: [
+				"After farming Heart Crystals and consuming them, you have extra max HP."
+				""
+				"Gain at least 4 extra hearts (8 HP) from Heart Crystals."
+				"With more HP, you can survive mistakes that would kill a fresh character."
+				""
+				"The extra buffer lets you take risks in combat and exploration."
+			]
+			id: "3002000000000012"
+			rewards: [{
+				id: "5002000000000018"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "4002000000000014"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			title: "Tougher Survivor"
+			x: 24.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000002"]
+			description: [
+				"XP is used for enchanting, Mending repairs, and Create's Liquid XP system."
+				""
+				"Gain XP by: killing mobs, mining ores, smelting, trading with villagers,"
+				"fishing, breeding animals, and cooking."
+				""
+				"Reach Level 30 to enchant at maximum power on the vanilla enchanting table."
+			]
+			id: "3002000000000013"
+			rewards: [{
+				id: "5002000000000019"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				count: 30L
+				id: "4002000000000015"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			title: "Level 30"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000013"]
+			description: [
+				"The Enchanting Table lets you spend XP to apply enchantments to items."
+				""
+				"Build it with 4 Obsidian, 2 Diamonds, and 1 Book."
+				"Surround it with Apotheosis bookshelves for enhanced enchantments."
+				""
+				"Enchanting a sword or pickaxe at this stage gives a major power boost."
+				"Consult the Apotheosis chapter for the enhanced system."
+			]
+			id: "3002000000000014"
+			rewards: [{
+				id: "500200000000001A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4002000000000016"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "Enchanting Table"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000014"]
+			description: [
+				"Your first enchantment is a milestone — weapons and armor become dramatically better."
+				""
+				"Prioritize enchanting in this order:"
+				"1. Sword: Sharpness or Looting"
+				"2. Pickaxe: Efficiency or Fortune"
+				"3. Armor: Protection"
+				"4. Boots: Feather Falling"
+				""
+				"With Apotheosis, these enchantments can go far beyond vanilla level caps."
+			]
+			id: "3002000000000015"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500200000000001B"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "500200000000001C"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4002000000000017"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "First Enchantment"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"A Brewing Stand allows you to brew potions that give temporary effects."
+				""
+				"Basic brewing recipe:"
+				"• Awkward Potion: Water Bottle + Nether Wart"
+				"• Strength: Awkward + Blaze Powder"
+				"• Healing: Awkward + Glistering Melon"
+				"• Regeneration: Awkward + Ghast Tear"
+				""
+				"Potions dramatically increase your survivability in combat."
+			]
+			id: "3002000000000016"
+			rewards: [{
+				id: "500200000000001D"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4002000000000018"
+				item: "minecraft:brewing_stand"
+				type: "item"
+			}]
+			title: "Brewing Stand"
+			x: 4.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3002000000000016"]
+			description: [
+				"Fire Resistance is the most important survival potion."
+				""
+				"It makes you completely immune to fire and lava damage for 3 minutes."
+				"In the Nether, this is mandatory — lava lakes are everywhere."
+				""
+				"Brew it: Awkward Potion + Magma Cream."
+				"Magma Cream drops from Magma Cubes in the Nether."
+			]
+			id: "3002000000000017"
+			rewards: [
+				{
+					count: 4
+					id: "500200000000001E"
+					item: "minecraft:potion"
+					type: "item"
+				}
+				{
+					id: "500200000000001F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4002000000000019"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Fire Resistance"
+			x: 8.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3002000000000016"]
+			description: [
+				"Regeneration Potions heal you rapidly over time — even during combat."
+				""
+				"Regeneration II heals much faster than Regeneration I."
+				"Drink one when your HP drops below half during a tough fight."
+				""
+				"Brew it: Awkward Potion + Ghast Tear."
+				"Ghast Tears drop from Ghasts in the Nether — bring a bow."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3002000000000018"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5002000000000020"
+					item: "minecraft:potion"
+					type: "item"
+				}
+				{
+					id: "5002000000000021"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400200000000001A"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Regeneration Potion"
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3002000000000016"]
+			description: [
+				"Night Vision Potions eliminate the danger of dark environments."
+				""
+				"In unlit caves and dungeons, Night Vision lets you see everything clearly"
+				"without placing torches. Perfect for exploring deep cave systems."
+				""
+				"Brew it: Awkward Potion + Golden Carrot."
+				"Golden Carrots are also the best vanilla food for saturation."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3002000000000019"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5002000000000022"
+					item: "minecraft:potion"
+					type: "item"
+				}
+				{
+					id: "5002000000000023"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400200000000001B"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Night Vision"
+			x: 12.0d
+			y: -13.5d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"Your first priority is wood — everything is built from it."
+				""
+				"Punch any tree to collect logs, then craft them into planks and sticks."
+				"You need wood for crafting tables, tools, and fuel."
+				""
+				"Collect at least 8 logs before nightfall to ensure you have enough to work with."
+			]
+			id: "300200000000001B"
+			rewards: [
+				{
+					count: 16
+					id: "5002000000000027"
+					item: "minecraft:oak_planks"
+					type: "item"
+				}
+				{
+					id: "5002000000000028"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "400200000000001D"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			title: "First Wood"
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["300200000000001B"]
+			description: [
+				"Craft your first set of wooden tools — Pickaxe, Sword, Shovel, Axe."
+				""
+				"They won't last long, but they let you mine stone and fight your first mobs."
+				"Prioritize the Pickaxe for stone mining and the Sword for combat."
+				""
+				"Wooden tools break quickly — upgrade to Stone tools as soon as possible."
+			]
+			id: "300200000000001C"
+			rewards: [
+				{
+					count: 4
+					id: "5002000000000029"
+					item: "minecraft:stick"
+					type: "item"
+				}
+				{
+					id: "500200000000002A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "400200000000001E"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Wooden Tools"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300200000000001C"]
+			description: [
+				"Stone tools are significantly stronger and more durable than wood."
+				""
+				"Mine Cobblestone from any stone, then craft Stone tools at your Crafting Table."
+				"Stone Pickaxes can mine Iron Ore — your next major upgrade target."
+				""
+				"Stone Swords deal 5 damage — more than enough for early combat."
+			]
+			id: "300200000000001D"
+			rewards: [
+				{
+					count: 8
+					id: "500200000000002B"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+				{
+					id: "500200000000002C"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "400200000000001F"
+				item: {
+					Count: 1
+					id: "minecraft:stone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Stone Pickaxe"
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300200000000001D"]
+			description: [
+				"Coal is the most important fuel for your Furnace and the base material for Torches."
+				""
+				"It appears as dark speckles in stone — look for it in cave walls and cliffs."
+				"One coal smelts 8 items in a Furnace."
+				""
+				"Collect at least 32 coal to fuel your early-game smelting and torch production."
+			]
+			id: "300200000000001E"
+			rewards: [
+				{
+					count: 32
+					id: "500200000000002D"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "500200000000002E"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "400200000000000A"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			title: "First Coal"
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300200000000001E"]
+			description: [
+				"Torches are essential — they illuminate caves and prevent mob spawning near your base."
+				""
+				"Craft them: 1 Coal + 1 Stick = 4 Torches."
+				"Place them every 8 blocks in corridors to keep areas fully lit."
+				""
+				"In Skyzer, mobs with enhanced Apotheosis stats spawn in darkness."
+				"A well-lit base is a safe base."
+			]
+			id: "300200000000001F"
+			rewards: [
+				{
+					count: 32
+					id: "500200000000002F"
+					item: "minecraft:torch"
+					type: "item"
+				}
+				{
+					id: "5002000000000030"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4002000000000020"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "Torches"
+			x: -4.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"300200000000001D"
+				"3002000000000002"
+			]
+			description: [
+				"Iron is the most important early-game metal in Skyzer."
+				""
+				"Mine Iron Ore below Y=60 with a Stone Pickaxe, then smelt it in your Furnace."
+				"Iron unlocks a full set of tools and armor far stronger than Stone or Leather."
+				""
+				"Collect at least 32 Iron Ingots before moving on — you'll need them for many recipes."
+			]
+			id: "3002000000000020"
+			rewards: [
+				{
+					count: 16
+					id: "5002000000000031"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "5002000000000032"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4002000000000021"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "First Iron"
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3002000000000020"]
+			description: [
+				"The Iron Sword deals 6 damage — more than double a Wooden Sword."
+				""
+				"Combined with your Shield, this is a reliable early combat loadout."
+				"Iron Swords can kill most early-game mobs in 3-4 hits."
+				""
+				"In Skyzer, Apotheosis affix mobs may have extra HP — more than vanilla expects."
+				"The Iron Sword gives you enough DPS to push through."
+			]
+			id: "3002000000000021"
+			rewards: [
+				{
+					id: "5002000000000033"
+					item: {
+						Count: 1
+						id: "minecraft:iron_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5002000000000034"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4002000000000022"
+				item: {
+					Count: 1
+					id: "minecraft:iron_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Iron Sword"
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000021"]
+			description: [
+				"Iron Armor provides a solid defense against early-game threats."
+				""
+				"A full Iron set gives 15 armor points — enough to survive most overworld encounters."
+				"It's the minimum recommended before venturing into caves or exploring dungeons."
+				""
+				"In Skyzer, never fight Apotheosis affix mobs in Leather or Gold armor."
+			]
+			id: "3002000000000022"
+			rewards: [{
+				id: "5002000000000035"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [
+				{
+					id: "4002000000000023"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4002000000000024"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4002000000000025"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4002000000000026"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Iron Armor"
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3002000000000022"]
+			description: [
+				"Diamond is the strongest vanilla mining material — a Diamond Pickaxe is essential."
+				""
+				"Diamonds spawn between Y=-64 and Y=16 — most commonly around Y=-58."
+				"Mine straight down (with care!) or explore deep caves to find them."
+				""
+				"The Diamond Pickaxe can mine Obsidian and is required to craft a Netherite Pickaxe."
+			]
+			id: "3002000000000023"
+			rewards: [
+				{
+					id: "5002000000000036"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5002000000000037"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4002000000000027"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Diamond Pickaxe"
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3002000000000008"]
+			description: [
+				"A Bed lets you sleep through the night and set your spawn point."
+				""
+				"Sleep immediately when night falls — it skips the night and prevents mob spawning."
+				"If you die without a bed, you respawn at the world spawn — potentially very far away."
+				""
+				"Always sleep in a new area before exploring further to anchor your respawn point."
+			]
+			id: "3002000000000024"
+			rewards: [{
+				id: "5002000000000038"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4002000000000028"
+				item: "minecraft:white_bed"
+				type: "item"
+			}]
+			title: "Bed"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"JourneyMap is your map mod — it runs automatically in the background."
+				""
+				"Press 'J' to open the full-screen map. Your explored areas are recorded in real time."
+				"Press 'M' to toggle the minimap in the corner of your screen."
+				""
+				"The map shows caves, surface terrain, waypoints, and FTB Chunk claims."
+				"Use it to navigate back home and track nearby structures."
+			]
+			id: "3002000000000025"
+			rewards: [{
+				id: "5002000000000039"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4002000000000029"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "JourneyMap"
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3002000000000025"]
+			description: [
+				"Waystones are teleportation stones found at villages, structures, and craftable yourself."
+				""
+				"Right-click a Waystone to activate it — you can then teleport to it from any other Waystone."
+				"Use Warp Scrolls to teleport to a Waystone without being at one."
+				""
+				"Build a network of Waystones at your base, farms, and key locations"
+				"to travel your world instantly."
+			]
+			id: "3002000000000026"
+			rewards: [{
+				id: "500200000000003A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400200000000002A"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Waystone Network"
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3002000000000002"]
+			description: [
+				"A Campfire is a compact, fuel-free cooking station."
+				""
+				"Place up to 4 food items on it at once. It cooks food slowly but uses no fuel."
+				"Right-click food onto the Campfire to cook it, then right-click to collect."
+				""
+				"Use it as your backup cooking station or place it near your farm"
+				"for passive food processing while you work."
+			]
+			id: "3002000000000027"
+			rewards: [
+				{
+					count: 4
+					id: "500200000000003B"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+				{
+					id: "500200000000003C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "400200000000002B"
+				item: "minecraft:campfire"
+				type: "item"
+			}]
+			title: "Campfire"
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3002000000000020"]
+			description: [
+				"A Bucket has three essential uses: collect Water, collect Lava, and carry Milk."
+				""
+				"Water Bucket: place water anywhere for irrigation, cooling lava, and building."
+				"Lava Bucket: excellent fuel — smelts 100 items in a Furnace."
+				"Milk Bucket: removes all potion effects — useful after fighting poison mobs."
+				""
+				"Always carry a Water Bucket when exploring — it prevents fall damage when deployed."
+			]
+			id: "3002000000000028"
+			rewards: [
+				{
+					id: "500200000000003D"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+				{
+					id: "500200000000003E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "0651AFB78ADE35D2"
+				item: "minecraft:bucket"
+				type: "item"
+			}]
+			title: "Iron Bucket"
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3002000000000016"]
+			description: [
+				"Strength Potions multiply your melee damage — invaluable in tough fights."
+				""
+				"Strength I: +3 damage per hit. Strength II: +6 damage per hit."
+				"Combined with an Iron Sword, Strength II effectively doubles your DPS."
+				""
+				"Brew it: Awkward Potion + Blaze Powder."
+				"Blaze Powder drops from Blazes in Nether Fortresses — bring fire resistance."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3002000000000029"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500200000000003F"
+					item: "minecraft:potion"
+					type: "item"
+				}
+				{
+					id: "5002000000000040"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400200000000002D"
+				item: "minecraft:potion"
+				type: "item"
+			}]
+			title: "Strength Potion"
+			x: 16.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3002000000000001"]
+			description: [
+				"A Compass always points to your world spawn — not your bed."
+				""
+				"Use it to orient yourself if you get lost far from your base."
+				"Combine a Compass with a Map to create a Locator Map that tracks your position."
+				""
+				"JourneyMap also shows your position, but a physical Compass is a nice backup"
+				"when your minimap isn't visible."
+			]
+			id: "300200000000002A"
+			optional: true
+			rewards: [
+				{
+					id: "5002000000000041"
+					item: "minecraft:compass"
+					type: "item"
+				}
+				{
+					id: "5002000000000042"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "400200000000002E"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Compass"
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"3002000000000015"
+				"3002000000000012"
+			]
+			description: [
+				"You've mastered the fundamentals of survival in Skyzer."
+				""
+				"You have:"
+				"• A secure base with claimed chunks"
+				"• Combat-ready weapons with enchantments"
+				"• Extra HP from Heart Crystals"
+				"• A brewing setup for potion support"
+				"• A home/waystone fast-travel network"
+				"• Recovery knowledge if you die"
+				""
+				"The ancient civilization's path is open before you."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:diamond_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "300200000000001A"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5002000000000024"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "5002000000000025"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "5002000000000026"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "400200000000001C"
+				item: {
+					Count: 1
+					id: "minecraft:diamond_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "§cHardened Survivor"
+			x: 28.0d
+			y: 0.0d
+		}
+	]
+	title: "§c✦ Survival  First Steps"
+}

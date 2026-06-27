@@ -1,0 +1,459 @@
+{
+	"create_radar:crafting/guided_fuze": {
+		"id": "create_radar:crafting/guided_fuze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:guided_fuze",
+			"count": 4
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create_radar:radar_receiver_block"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:quartz"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"create_radar:crafting/radar_safe_zone_designator": {
+		"id": "create_radar:crafting/radar_safe_zone_designator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:radar_safe_zone_designator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "create:transmitter"
+			},
+			{
+				"tag": "forge:plates/iron"
+			}
+		]
+	},
+	"create_radar:crafting/radar_reciever": {
+		"id": "create_radar:crafting/radar_reciever",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:radar_receiver_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:lightning_rod"
+			},
+			{
+				"item": "create:industrial_iron_block"
+			},
+			{
+				"item": "create:electron_tube"
+			}
+		]
+	},
+	"create_radar:crafting/ident_filter_item": {
+		"id": "create_radar:crafting/ident_filter_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:ident_filter_item",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:paper"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/brass"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:nuggets/brass"
+			}
+		]
+	},
+	"create_radar:crafting/plane_radar": {
+		"id": "create_radar:crafting/plane_radar",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:plane_radar",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create_radar:radar_plate_block"
+			},
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"tag": "forge:storage_blocks/zinc"
+			},
+			{
+				"item": "create_radar:radar_receiver_block"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create_radar:radar_plate_block"
+			}
+		]
+	},
+	"create_radar:crafting/target_filter_item": {
+		"id": "create_radar:crafting/target_filter_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:target_filter_item",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "minecraft:swords"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/brass"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:nuggets/brass"
+			}
+		]
+	},
+	"create_radar:crafting/network_filterer": {
+		"id": "create_radar:crafting/network_filterer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:network_filterer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create_radar:data_link"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"create_radar:crafting/auto_yaw_controller_from_conversion": {
+		"id": "create_radar:crafting/auto_yaw_controller_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:auto_yaw_controller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_radar:auto_pitch_controller"
+			}
+		]
+	},
+	"create_radar:crafting/identification_transponder": {
+		"id": "create_radar:crafting/identification_transponder",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:identification_transponder",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:transmitter"
+			},
+			{
+				"item": "create:industrial_iron_block"
+			},
+			{
+				"item": "create_radar:ident_filter_item"
+			}
+		]
+	},
+	"create_radar:cutting/radar_dish": {
+		"id": "create_radar:cutting/radar_dish",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:radar_dish_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:iron_bars"
+			}
+		]
+	},
+	"create_radar:crafting/auto_pitch_controller": {
+		"id": "create_radar:crafting/auto_pitch_controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:auto_pitch_controller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"item": "create:gearbox"
+			}
+		]
+	},
+	"create_radar:crafting/data_link": {
+		"id": "create_radar:crafting/data_link",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:data_link",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone_torch"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:transmitter"
+			}
+		]
+	},
+	"create_radar:crafting/radar_bearing": {
+		"id": "create_radar:crafting/radar_bearing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:radar_bearing",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "create:electron_tube"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			{
+				"item": "create:mechanical_bearing"
+			},
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"create_radar:crafting/auto_pitch_controller_from_conversion": {
+		"id": "create_radar:crafting/auto_pitch_controller_from_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:auto_pitch_controller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create_radar:auto_yaw_controller"
+			}
+		]
+	},
+	"create_radar:cutting/radar_plate": {
+		"id": "create_radar:cutting/radar_plate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:radar_plate_block",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:quartz_slab"
+			}
+		]
+	},
+	"create_radar:crafting/binoculars": {
+		"id": "create_radar:crafting/binoculars",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:binoculars",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			[],
+			{
+				"item": "minecraft:amethyst_shard"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"item": "create:transmitter"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			{
+				"tag": "forge:ingots/brass"
+			},
+			[],
+			{
+				"tag": "forge:ingots/brass"
+			}
+		]
+	},
+	"create_radar:crafting/auto_yaw_controller": {
+		"id": "create_radar:crafting/auto_yaw_controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:auto_yaw_controller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:precision_mechanism"
+			},
+			{
+				"item": "create:gearbox"
+			}
+		]
+	},
+	"create_radar:crafting/radar_filter_item": {
+		"id": "create_radar:crafting/radar_filter_item",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:radar_filter_item",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:quartz"
+			},
+			[],
+			{
+				"tag": "forge:nuggets/brass"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:nuggets/brass"
+			}
+		]
+	},
+	"create_radar:crafting/fire_controller": {
+		"id": "create_radar:crafting/fire_controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:fire_controller",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			[],
+			{
+				"item": "minecraft:redstone"
+			},
+			[]
+		]
+	},
+	"create_radar:crafting/monitor": {
+		"id": "create_radar:crafting/monitor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "create_radar:monitor",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			{
+				"item": "create:electron_tube"
+			},
+			[],
+			{
+				"item": "create:brass_casing"
+			},
+			[],
+			[],
+			{
+				"item": "create:precision_mechanism"
+			},
+			[]
+		]
+	}
+}

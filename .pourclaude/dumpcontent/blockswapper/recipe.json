@@ -1,0 +1,46 @@
+{
+	"blockswapper:copper_block_swapper": {
+		"id": "blockswapper:copper_block_swapper",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "blockswapper:copper_block_swapper",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"item": "minecraft:anvil"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"item": "minecraft:amethyst_block"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:amethyst_block"
+			},
+			[],
+			{
+				"item": "minecraft:lightning_rod"
+			},
+			[]
+		]
+	},
+	"blockswapper:netherite_block_swapper_smithing": {
+		"id": "blockswapper:netherite_block_swapper_smithing",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "blockswapper:netherite_block_swapper",
+			"count": 1
+		},
+		"ingredients": []
+	}
+}

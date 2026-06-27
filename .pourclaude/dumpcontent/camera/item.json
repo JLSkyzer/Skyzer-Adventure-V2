@@ -1,0 +1,53 @@
+{
+	"camera:album": {
+		"id": "camera:album",
+		"display_name": "Album",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:lectern_books",
+			"bibliocraft:bookcase_books"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"camera:camera": {
+		"id": "camera:camera",
+		"display_name": "Camera",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"camera:image": {
+		"id": "camera:image",
+		"display_name": "Image",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"camera:image_frame": {
+		"id": "camera:image_frame",
+		"display_name": "Image Frame",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

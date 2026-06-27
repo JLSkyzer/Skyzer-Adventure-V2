@@ -1,0 +1,128 @@
+{
+	"supplementaries:bomb": {
+		"id": "supplementaries:bomb",
+		"display_name": "entity.supplementaries.bomb",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/bomb",
+		"tags": []
+	},
+	"supplementaries:brick_projectile": {
+		"id": "supplementaries:brick_projectile",
+		"display_name": "Brick Projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/brick_projectile",
+		"tags": [
+			"minecraft:impact_projectiles"
+		]
+	},
+	"supplementaries:cannonball": {
+		"id": "supplementaries:cannonball",
+		"display_name": "Cannonball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/cannonball",
+		"tags": []
+	},
+	"supplementaries:dispenser_minecart": {
+		"id": "supplementaries:dispenser_minecart",
+		"display_name": "Minecart with Dispenser",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/dispenser_minecart",
+		"tags": []
+	},
+	"supplementaries:falling_ash": {
+		"id": "supplementaries:falling_ash",
+		"display_name": "Falling Ash",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/falling_ash",
+		"tags": []
+	},
+	"supplementaries:falling_sack": {
+		"id": "supplementaries:falling_sack",
+		"display_name": "entity.supplementaries.falling_sack",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/falling_sack",
+		"tags": []
+	},
+	"supplementaries:falling_urn": {
+		"id": "supplementaries:falling_urn",
+		"display_name": "Falling Urn",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/falling_urn",
+		"tags": []
+	},
+	"supplementaries:hat_stand": {
+		"id": "supplementaries:hat_stand",
+		"display_name": "Hat Stand",
+		"classification": "MISC",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "supplementaries:entities/hat_stand",
+		"tags": [
+			"supplementaries:rotatable"
+		]
+	},
+	"supplementaries:pearl_marker": {
+		"id": "supplementaries:pearl_marker",
+		"display_name": "entity.supplementaries.pearl_marker",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/pearl_marker",
+		"tags": []
+	},
+	"supplementaries:red_merchant": {
+		"id": "supplementaries:red_merchant",
+		"display_name": "Red Merchant",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "supplementaries:entities/red_merchant",
+		"tags": []
+	},
+	"supplementaries:rope_arrow": {
+		"id": "supplementaries:rope_arrow",
+		"display_name": "Rope Arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/rope_arrow",
+		"tags": [
+			"minecraft:impact_projectiles",
+			"minecraft:arrows"
+		]
+	},
+	"supplementaries:slimeball_projectile": {
+		"id": "supplementaries:slimeball_projectile",
+		"display_name": "Slimeball Projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/slimeball_projectile",
+		"tags": [
+			"supplementaries:cant_bounce_off_awnings"
+		]
+	},
+	"supplementaries:slingshot_projectile": {
+		"id": "supplementaries:slingshot_projectile",
+		"display_name": "Slingshot Projectile",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "supplementaries:entities/slingshot_projectile",
+		"tags": []
+	}
+}

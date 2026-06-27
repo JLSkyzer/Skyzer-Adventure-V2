@@ -483,7 +483,7 @@
 			experience = 500
 			# Maximum number of hearts that can be attained (including initial 10)
 			#Range: 1 ~ 200
-			maximum = 100
+			maximum = 40
 
 	#####################################################################################
 	# Block specific configs
@@ -564,7 +564,7 @@
 			height = 4
 			# Reach of the candle for spawn prevention
 			#Range: 0 ~ 64
-			radius = 32
+			radius = 16
 
 		[cyclic.blocks.altar_destruction]
 			# Height for explosion prevention
@@ -585,7 +585,7 @@
 			height = 4
 			# Reach of the no_soliciting for spawn prevention
 			#Range: 0 ~ 64
-			radius = 32
+			radius = 16
 
 		[cyclic.blocks.water_candle]
 			# Reach of the candle

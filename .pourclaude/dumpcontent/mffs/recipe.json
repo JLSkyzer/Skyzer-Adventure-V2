@@ -1,0 +1,1281 @@
+{
+	"mffs:scale_module": {
+		"id": "mffs:scale_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:scale_module",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:focus_matrix": {
+		"id": "mffs:focus_matrix",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:focus_matrix",
+			"count": 9
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			}
+		]
+	},
+	"mffs:anti_personnel_module": {
+		"id": "mffs:anti_personnel_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:anti_personnel_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:anti_friendly_module"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:anti_hostile_module"
+			}
+		]
+	},
+	"mffs:biometric_identifier": {
+		"id": "mffs:biometric_identifier",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:biometric_identifier",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:blank_card"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:shock_module": {
+		"id": "mffs:shock_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:shock_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:warn_module": {
+		"id": "mffs:warn_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:warn_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:note_block"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:note_block"
+			}
+		]
+	},
+	"mffs:stabilization_module": {
+		"id": "mffs:stabilization_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:stabilization_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:diamond_pickaxe"
+			},
+			{
+				"item": "minecraft:diamond_shovel"
+			},
+			{
+				"item": "minecraft:diamond_axe"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:pyramid_mode": {
+		"id": "mffs:pyramid_mode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:pyramid_mode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:anti_spawn_module": {
+		"id": "mffs:anti_spawn_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:anti_spawn_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mffs:anti_hostile_module"
+			},
+			[],
+			{
+				"item": "mffs:anti_friendly_module"
+			},
+			[],
+			{
+				"item": "mffs:anti_friendly_module"
+			},
+			[],
+			{
+				"item": "mffs:anti_hostile_module"
+			},
+			[]
+		]
+	},
+	"mffs:cylinder_mode": {
+		"id": "mffs:cylinder_mode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:cylinder_mode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:sphere_mode"
+			},
+			{
+				"item": "mffs:sphere_mode"
+			},
+			{
+				"item": "mffs:sphere_mode"
+			}
+		]
+	},
+	"mffs:anti_hostile_module": {
+		"id": "mffs:anti_hostile_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:anti_hostile_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:rotten_flesh"
+			},
+			[],
+			{
+				"item": "minecraft:gunpowder"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:bone"
+			},
+			[],
+			{
+				"item": "minecraft:ghast_tear"
+			},
+			[]
+		]
+	},
+	"mffs:remote_controller": {
+		"id": "mffs:remote_controller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:remote_controller",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mffs:block_alter_module": {
+		"id": "mffs:block_alter_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:block_alter_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			{
+				"item": "mffs:block_access_module"
+			},
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[],
+			{
+				"tag": "forge:storage_blocks/gold"
+			},
+			[]
+		]
+	},
+	"mffs:interdiction_matrix": {
+		"id": "mffs:interdiction_matrix",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:interdiction_matrix",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:shock_module"
+			},
+			{
+				"item": "mffs:shock_module"
+			},
+			{
+				"item": "mffs:shock_module"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:ender_chest"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:silence_module": {
+		"id": "mffs:silence_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:silence_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:note_block"
+			},
+			[],
+			{
+				"item": "minecraft:note_block"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:note_block"
+			},
+			[],
+			{
+				"item": "minecraft:note_block"
+			},
+			[]
+		]
+	},
+	"mffs:custom_mode": {
+		"id": "mffs:custom_mode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:custom_mode",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mffs:cube_mode"
+			},
+			[],
+			{
+				"item": "mffs:tube_mode"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:pyramid_mode"
+			},
+			[],
+			{
+				"item": "mffs:sphere_mode"
+			},
+			[]
+		]
+	},
+	"mffs:sphere_mode": {
+		"id": "mffs:sphere_mode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:sphere_mode",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[]
+		]
+	},
+	"mffs:steel_ingot": {
+		"id": "mffs:steel_ingot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_steel",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:steel_compound"
+			}
+		]
+	},
+	"mffs:handbook": {
+		"id": "mffs:handbook",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "patchouli:guide_book",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:book"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mffs:steel_compound": {
+		"id": "mffs:steel_compound",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:steel_compound",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:coal"
+			},
+			[],
+			{
+				"item": "minecraft:coal"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:coal"
+			},
+			[],
+			{
+				"item": "minecraft:coal"
+			},
+			[]
+		]
+	},
+	"mffs:camouflage_module": {
+		"id": "mffs:camouflage_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:camouflage_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"mffs:collection_module": {
+		"id": "mffs:collection_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:collection_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "minecraft:hopper"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:translation_module": {
+		"id": "mffs:translation_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:translation_module",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:scale_module"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:tube_mode": {
+		"id": "mffs:tube_mode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:tube_mode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:inverter_module": {
+		"id": "mffs:inverter_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:inverter_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:storage_blocks/lapis"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:storage_blocks/lapis"
+			}
+		]
+	},
+	"mffs:projector": {
+		"id": "mffs:projector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:projector",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:gems/diamond"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mffs:battery": {
+		"id": "mffs:battery",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:battery",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:ingots/copper"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:coal"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"mffs:dome_module": {
+		"id": "mffs:dome_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:dome_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:speed_module": {
+		"id": "mffs:speed_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:speed_module",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:sponge_module": {
+		"id": "mffs:sponge_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:sponge_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "minecraft:sponge"
+			},
+			{
+				"item": "minecraft:sponge"
+			}
+		]
+	},
+	"mffs:rotation_module": {
+		"id": "mffs:rotation_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:rotation_module",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			[],
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:fusion_module": {
+		"id": "mffs:fusion_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:fusion_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:shock_module"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:capacity_module": {
+		"id": "mffs:capacity_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:capacity_module",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:anti_friendly_module": {
+		"id": "mffs:anti_friendly_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:anti_friendly_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "minecraft:wool"
+			},
+			[],
+			{
+				"item": "minecraft:cooked_porkchop"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:leather"
+			},
+			[],
+			{
+				"tag": "forge:slimeballs"
+			},
+			[]
+		]
+	},
+	"mffs:blank_card": {
+		"id": "mffs:blank_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:blank_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "minecraft:paper"
+			}
+		]
+	},
+	"mffs:fortron_capacitor": {
+		"id": "mffs:fortron_capacitor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:fortron_capacitor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mffs:glow_module": {
+		"id": "mffs:glow_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:glow_module",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "minecraft:glowstone"
+			},
+			{
+				"item": "minecraft:glowstone"
+			}
+		]
+	},
+	"mffs:frequency_card": {
+		"id": "mffs:frequency_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:frequency_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "mffs:blank_card"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"mffs:coercion_deriver": {
+		"id": "mffs:coercion_deriver",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:coercion_deriver",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			[],
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"mffs:id_card": {
+		"id": "mffs:id_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:id_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "mffs:blank_card"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			}
+		]
+	},
+	"mffs:confiscation_module": {
+		"id": "mffs:confiscation_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:confiscation_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_eye"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			}
+		]
+	},
+	"mffs:cube_mode": {
+		"id": "mffs:cube_mode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:cube_mode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			}
+		]
+	},
+	"mffs:disintegration_module": {
+		"id": "mffs:disintegration_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:disintegration_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "minecraft:diamond_pickaxe"
+			},
+			[],
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"item": "mffs:battery"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			[],
+			{
+				"item": "minecraft:diamond_pickaxe"
+			},
+			[]
+		]
+	},
+	"mffs:block_access_module": {
+		"id": "mffs:block_access_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "mffs:block_access_module",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:chests/wooden"
+			},
+			[],
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			{
+				"item": "mffs:focus_matrix"
+			},
+			{
+				"tag": "forge:storage_blocks/iron"
+			},
+			[],
+			{
+				"tag": "forge:chests/wooden"
+			},
+			[]
+		]
+	}
+}

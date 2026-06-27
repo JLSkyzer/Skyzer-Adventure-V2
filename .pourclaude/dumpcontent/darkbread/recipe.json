@@ -1,0 +1,344 @@
+{
+	"darkbread:pogbreadrecipe": {
+		"id": "darkbread:pogbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:pog_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "darkbread:redstone_bread"
+			},
+			{
+				"item": "darkbread:diamond_bread"
+			},
+			{
+				"item": "darkbread:iron_bread"
+			},
+			{
+				"item": "darkbread:obsidian_bread"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"item": "darkbread:prismarine_bread"
+			},
+			{
+				"item": "darkbread:gold_bread"
+			},
+			{
+				"item": "darkbread:green_bread"
+			},
+			{
+				"item": "darkbread:ender_bread"
+			}
+		]
+	},
+	"darkbread:enderbreadrecipe": {
+		"id": "darkbread:enderbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:ender_bread",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			}
+		]
+	},
+	"darkbread:obsidianbreadrecipe": {
+		"id": "darkbread:obsidianbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:obsidian_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			},
+			{
+				"item": "minecraft:crying_obsidian"
+			}
+		]
+	},
+	"darkbread:ironbreadrecipe": {
+		"id": "darkbread:ironbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:iron_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:nuggets/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"darkbread:diamondbreadrecipe": {
+		"id": "darkbread:diamondbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:diamond_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			}
+		]
+	},
+	"darkbread:goldbreadrecipe": {
+		"id": "darkbread:goldbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:gold_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:nuggets/gold"
+			}
+		]
+	},
+	"darkbread:redstonebreadrecipe": {
+		"id": "darkbread:redstonebreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:redstone_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "minecraft:redstone"
+			}
+		]
+	},
+	"darkbread:prismarinebreadrecipe": {
+		"id": "darkbread:prismarinebreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:prismarine_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:water_bucket"
+			},
+			{
+				"item": "minecraft:prismarine_shard"
+			},
+			{
+				"item": "minecraft:water_bucket"
+			},
+			{
+				"item": "minecraft:prismarine_shard"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"item": "minecraft:prismarine_shard"
+			},
+			{
+				"item": "minecraft:water_bucket"
+			},
+			{
+				"item": "minecraft:prismarine_shard"
+			},
+			{
+				"item": "minecraft:water_bucket"
+			}
+		]
+	},
+	"darkbread:greedbreadrecipe": {
+		"id": "darkbread:greedbreadrecipe",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "darkbread:green_bread",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:lime_candle"
+			},
+			{
+				"item": "minecraft:green_candle"
+			},
+			{
+				"item": "minecraft:lime_candle"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "minecraft:bread"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "minecraft:lime_candle"
+			},
+			{
+				"item": "minecraft:green_candle"
+			},
+			{
+				"item": "minecraft:lime_candle"
+			}
+		]
+	}
+}

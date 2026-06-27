@@ -1,0 +1,868 @@
+{
+	"fossil:alligator_gar": {
+		"id": "fossil:alligator_gar",
+		"display_name": "Alligator Gar",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "fossil:entities/alligator_gar",
+		"tags": [
+			"prehistoricfauna:ten_hunger_animals"
+		]
+	},
+	"fossil:allosaurus": {
+		"id": "fossil:allosaurus",
+		"display_name": "Allosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/allosaurus",
+		"tags": [
+			"prehistoricfauna:forty_hunger_animals"
+		]
+	},
+	"fossil:ancient_lightning_bolt": {
+		"id": "fossil:ancient_lightning_bolt",
+		"display_name": "entity.fossil.ancient_lightning_bolt",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/ancient_lightning_bolt",
+		"tags": []
+	},
+	"fossil:ankylosaurus": {
+		"id": "fossil:ankylosaurus",
+		"display_name": "Ankylosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/ankylosaurus",
+		"tags": [
+			"prehistoricfauna:eighty_hunger_animals"
+		]
+	},
+	"fossil:anu_boss": {
+		"id": "fossil:anu_boss",
+		"display_name": "Anu",
+		"classification": "MONSTER",
+		"base_health": 600.0,
+		"base_speed": 0.35,
+		"loot_table": "fossil:entities/anu_boss",
+		"tags": []
+	},
+	"fossil:anu_dead": {
+		"id": "fossil:anu_dead",
+		"display_name": "Dead Anu",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/anu_dead",
+		"tags": []
+	},
+	"fossil:anu_totem": {
+		"id": "fossil:anu_totem",
+		"display_name": "Anu Totem",
+		"classification": "MISC",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/anu_totem",
+		"tags": []
+	},
+	"fossil:anubite": {
+		"id": "fossil:anubite",
+		"display_name": "Anubite",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.34,
+		"loot_table": "fossil:entities/anubite",
+		"tags": []
+	},
+	"fossil:aquilolamna": {
+		"id": "fossil:aquilolamna",
+		"display_name": "Aquilolamna",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/aquilolamna",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:arthropleura": {
+		"id": "fossil:arthropleura",
+		"display_name": "Arthropleura",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/arthropleura",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:brachiosaurus": {
+		"id": "fossil:brachiosaurus",
+		"display_name": "Brachiosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/brachiosaurus",
+		"tags": [
+			"prehistoricfauna:two_hundreed_hunger_animals"
+		]
+	},
+	"fossil:ceratosaurus": {
+		"id": "fossil:ceratosaurus",
+		"display_name": "Ceratosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/ceratosaurus",
+		"tags": [
+			"prehistoricfauna:forty_hunger_animals"
+		]
+	},
+	"fossil:citipati": {
+		"id": "fossil:citipati",
+		"display_name": "Citipati",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/citipati",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:coelacanth": {
+		"id": "fossil:coelacanth",
+		"display_name": "Coelacanth",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "fossil:entities/coelacanth",
+		"tags": [
+			"prehistoricfauna:ten_hunger_animals"
+		]
+	},
+	"fossil:compsognathus": {
+		"id": "fossil:compsognathus",
+		"display_name": "Compsognathus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/compsognathus",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	},
+	"fossil:confuciusornis": {
+		"id": "fossil:confuciusornis",
+		"display_name": "Confuciusornis",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.1,
+		"loot_table": "fossil:entities/confuciusornis",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	},
+	"fossil:crassigyrinus": {
+		"id": "fossil:crassigyrinus",
+		"display_name": "Crassigyrinus",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/crassigyrinus",
+		"tags": [
+			"prehistoricfauna:fifteen_hunger_animals"
+		]
+	},
+	"fossil:deinonychus": {
+		"id": "fossil:deinonychus",
+		"display_name": "Deinonychus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/deinonychus",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:dicranurus": {
+		"id": "fossil:dicranurus",
+		"display_name": "Dicranurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/dicranurus",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	},
+	"fossil:dilophosaurus": {
+		"id": "fossil:dilophosaurus",
+		"display_name": "Dilophosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/dilophosaurus",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:dimetrodon": {
+		"id": "fossil:dimetrodon",
+		"display_name": "Dimetrodon",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/dimetrodon",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:dimorphodon": {
+		"id": "fossil:dimorphodon",
+		"display_name": "Dimorphodon",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.1,
+		"loot_table": "fossil:entities/dimorphodon",
+		"tags": [
+			"prehistoricfauna:fifteen_hunger_animals"
+		]
+	},
+	"fossil:dinosaur_egg": {
+		"id": "fossil:dinosaur_egg",
+		"display_name": "Dinosaur Egg",
+		"classification": "CREATURE",
+		"base_health": 2.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/dinosaur_egg",
+		"tags": []
+	},
+	"fossil:diplocaulus": {
+		"id": "fossil:diplocaulus",
+		"display_name": "Diplocaulus",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/diplocaulus",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	},
+	"fossil:diplodocus": {
+		"id": "fossil:diplodocus",
+		"display_name": "Diplodocus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/diplodocus",
+		"tags": [
+			"prehistoricfauna:two_hundreed_hunger_animals"
+		]
+	},
+	"fossil:dodo": {
+		"id": "fossil:dodo",
+		"display_name": "Dodo",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/dodo",
+		"tags": [
+			"prehistoricfauna:ten_hunger_animals"
+		]
+	},
+	"fossil:dryosaurus": {
+		"id": "fossil:dryosaurus",
+		"display_name": "Dryosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/dryosaurus",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:edaphosaurus": {
+		"id": "fossil:edaphosaurus",
+		"display_name": "Edaphosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/edaphosaurus",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:elasmotherium": {
+		"id": "fossil:elasmotherium",
+		"display_name": "Elasmotherium",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/elasmotherium",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"prehistoricfauna:sixy_hunger_animals",
+			"ad_astra:can_survive_extreme_cold"
+		]
+	},
+	"fossil:failuresaurus": {
+		"id": "fossil:failuresaurus",
+		"display_name": "Failuresaurus",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.2,
+		"loot_table": "fossil:entities/failuresaurus",
+		"tags": []
+	},
+	"fossil:friendly_piglin": {
+		"id": "fossil:friendly_piglin",
+		"display_name": "Friendly Zombie Piglin",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "fossil:entities/friendly_piglin",
+		"tags": []
+	},
+	"fossil:gallimimus": {
+		"id": "fossil:gallimimus",
+		"display_name": "Gallimimus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/gallimimus",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:gastornis": {
+		"id": "fossil:gastornis",
+		"display_name": "Gastornis",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/gastornis",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:henodus": {
+		"id": "fossil:henodus",
+		"display_name": "Henodus",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/henodus",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:ichthyosaurus": {
+		"id": "fossil:ichthyosaurus",
+		"display_name": "Ichthyosaurus",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/ichthyosaurus",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:javelin": {
+		"id": "fossil:javelin",
+		"display_name": "Javelin",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/javelin",
+		"tags": []
+	},
+	"fossil:kelenken": {
+		"id": "fossil:kelenken",
+		"display_name": "Kelenken",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/kelenken",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:laser_point": {
+		"id": "fossil:laser_point",
+		"display_name": "Laser Dot",
+		"classification": "MISC",
+		"base_health": 1.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/laser_point",
+		"tags": []
+	},
+	"fossil:liopleurodon": {
+		"id": "fossil:liopleurodon",
+		"display_name": "Liopleurodon",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/liopleurodon",
+		"tags": [
+			"prehistoricfauna:forty_hunger_animals"
+		]
+	},
+	"fossil:lonchodomas": {
+		"id": "fossil:lonchodomas",
+		"display_name": "Lonchodomas",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/lonchodomas",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	},
+	"fossil:mammoth": {
+		"id": "fossil:mammoth",
+		"display_name": "Mammoth",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/mammoth",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"ad_astra:can_survive_extreme_cold",
+			"prehistoricfauna:eighty_hunger_animals"
+		]
+	},
+	"fossil:megalania": {
+		"id": "fossil:megalania",
+		"display_name": "Megalania",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/megalania",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:megaloceros": {
+		"id": "fossil:megaloceros",
+		"display_name": "Megaloceros",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/megaloceros",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:megalodon": {
+		"id": "fossil:megalodon",
+		"display_name": "Megalodon",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/megalodon",
+		"tags": [
+			"prehistoricfauna:eighty_hunger_animals"
+		]
+	},
+	"fossil:megalograptus": {
+		"id": "fossil:megalograptus",
+		"display_name": "Megalograptus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/megalograptus",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:meganeura": {
+		"id": "fossil:meganeura",
+		"display_name": "Meganeura",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/meganeura",
+		"tags": []
+	},
+	"fossil:mosasaurus": {
+		"id": "fossil:mosasaurus",
+		"display_name": "Mosasaurus",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/mosasaurus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:nautilus": {
+		"id": "fossil:nautilus",
+		"display_name": "Nautilus",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "fossil:entities/nautilus",
+		"tags": [
+			"prehistoricfauna:ten_hunger_animals"
+		]
+	},
+	"fossil:ornitholestes": {
+		"id": "fossil:ornitholestes",
+		"display_name": "Ornitholestes",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/ornitholestes",
+		"tags": [
+			"prehistoricfauna:fifteen_hunger_animals"
+		]
+	},
+	"fossil:pachycephalosaurus": {
+		"id": "fossil:pachycephalosaurus",
+		"display_name": "Pachycephalosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/pachycephalosaurus",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:pachyrhinosaurus": {
+		"id": "fossil:pachyrhinosaurus",
+		"display_name": "Pachyrhinosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/pachyrhinosaurus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:parasaurolophus": {
+		"id": "fossil:parasaurolophus",
+		"display_name": "Parasaurolophus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/parasaurolophus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:phorusrhacos": {
+		"id": "fossil:phorusrhacos",
+		"display_name": "Phorusrhacos",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/phorusrhacos",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:platybelodon": {
+		"id": "fossil:platybelodon",
+		"display_name": "Platybelodon",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/platybelodon",
+		"tags": [
+			"prehistoricfauna:forty_hunger_animals"
+		]
+	},
+	"fossil:plesiosaurus": {
+		"id": "fossil:plesiosaurus",
+		"display_name": "Plesiosaurus",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/plesiosaurus",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:postosuchus": {
+		"id": "fossil:postosuchus",
+		"display_name": "Postosuchus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/postosuchus",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:protoceratops": {
+		"id": "fossil:protoceratops",
+		"display_name": "Protoceratops",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/protoceratops",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:psittacosaurus": {
+		"id": "fossil:psittacosaurus",
+		"display_name": "Psittacosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/psittacosaurus",
+		"tags": [
+			"prehistoricfauna:fifteen_hunger_animals"
+		]
+	},
+	"fossil:pteranodon": {
+		"id": "fossil:pteranodon",
+		"display_name": "Pteranodon",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.1,
+		"loot_table": "fossil:entities/pteranodon",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:quagga": {
+		"id": "fossil:quagga",
+		"display_name": "Quagga",
+		"classification": "CREATURE",
+		"base_health": 53.0,
+		"base_speed": 0.17499999701976776,
+		"loot_table": "fossil:entities/quagga",
+		"tags": []
+	},
+	"fossil:quetzalcoatlus": {
+		"id": "fossil:quetzalcoatlus",
+		"display_name": "Quetzalcoatlus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.1,
+		"loot_table": "fossil:entities/quetzalcoatlus",
+		"tags": [
+			"prehistoricfauna:forty_hunger_animals"
+		]
+	},
+	"fossil:sarcosuchus": {
+		"id": "fossil:sarcosuchus",
+		"display_name": "Sarcosuchus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/sarcosuchus",
+		"tags": [
+			"prehistoricfauna:eighty_hunger_animals"
+		]
+	},
+	"fossil:scotoharpes": {
+		"id": "fossil:scotoharpes",
+		"display_name": "Scotoharpes",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/scotoharpes",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	},
+	"fossil:sentry_piglin": {
+		"id": "fossil:sentry_piglin",
+		"display_name": "Sentry Piglin",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "fossil:entities/sentry_piglin",
+		"tags": []
+	},
+	"fossil:skeleton": {
+		"id": "fossil:skeleton",
+		"display_name": "entity.fossil.skeleton",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/skeleton",
+		"tags": []
+	},
+	"fossil:smilodon": {
+		"id": "fossil:smilodon",
+		"display_name": "Smilodon",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/smilodon",
+		"tags": [
+			"prehistoricfauna:twenty_hunger_animals"
+		]
+	},
+	"fossil:spinosaurus": {
+		"id": "fossil:spinosaurus",
+		"display_name": "Spinosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/spinosaurus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:stegosaurus": {
+		"id": "fossil:stegosaurus",
+		"display_name": "Stegosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/stegosaurus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:stone_tablet": {
+		"id": "fossil:stone_tablet",
+		"display_name": "Stone Tablet",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/stone_tablet",
+		"tags": []
+	},
+	"fossil:sturgeon": {
+		"id": "fossil:sturgeon",
+		"display_name": "Sturgeon",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "fossil:entities/sturgeon",
+		"tags": [
+			"prehistoricfauna:ten_hunger_animals"
+		]
+	},
+	"fossil:tar_slime": {
+		"id": "fossil:tar_slime",
+		"display_name": "Tar Slime",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/tar_slime",
+		"tags": []
+	},
+	"fossil:therizinosaurus": {
+		"id": "fossil:therizinosaurus",
+		"display_name": "Therizinosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/therizinosaurus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:thrown_bird_egg": {
+		"id": "fossil:thrown_bird_egg",
+		"display_name": "Bird Egg",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/thrown_bird_egg",
+		"tags": []
+	},
+	"fossil:tiktaalik": {
+		"id": "fossil:tiktaalik",
+		"display_name": "Tiktaalik",
+		"classification": "WATER_CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/tiktaalik",
+		"tags": [
+			"prehistoricfauna:fifteen_hunger_animals"
+		]
+	},
+	"fossil:titanis": {
+		"id": "fossil:titanis",
+		"display_name": "Titanis",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/titanis",
+		"tags": [
+			"prehistoricfauna:thirty_hunger_animals"
+		]
+	},
+	"fossil:toy_ball": {
+		"id": "fossil:toy_ball",
+		"display_name": "Ball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/toy_ball",
+		"tags": []
+	},
+	"fossil:toy_scratching_post": {
+		"id": "fossil:toy_scratching_post",
+		"display_name": "Scratching Post",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/toy_scratching_post",
+		"tags": []
+	},
+	"fossil:toy_tethered_log": {
+		"id": "fossil:toy_tethered_log",
+		"display_name": "Tethered Log",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "fossil:entities/toy_tethered_log",
+		"tags": []
+	},
+	"fossil:triceratops": {
+		"id": "fossil:triceratops",
+		"display_name": "Triceratops",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/triceratops",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:tyrannosaurus": {
+		"id": "fossil:tyrannosaurus",
+		"display_name": "Tyrannosaurus",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/tyrannosaurus",
+		"tags": [
+			"prehistoricfauna:sixy_hunger_animals"
+		]
+	},
+	"fossil:velociraptor": {
+		"id": "fossil:velociraptor",
+		"display_name": "Velociraptor",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/velociraptor",
+		"tags": [
+			"prehistoricfauna:fifteen_hunger_animals"
+		]
+	},
+	"fossil:walliserops": {
+		"id": "fossil:walliserops",
+		"display_name": "Walliserops",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "fossil:entities/walliserops",
+		"tags": [
+			"prehistoricfauna:six_hunger_animals"
+		]
+	}
+}

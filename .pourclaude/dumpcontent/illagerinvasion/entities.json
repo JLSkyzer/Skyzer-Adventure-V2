@@ -1,0 +1,171 @@
+{
+	"illagerinvasion:alchemist": {
+		"id": "illagerinvasion:alchemist",
+		"display_name": "Alchemist",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.38,
+		"loot_table": "illagerinvasion:entities/alchemist",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:archivist": {
+		"id": "illagerinvasion:archivist",
+		"display_name": "Archivist",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.36,
+		"loot_table": "illagerinvasion:entities/archivist",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:basher": {
+		"id": "illagerinvasion:basher",
+		"display_name": "Basher",
+		"classification": "MONSTER",
+		"base_health": 32.0,
+		"base_speed": 0.31,
+		"loot_table": "illagerinvasion:entities/basher",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:firecaller": {
+		"id": "illagerinvasion:firecaller",
+		"display_name": "Firecaller",
+		"classification": "MONSTER",
+		"base_health": 32.0,
+		"base_speed": 0.38,
+		"loot_table": "illagerinvasion:entities/firecaller",
+		"tags": []
+	},
+	"illagerinvasion:flying_magma": {
+		"id": "illagerinvasion:flying_magma",
+		"display_name": "entity.illagerinvasion.flying_magma",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "illagerinvasion:entities/flying_magma",
+		"tags": []
+	},
+	"illagerinvasion:hatchet": {
+		"id": "illagerinvasion:hatchet",
+		"display_name": "entity.illagerinvasion.hatchet",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "illagerinvasion:entities/hatchet",
+		"tags": []
+	},
+	"illagerinvasion:inquisitor": {
+		"id": "illagerinvasion:inquisitor",
+		"display_name": "Inquisitor",
+		"classification": "MONSTER",
+		"base_health": 80.0,
+		"base_speed": 0.33,
+		"loot_table": "illagerinvasion:entities/inquisitor",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:invoker": {
+		"id": "illagerinvasion:invoker",
+		"display_name": "Invoker",
+		"classification": "MONSTER",
+		"base_health": 250.0,
+		"base_speed": 0.36,
+		"loot_table": "illagerinvasion:entities/invoker",
+		"tags": [
+			"minecraft:fall_damage_immune"
+		]
+	},
+	"illagerinvasion:invoker_fangs": {
+		"id": "illagerinvasion:invoker_fangs",
+		"display_name": "entity.illagerinvasion.invoker_fangs",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "illagerinvasion:entities/invoker_fangs",
+		"tags": []
+	},
+	"illagerinvasion:marauder": {
+		"id": "illagerinvasion:marauder",
+		"display_name": "Marauder",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.3,
+		"loot_table": "illagerinvasion:entities/marauder",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:necromancer": {
+		"id": "illagerinvasion:necromancer",
+		"display_name": "Necromancer",
+		"classification": "MONSTER",
+		"base_health": 32.0,
+		"base_speed": 0.38,
+		"loot_table": "illagerinvasion:entities/necromancer",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:provoker": {
+		"id": "illagerinvasion:provoker",
+		"display_name": "Provoker",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.38,
+		"loot_table": "illagerinvasion:entities/provoker",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:skull_bolt": {
+		"id": "illagerinvasion:skull_bolt",
+		"display_name": "entity.illagerinvasion.skull_bolt",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "illagerinvasion:entities/skull_bolt",
+		"tags": []
+	},
+	"illagerinvasion:sorcerer": {
+		"id": "illagerinvasion:sorcerer",
+		"display_name": "Sorcerer",
+		"classification": "MONSTER",
+		"base_health": 32.0,
+		"base_speed": 0.38,
+		"loot_table": "illagerinvasion:entities/sorcerer",
+		"tags": [
+			"numismatic-overhaul:the_bourgeoisie",
+			"minecraft:raiders",
+			"tombstone:increase_alignment"
+		]
+	},
+	"illagerinvasion:surrendered": {
+		"id": "illagerinvasion:surrendered",
+		"display_name": "Surrendered",
+		"classification": "MONSTER",
+		"base_health": 14.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "illagerinvasion:entities/surrendered",
+		"tags": []
+	}
+}

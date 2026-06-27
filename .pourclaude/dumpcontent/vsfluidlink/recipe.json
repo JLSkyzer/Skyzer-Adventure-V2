@@ -1,0 +1,306 @@
+{
+	"vsfluidlink:item_magnet_hose_connector": {
+		"id": "vsfluidlink:item_magnet_hose_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:item_magnet_hose_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "vsfluidlink:item_hose_connector"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"vsfluidlink:chain_connector": {
+		"id": "vsfluidlink:chain_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:chain_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "minecraft:chain"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "minecraft:chain"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "minecraft:chain"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "minecraft:chain"
+			},
+			{
+				"item": "create:brass_casing"
+			}
+		]
+	},
+	"vsfluidlink:hose_connector": {
+		"id": "vsfluidlink:hose_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:hose_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:hose_pulley"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			}
+		]
+	},
+	"vsfluidlink:magnet_chain_connector": {
+		"id": "vsfluidlink:magnet_chain_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:magnet_chain_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "vsfluidlink:chain_connector"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"vsfluidlink:magnet_hose_connector": {
+		"id": "vsfluidlink:magnet_hose_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:magnet_hose_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "vsfluidlink:hose_connector"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	},
+	"vsfluidlink:electric_wire_connector": {
+		"id": "vsfluidlink:electric_wire_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:electric_wire_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"item": "vsfluidlink:hose_connector"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/gold"
+			},
+			{
+				"tag": "forge:plates/gold"
+			}
+		]
+	},
+	"vsfluidlink:item_hose_connector": {
+		"id": "vsfluidlink:item_hose_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:item_hose_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "create:encased_fan"
+			},
+			{
+				"item": "create:encased_fan"
+			},
+			{
+				"item": "create:encased_fan"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "vsfluidlink:hose_connector"
+			},
+			{
+				"item": "create:shaft"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			},
+			{
+				"item": "create:brass_casing"
+			}
+		]
+	},
+	"vsfluidlink:electric_magnet_wire_connector": {
+		"id": "vsfluidlink:electric_magnet_wire_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "vsfluidlink:electric_magnet_wire_connector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"item": "vsfluidlink:electric_wire_connector"
+			},
+			{
+				"item": "minecraft:redstone"
+			},
+			{
+				"tag": "forge:plates/copper"
+			},
+			{
+				"item": "create:andesite_alloy"
+			},
+			{
+				"tag": "forge:plates/copper"
+			}
+		]
+	}
+}

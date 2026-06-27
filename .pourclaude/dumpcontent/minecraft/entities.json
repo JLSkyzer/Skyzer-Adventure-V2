@@ -1,0 +1,2072 @@
+{
+	"minecraft:allay": {
+		"id": "minecraft:allay",
+		"display_name": "Allay",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.10000000149011612,
+		"loot_table": "minecraft:entities/allay",
+		"tags": [
+			"supplementaries:cage_catchable",
+			"stellarity:entity_awareness_checks",
+			"megasarms:bleeding_blacklist",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"minecraft:fall_damage_immune",
+			"tombstone:decrease_alignment",
+			"supplementaries:jar_catchable",
+			"stellarity:passive",
+			"forge:spirit",
+			"ad_astra:can_survive_in_space"
+		]
+	},
+	"minecraft:area_effect_cloud": {
+		"id": "minecraft:area_effect_cloud",
+		"display_name": "Area Effect Cloud",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/area_effect_cloud",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"minecraft:armor_stand": {
+		"id": "minecraft:armor_stand",
+		"display_name": "Armor Stand",
+		"classification": "MISC",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/armor_stand",
+		"tags": [
+			"supplementaries:rotatable",
+			"stellarity:invalid_targets_with_player",
+			"ad_astra:can_survive_in_space",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:arrow": {
+		"id": "minecraft:arrow",
+		"display_name": "Arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/arrow",
+		"tags": [
+			"stellarity:ammo",
+			"stellarity:entity_awareness_checks",
+			"minecraft:arrows",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:axolotl": {
+		"id": "minecraft:axolotl",
+		"display_name": "Axolotl",
+		"classification": "AXOLOTLS",
+		"base_health": 14.0,
+		"base_speed": 1.0,
+		"loot_table": "minecraft:entities/axolotl",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive",
+			"fossil:livestock",
+			"botania:cocoon/rare_aquatic"
+		]
+	},
+	"minecraft:bat": {
+		"id": "minecraft:bat",
+		"display_name": "Bat",
+		"classification": "AMBIENT",
+		"base_health": 6.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/bat",
+		"tags": [
+			"fossil:mammal",
+			"supplementaries:cage_catchable",
+			"minecraft:fall_damage_immune",
+			"supplementaries:urn_spawn",
+			"scalinghealth:blight_exempt",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:bee": {
+		"id": "minecraft:bee",
+		"display_name": "Bee",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/bee",
+		"tags": [
+			"supplementaries:jar_catchable",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"supplementaries:cage_catchable",
+			"stellarity:arthropods",
+			"minecraft:fall_damage_immune",
+			"minecraft:beehive_inhabitors"
+		]
+	},
+	"minecraft:blaze": {
+		"id": "minecraft:blaze",
+		"display_name": "Blaze",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/blaze",
+		"tags": [
+			"stellarity:hostile",
+			"stellarity:stat_buff",
+			"create:blaze_burner_capturable",
+			"ad_astra:lives_without_oxygen",
+			"ad_astra:can_survive_extreme_heat",
+			"megasarms:bleeding_blacklist",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"ad_astra:can_survive_in_acid_rain",
+			"stellarity:entity_awareness_checks",
+			"forge:spirit",
+			"minecraft:fall_damage_immune",
+			"stellarity:nether",
+			"minecraft:freeze_hurts_extra_types"
+		]
+	},
+	"minecraft:block_display": {
+		"id": "minecraft:block_display",
+		"display_name": "Block Display",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/block_display",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:boat": {
+		"id": "minecraft:boat",
+		"display_name": "Boat",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/boat",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"tacz:interact_key/whitelist"
+		]
+	},
+	"minecraft:camel": {
+		"id": "minecraft:camel",
+		"display_name": "Camel",
+		"classification": "CREATURE",
+		"base_health": 32.0,
+		"base_speed": 0.09000000357627869,
+		"loot_table": "minecraft:entities/camel",
+		"tags": [
+			"tacz:interact_key/whitelist",
+			"fossil:mammal",
+			"supplementaries:flute_pet",
+			"botania:cocoon/rare",
+			"minecraft:dismounts_underwater"
+		]
+	},
+	"minecraft:cat": {
+		"id": "minecraft:cat",
+		"display_name": "Cat",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/cat",
+		"tags": [
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:passive_land_animals",
+			"supplementaries:cage_catchable",
+			"minecraft:fall_damage_immune",
+			"alexsmobs:crimson_mosquito_targets",
+			"botania:cocoon/rare",
+			"stellarity:passive",
+			"domesticationinnovation:petstore_cage_0",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets",
+			"scalinghealth:blight_exempt",
+			"fossil:mammal",
+			"alexsmobs:anaconda_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"minecraft:cave_spider": {
+		"id": "minecraft:cave_spider",
+		"display_name": "Cave Spider",
+		"classification": "MONSTER",
+		"base_health": 12.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/cave_spider",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:arthropods",
+			"stellarity:hostile",
+			"alexsmobs:warped_toad_targets"
+		]
+	},
+	"minecraft:chest_boat": {
+		"id": "minecraft:chest_boat",
+		"display_name": "Boat with Chest",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/chest_boat",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"tacz:interact_key/whitelist"
+		]
+	},
+	"minecraft:chest_minecart": {
+		"id": "minecraft:chest_minecart",
+		"display_name": "Minecart with Chest",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/chest_minecart",
+		"tags": [
+			"quark:affected_by_magnets",
+			"stellarity:invalid_targets_with_player",
+			"tacz:interact_key/whitelist",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:chicken": {
+		"id": "minecraft:chicken",
+		"display_name": "Chicken",
+		"classification": "CREATURE",
+		"base_health": 4.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/chicken",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"fossil:livestock",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"botania:cocoon/common",
+			"stellarity:passive",
+			"supplementaries:eats_fodder",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"minecraft:dismounts_underwater",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:passive_land_animals",
+			"minecraft:fall_damage_immune",
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:cage_catchable",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:snow_leopard_targets"
+		]
+	},
+	"minecraft:cod": {
+		"id": "minecraft:cod",
+		"display_name": "Cod",
+		"classification": "WATER_AMBIENT",
+		"base_health": 3.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/cod",
+		"tags": [
+			"minecraft:axolotl_hunt_targets",
+			"botania:cocoon/common_aquatic",
+			"scalinghealth:blight_exempt",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:giant_squid_targets",
+			"alexsmobs:caiman_targets",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:command_block_minecart": {
+		"id": "minecraft:command_block_minecart",
+		"display_name": "Minecart with Command Block",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/command_block_minecart",
+		"tags": [
+			"botania:shaded_mesa_blacklist",
+			"quark:affected_by_magnets",
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:cow": {
+		"id": "minecraft:cow",
+		"display_name": "Cow",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/cow",
+		"tags": [
+			"fossil:mammal",
+			"fossil:livestock",
+			"alexsmobs:passive_land_animals",
+			"supplementaries:eats_fodder",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:snow_leopard_targets",
+			"botania:drum/milkable",
+			"alexsmobs:komodo_dragon_targets",
+			"stellarity:passive",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"botania:cocoon/common",
+			"alexsmobs:tiger_targets",
+			"supplementaries:cage_baby_catchable",
+			"alexsmobs:crocodile_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:froststalker_targets"
+		]
+	},
+	"minecraft:creeper": {
+		"id": "minecraft:creeper",
+		"display_name": "Creeper",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/creeper",
+		"tags": [
+			"stellarity:hostile",
+			"blocksyouneed_luna:creepers",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"alexsmobs:bunfungus_ignore_aoe_attacks",
+			"artifacts:creepers"
+		]
+	},
+	"minecraft:dolphin": {
+		"id": "minecraft:dolphin",
+		"display_name": "Dolphin",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 1.2000000476837158,
+		"loot_table": "minecraft:entities/dolphin",
+		"tags": [
+			"alexsmobs:mimic_octopus_fears",
+			"alexsmobs:anaconda_targets",
+			"fossil:mammal",
+			"botania:cocoon/rare_aquatic"
+		]
+	},
+	"minecraft:donkey": {
+		"id": "minecraft:donkey",
+		"display_name": "Donkey",
+		"classification": "CREATURE",
+		"base_health": 53.0,
+		"base_speed": 0.17499999701976776,
+		"loot_table": "minecraft:entities/donkey",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"alexsmobs:snow_leopard_targets",
+			"supplementaries:flute_pet",
+			"alexsmobs:passive_land_animals",
+			"fossil:mammal",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive",
+			"botania:cocoon/rare",
+			"alexsmobs:crimson_mosquito_targets",
+			"minecraft:dismounts_underwater",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"fossil:livestock",
+			"alexsmobs:komodo_dragon_targets"
+		]
+	},
+	"minecraft:dragon_fireball": {
+		"id": "minecraft:dragon_fireball",
+		"display_name": "Dragon Fireball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/dragon_fireball",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:drowned": {
+		"id": "minecraft:drowned",
+		"display_name": "Drowned",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/drowned",
+		"tags": [
+			"stellarity:undead",
+			"alexsmobs:fly_hurt_targets",
+			"minecraft:axolotl_always_hostiles",
+			"stellarity:zombies",
+			"alexsmobs:sunbird_scorch_targets",
+			"alexsmobs:orca_targets",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"stellarity:hostile",
+			"biomeswevegone:attacks_pumpkin_warden",
+			"alexsmobs:mimic_octopus_fears"
+		]
+	},
+	"minecraft:egg": {
+		"id": "minecraft:egg",
+		"display_name": "Thrown Egg",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/egg",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:elder_guardian": {
+		"id": "minecraft:elder_guardian",
+		"display_name": "Elder Guardian",
+		"classification": "MONSTER",
+		"base_health": 80.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/elder_guardian",
+		"tags": [
+			"stellarity:hostile",
+			"alexsmobs:mantis_shrimp_targets",
+			"stellarity:frigid_harvester/gives_huge_boost",
+			"minecraft:axolotl_always_hostiles",
+			"alexsmobs:orca_targets"
+		]
+	},
+	"minecraft:end_crystal": {
+		"id": "minecraft:end_crystal",
+		"display_name": "End Crystal",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/end_crystal",
+		"tags": [
+			"botania:shaded_mesa_blacklist",
+			"stellarity:invalid_targets_with_player",
+			"alexsmobs:void_portal_ignores",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:ender_dragon": {
+		"id": "minecraft:ender_dragon",
+		"display_name": "Ender Dragon",
+		"classification": "MONSTER",
+		"base_health": 200.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/ender_dragon",
+		"tags": [
+			"mob_grinding_utils:no_swab",
+			"forge:bosses",
+			"stellarity:boss",
+			"ad_astra:can_survive_in_space",
+			"alexsmobs:void_portal_ignores",
+			"stellarity:invalid_targets",
+			"botania:shaded_mesa_blacklist",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:ender_pearl": {
+		"id": "minecraft:ender_pearl",
+		"display_name": "Thrown Ender Pearl",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/ender_pearl",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:enderman": {
+		"id": "minecraft:enderman",
+		"display_name": "Enderman",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/enderman",
+		"tags": [
+			"stellarity:hostile",
+			"stellarity:entity_awareness_checks",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"ftbchunks:entity_mob_griefing_blacklist",
+			"stellarity:stat_buff",
+			"tacz:use_magic_damage_on"
+		]
+	},
+	"minecraft:endermite": {
+		"id": "minecraft:endermite",
+		"display_name": "Endermite",
+		"classification": "MONSTER",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/endermite",
+		"tags": [
+			"stellarity:arthropods",
+			"supplementaries:tickable_when_captured",
+			"supplementaries:cage_catchable",
+			"minecraft:powder_snow_walkable_mobs"
+		]
+	},
+	"minecraft:evoker": {
+		"id": "minecraft:evoker",
+		"display_name": "Evoker",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.5,
+		"loot_table": "minecraft:entities/evoker",
+		"tags": [
+			"biomeswevegone:attacks_pumpkin_warden",
+			"minecraft:raiders",
+			"tombstone:increase_alignment",
+			"stellarity:frigid_harvester/gives_large_boost",
+			"stellarity:illagers",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:evoker_fangs": {
+		"id": "minecraft:evoker_fangs",
+		"display_name": "Evoker Fangs",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/evoker_fangs",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"minecraft:experience_bottle": {
+		"id": "minecraft:experience_bottle",
+		"display_name": "Thrown Bottle o' Enchanting",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/experience_bottle",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:experience_orb": {
+		"id": "minecraft:experience_orb",
+		"display_name": "Experience Orb",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/experience_orb",
+		"tags": [
+			"stellarity:invalid_targets",
+			"botania:key_immune",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:eye_of_ender": {
+		"id": "minecraft:eye_of_ender",
+		"display_name": "Eye of Ender",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/eye_of_ender",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:falling_block": {
+		"id": "minecraft:falling_block",
+		"display_name": "Falling Block",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/falling_block",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:fireball": {
+		"id": "minecraft:fireball",
+		"display_name": "Fireball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/fireball",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:firework_rocket": {
+		"id": "minecraft:firework_rocket",
+		"display_name": "Firework Rocket",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/firework_rocket",
+		"tags": [
+			"stellarity:entity_awareness_checks",
+			"stellarity:ammo",
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:fishing_bobber": {
+		"id": "minecraft:fishing_bobber",
+		"display_name": "Fishing Bobber",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/fishing_bobber",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:fox": {
+		"id": "minecraft:fox",
+		"display_name": "Fox",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/fox",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"supplementaries:cage_catchable",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:crimson_mosquito_targets",
+			"fossil:mammal",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:tiger_targets",
+			"botania:cocoon/rare",
+			"alexsmobs:froststalker_targets",
+			"supplementaries:flute_pet",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"minecraft:frog": {
+		"id": "minecraft:frog",
+		"display_name": "Frog",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 1.0,
+		"loot_table": "minecraft:entities/frog",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:froststalker_targets",
+			"supplementaries:cage_catchable",
+			"botania:cocoon/common_aquatic",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:crocodile_targets",
+			"supplementaries:jar_catchable",
+			"megasarms:bleeding_whitelist",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:furnace_minecart": {
+		"id": "minecraft:furnace_minecart",
+		"display_name": "Minecart with Furnace",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/furnace_minecart",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"quark:affected_by_magnets"
+		]
+	},
+	"minecraft:ghast": {
+		"id": "minecraft:ghast",
+		"display_name": "Ghast",
+		"classification": "MONSTER",
+		"base_health": 10.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/ghast",
+		"tags": [
+			"forge:spirit",
+			"stellarity:hostile",
+			"minecraft:fall_damage_immune",
+			"stellarity:frigid_harvester/gives_large_boost",
+			"stellarity:nether"
+		]
+	},
+	"minecraft:giant": {
+		"id": "minecraft:giant",
+		"display_name": "Giant",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.5,
+		"loot_table": "minecraft:entities/giant",
+		"tags": [
+			"stellarity:frigid_harvester/gives_huge_boost",
+			"stellarity:undead",
+			"stellarity:zombies",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:glow_item_frame": {
+		"id": "minecraft:glow_item_frame",
+		"display_name": "Glow Item Frame",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/glow_item_frame",
+		"tags": [
+			"botania:shaded_mesa_blacklist",
+			"stellarity:invalid_targets_with_player",
+			"tacz:interact_key/whitelist",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:glow_squid": {
+		"id": "minecraft:glow_squid",
+		"display_name": "Glow Squid",
+		"classification": "UNDERGROUND_WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/glow_squid",
+		"tags": [
+			"botania:cocoon/rare_aquatic",
+			"alexsmobs:cachalot_whale_targets",
+			"minecraft:axolotl_hunt_targets"
+		]
+	},
+	"minecraft:goat": {
+		"id": "minecraft:goat",
+		"display_name": "Goat",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/goat",
+		"tags": [
+			"fossil:livestock",
+			"alexsmobs:froststalker_targets",
+			"fossil:mammal",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:snow_leopard_targets",
+			"botania:cocoon/rare",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"supplementaries:cage_baby_catchable",
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:eats_fodder",
+			"botania:drum/milkable",
+			"alexsmobs:anaconda_targets"
+		]
+	},
+	"minecraft:guardian": {
+		"id": "minecraft:guardian",
+		"display_name": "Guardian",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.5,
+		"loot_table": "minecraft:entities/guardian",
+		"tags": [
+			"stellarity:hostile",
+			"alexsmobs:mantis_shrimp_targets",
+			"minecraft:axolotl_always_hostiles",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:orca_targets"
+		]
+	},
+	"minecraft:hoglin": {
+		"id": "minecraft:hoglin",
+		"display_name": "Hoglin",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/hoglin",
+		"tags": [
+			"stellarity:hostile",
+			"stellarity:entity_awareness_checks",
+			"fossil:mammal",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"stellarity:nether",
+			"stellarity:stat_buff"
+		]
+	},
+	"minecraft:hopper_minecart": {
+		"id": "minecraft:hopper_minecart",
+		"display_name": "Minecart with Hopper",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/hopper_minecart",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"quark:affected_by_magnets"
+		]
+	},
+	"minecraft:horse": {
+		"id": "minecraft:horse",
+		"display_name": "Horse",
+		"classification": "CREATURE",
+		"base_health": 53.0,
+		"base_speed": 0.22499999403953552,
+		"loot_table": "minecraft:entities/horse",
+		"tags": [
+			"fossil:mammal",
+			"fossil:livestock",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:snow_leopard_targets",
+			"supplementaries:flute_pet",
+			"botania:cocoon/rare",
+			"minecraft:dismounts_underwater",
+			"stellarity:passive",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:tiger_targets",
+			"tacz:interact_key/whitelist",
+			"alexsmobs:crocodile_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:froststalker_targets"
+		]
+	},
+	"minecraft:husk": {
+		"id": "minecraft:husk",
+		"display_name": "Husk",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/husk",
+		"tags": [
+			"alexsmobs:fly_hurt_targets",
+			"stellarity:undead",
+			"stellarity:zombies",
+			"stellarity:hostile",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"biomeswevegone:attacks_pumpkin_warden",
+			"alexsmobs:sunbird_scorch_targets",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"minecraft:illusioner": {
+		"id": "minecraft:illusioner",
+		"display_name": "Illusioner",
+		"classification": "MONSTER",
+		"base_health": 32.0,
+		"base_speed": 0.5,
+		"loot_table": "minecraft:entities/illusioner",
+		"tags": [
+			"biomeswevegone:attacks_pumpkin_warden",
+			"minecraft:raiders",
+			"tombstone:increase_alignment",
+			"stellarity:frigid_harvester/gives_large_boost",
+			"stellarity:illagers",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:interaction": {
+		"id": "minecraft:interaction",
+		"display_name": "Interaction",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/interaction",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"tacz:interact_key/whitelist"
+		]
+	},
+	"minecraft:iron_golem": {
+		"id": "minecraft:iron_golem",
+		"display_name": "Iron Golem",
+		"classification": "MISC",
+		"base_health": 100.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/iron_golem",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"supplementaries:ash_blacklist",
+			"ad_astra:can_survive_in_space",
+			"minecraft:fall_damage_immune",
+			"immersiveengineering:shaderbag/blacklist",
+			"quark:affected_by_magnets"
+		]
+	},
+	"minecraft:item": {
+		"id": "minecraft:item",
+		"display_name": "Item",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/item",
+		"tags": [
+			"botania:key_immune",
+			"quark:affected_by_magnets",
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:item_display": {
+		"id": "minecraft:item_display",
+		"display_name": "Item Display",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/item_display",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:item_frame": {
+		"id": "minecraft:item_frame",
+		"display_name": "Item Frame",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/item_frame",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"tacz:interact_key/whitelist",
+			"botania:key_immune",
+			"botania:shaded_mesa_blacklist",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:leash_knot": {
+		"id": "minecraft:leash_knot",
+		"display_name": "Leash Knot",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/leash_knot",
+		"tags": [
+			"botania:shaded_mesa_blacklist",
+			"stellarity:invalid_targets_with_player",
+			"ad_astra:ignores_air_vortex",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:lightning_bolt": {
+		"id": "minecraft:lightning_bolt",
+		"display_name": "Lightning Bolt",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/lightning_bolt",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:llama": {
+		"id": "minecraft:llama",
+		"display_name": "Llama",
+		"classification": "CREATURE",
+		"base_health": 53.0,
+		"base_speed": 0.17499999701976776,
+		"loot_table": "minecraft:entities/llama",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"fossil:livestock",
+			"minecraft:dismounts_underwater",
+			"alexsmobs:passive_land_animals",
+			"fossil:mammal",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:snow_leopard_targets",
+			"botania:cocoon/rare",
+			"alexsmobs:froststalker_targets",
+			"supplementaries:flute_pet",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"minecraft:llama_spit": {
+		"id": "minecraft:llama_spit",
+		"display_name": "Llama Spit",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/llama_spit",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:magma_cube": {
+		"id": "minecraft:magma_cube",
+		"display_name": "Magma Cube",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/magma_cube",
+		"tags": [
+			"minecraft:frog_food",
+			"supplementaries:ash_blacklist",
+			"stellarity:hostile",
+			"ad_astra:lives_without_oxygen",
+			"supplementaries:cage_catchable",
+			"ad_astra:can_survive_extreme_heat",
+			"megasarms:bleeding_blacklist",
+			"ad_astra:can_survive_in_acid_rain",
+			"supplementaries:jar_catchable",
+			"minecraft:fall_damage_immune",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:nether",
+			"minecraft:freeze_hurts_extra_types"
+		]
+	},
+	"minecraft:marker": {
+		"id": "minecraft:marker",
+		"display_name": "Marker",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/marker",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"botania:shaded_mesa_blacklist"
+		]
+	},
+	"minecraft:minecart": {
+		"id": "minecraft:minecart",
+		"display_name": "Minecart",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/minecart",
+		"tags": [
+			"quark:affected_by_magnets",
+			"stellarity:invalid_targets_with_player",
+			"tacz:interact_key/whitelist",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:mooshroom": {
+		"id": "minecraft:mooshroom",
+		"display_name": "Mooshroom",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/mooshroom",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:froststalker_targets",
+			"fossil:mammal",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"botania:drum/no_shearing",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:crimson_mosquito_targets",
+			"supplementaries:eats_fodder",
+			"stellarity:passive",
+			"botania:drum/milkable"
+		]
+	},
+	"minecraft:mule": {
+		"id": "minecraft:mule",
+		"display_name": "Mule",
+		"classification": "CREATURE",
+		"base_health": 53.0,
+		"base_speed": 0.17499999701976776,
+		"loot_table": "minecraft:entities/mule",
+		"tags": [
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:snow_leopard_targets",
+			"tacz:interact_key/whitelist",
+			"alexsmobs:crimson_mosquito_targets",
+			"minecraft:dismounts_underwater",
+			"stellarity:passive",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets",
+			"fossil:livestock",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:crocodile_targets",
+			"supplementaries:flute_pet"
+		]
+	},
+	"minecraft:ocelot": {
+		"id": "minecraft:ocelot",
+		"display_name": "Ocelot",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/ocelot",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:froststalker_targets",
+			"fossil:mammal",
+			"supplementaries:cage_catchable",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:crocodile_targets",
+			"botania:cocoon/rare",
+			"minecraft:fall_damage_immune",
+			"alexsmobs:tiger_targets",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:painting": {
+		"id": "minecraft:painting",
+		"display_name": "Painting",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/painting",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"botania:key_immune",
+			"botania:shaded_mesa_blacklist",
+			"mobcatcher:blacklisted",
+			"stellarity:invalid_targets"
+		]
+	},
+	"minecraft:panda": {
+		"id": "minecraft:panda",
+		"display_name": "Panda",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.15000000596046448,
+		"loot_table": "minecraft:entities/panda",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"botania:cocoon/rare",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:passive_land_animals",
+			"stellarity:passive",
+			"fossil:livestock",
+			"fossil:mammal",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"minecraft:parrot": {
+		"id": "minecraft:parrot",
+		"display_name": "Parrot",
+		"classification": "CREATURE",
+		"base_health": 6.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/parrot",
+		"tags": [
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:snow_leopard_targets",
+			"minecraft:fall_damage_immune",
+			"alexsmobs:crimson_mosquito_targets",
+			"botania:cocoon/rare",
+			"supplementaries:cage_catchable",
+			"stellarity:passive",
+			"alexsmobs:caiman_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"minecraft:phantom": {
+		"id": "minecraft:phantom",
+		"display_name": "Phantom",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/phantom",
+		"tags": [
+			"alexsmobs:sunbird_scorch_targets",
+			"minecraft:fall_damage_immune",
+			"stellarity:stat_buff",
+			"stellarity:undead",
+			"stellarity:hostile",
+			"forge:spirit",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"stellarity:entity_awareness_checks",
+			"tombstone:increase_alignment"
+		]
+	},
+	"minecraft:pig": {
+		"id": "minecraft:pig",
+		"display_name": "Pig",
+		"classification": "CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/pig",
+		"tags": [
+			"fossil:mammal",
+			"fossil:livestock",
+			"alexsmobs:passive_land_animals",
+			"supplementaries:eats_fodder",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"minecraft:dismounts_underwater",
+			"stellarity:passive",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"botania:cocoon/common",
+			"alexsmobs:tiger_targets",
+			"supplementaries:cage_baby_catchable",
+			"alexsmobs:crocodile_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:froststalker_targets"
+		]
+	},
+	"minecraft:piglin": {
+		"id": "minecraft:piglin",
+		"display_name": "Piglin",
+		"classification": "MONSTER",
+		"base_health": 16.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "minecraft:entities/piglin",
+		"tags": [
+			"stellarity:frigid_harvester/gives_small_boost",
+			"stellarity:hostile",
+			"stellarity:nether"
+		]
+	},
+	"minecraft:piglin_brute": {
+		"id": "minecraft:piglin_brute",
+		"display_name": "Piglin Brute",
+		"classification": "MONSTER",
+		"base_health": 50.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "minecraft:entities/piglin_brute",
+		"tags": [
+			"stellarity:frigid_harvester/gives_large_boost",
+			"stellarity:hostile",
+			"stellarity:nether"
+		]
+	},
+	"minecraft:pillager": {
+		"id": "minecraft:pillager",
+		"display_name": "Pillager",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "minecraft:entities/pillager",
+		"tags": [
+			"biomeswevegone:attacks_pumpkin_warden",
+			"minecraft:raiders",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"tombstone:increase_alignment",
+			"stellarity:illagers",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:player": {
+		"id": "minecraft:player",
+		"display_name": "Player",
+		"classification": "MISC",
+		"base_health": 20.0,
+		"base_speed": 0.10000000149011612,
+		"loot_table": "minecraft:entities/player",
+		"tags": [
+			"alexsmobs:skunk_fears",
+			"stellarity:invalid_targets_with_player",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"alexsmobs:fly_annoy_targets"
+		]
+	},
+	"minecraft:polar_bear": {
+		"id": "minecraft:polar_bear",
+		"display_name": "Polar Bear",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/polar_bear",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"fossil:mammal",
+			"alexsmobs:orca_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:skunk_fears",
+			"alexsmobs:scatters_crows",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:neutral_land_animals",
+			"ad_astra:can_survive_extreme_cold"
+		]
+	},
+	"minecraft:potion": {
+		"id": "minecraft:potion",
+		"display_name": "Potion",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/potion",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:pufferfish": {
+		"id": "minecraft:pufferfish",
+		"display_name": "Pufferfish",
+		"classification": "WATER_AMBIENT",
+		"base_health": 3.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/pufferfish",
+		"tags": [
+			"botania:cocoon/common_aquatic",
+			"minecraft:axolotl_hunt_targets"
+		]
+	},
+	"minecraft:rabbit": {
+		"id": "minecraft:rabbit",
+		"display_name": "Rabbit",
+		"classification": "CREATURE",
+		"base_health": 3.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/rabbit",
+		"tags": [
+			"alexsmobs:caiman_targets",
+			"stellarity:passive",
+			"fossil:livestock",
+			"fossil:mammal",
+			"supplementaries:cage_catchable",
+			"alexsmobs:tiger_targets",
+			"domesticationinnovation:petstore_cage_0",
+			"alexsmobs:crimson_mosquito_targets",
+			"blocksyouneed_luna:rabbits",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:bald_eagle_targets",
+			"supplementaries:jar_baby_catchable",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:anaconda_targets",
+			"minecraft:powder_snow_walkable_mobs",
+			"alexsmobs:froststalker_targets",
+			"scalinghealth:blight_exempt",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"botania:cocoon/common"
+		]
+	},
+	"minecraft:ravager": {
+		"id": "minecraft:ravager",
+		"display_name": "Ravager",
+		"classification": "MONSTER",
+		"base_health": 100.0,
+		"base_speed": 0.3,
+		"loot_table": "minecraft:entities/ravager",
+		"tags": [
+			"stellarity:hostile",
+			"minecraft:raiders",
+			"stellarity:frigid_harvester/gives_large_boost",
+			"stellarity:illagers",
+			"tombstone:increase_alignment",
+			"biomeswevegone:attacks_pumpkin_warden",
+			"minecraft:dismounts_underwater"
+		]
+	},
+	"minecraft:salmon": {
+		"id": "minecraft:salmon",
+		"display_name": "Salmon",
+		"classification": "WATER_AMBIENT",
+		"base_health": 3.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/salmon",
+		"tags": [
+			"alexsmobs:bald_eagle_targets",
+			"scalinghealth:blight_exempt",
+			"minecraft:axolotl_hunt_targets",
+			"alexsmobs:giant_squid_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive",
+			"botania:cocoon/common_aquatic",
+			"alexsmobs:caiman_targets"
+		]
+	},
+	"minecraft:sheep": {
+		"id": "minecraft:sheep",
+		"display_name": "Sheep",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/sheep",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"alexsmobs:snow_leopard_targets",
+			"botania:cocoon/common",
+			"alexsmobs:passive_land_animals",
+			"fossil:mammal",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive",
+			"supplementaries:eats_fodder",
+			"alexsmobs:crimson_mosquito_targets",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"supplementaries:cage_baby_catchable",
+			"fossil:livestock",
+			"alexsmobs:komodo_dragon_targets"
+		]
+	},
+	"minecraft:shulker": {
+		"id": "minecraft:shulker",
+		"display_name": "Shulker",
+		"classification": "MONSTER",
+		"base_health": 30.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/shulker",
+		"tags": [
+			"alexsmobs:mantis_shrimp_targets",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"minecraft:fall_damage_immune",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:shulker_bullet": {
+		"id": "minecraft:shulker_bullet",
+		"display_name": "Shulker Bullet",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/shulker_bullet",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:silverfish": {
+		"id": "minecraft:silverfish",
+		"display_name": "Silverfish",
+		"classification": "MONSTER",
+		"base_health": 8.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/silverfish",
+		"tags": [
+			"minecraft:powder_snow_walkable_mobs",
+			"stellarity:hostile",
+			"supplementaries:urn_spawn",
+			"alexsmobs:warped_toad_targets",
+			"stellarity:stat_buff",
+			"stellarity:arthropods",
+			"stellarity:entity_awareness_checks"
+		]
+	},
+	"minecraft:skeleton": {
+		"id": "minecraft:skeleton",
+		"display_name": "Skeleton",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/skeleton",
+		"tags": [
+			"alexsmobs:sunbird_scorch_targets",
+			"stellarity:stat_buff",
+			"stellarity:undead",
+			"minecraft:skeletons",
+			"stellarity:skeletons",
+			"stellarity:hostile",
+			"stellarity:entity_awareness_checks",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"minecraft:skeleton_horse": {
+		"id": "minecraft:skeleton_horse",
+		"display_name": "Skeleton Horse",
+		"classification": "CREATURE",
+		"base_health": 15.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/skeleton_horse",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"supplementaries:flute_pet",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:slime": {
+		"id": "minecraft:slime",
+		"display_name": "Slime",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/slime",
+		"tags": [
+			"supplementaries:ash_blacklist",
+			"supplementaries:cage_catchable",
+			"supplementaries:jar_catchable",
+			"stellarity:hostile",
+			"supplementaries:urn_spawn",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"megasarms:bleeding_blacklist",
+			"minecraft:frog_food"
+		]
+	},
+	"minecraft:small_fireball": {
+		"id": "minecraft:small_fireball",
+		"display_name": "Small Fireball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/small_fireball",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:sniffer": {
+		"id": "minecraft:sniffer",
+		"display_name": "Sniffer",
+		"classification": "CREATURE",
+		"base_health": 14.0,
+		"base_speed": 0.10000000149011612,
+		"loot_table": "minecraft:entities/sniffer",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:snow_golem": {
+		"id": "minecraft:snow_golem",
+		"display_name": "Snow Golem",
+		"classification": "MISC",
+		"base_health": 4.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/snow_golem",
+		"tags": [
+			"minecraft:freeze_immune_entity_types",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"megasarms:bleeding_blacklist",
+			"minecraft:fall_damage_immune",
+			"ad_astra:lives_without_oxygen",
+			"ad_astra:can_survive_extreme_cold"
+		]
+	},
+	"minecraft:snowball": {
+		"id": "minecraft:snowball",
+		"display_name": "Snowball",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/snowball",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:spawner_minecart": {
+		"id": "minecraft:spawner_minecart",
+		"display_name": "Minecart with Monster Spawner",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/spawner_minecart",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"quark:affected_by_magnets"
+		]
+	},
+	"minecraft:spectral_arrow": {
+		"id": "minecraft:spectral_arrow",
+		"display_name": "Spectral Arrow",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/spectral_arrow",
+		"tags": [
+			"stellarity:ammo",
+			"stellarity:entity_awareness_checks",
+			"minecraft:arrows",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:spider": {
+		"id": "minecraft:spider",
+		"display_name": "Spider",
+		"classification": "MONSTER",
+		"base_health": 16.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/spider",
+		"tags": [
+			"stellarity:arthropods",
+			"alexsmobs:warped_toad_targets",
+			"stellarity:hostile",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"minecraft:dismounts_underwater"
+		]
+	},
+	"minecraft:squid": {
+		"id": "minecraft:squid",
+		"display_name": "Squid",
+		"classification": "WATER_CREATURE",
+		"base_health": 10.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/squid",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"minecraft:axolotl_hunt_targets",
+			"alexsmobs:mantis_shrimp_targets",
+			"botania:cocoon/common_aquatic",
+			"alexsmobs:cachalot_whale_targets",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:stray": {
+		"id": "minecraft:stray",
+		"display_name": "Stray",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/stray",
+		"tags": [
+			"minecraft:skeletons",
+			"stellarity:undead",
+			"ad_astra:lives_without_oxygen",
+			"alexsmobs:sunbird_scorch_targets",
+			"minecraft:freeze_immune_entity_types",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"forge:spirit",
+			"stellarity:hostile",
+			"ad_astra:can_survive_extreme_cold",
+			"stellarity:skeletons"
+		]
+	},
+	"minecraft:strider": {
+		"id": "minecraft:strider",
+		"display_name": "Strider",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.17499999701976776,
+		"loot_table": "minecraft:entities/strider",
+		"tags": [
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:froststalker_targets",
+			"stellarity:nether",
+			"fossil:mammal",
+			"minecraft:freeze_hurts_extra_types",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:passive_land_animals",
+			"minecraft:dismounts_underwater",
+			"alexsmobs:crocodile_targets",
+			"stellarity:hostile",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:tadpole": {
+		"id": "minecraft:tadpole",
+		"display_name": "Tadpole",
+		"classification": "CREATURE",
+		"base_health": 6.0,
+		"base_speed": 1.0,
+		"loot_table": "minecraft:entities/tadpole",
+		"tags": [
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"minecraft:axolotl_hunt_targets",
+			"stellarity:passive"
+		]
+	},
+	"minecraft:text_display": {
+		"id": "minecraft:text_display",
+		"display_name": "Text Display",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/text_display",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:tnt": {
+		"id": "minecraft:tnt",
+		"display_name": "Primed TNT",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/tnt",
+		"tags": [
+			"stellarity:invalid_targets",
+			"stellarity:invalid_targets_with_player"
+		]
+	},
+	"minecraft:tnt_minecart": {
+		"id": "minecraft:tnt_minecart",
+		"display_name": "Minecart with TNT",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/tnt_minecart",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"quark:affected_by_magnets"
+		]
+	},
+	"minecraft:trader_llama": {
+		"id": "minecraft:trader_llama",
+		"display_name": "Trader Llama",
+		"classification": "CREATURE",
+		"base_health": 53.0,
+		"base_speed": 0.17499999701976776,
+		"loot_table": "minecraft:entities/trader_llama",
+		"tags": [
+			"minecraft:dismounts_underwater",
+			"tombstone:unhandled_tamable",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:passive_land_animals",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:snow_leopard_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:crimson_mosquito_targets"
+		]
+	},
+	"minecraft:trident": {
+		"id": "minecraft:trident",
+		"display_name": "Trident",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/trident",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:tropical_fish": {
+		"id": "minecraft:tropical_fish",
+		"display_name": "Tropical Fish",
+		"classification": "WATER_AMBIENT",
+		"base_health": 3.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/tropical_fish",
+		"tags": [
+			"scalinghealth:blight_exempt",
+			"minecraft:axolotl_hunt_targets",
+			"alexsmobs:mantis_shrimp_targets",
+			"alexsmobs:giant_squid_targets",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive",
+			"botania:cocoon/common_aquatic",
+			"alexsmobs:caiman_targets"
+		]
+	},
+	"minecraft:turtle": {
+		"id": "minecraft:turtle",
+		"display_name": "Turtle",
+		"classification": "CREATURE",
+		"base_health": 30.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/turtle",
+		"tags": [
+			"stellarity:passive",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"botania:cocoon/rare",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:orca_targets"
+		]
+	},
+	"minecraft:vex": {
+		"id": "minecraft:vex",
+		"display_name": "Vex",
+		"classification": "MONSTER",
+		"base_health": 14.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/vex",
+		"tags": [
+			"stellarity:hostile",
+			"supplementaries:cage_catchable",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"megasarms:bleeding_blacklist",
+			"forge:spirit",
+			"biomeswevegone:attacks_pumpkin_warden",
+			"stellarity:entity_awareness_checks"
+		]
+	},
+	"minecraft:villager": {
+		"id": "minecraft:villager",
+		"display_name": "Villager",
+		"classification": "MISC",
+		"base_health": 20.0,
+		"base_speed": 0.5,
+		"loot_table": "minecraft:entities/villager",
+		"tags": [
+			"alexsmobs:komodo_dragon_targets",
+			"scalinghealth:difficulty_exempt",
+			"tacz:interact_key/whitelist",
+			"tombstone:decrease_alignment",
+			"alexsmobs:crimson_mosquito_targets",
+			"stellarity:passive",
+			"modularrouters:activator_interact_blacklist",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:tiger_targets",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:fly_annoy_targets",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:villagers",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"alexsmobs:crocodile_targets"
+		]
+	},
+	"minecraft:vindicator": {
+		"id": "minecraft:vindicator",
+		"display_name": "Vindicator",
+		"classification": "MONSTER",
+		"base_health": 24.0,
+		"base_speed": 0.3499999940395355,
+		"loot_table": "minecraft:entities/vindicator",
+		"tags": [
+			"biomeswevegone:attacks_pumpkin_warden",
+			"minecraft:raiders",
+			"tombstone:increase_alignment",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"stellarity:illagers",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:wandering_trader": {
+		"id": "minecraft:wandering_trader",
+		"display_name": "Wandering Trader",
+		"classification": "CREATURE",
+		"base_health": 20.0,
+		"base_speed": 0.699999988079071,
+		"loot_table": "minecraft:entities/wandering_trader",
+		"tags": [
+			"alexsmobs:tiger_targets",
+			"alexsmobs:fly_annoy_targets",
+			"stellarity:entity_awareness_checks",
+			"stellarity:frigid_harvester/gives_minor_boost",
+			"stellarity:passive",
+			"tombstone:decrease_alignment",
+			"alexsmobs:crimson_mosquito_targets",
+			"tacz:interact_key/whitelist",
+			"scalinghealth:blight_exempt",
+			"alexsmobs:villagers",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"scalinghealth:difficulty_exempt",
+			"modularrouters:activator_interact_blacklist",
+			"alexsmobs:komodo_dragon_targets"
+		]
+	},
+	"minecraft:warden": {
+		"id": "minecraft:warden",
+		"display_name": "Warden",
+		"classification": "MONSTER",
+		"base_health": 500.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/warden",
+		"tags": [
+			"stellarity:boss",
+			"megasarms:bleeding_blacklist",
+			"stellarity:frigid_harvester/gives_huge_boost",
+			"ad_astra:can_survive_in_space",
+			"alexsmobs:sunbird_scorch_targets"
+		]
+	},
+	"minecraft:witch": {
+		"id": "minecraft:witch",
+		"display_name": "Witch",
+		"classification": "MONSTER",
+		"base_health": 26.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/witch",
+		"tags": [
+			"minecraft:raiders",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"stellarity:hostile",
+			"tombstone:increase_alignment"
+		]
+	},
+	"minecraft:wither": {
+		"id": "minecraft:wither",
+		"display_name": "Wither",
+		"classification": "MONSTER",
+		"base_health": 300.0,
+		"base_speed": 0.6000000238418579,
+		"loot_table": "minecraft:entities/wither",
+		"tags": [
+			"immersiveengineering:shaderbag/blacklist",
+			"mob_grinding_utils:no_swab",
+			"forge:bosses",
+			"stellarity:boss",
+			"ad_astra:can_survive_extreme_cold",
+			"minecraft:freeze_immune_entity_types",
+			"stellarity:hostile",
+			"stellarity:frigid_harvester/gives_huge_boost",
+			"stellarity:undead",
+			"botania:shaded_mesa_blacklist",
+			"minecraft:fall_damage_immune",
+			"ad_astra:can_survive_in_space",
+			"alexsmobs:ignores_kimono",
+			"alexsmobs:sunbird_scorch_targets"
+		]
+	},
+	"minecraft:wither_skeleton": {
+		"id": "minecraft:wither_skeleton",
+		"display_name": "Wither Skeleton",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.25,
+		"loot_table": "minecraft:entities/wither_skeleton",
+		"tags": [
+			"stellarity:undead",
+			"stellarity:entity_awareness_checks",
+			"ad_astra:lives_without_oxygen",
+			"stellarity:stat_buff",
+			"alexsmobs:sunbird_scorch_targets",
+			"stellarity:nether",
+			"stellarity:hostile",
+			"stellarity:frigid_harvester/gives_big_boost",
+			"stellarity:skeletons",
+			"minecraft:skeletons"
+		]
+	},
+	"minecraft:wither_skull": {
+		"id": "minecraft:wither_skull",
+		"display_name": "Wither Skull",
+		"classification": "MISC",
+		"base_health": null,
+		"base_speed": null,
+		"loot_table": "minecraft:entities/wither_skull",
+		"tags": [
+			"stellarity:invalid_targets_with_player",
+			"stellarity:invalid_targets",
+			"minecraft:impact_projectiles"
+		]
+	},
+	"minecraft:wolf": {
+		"id": "minecraft:wolf",
+		"display_name": "Wolf",
+		"classification": "CREATURE",
+		"base_health": 8.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/wolf",
+		"tags": [
+			"fossil:mammal",
+			"alexsmobs:tiger_targets",
+			"alexsmobs:komodo_dragon_targets",
+			"alexsmobs:anaconda_targets",
+			"alexsmobs:passive_land_animals",
+			"domesticationinnovation:petstore_cage_0",
+			"alexsmobs:crocodile_targets",
+			"alexsmobs:froststalker_targets",
+			"alexsmobs:crimson_mosquito_targets",
+			"botania:cocoon/rare"
+		]
+	},
+	"minecraft:zoglin": {
+		"id": "minecraft:zoglin",
+		"display_name": "Zoglin",
+		"classification": "MONSTER",
+		"base_health": 40.0,
+		"base_speed": 0.30000001192092896,
+		"loot_table": "minecraft:entities/zoglin",
+		"tags": [
+			"stellarity:frigid_harvester/gives_large_boost",
+			"stellarity:undead",
+			"ad_astra:can_survive_in_acid_rain",
+			"stellarity:hostile",
+			"biomeswevegone:attacks_pumpkin_warden",
+			"stellarity:nether",
+			"ad_astra:lives_without_oxygen",
+			"ad_astra:can_survive_extreme_heat"
+		]
+	},
+	"minecraft:zombie": {
+		"id": "minecraft:zombie",
+		"display_name": "Zombie",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/zombie",
+		"tags": [
+			"alexsmobs:sunbird_scorch_targets",
+			"stellarity:undead",
+			"stellarity:hostile",
+			"alexsmobs:fly_hurt_targets",
+			"stellarity:entity_awareness_checks",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"biomeswevegone:attacks_pumpkin_warden",
+			"stellarity:zombies",
+			"ad_astra:lives_without_oxygen"
+		]
+	},
+	"minecraft:zombie_horse": {
+		"id": "minecraft:zombie_horse",
+		"display_name": "Zombie Horse",
+		"classification": "CREATURE",
+		"base_health": 15.0,
+		"base_speed": 0.20000000298023224,
+		"loot_table": "minecraft:entities/zombie_horse",
+		"tags": [
+			"minecraft:dismounts_underwater",
+			"supplementaries:flute_pet"
+		]
+	},
+	"minecraft:zombie_villager": {
+		"id": "minecraft:zombie_villager",
+		"display_name": "Zombie Villager",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/zombie_villager",
+		"tags": [
+			"biomeswevegone:attacks_pumpkin_warden",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"alexsmobs:fly_hurt_targets",
+			"stellarity:undead",
+			"stellarity:zombies",
+			"stellarity:hostile"
+		]
+	},
+	"minecraft:zombified_piglin": {
+		"id": "minecraft:zombified_piglin",
+		"display_name": "Zombified Piglin",
+		"classification": "MONSTER",
+		"base_health": 20.0,
+		"base_speed": 0.23000000417232513,
+		"loot_table": "minecraft:entities/zombified_piglin",
+		"tags": [
+			"stellarity:entity_awareness_checks",
+			"stellarity:undead",
+			"ad_astra:can_survive_in_acid_rain",
+			"stellarity:frigid_harvester/gives_small_boost",
+			"stellarity:hostile",
+			"stellarity:nether",
+			"ad_astra:lives_without_oxygen",
+			"ad_astra:can_survive_extreme_heat"
+		]
+	}
+}

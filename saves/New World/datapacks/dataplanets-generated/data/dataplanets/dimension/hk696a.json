@@ -1,0 +1,120 @@
+{
+  "type": "dataplanets:hk696a_dimension_type",
+  "generator": {
+    "biome_source": {
+      "biomes": [
+        {
+          "parameters": {
+            "erosion": [
+              -0.392,
+              0.208
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              -1.144,
+              -0.544
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -0.9388,
+              -0.3388
+            ],
+            "humidity": [
+              -0.89,
+              -0.2899
+            ],
+            "continentalness": [
+              -0.306,
+              0.294
+            ]
+          },
+          "biome": "dataplanets:hk696a_biome_0"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              -0.196,
+              0.404
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              -0.572,
+              0.0279
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -0.4694,
+              0.1305
+            ],
+            "humidity": [
+              -0.445,
+              0.155
+            ],
+            "continentalness": [
+              -0.153,
+              0.447
+            ]
+          },
+          "biome": "dataplanets:hk696a_biome_1"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              0.0,
+              0.6
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              0.0,
+              0.6
+            ],
+            "offset": 0.0,
+            "temperature": [
+              0.0,
+              0.6
+            ],
+            "humidity": [
+              0.0,
+              0.6
+            ],
+            "continentalness": [
+              0.0,
+              0.6
+            ]
+          },
+          "biome": "dataplanets:hk696a_biome_2"
+        },
+        {
+          "parameters": {
+            "erosion": [
+              0.196,
+              0.796
+            ],
+            "depth": 0.0,
+            "weirdness": [
+              0.572,
+              1.172
+            ],
+            "offset": 0.0,
+            "temperature": [
+              0.4694,
+              1.0694
+            ],
+            "humidity": [
+              0.445,
+              1.045
+            ],
+            "continentalness": [
+              0.153,
+              0.753
+            ]
+          },
+          "biome": "dataplanets:hk696a_biome_3"
+        }
+      ],
+      "type": "minecraft:multi_noise"
+    },
+    "settings": "dataplanets:hk696a_noise_settings",
+    "type": "minecraft:noise"
+  }
+}

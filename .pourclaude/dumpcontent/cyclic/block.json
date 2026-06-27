@@ -1,0 +1,2647 @@
+{
+	"cyclic:altar_destruction": {
+		"id": "cyclic:altar_destruction",
+		"display_name": "Altar of Destruction",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:anti_beacon": {
+		"id": "cyclic:anti_beacon",
+		"display_name": "Artemis Beacon",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:anvil": {
+		"id": "cyclic:anvil",
+		"display_name": "Powered Diamond Anvil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:anvil_magma": {
+		"id": "cyclic:anvil_magma",
+		"display_name": "Magma Anvil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:anvil_void": {
+		"id": "cyclic:anvil_void",
+		"display_name": "Void Anvil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:apple_sprout": {
+		"id": "cyclic:apple_sprout",
+		"display_name": "Apple Sprout",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:apple_sprout_diamond": {
+		"id": "cyclic:apple_sprout_diamond",
+		"display_name": "Diamond Apple Sprout",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:apple_sprout_emerald": {
+		"id": "cyclic:apple_sprout_emerald",
+		"display_name": "Emerald Apple Sprout",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:battery": {
+		"id": "cyclic:battery",
+		"display_name": "Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:battery_clay": {
+		"id": "cyclic:battery_clay",
+		"display_name": "Claystone Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:battery_infinite": {
+		"id": "cyclic:battery_infinite",
+		"display_name": "Infinite Battery",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:beacon": {
+		"id": "cyclic:beacon",
+		"display_name": "Pharos Beacon",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:beacon_redstone": {
+		"id": "cyclic:beacon_redstone",
+		"display_name": "Empty Beacon",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:biomass_block": {
+		"id": "cyclic:biomass_block",
+		"display_name": "Liquid Biomass",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:breaker": {
+		"id": "cyclic:breaker",
+		"display_name": "Block Breaker",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:button_basalt": {
+		"id": "cyclic:button_basalt",
+		"display_name": "Basalt Button",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:button_blackstone": {
+		"id": "cyclic:button_blackstone",
+		"display_name": "Blackstone Button",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:cask": {
+		"id": "cyclic:cask",
+		"display_name": "Cask",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:clock": {
+		"id": "cyclic:clock",
+		"display_name": "Redstone Clock",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:cloud": {
+		"id": "cyclic:cloud",
+		"display_name": "Cloud Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:prevent_mob_spawning_inside"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:cloud_membrane": {
+		"id": "cyclic:cloud_membrane",
+		"display_name": "Phantom Cloud Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:prevent_mob_spawning_inside"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:collector": {
+		"id": "cyclic:collector",
+		"display_name": "Item Collector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:collector_fluid": {
+		"id": "cyclic:collector_fluid",
+		"display_name": "Fluid Collector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:compressed_cobblestone": {
+		"id": "cyclic:compressed_cobblestone",
+		"display_name": "Compressed Cobblestone",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 7.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:computer_shape": {
+		"id": "cyclic:computer_shape",
+		"display_name": "Shape Computer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:conveyor": {
+		"id": "cyclic:conveyor",
+		"display_name": "Conveyor Belt",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"minecraft:prevent_mob_spawning_inside",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:copper_bars": {
+		"id": "cyclic:copper_bars",
+		"display_name": "Copper Bars",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:copper_chain": {
+		"id": "cyclic:copper_chain",
+		"display_name": "Copper Chain",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:copper_lantern": {
+		"id": "cyclic:copper_lantern",
+		"display_name": "Copper Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:copper_pressure_plate": {
+		"id": "cyclic:copper_pressure_plate",
+		"display_name": "Copper Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:copper_soul_lantern": {
+		"id": "cyclic:copper_soul_lantern",
+		"display_name": "Copper Soul Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:crafter": {
+		"id": "cyclic:crafter",
+		"display_name": "Crafting Machine",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:crate": {
+		"id": "cyclic:crate",
+		"display_name": "Crate",
+		"max_stack_size": 64,
+		"tags": [
+			"cyclic:ignored/excavate",
+			"minecraft:dragon_immune",
+			"minecraft:wither_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:crate_mini": {
+		"id": "cyclic:crate_mini",
+		"display_name": "Mini-Crate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wither_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:crusher": {
+		"id": "cyclic:crusher",
+		"display_name": "Crushing Macerator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:dark_glass": {
+		"id": "cyclic:dark_glass",
+		"display_name": "Tempered Dark Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:glass/dark",
+			"minecraft:dragon_immune",
+			"minecraft:wither_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:dark_glass_connected": {
+		"id": "cyclic:dark_glass_connected",
+		"display_name": "Dark Connected Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:glass/dark",
+			"minecraft:dragon_immune",
+			"minecraft:wither_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:detector_entity": {
+		"id": "cyclic:detector_entity",
+		"display_name": "Entity Detector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:detector_item": {
+		"id": "cyclic:detector_item",
+		"display_name": "Item Detector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:detector_moon": {
+		"id": "cyclic:detector_moon",
+		"display_name": "Moon Phase Detector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:detector_weather": {
+		"id": "cyclic:detector_weather",
+		"display_name": "Weather Detector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:dice": {
+		"id": "cyclic:dice",
+		"display_name": "Dice",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:disenchanter": {
+		"id": "cyclic:disenchanter",
+		"display_name": "Disenchanter",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:doorbell": {
+		"id": "cyclic:doorbell",
+		"display_name": "Doorbell",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:dropper": {
+		"id": "cyclic:dropper",
+		"display_name": "Precise Dropper",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:ender_controller": {
+		"id": "cyclic:ender_controller",
+		"display_name": "Ender Shelf Controller",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:ender_item_shelf": {
+		"id": "cyclic:ender_item_shelf",
+		"display_name": "Item Shelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:ender_shelf": {
+		"id": "cyclic:ender_shelf",
+		"display_name": "Ender Shelf",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:energy_pipe": {
+		"id": "cyclic:energy_pipe",
+		"display_name": "Energy Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:experience_pylon": {
+		"id": "cyclic:experience_pylon",
+		"display_name": "Experience Pylon",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:eye_redstone": {
+		"id": "cyclic:eye_redstone",
+		"display_name": "Ender Eye Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks/ender_eye"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:eye_teleport": {
+		"id": "cyclic:eye_teleport",
+		"display_name": "Ender Pearl Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:storage_blocks/ender_pearl",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:fan": {
+		"id": "cyclic:fan",
+		"display_name": "Fan",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:fan_slab": {
+		"id": "cyclic:fan_slab",
+		"display_name": "Fan Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:fireplace": {
+		"id": "cyclic:fireplace",
+		"display_name": "Fireplace",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:infiniburn_end",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"minecraft:infiniburn_nether",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:infiniburn_overworld"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:fisher": {
+		"id": "cyclic:fisher",
+		"display_name": "Fishing Net",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:flint_block": {
+		"id": "cyclic:flint_block",
+		"display_name": "Flint Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:beacon_base_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:flower_absalon_tulip": {
+		"id": "cyclic:flower_absalon_tulip",
+		"display_name": "Absalon Tulip",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flowers",
+			"minecraft:sword_efficient",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:small_flowers",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:enderman_holdable",
+			"fossil:mood_bonus",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:flower_cyan": {
+		"id": "cyclic:flower_cyan",
+		"display_name": "Cyan Rose",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/sickle",
+			"minecraft:sword_efficient",
+			"minecraft:prevent_mob_spawning_inside",
+			"minecraft:enderman_holdable",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:flowers",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"ad_astra:destroyed_in_space",
+			"minecraft:small_flowers"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:flower_lime_carnation": {
+		"id": "cyclic:flower_lime_carnation",
+		"display_name": "Lime Carnation",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flowers",
+			"minecraft:sword_efficient",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:small_flowers",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:enderman_holdable",
+			"fossil:mood_bonus",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:flower_purple_tulip": {
+		"id": "cyclic:flower_purple_tulip",
+		"display_name": "Purple Tulip",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flowers",
+			"minecraft:sword_efficient",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:small_flowers",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:enderman_holdable",
+			"fossil:mood_bonus",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:fluid_pipe": {
+		"id": "cyclic:fluid_pipe",
+		"display_name": "Fluid Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:forester": {
+		"id": "cyclic:forester",
+		"display_name": "Forester",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:generator_fluid": {
+		"id": "cyclic:generator_fluid",
+		"display_name": "Evaporation Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:generator_food": {
+		"id": "cyclic:generator_food",
+		"display_name": "Devouring Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:generator_fuel": {
+		"id": "cyclic:generator_fuel",
+		"display_name": "Combustion Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:generator_item": {
+		"id": "cyclic:generator_item",
+		"display_name": "Material Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:generator_solar": {
+		"id": "cyclic:generator_solar",
+		"display_name": "Solar Panel Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:ghost": {
+		"id": "cyclic:ghost",
+		"display_name": "Ghost Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:prevent_mob_spawning_inside"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:ghost_phantom": {
+		"id": "cyclic:ghost_phantom",
+		"display_name": "Phantom Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:prevent_mob_spawning_inside"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:glass_connected": {
+		"id": "cyclic:glass_connected",
+		"display_name": "Smooth Glass",
+		"max_stack_size": 64,
+		"tags": [
+			"immersiveengineering:mineable/rockcutter",
+			"forge:glass",
+			"forge:glass/colorless",
+			"framedblocks:frameable",
+			"supplementaries:brick_breakable_recursive",
+			"createbigcannons:glass_effect_on_impact"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:gold_bars": {
+		"id": "cyclic:gold_bars",
+		"display_name": "Gold Bars",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:gold_chain": {
+		"id": "cyclic:gold_chain",
+		"display_name": "Gold Chain",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:gold_lantern": {
+		"id": "cyclic:gold_lantern",
+		"display_name": "Gold Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:gold_soul_lantern": {
+		"id": "cyclic:gold_soul_lantern",
+		"display_name": "Gold Soul Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:harvester": {
+		"id": "cyclic:harvester",
+		"display_name": "Harvester",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:honey_block": {
+		"id": "cyclic:honey_block",
+		"display_name": "Liquid Honey",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:hopper": {
+		"id": "cyclic:hopper",
+		"display_name": "Wooden Hopper",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:hopper_fluid": {
+		"id": "cyclic:hopper_fluid",
+		"display_name": "Fluid Hopper",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:hopper_gold": {
+		"id": "cyclic:hopper_gold",
+		"display_name": "Golden Hopper",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:item_infinite": {
+		"id": "cyclic:item_infinite",
+		"display_name": "Infinite Item-ator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:item_pipe": {
+		"id": "cyclic:item_pipe",
+		"display_name": "Item Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:lamp": {
+		"id": "cyclic:lamp",
+		"display_name": "Waxed Lamp",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:laser": {
+		"id": "cyclic:laser",
+		"display_name": "Laser Cell",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:light_camo": {
+		"id": "cyclic:light_camo",
+		"display_name": "Glowstone Facade",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:magma_block": {
+		"id": "cyclic:magma_block",
+		"display_name": "Liquid Magma",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:magnet_block": {
+		"id": "cyclic:magnet_block",
+		"display_name": "Magnet Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:melter": {
+		"id": "cyclic:melter",
+		"display_name": "Melting Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:membrane": {
+		"id": "cyclic:membrane",
+		"display_name": "Membrane Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:soul_speed_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:miner": {
+		"id": "cyclic:miner",
+		"display_name": "Miner",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:netherite_bars": {
+		"id": "cyclic:netherite_bars",
+		"display_name": "Netherite Bars",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 12.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:netherite_chain": {
+		"id": "cyclic:netherite_chain",
+		"display_name": "Netherite Chain",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:netherite_lantern": {
+		"id": "cyclic:netherite_lantern",
+		"display_name": "Netherite Lantern",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:netherite_pressure_plate": {
+		"id": "cyclic:netherite_pressure_plate",
+		"display_name": "Netherite Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:no_soliciting": {
+		"id": "cyclic:no_soliciting",
+		"display_name": "No Soliciting Altar",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:obsidian_pressure_plate": {
+		"id": "cyclic:obsidian_pressure_plate",
+		"display_name": "Obsidian Pressure Plate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:packager": {
+		"id": "cyclic:packager",
+		"display_name": "Packager",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:peace_candle": {
+		"id": "cyclic:peace_candle",
+		"display_name": "Peace Candle",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:peat_baked": {
+		"id": "cyclic:peat_baked",
+		"display_name": "Saturated Peat Deposit",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:peat_farm": {
+		"id": "cyclic:peat_farm",
+		"display_name": "Peat Farm",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:peat_unbaked": {
+		"id": "cyclic:peat_unbaked",
+		"display_name": "Dry Peat Bog",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.9
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:placer": {
+		"id": "cyclic:placer",
+		"display_name": "Block Placer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:placer_fluid": {
+		"id": "cyclic:placer_fluid",
+		"display_name": "Fluid Placer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:plate_launch": {
+		"id": "cyclic:plate_launch",
+		"display_name": "Bounce Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:plate_launch_redstone": {
+		"id": "cyclic:plate_launch_redstone",
+		"display_name": "Redstone Bounce Plate",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:rotator": {
+		"id": "cyclic:rotator",
+		"display_name": "Block Rotator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:scaffold_fragile": {
+		"id": "cyclic:scaffold_fragile",
+		"display_name": "Fragile Scaffolding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:scaffold_replace": {
+		"id": "cyclic:scaffold_replace",
+		"display_name": "Replaceable Scaffolding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:scaffold_responsive": {
+		"id": "cyclic:scaffold_responsive",
+		"display_name": "Responsive Scaffolding",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:screen": {
+		"id": "cyclic:screen",
+		"display_name": "Text Projector",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:shearing": {
+		"id": "cyclic:shearing",
+		"display_name": "Shearing Station",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:slime_block": {
+		"id": "cyclic:slime_block",
+		"display_name": "block.cyclic.slime_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:soil": {
+		"id": "cyclic:soil",
+		"display_name": "Rich Soil",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:solidifier": {
+		"id": "cyclic:solidifier",
+		"display_name": "Solidification Chamber",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:sound_player": {
+		"id": "cyclic:sound_player",
+		"display_name": "Sound Player",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:sound_recorder": {
+		"id": "cyclic:sound_recorder",
+		"display_name": "Sound Recorder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:soundproofing": {
+		"id": "cyclic:soundproofing",
+		"display_name": "Soundproofing",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:soundproofing_ghost": {
+		"id": "cyclic:soundproofing_ghost",
+		"display_name": "Soundproofing Facade",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:spikes_curse": {
+		"id": "cyclic:spikes_curse",
+		"display_name": "Cursed Spikes",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:spikes_diamond": {
+		"id": "cyclic:spikes_diamond",
+		"display_name": "Diamond Spikes",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:spikes_fire": {
+		"id": "cyclic:spikes_fire",
+		"display_name": "Flame Spikes",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:spikes_iron": {
+		"id": "cyclic:spikes_iron",
+		"display_name": "Iron Spikes",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:sponge_lava": {
+		"id": "cyclic:sponge_lava",
+		"display_name": "Lava Sponge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:sponge_milk": {
+		"id": "cyclic:sponge_milk",
+		"display_name": "Potion Sponge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.7
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:sprinkler": {
+		"id": "cyclic:sprinkler",
+		"display_name": "Sprinkler",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:structure": {
+		"id": "cyclic:structure",
+		"display_name": "Shape Builder",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:tank": {
+		"id": "cyclic:tank",
+		"display_name": "Fluid Storage Tank",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:teleport": {
+		"id": "cyclic:teleport",
+		"display_name": "Teleportation Platform",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:terra_glass": {
+		"id": "cyclic:terra_glass",
+		"display_name": "Terra Glass",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:terra_preta": {
+		"id": "cyclic:terra_preta",
+		"display_name": "Terra Preta",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:trash": {
+		"id": "cyclic:trash",
+		"display_name": "Trash Void",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:unbreakable_block": {
+		"id": "cyclic:unbreakable_block",
+		"display_name": "Stable Quantum Bedrock",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:wither_immune",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:unbreakable_reactive": {
+		"id": "cyclic:unbreakable_reactive",
+		"display_name": "Reactive Quantum Bedrock",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:wither_immune",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:uncrafter": {
+		"id": "cyclic:uncrafter",
+		"display_name": "Uncrafting Grinder",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:user": {
+		"id": "cyclic:user",
+		"display_name": "Item User",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:water_candle": {
+		"id": "cyclic:water_candle",
+		"display_name": "Water Candle",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:wax_block": {
+		"id": "cyclic:wax_block",
+		"display_name": "Liquid Wax",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cyclic:waxed_redstone": {
+		"id": "cyclic:waxed_redstone",
+		"display_name": "Waxed Redstone",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:wireless_energy": {
+		"id": "cyclic:wireless_energy",
+		"display_name": "Energy Transfer Node",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:wireless_fluid": {
+		"id": "cyclic:wireless_fluid",
+		"display_name": "Fluid Transfer Node",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:wireless_item": {
+		"id": "cyclic:wireless_item",
+		"display_name": "Item Transfer Node",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.2
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:wireless_receiver": {
+		"id": "cyclic:wireless_receiver",
+		"display_name": "Wireless Redstone Receiver",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:wireless_transmitter": {
+		"id": "cyclic:wireless_transmitter",
+		"display_name": "Wireless Redstone Transmitter",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:workbench": {
+		"id": "cyclic:workbench",
+		"display_name": "Workbench",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:workbench"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cyclic:xpjuice_block": {
+		"id": "cyclic:xpjuice_block",
+		"display_name": "Liquid Experience",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

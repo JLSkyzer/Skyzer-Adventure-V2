@@ -1,0 +1,118 @@
+{
+	icon: "minecraft:chest"
+	id: "0A00000000000001"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ count: 8, item: "minecraft:iron_ingot", random_bonus: 8, weight: 15.0f }
+		{ count: 4, item: "minecraft:gold_ingot", random_bonus: 4, weight: 8.0f }
+		{ count: 4, item: "minecraft:lapis_lazuli", random_bonus: 8, weight: 10.0f }
+		{ count: 8, item: "minecraft:redstone", random_bonus: 8, weight: 10.0f }
+		{ count: 8, item: "minecraft:coal", random_bonus: 8, weight: 15.0f }
+		{ count: 4, item: "minecraft:feather", random_bonus: 4, weight: 10.0f }
+		{ count: 2, item: "minecraft:ender_pearl", random_bonus: 2, weight: 5.0f }
+		{ item: "minecraft:blaze_rod", random_bonus: 2, weight: 5.0f }
+		{ count: 8, item: "minecraft:oak_log", random_bonus: 8, weight: 15.0f }
+		{ count: 4, item: "minecraft:stone", random_bonus: 8, weight: 10.0f }
+		{ count: 2, item: "minecraft:cooked_beef", random_bonus: 4, weight: 12.0f }
+		{ count: 2, item: "minecraft:cooked_porkchop", random_bonus: 4, weight: 12.0f }
+		{ count: 4, item: "minecraft:cooked_chicken", random_bonus: 4, weight: 12.0f }
+		{ count: 3, item: "minecraft:bread", random_bonus: 3, weight: 12.0f }
+		{ item: "minecraft:bucket", weight: 7.0f }
+		{ item: "minecraft:saddle", weight: 3.0f }
+		{ item: "minecraft:name_tag", weight: 3.0f }
+		{ count: 4, item: "minecraft:torch", random_bonus: 16, weight: 12.0f }
+		{ count: 8, item: "mysticalagriculture:inferium_essence", random_bonus: 8, weight: 10.0f }
+		{ item: "mysticalagriculture:inferium_seeds", weight: 5.0f }
+		{ count: 2, item: "mysticalagriculture:prudentium_essence", random_bonus: 2, weight: 5.0f }
+		{ item: "botania:mana_pearl", weight: 3.0f }
+		{ item: "botania:mana_diamond", weight: 3.0f }
+		{ count: 2, item: "botania:manasteel_ingot", random_bonus: 2, weight: 5.0f }
+		{ count: 8, item: "create:andesite_alloy", random_bonus: 8, weight: 10.0f }
+		{ count: 4, item: "create:cogwheel", random_bonus: 4, weight: 8.0f }
+		{ count: 4, item: "create:shaft", random_bonus: 4, weight: 8.0f }
+		{ count: 4, item: "mekanism:ingot_osmium", random_bonus: 4, weight: 8.0f }
+		{ count: 2, item: "mekanism:basic_control_circuit", weight: 5.0f }
+		{ item: "sophisticatedbackpacks:upgrade_base", weight: 5.0f }
+		{ item: "sophisticatedstorage:upgrade_base", weight: 5.0f }
+		{
+			item: {
+				Count: 1
+				id: "constructionwand:stone_wand"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 3.0f
+		}
+		{ item: "waystones:waystone", weight: 3.0f }
+		{ count: 2, item: "modularrouters:blank_module", weight: 4.0f }
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:protection"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:efficiency"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:unbreaking"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:feather_falling"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:fortune"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 3.0f
+		}
+	]
+	title: "Common Loot"
+	use_title: true
+}

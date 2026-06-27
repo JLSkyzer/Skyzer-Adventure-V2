@@ -1,0 +1,152 @@
+{
+	"lootr:lootr_barrel": {
+		"id": "lootr:lootr_barrel",
+		"display_name": "Loot Barrel",
+		"max_stack_size": 64,
+		"tags": [
+			"lootr:barrels",
+			"minecraft:guarded_by_piglins",
+			"quark:pickarang_immune",
+			"quark:iron_rod_immune",
+			"create:single_block_inventories",
+			"ftbchunks:interact_whitelist",
+			"minecraft:dragon_immune",
+			"lootr:containers",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:barrels",
+			"lootr:interact_whitelist_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"lootr:lootr_chest": {
+		"id": "lootr:lootr_chest",
+		"display_name": "Loot Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:chests",
+			"minecraft:guarded_by_piglins",
+			"quark:pickarang_immune",
+			"quark:iron_rod_immune",
+			"ftbchunks:interact_whitelist",
+			"lootr:chests",
+			"minecraft:dragon_immune",
+			"lootr:containers",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:chests/wooden",
+			"lootr:interact_whitelist_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"lootr:lootr_inventory": {
+		"id": "lootr:lootr_inventory",
+		"display_name": "Loot Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"quark:pickarang_immune",
+			"quark:iron_rod_immune",
+			"lootr:containers",
+			"lootr:interact_whitelist_blocks",
+			"ftbchunks:interact_whitelist",
+			"lootr:chests"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"lootr:lootr_shulker": {
+		"id": "lootr:lootr_shulker",
+		"display_name": "Loot Shulker",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"lootr:interact_whitelist_blocks",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"tacz:interact_key/whitelist",
+			"minecraft:guarded_by_piglins",
+			"quark:pickarang_immune",
+			"minecraft:mineable/mattock",
+			"ftbchunks:interact_whitelist",
+			"minecraft:dragon_immune",
+			"lootr:shulkers",
+			"cyclic:ignored/excavate",
+			"quark:iron_rod_immune",
+			"lootr:containers",
+			"minecraft:shulker_boxes",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"lootr:lootr_trapped_chest": {
+		"id": "lootr:lootr_trapped_chest",
+		"display_name": "Loot Chest",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:chests",
+			"minecraft:guarded_by_piglins",
+			"quark:pickarang_immune",
+			"quark:iron_rod_immune",
+			"lootr:trapped_chests",
+			"ftbchunks:interact_whitelist",
+			"forge:chests/trapped",
+			"minecraft:dragon_immune",
+			"lootr:containers",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"lootr:interact_whitelist_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"lootr:trophy": {
+		"id": "lootr:trophy",
+		"display_name": "Centennial Trophy",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

@@ -1,0 +1,1413 @@
+{
+	"cosmos:ammonia": {
+		"id": "cosmos:ammonia",
+		"display_name": "Ammonia",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:argon": {
+		"id": "cosmos:argon",
+		"display_name": "Argon",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:ashed_sulpher_stone": {
+		"id": "cosmos:ashed_sulpher_stone",
+		"display_name": "Ashed Sulphuric Stone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:ashedsulphuric_tnt": {
+		"id": "cosmos:ashedsulphuric_tnt",
+		"display_name": "Ashed Sulpher TNT",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cosmos:boron": {
+		"id": "cosmos:boron",
+		"display_name": "Boron",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:bright_fire": {
+		"id": "cosmos:bright_fire",
+		"display_name": "Bright Fire",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest",
+			"minecraft:enchantment_power_transmitter",
+			"minecraft:replaceable",
+			"cosmos:undes"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cable_n": {
+		"id": "cosmos:cable_n",
+		"display_name": "Steel Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablee": {
+		"id": "cosmos:cablee",
+		"display_name": "Cable E",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablef": {
+		"id": "cosmos:cablef",
+		"display_name": "Cable F",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablei": {
+		"id": "cosmos:cablei",
+		"display_name": "Cable I",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablel": {
+		"id": "cosmos:cablel",
+		"display_name": "Cable L",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablelc": {
+		"id": "cosmos:cablelc",
+		"display_name": "Cable Lc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablelcc": {
+		"id": "cosmos:cablelcc",
+		"display_name": "Cable Lcc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablelt": {
+		"id": "cosmos:cablelt",
+		"display_name": "Cable Lt",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cableltc": {
+		"id": "cosmos:cableltc",
+		"display_name": "Cable Ltc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cables": {
+		"id": "cosmos:cables",
+		"display_name": "Cable S",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablet": {
+		"id": "cosmos:cablet",
+		"display_name": "Cable T",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cabletc": {
+		"id": "cosmos:cabletc",
+		"display_name": "Cable Tc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cabletx": {
+		"id": "cosmos:cabletx",
+		"display_name": "Cable Tx",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cabletxc": {
+		"id": "cosmos:cabletxc",
+		"display_name": "Cable Txc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cabletxcc": {
+		"id": "cosmos:cabletxcc",
+		"display_name": "Cable Txcc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablex": {
+		"id": "cosmos:cablex",
+		"display_name": "Cable X",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:cablexc": {
+		"id": "cosmos:cablexc",
+		"display_name": "Cable Xc",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:undes",
+			"cosmos:transmission",
+			"cosmos:cables/f/copper"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:chambered_super_smelterblock": {
+		"id": "cosmos:chambered_super_smelterblock",
+		"display_name": "Chambered Super Smelter",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:chiseled_martian_stone": {
+		"id": "cosmos:chiseled_martian_stone",
+		"display_name": "Chiseled Martian Stone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:compressed_frozen_moon_claydust": {
+		"id": "cosmos:compressed_frozen_moon_claydust",
+		"display_name": "Compressed Frozen Moon Clay",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:compressed_stone": {
+		"id": "cosmos:compressed_stone",
+		"display_name": "Compressed Stone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 30.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:concentratedsulpherore": {
+		"id": "cosmos:concentratedsulpherore",
+		"display_name": "Sulphuer Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:undes",
+			"cucumber:mineable/paxel",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:crude_oil": {
+		"id": "cosmos:crude_oil",
+		"display_name": "Crude Oil",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:replaceable",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:detonator_target": {
+		"id": "cosmos:detonator_target",
+		"display_name": "Detonator Mark",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:detonator_target_on": {
+		"id": "cosmos:detonator_target_on",
+		"display_name": "Detonator Mark",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:extinguished_lantern": {
+		"id": "cosmos:extinguished_lantern",
+		"display_name": "Extinguished Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:extinguished_lantern_hanging": {
+		"id": "cosmos:extinguished_lantern_hanging",
+		"display_name": "Extinguished Lantern",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:extinguishedtorch": {
+		"id": "cosmos:extinguishedtorch",
+		"display_name": "Extinguishedtorch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:extinguishedtorchwall": {
+		"id": "cosmos:extinguishedtorchwall",
+		"display_name": "Extinguished Torch",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:flourine": {
+		"id": "cosmos:flourine",
+		"display_name": "Flourine",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:frozen_titaniumore": {
+		"id": "cosmos:frozen_titaniumore",
+		"display_name": "Frozen Titanium Ore",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:nodest",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:height_limiter": {
+		"id": "cosmos:height_limiter",
+		"display_name": "Height Limiter",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:helium": {
+		"id": "cosmos:helium",
+		"display_name": "Helium",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:highly_compressed_ice": {
+		"id": "cosmos:highly_compressed_ice",
+		"display_name": "Highly Compressed Ice",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/hoe",
+			"cucumber:mineable/sickle",
+			"cosmos:nodest",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:hydrogen": {
+		"id": "cosmos:hydrogen",
+		"display_name": "Hydrogen",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:largesolarpanel": {
+		"id": "cosmos:largesolarpanel",
+		"display_name": "Large Solar Panel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"cosmos:undes",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:martian_stone_bricks": {
+		"id": "cosmos:martian_stone_bricks",
+		"display_name": "Martian Stone Bricks",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:martian_stone_tiles": {
+		"id": "cosmos:martian_stone_tiles",
+		"display_name": "Martian Stone Tiles",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 17.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:matian_sand": {
+		"id": "cosmos:matian_sand",
+		"display_name": "Martian Sand",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:methane": {
+		"id": "cosmos:methane",
+		"display_name": "Methane",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:moon_claydust": {
+		"id": "cosmos:moon_claydust",
+		"display_name": "Moon Clay",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nickle_block": {
+		"id": "cosmos:nickle_block",
+		"display_name": "Nickel Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceship": {
+		"id": "cosmos:nicklespaceship",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceship_2": {
+		"id": "cosmos:nicklespaceship_2",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceship_3": {
+		"id": "cosmos:nicklespaceship_3",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceship_4": {
+		"id": "cosmos:nicklespaceship_4",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceshipupright": {
+		"id": "cosmos:nicklespaceshipupright",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceshipupright_2": {
+		"id": "cosmos:nicklespaceshipupright_2",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceshipupright_3": {
+		"id": "cosmos:nicklespaceshipupright_3",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nicklespaceshipupright_4": {
+		"id": "cosmos:nicklespaceshipupright_4",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:nitrogen": {
+		"id": "cosmos:nitrogen",
+		"display_name": "Nitrogen",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:polished_martian_stone": {
+		"id": "cosmos:polished_martian_stone",
+		"display_name": "Polished Martian Stone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:projector_table": {
+		"id": "cosmos:projector_table",
+		"display_name": "Projector Table",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:raw_nickel_stone": {
+		"id": "cosmos:raw_nickel_stone",
+		"display_name": "Raw Nickel Stone",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 15.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:siliconedmoonclay": {
+		"id": "cosmos:siliconedmoonclay",
+		"display_name": "Siliconed Moon Clay",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:smallsolarpanel": {
+		"id": "cosmos:smallsolarpanel",
+		"display_name": "Small Solar Panel",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"cosmos:undes",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_battery": {
+		"id": "cosmos:steel_battery",
+		"display_name": "Steel Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:undes",
+			"cucumber:mineable/paxel",
+			"cosmos:batteries",
+			"minecraft:mineable/mattock",
+			"cosmos:storage"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_block": {
+		"id": "cosmos:steel_block",
+		"display_name": "Steel Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 20.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_landing_pad_off": {
+		"id": "cosmos:steel_landing_pad_off",
+		"display_name": "Steel Landing Pad",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 8000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_landing_pad_on": {
+		"id": "cosmos:steel_landing_pad_on",
+		"display_name": "Steel Landing Pad",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 8000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_restone_reciever_off": {
+		"id": "cosmos:steel_restone_reciever_off",
+		"display_name": "Steel Redstone Reciever",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_restone_reciever_on": {
+		"id": "cosmos:steel_restone_reciever_on",
+		"display_name": "Steel Redstone Reciever",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steel_spaceshipupright": {
+		"id": "cosmos:steel_spaceshipupright",
+		"display_name": "Steel ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelbatter_1": {
+		"id": "cosmos:steelbatter_1",
+		"display_name": "Steel Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:undes",
+			"cucumber:mineable/paxel",
+			"cosmos:batteries",
+			"minecraft:mineable/mattock",
+			"cosmos:storage"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelbatter_2": {
+		"id": "cosmos:steelbatter_2",
+		"display_name": "Steel Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:undes",
+			"cucumber:mineable/paxel",
+			"cosmos:batteries",
+			"minecraft:mineable/mattock",
+			"cosmos:storage"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelbatter_3": {
+		"id": "cosmos:steelbatter_3",
+		"display_name": "Steel Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:undes",
+			"cucumber:mineable/paxel",
+			"cosmos:batteries",
+			"minecraft:mineable/mattock",
+			"cosmos:storage"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelbatter_4": {
+		"id": "cosmos:steelbatter_4",
+		"display_name": "Steel Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cosmos:undes",
+			"cucumber:mineable/paxel",
+			"cosmos:batteries",
+			"minecraft:mineable/mattock",
+			"cosmos:storage"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceship": {
+		"id": "cosmos:steelspaceship",
+		"display_name": "Steel ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceship_2": {
+		"id": "cosmos:steelspaceship_2",
+		"display_name": "Steel Ship T2",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceship_3": {
+		"id": "cosmos:steelspaceship_3",
+		"display_name": "Steel Ship T2",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceship_4": {
+		"id": "cosmos:steelspaceship_4",
+		"display_name": "Steel Ship T2",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceshipupright_2": {
+		"id": "cosmos:steelspaceshipupright_2",
+		"display_name": "Steel ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceshipupright_3": {
+		"id": "cosmos:steelspaceshipupright_3",
+		"display_name": "Steel ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:steelspaceshipupright_4": {
+		"id": "cosmos:steelspaceshipupright_4",
+		"display_name": "Steel ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:stone_core_block": {
+		"id": "cosmos:stone_core_block",
+		"display_name": "Stone Core  Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:sulpher_stone": {
+		"id": "cosmos:sulpher_stone",
+		"display_name": "Sulphuric Stone",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:sulpher_tnt": {
+		"id": "cosmos:sulpher_tnt",
+		"display_name": "Sulpher TNT",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cosmos:sulphuric_acid": {
+		"id": "cosmos:sulphuric_acid",
+		"display_name": "Sulphuric Acid",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:replaceable",
+			"cosmos:nodest",
+			"minecraft:enchantment_power_transmitter"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:sulphuric_sand": {
+		"id": "cosmos:sulphuric_sand",
+		"display_name": "Sulphuric Sand",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"cosmos:nodest",
+			"minecraft:mineable/shovel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titanium_block": {
+		"id": "cosmos:titanium_block",
+		"display_name": "Titanium Block",
+		"max_stack_size": 64,
+		"tags": [
+			"cosmos:nodest"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 60.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"cosmos:titanium_spaceshipupright": {
+		"id": "cosmos:titanium_spaceshipupright",
+		"display_name": "Titanium ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceship": {
+		"id": "cosmos:titaniumspaceship",
+		"display_name": "Titanium ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceship_2": {
+		"id": "cosmos:titaniumspaceship_2",
+		"display_name": "Titanium ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceship_3": {
+		"id": "cosmos:titaniumspaceship_3",
+		"display_name": "Titanium ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceship_4": {
+		"id": "cosmos:titaniumspaceship_4",
+		"display_name": "Titanium ship",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceshipupright_2": {
+		"id": "cosmos:titaniumspaceshipupright_2",
+		"display_name": "Titanium ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceshipupright_3": {
+		"id": "cosmos:titaniumspaceshipupright_3",
+		"display_name": "Titanium ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:titaniumspaceshipupright_4": {
+		"id": "cosmos:titaniumspaceshipupright_4",
+		"display_name": "Titanium ship up",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 10.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"cosmos:vapour": {
+		"id": "cosmos:vapour",
+		"display_name": "Icy Vapours",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3600000.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	}
+}

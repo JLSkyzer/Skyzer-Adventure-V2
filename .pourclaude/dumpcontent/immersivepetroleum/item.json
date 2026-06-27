@@ -1,0 +1,525 @@
+{
+	"immersivepetroleum:debug": {
+		"id": "immersivepetroleum:debug",
+		"display_name": "IP Debugging Tool",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:crudeoil_bucket": {
+		"id": "immersivepetroleum:crudeoil_bucket",
+		"display_name": "Bucket of Crude Oil",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:diesel_sulfur_bucket": {
+		"id": "immersivepetroleum:diesel_sulfur_bucket",
+		"display_name": "Bucket of Sulfurized Diesel",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:diesel_bucket": {
+		"id": "immersivepetroleum:diesel_bucket",
+		"display_name": "Bucket of Diesel",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:lubricant_bucket": {
+		"id": "immersivepetroleum:lubricant_bucket",
+		"display_name": "Bucket of Lubricant",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:gasoline_bucket": {
+		"id": "immersivepetroleum:gasoline_bucket",
+		"display_name": "Bucket of Gasoline",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:naphtha_bucket": {
+		"id": "immersivepetroleum:naphtha_bucket",
+		"display_name": "Bucket of Naphtha",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:benzol_bucket": {
+		"id": "immersivepetroleum:benzol_bucket",
+		"display_name": "Bucket of Benzol",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:petroleum_gas_bucket": {
+		"id": "immersivepetroleum:petroleum_gas_bucket",
+		"display_name": "Bucket of Petroleum Gas",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:kerosene_bucket": {
+		"id": "immersivepetroleum:kerosene_bucket",
+		"display_name": "Bucket of Kerosene",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:napalm_bucket": {
+		"id": "immersivepetroleum:napalm_bucket",
+		"display_name": "Bucket of Napalm",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:seismic_survey": {
+		"id": "immersivepetroleum:seismic_survey",
+		"display_name": "Seismic Survey Tool",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:gas_generator": {
+		"id": "immersivepetroleum:gas_generator",
+		"display_name": "Portable Generator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:auto_lubricator": {
+		"id": "immersivepetroleum:auto_lubricator",
+		"display_name": "Automatic Lubricator",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:flarestack": {
+		"id": "immersivepetroleum:flarestack",
+		"display_name": "Flarestack",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:asphalt": {
+		"id": "immersivepetroleum:asphalt",
+		"display_name": "Asphalt Concrete",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:asphalt"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:petcoke_block": {
+		"id": "immersivepetroleum:petcoke_block",
+		"display_name": "Block of Petcoke",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/coal_petcoke",
+			"forge:storage_blocks/petcoke"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:paraffin_wax_block": {
+		"id": "immersivepetroleum:paraffin_wax_block",
+		"display_name": "Block of Paraffin Wax",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks/wax/paraffin",
+			"forge:storage_blocks/wax"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:asphalt_slab": {
+		"id": "immersivepetroleum:asphalt_slab",
+		"display_name": "Asphalt Concrete Slab",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:asphalt_stair": {
+		"id": "immersivepetroleum:asphalt_stair",
+		"display_name": "Asphalt Concrete Stairs",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:projector": {
+		"id": "immersivepetroleum:projector",
+		"display_name": "Projector",
+		"max_stack_size": 1,
+		"tags": [
+			"immersiveengineering:toolbox/tools"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:speedboat": {
+		"id": "immersivepetroleum:speedboat",
+		"display_name": "Motorboat",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:oil_can": {
+		"id": "immersivepetroleum:oil_can",
+		"display_name": "Lubricant Can",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:bitumen": {
+		"id": "immersivepetroleum:bitumen",
+		"display_name": "Bitumen",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:bitumen"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:petcoke": {
+		"id": "immersivepetroleum:petcoke",
+		"display_name": "Petcoke",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:coal_petcoke"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:petcoke_dust": {
+		"id": "immersivepetroleum:petcoke_dust",
+		"display_name": "Petcoke Dust",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:dusts/coal_petcoke"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:survey_result": {
+		"id": "immersivepetroleum:survey_result",
+		"display_name": "Survey Result",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:paraffin_wax": {
+		"id": "immersivepetroleum:paraffin_wax",
+		"display_name": "Paraffin Wax",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:wax/paraffin",
+			"forge:wax"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:gasoline_bottle": {
+		"id": "immersivepetroleum:gasoline_bottle",
+		"display_name": "Gasoline Bottle",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:molotov": {
+		"id": "immersivepetroleum:molotov",
+		"display_name": "Molotov",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 15,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:molotov_lit": {
+		"id": "immersivepetroleum:molotov_lit",
+		"display_name": "Molotov Lit",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": 15,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:upgrade_reinforced_hull": {
+		"id": "immersivepetroleum:upgrade_reinforced_hull",
+		"display_name": "Reinforced Hull",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:upgrade_icebreaker": {
+		"id": "immersivepetroleum:upgrade_icebreaker",
+		"display_name": "Icebreaker Bow",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:upgrade_tank": {
+		"id": "immersivepetroleum:upgrade_tank",
+		"display_name": "Expanded Fuel Tank",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:upgrade_rudders": {
+		"id": "immersivepetroleum:upgrade_rudders",
+		"display_name": "Maneuvering Rudders",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:upgrade_paddles": {
+		"id": "immersivepetroleum:upgrade_paddles",
+		"display_name": "Emergency Paddles",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"immersivepetroleum:distillation_tower": {
+		"id": "immersivepetroleum:distillation_tower",
+		"display_name": "Distillation Tower",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:pumpjack": {
+		"id": "immersivepetroleum:pumpjack",
+		"display_name": "Pumpjack",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:coker_unit": {
+		"id": "immersivepetroleum:coker_unit",
+		"display_name": "Coker",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:hydrotreater": {
+		"id": "immersivepetroleum:hydrotreater",
+		"display_name": "High-Pressure Refinery Unit",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:derrick": {
+		"id": "immersivepetroleum:derrick",
+		"display_name": "Derrick",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"immersivepetroleum:oiltank": {
+		"id": "immersivepetroleum:oiltank",
+		"display_name": "Oil Tank",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	}
+}

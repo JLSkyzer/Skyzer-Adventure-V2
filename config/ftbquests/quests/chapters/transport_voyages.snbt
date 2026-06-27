@@ -1,0 +1,1135 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "transport_voyages"
+	group: "100A000000000000"
+	icon: "waystones:waystone"
+	id: "200A000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"The Lost Civilization built a vast network of teleportation pillars"
+				"— magical obelisks that allowed instant travel across their empire."
+				""
+				"Waystones are your equivalent: ancient anchors that link distant locations."
+				"Craft and place a Waystone to create your first permanent travel point."
+				""
+				"Activate it by right-clicking to make it visible to your travel network."
+			]
+			icon: "waystones:waystone"
+			id: "300A000000000001"
+			rewards: [{
+				id: "500A000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "400A000000000001"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Waystone Network"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"The Warp Stone is a rechargeable personal teleportation device."
+				""
+				"Right-click to open your waystone list and select a destination."
+				"It uses XP levels to power the teleport — higher level = cheaper trips."
+				""
+				"Keep one in your hotbar at all times for emergency extraction."
+			]
+			id: "300A000000000002"
+			rewards: [{
+				id: "500A000000000002"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000002"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Warp Stone"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"Return Scrolls teleport you instantly to your spawn or bed location."
+				""
+				"Craft from Warp Dust + Paper — cheap and essential for dangerous situations."
+				"Use one when deep in a dungeon and things go wrong."
+				""
+				"Always carry a stack before exploring unknown territory."
+			]
+			id: "300A000000000003"
+			rewards: [{
+				id: "500A000000000003"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 3L
+				id: "400A000000000003"
+				item: "waystones:return_scroll"
+				type: "item"
+			}]
+			title: "Return Scroll"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300A000000000003"]
+			description: [
+				"Warp Scrolls teleport you to any known waystone — one-time use."
+				""
+				"Unlike the Warp Stone, they cost no XP to use."
+				"Craft from Warp Dust + Blaze Powder for emergency long-distance travel."
+				""
+				"Stock up before major expeditions far from your home waystones."
+			]
+			id: "300A000000000004"
+			rewards: [{
+				id: "500A000000000004"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				count: 5L
+				id: "400A000000000004"
+				item: "waystones:warp_scroll"
+				type: "item"
+			}]
+			title: "Warp Scrolls"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300A000000000004"]
+			description: [
+				"Bound Scrolls are pre-attuned to one specific waystone of your choice."
+				""
+				"Sneak + Right-click a waystone to bind the scroll to that location."
+				"Using the scroll always brings you back to that exact waystone."
+				""
+				"Perfect for a resource farm or dungeon entrance you revisit constantly."
+			]
+			id: "300A000000000005"
+			rewards: [{
+				id: "500A000000000005"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400A000000000005"
+				item: "waystones:bound_scroll"
+				type: "item"
+			}]
+			title: "Bound Scroll"
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"Warp Dust is the core crafting material for all Waystone scroll items."
+				""
+				"Craft it from Blaze Powder and Ender Pearls at a crafting table."
+				"Used in Return Scrolls, Warp Scrolls, Warp Stones, and Warp Plates."
+				""
+				"Keep a large stockpile — scrolls consume it quickly during adventures."
+			]
+			id: "300A000000000006"
+			rewards: [{
+				id: "500A000000000006"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				count: 16L
+				id: "400A000000000006"
+				item: "waystones:warp_dust"
+				type: "item"
+			}]
+			title: "Warp Dust Supply"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000006"]
+			description: [
+				"The Warp Plate is a pressure-plate teleporter you can walk onto."
+				""
+				"Step on a Warp Plate and you're launched to its linked waystone."
+				"Link it to a waystone using a Warp Dust interaction at the target."
+				""
+				"Ideal for base entrances or sorting stations with automatic routing."
+			]
+			id: "300A000000000007"
+			rewards: [{
+				id: "500A000000000007"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000007"
+				item: "waystones:warp_plate"
+				type: "item"
+			}]
+			title: "Warp Plate"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"Sharestones are private mini-waystones — craftable and personal."
+				""
+				"Unlike public Waystones, Sharestones only link to other Sharestones"
+				"in your private network. Color them with dye to distinguish locations."
+				""
+				"Perfect for a personal base-to-farm or base-to-mine network."
+			]
+			id: "300A000000000008"
+			rewards: [{
+				id: "500A000000000008"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 2L
+				id: "400A000000000008"
+				item: "waystones:sharestone"
+				type: "item"
+			}]
+			title: "Sharestone Network"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000008"]
+			description: [
+				"The Scoped Sharestone targets a specific Sharestone by color."
+				""
+				"Right-click to select your destination from the same-color network."
+				"When you have many Sharestones, scoped ones give precision control."
+				""
+				"Combine different colors for sub-networks within your travel system."
+			]
+			id: "300A000000000009"
+			rewards: [{
+				id: "500A000000000009"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000009"
+				item: "waystones:sharestone"
+				type: "item"
+			}]
+			title: "Scoped Sharestone"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000002"]
+			description: [
+				"The Portstone is a portable Waystone you carry in your pocket."
+				""
+				"Place it anywhere to temporarily register a travel anchor."
+				"Perfect for deep cave exploration — plant one, explore, then teleport back."
+				""
+				"Break and pick it up when done — it keeps its registration state."
+			]
+			id: "300A00000000000A"
+			rewards: [{
+				id: "500A00000000000A"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400A00000000000A"
+				item: "waystones:portstone"
+				type: "item"
+			}]
+			title: "Portstone"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300A00000000000A"]
+			description: [
+				"The Attuned Shard links you permanently to a specific waystone."
+				""
+				"Activate it at your target waystone to bind the shard."
+				"Use the shard to teleport directly to that waystone — no XP cost."
+				""
+				"More efficient than scrolls for frequently visited locations."
+			]
+			id: "300A00000000000B"
+			rewards: [{
+				id: "500A00000000000B"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400A00000000000B"
+				item: "waystones:attuned_shard"
+				type: "item"
+			}]
+			title: "Attuned Shard"
+			x: 20.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"Mossy Waystones generate naturally in villages and ancient structures."
+				""
+				"They're already active when found — right-click to register them."
+				"Each discovered Waystone becomes instantly available network-wide."
+				""
+				"Explore villages and ruins to expand your free travel network."
+			]
+			id: "300A00000000000C"
+			optional: true
+			rewards: [{
+				id: "500A00000000000C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A00000000000C"
+				item: "waystones:mossy_waystone"
+				type: "item"
+			}]
+			title: "Ancient Waystone"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A00000000000C"]
+			description: [
+				"Deepslate Waystones blend into underground cave environments."
+				""
+				"Place one in your deep mining tunnel for instant return to the surface."
+				"Never lose your deep cave discoveries — anchor them permanently."
+				""
+				"A Y:-50 waystone makes strip mining loops dramatically more efficient."
+			]
+			id: "300A00000000000D"
+			optional: true
+			rewards: [{
+				id: "500A00000000000D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A00000000000D"
+				item: "waystones:deepslate_waystone"
+				type: "item"
+			}]
+			title: "Underground Anchor"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A00000000000D"]
+			description: [
+				"The End Stone Waystone can be placed inside the End dimension."
+				""
+				"Plant one near your End City expeditions to retrieve loot safely."
+				"End Stone Waystones blend naturally into the End environment."
+				""
+				"Essential for efficient Elytra hunting and Shulker Box farming."
+			]
+			id: "300A00000000000E"
+			optional: true
+			rewards: [{
+				id: "500A00000000000E"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400A00000000000E"
+				item: "waystones:end_stone_waystone"
+				type: "item"
+			}]
+			title: "End Waystone"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000009"]
+			description: [
+				"A fully connected empire requires waystones in every major location."
+				""
+				"Bases, mines, farms, outposts, nether hubs, and the End."
+				"When your whole world is linked, no journey takes more than 5 seconds."
+				""
+				"This is how the Lost Civilization managed their vast territories."
+			]
+			id: "300A00000000000F"
+			rewards: [
+				{
+					count: 2
+					id: "500A00000000000F"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "500A000000000010"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 5L
+				id: "400A00000000000F"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "§6Travel Empire"
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"The Minecraft Transit Railway (MTR) mod recreates real-world transit systems."
+				""
+				"Build subway lines, trams, cable cars, and high-speed rail networks."
+				"MTR trains are fully animated with working doors and precise schedules."
+				""
+				"A fully built MTR network is one of Skyzer's most impressive megaprojects."
+			]
+			icon: "mtr:dashboard"
+			id: "300A000000000010"
+			rewards: [{
+				id: "500A000000000011"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "400A000000000010"
+				item: "mtr:dashboard"
+				type: "item"
+			}]
+			title: "Transit Planning"
+			x: 32.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000010"]
+			description: [
+				"The Basic Driver Key lets you operate MTR trains manually."
+				""
+				"Right-click the front cab of any MTR train to take the driver's seat."
+				"Control acceleration, braking, and door opening to run your first line."
+				""
+				"Practice manual driving before setting up fully automatic routes."
+			]
+			id: "300A000000000011"
+			rewards: [{
+				id: "500A000000000012"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000011"
+				item: "mtr:basic_driver_key"
+				type: "item"
+			}]
+			title: "Driver's License"
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000011"]
+			description: [
+				"The Advanced Driver Key unlocks faster trains and more routing options."
+				""
+				"Some MTR rolling stock requires an Advanced Key to operate at full speed."
+				"Craft it from a Basic Key plus gold and Lapis Lazuli."
+				""
+				"Upgrade when you're ready to run express services and bullet trains."
+			]
+			id: "300A000000000012"
+			rewards: [{
+				id: "500A000000000013"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400A000000000012"
+				item: "mtr:advanced_driver_key"
+				type: "item"
+			}]
+			title: "Advanced Operator"
+			x: 40.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300A000000000010"]
+			description: [
+				"Station Platforms mark where your MTR trains stop for boarding."
+				""
+				"Place Platform blocks along your track to define the boarding zone."
+				"Right-click a Platform with your Dashboard to register the station name."
+				""
+				"A proper station needs platforms on both sides for bidirectional service."
+			]
+			id: "300A000000000013"
+			rewards: [{
+				id: "500A000000000014"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 4L
+				id: "400A000000000013"
+				item: "mtr:platform"
+				type: "item"
+			}]
+			title: "Station Platform"
+			x: 36.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000013"]
+			description: [
+				"Bridge Creators build custom rail viaducts over any terrain."
+				""
+				"Right-click two points to automatically span a bridge of any length."
+				"Width options from 1 to 9 blocks cover all standard track gauges."
+				""
+				"Cross rivers, valleys, and forests with elegant railway bridges."
+			]
+			id: "300A000000000014"
+			optional: true
+			rewards: [{
+				id: "500A000000000015"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400A000000000014"
+				item: "mtr:bridge_creator_1"
+				type: "item"
+			}]
+			title: "Railway Bridges"
+			x: 40.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000010"]
+			description: [
+				"MTR Boat Nodes create automated ferry routes across water."
+				""
+				"Set up harbor-to-harbor routes across rivers, lakes, and oceans."
+				"Passengers board at one dock and arrive automatically at the other."
+				""
+				"Perfect for connecting island bases or coastal districts."
+			]
+			id: "300A000000000015"
+			optional: true
+			rewards: [{
+				id: "500A000000000016"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000015"
+				item: "mtr:boat_node"
+				type: "item"
+			}]
+			title: "Ferry Service"
+			x: 44.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000015"]
+			description: [
+				"MTR Airplane Nodes create air transit routes between distant airports."
+				""
+				"Build runways and connect terminals via Airplane Nodes in your Dashboard."
+				"Air routes are the fastest transit option for continent-spanning distances."
+				""
+				"The ultimate transport megaproject for a fully-built Skyzer world."
+			]
+			id: "300A000000000016"
+			optional: true
+			rewards: [{
+				id: "500A000000000017"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400A000000000016"
+				item: "mtr:airplane_node"
+				type: "item"
+			}]
+			title: "Air Transit"
+			x: 48.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000012"]
+			description: [
+				"The pinnacle of MTR mastery — a multi-line rapid transit system."
+				""
+				"Multiple lines, dozens of stations, and trains running on tight schedules."
+				"This is city-scale infrastructure that transforms how you navigate Skyzer."
+				""
+				"The Lost Civilization would recognize this as their legacy rebuilt."
+			]
+			id: "300A000000000017"
+			optional: true
+			rewards: [
+				{
+					id: "500A000000000018"
+					item: "mtr:advanced_driver_key"
+					type: "item"
+				}
+				{
+					id: "500A000000000019"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				count: 3L
+				id: "400A000000000017"
+				item: "mtr:basic_driver_key"
+				type: "item"
+			}]
+			title: "§6Transit Network"
+			x: 44.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Immersive Vehicles (MTS) adds real vehicles: cars, trucks, planes, boats."
+				""
+				"Vehicles are assembled from parts at the Vehicle Bench."
+				"The C.M.A. Transport Pack provides a wide range of real-world models."
+				""
+				"Start with the Vehicle Bench to begin your automotive adventure."
+			]
+			icon: "mts:mts.vehiclebench"
+			id: "300A000000000018"
+			rewards: [{
+				id: "500A00000000001A"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "400A000000000018"
+				item: "mts:mts.vehiclebench"
+				type: "item"
+			}]
+			title: "Vehicle Workshop"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A000000000018"]
+			description: [
+				"The MTS Wrench is your essential vehicle maintenance and config tool."
+				""
+				"Right-click any vehicle to open its configuration menu."
+				"Adjust headlights, fuel type, color, and installed parts with the wrench."
+				""
+				"Never leave your garage without one in your hotbar."
+			]
+			id: "300A000000000019"
+			rewards: [{
+				id: "500A00000000001B"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400A000000000019"
+				item: "mts:mts.wrench"
+				type: "item"
+			}]
+			title: "Mechanic's Wrench"
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A000000000018"]
+			description: [
+				"The Jerrycan stores liquid fuel to top up your vehicles in the field."
+				""
+				"Fill it from any fluid output connected to your fuel storage system."
+				"Different vehicles use different fuels — diesel, gasoline, jet fuel."
+				""
+				"Always carry a full jerrycan on long vehicle journeys."
+			]
+			id: "300A00000000001A"
+			rewards: [{
+				id: "500A00000000001C"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400A00000000001A"
+				item: "mts:mts.jerrycan"
+				type: "item"
+			}]
+			title: "Fuel Storage"
+			x: 4.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["300A00000000001A"]
+			description: [
+				"The Fuel Hose connects your fuel tank directly to a vehicle."
+				""
+				"Drag from a fluid output to your vehicle's fuel port to fill the tank."
+				"Much faster than individual Jerrycans for heavy vehicle refueling."
+				""
+				"Build a proper fuel station at your base for efficient operations."
+			]
+			id: "300A00000000001B"
+			rewards: [{
+				id: "500A00000000001D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A00000000001B"
+				item: "mts:mts.fuelhose"
+				type: "item"
+			}]
+			title: "Fuel Station"
+			x: 8.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["300A000000000019"]
+			description: [
+				"The Part Scanner shows detailed stats on all installed vehicle parts."
+				""
+				"Right-click a vehicle with the scanner to see HP, wear, and fuel data."
+				"Use it to diagnose failures before they strand you far from home."
+				""
+				"Essential equipment for maintaining a large vehicle fleet."
+			]
+			id: "300A00000000001C"
+			rewards: [{
+				id: "500A00000000001E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A00000000001C"
+				item: "mts:mts.partscanner"
+				type: "item"
+			}]
+			title: "Part Scanner"
+			x: 8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A00000000001C"]
+			description: [
+				"The Jumper Pack gives portable electrical power to start dead vehicles."
+				""
+				"Use it to revive vehicles with flat batteries mid-journey."
+				"A must-have when driving electric vehicles far from power infrastructure."
+				""
+				"Being stranded without one is a painful learning experience."
+			]
+			id: "300A00000000001D"
+			optional: true
+			rewards: [{
+				id: "500A00000000001F"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A00000000001D"
+				item: "mts:mts.jumperpack"
+				type: "item"
+			}]
+			title: "Jumper Pack"
+			x: 12.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A000000000019"]
+			description: [
+				"The Engine Bench is where you craft and upgrade vehicle engines."
+				""
+				"Different engines provide different power outputs and fuel efficiency."
+				"A diesel engine will outperform a basic gasoline engine significantly."
+				""
+				"Upgrade your engines as your vehicle fleet grows more demanding."
+			]
+			id: "300A00000000001E"
+			optional: true
+			rewards: [{
+				id: "500A000000000020"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A00000000001E"
+				item: "mts:mts.enginebench"
+				type: "item"
+			}]
+			title: "Engine Tuning"
+			x: 16.0d
+			y: -8.0d
+		}
+		{
+			description: [
+				"Create's railway system uses mechanical steam trains powered by Steam Engines."
+				""
+				"Lay tracks across the landscape and your train will follow them automatically."
+				"Integrate with the rest of Create: use contraptions to load and unload cargo."
+				""
+				"See the Create Technology chapter for detailed train building progression."
+			]
+			icon: "create:track"
+			id: "300A00000000001F"
+			rewards: [{
+				id: "500A000000000021"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 32L
+				id: "400A00000000001F"
+				item: "create:track"
+				type: "item"
+			}]
+			title: "Steam Railway"
+			x: 20.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A00000000001F"]
+			description: [
+				"Train Stations are where your Create trains stop to load and unload."
+				""
+				"Place a station block alongside your track and assign it a name."
+				"The station name is used in your Schedule to define which stop is which."
+				""
+				"Every stop on your line needs a unique, clearly named station."
+			]
+			id: "300A000000000020"
+			rewards: [{
+				id: "500A000000000022"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000020"
+				item: "create:track_station"
+				type: "item"
+			}]
+			title: "Station Network"
+			x: 24.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A000000000020"]
+			description: [
+				"Track Signals prevent head-on collisions when trains share the same line."
+				""
+				"A Signal divides your track into sections — one train per section at a time."
+				"Chain Signals allow two consecutive trains to move closer together safely."
+				""
+				"Signal every section before running more than one train on a line."
+			]
+			id: "300A000000000021"
+			rewards: [{
+				id: "500A000000000023"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 4L
+				id: "400A000000000021"
+				item: "create:track_signal"
+				type: "item"
+			}]
+			title: "Signal Safety"
+			x: 28.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["300A000000000020"]
+			description: [
+				"The Schedule tells your Create train exactly what to do — automatically."
+				""
+				"Set destination stations and wait conditions (time, cargo count, redstone)."
+				"A train with a Schedule runs 24/7 without you needing to touch it."
+				""
+				"Automate your ore transport, supply runs, and passenger services."
+			]
+			id: "300A000000000022"
+			rewards: [{
+				id: "500A000000000024"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400A000000000022"
+				item: "create:schedule"
+				type: "item"
+			}]
+			title: "Train Schedule"
+			x: 28.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["300A000000000022"]
+			description: [
+				"The Steam Whistle announces your train's approach at crossings and stations."
+				""
+				"Attach one to any surface of your locomotive body for authentic train sound."
+				"The whistle sounds automatically when the train is accelerating from a stop."
+				""
+				"A classic touch that makes your steam railway feel truly alive."
+			]
+			id: "300A000000000023"
+			optional: true
+			rewards: [{
+				id: "500A000000000025"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400A000000000023"
+				item: "create:steam_whistle"
+				type: "item"
+			}]
+			title: "All Aboard!"
+			x: 32.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["300A000000000021"]
+			description: [
+				"Create: Threaded Trains improves train performance with multithreading."
+				""
+				"Train physics run on a separate CPU thread — smoother movement, less lag."
+				"Handles complex multi-train networks without dragging server performance."
+				""
+				"No extra items needed — just install and enjoy better train performance."
+			]
+			id: "300A000000000024"
+			optional: true
+			rewards: [{
+				id: "500A000000000026"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 8L
+				id: "400A000000000024"
+				item: "create:track_signal"
+				type: "item"
+			}]
+			title: "Optimized Rails"
+			x: 32.0d
+			y: -8.0d
+		}
+		{
+			description: [
+				"JourneyMap adds a real-time minimap and full-screen world map to your HUD."
+				""
+				"Press J to open the full map. Right-click anywhere to set a waypoint."
+				"Waypoints appear as colored markers on your minimap at all times."
+				""
+				"Combine JourneyMap waypoints with Waystones for complete world navigation."
+			]
+			id: "300A000000000025"
+			optional: true
+			rewards: [{
+				id: "500A000000000027"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400A000000000025"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Map Mastery"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"The Elytra is Minecraft's ultimate personal travel item — wings from the End."
+				""
+				"Find them in End City treasure rooms. Combine with Firework Rockets to fly."
+				"With rockets, you can maintain altitude indefinitely across any terrain."
+				""
+				"The fastest way to travel between distant locations without any infrastructure."
+			]
+			id: "300A000000000026"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "500A000000000028"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+				{
+					id: "500A000000000029"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400A000000000026"
+				item: "minecraft:phantom_membrane"
+				type: "item"
+			}]
+			title: "Wings of the Void"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"Rope from Supplementaries can be thrown to swing or climb terrain."
+				""
+				"Throw rope to span a gap — it hangs between two anchor points."
+				"Use rope bridges to cross chasms without building full stone bridges."
+				""
+				"Also useful for creating zip-lines and vertical climbing ropes."
+			]
+			id: "300A000000000027"
+			optional: true
+			rewards: [{
+				id: "500A00000000002A"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				count: 16L
+				id: "400A000000000027"
+				item: "supplementaries:rope"
+				type: "item"
+			}]
+			title: "Rope Bridges"
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"Blackstone Waystones are designed for use inside the Nether dimension."
+				""
+				"Place one in your Nether hub or near your Nether portals."
+				"Combine with a surface waystone for instant Overworld-to-Nether access."
+				""
+				"A Nether waystone transforms hell-shard hunting into a comfortable routine."
+			]
+			id: "300A000000000028"
+			optional: true
+			rewards: [{
+				id: "500A00000000002B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "400A000000000028"
+				item: "waystones:blackstone_waystone"
+				type: "item"
+			}]
+			title: "Nether Gateway"
+			x: 24.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300A000000000001"]
+			description: [
+				"Sandy Waystones blend naturally into desert biome environments."
+				""
+				"Place one in desert villages, temples, or at the edge of your desert base."
+				"Its sandstone texture makes it look like it's always been part of the desert."
+				""
+				"Perfect for anchoring long desert crossings or finding buried temples."
+			]
+			id: "300A000000000029"
+			optional: true
+			rewards: [{
+				id: "500A00000000002C"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "400A000000000029"
+				item: "waystones:sandy_waystone"
+				type: "item"
+			}]
+			title: "Desert Route"
+			x: 28.0d
+			y: 3.5d
+		}
+		{
+			description: [
+				"The Mekanism Jetpack provides personal flight using hydrogen fuel."
+				""
+				"Hold Space to rise, crouch to descend — full 3D movement control."
+				"Charge it with hydrogen gas from your Mekanism gas network."
+				""
+				"For late-game adventurers, the jetpack is faster than any ground route."
+			]
+			id: "300A00000000002A"
+			optional: true
+			rewards: [{
+				id: "500A00000000002D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400A00000000002A"
+				item: "mekanism:jetpack"
+				type: "item"
+			}]
+			title: "Jetpack Express"
+			x: 32.0d
+			y: 3.5d
+		}
+	]
+	title: "§7✦ Transport  Voyages"
+}

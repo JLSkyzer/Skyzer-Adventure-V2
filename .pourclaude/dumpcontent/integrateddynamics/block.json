@@ -1,0 +1,1194 @@
+{
+	"integrateddynamics:block_liquid_chorus": {
+		"id": "integrateddynamics:block_liquid_chorus",
+		"display_name": "Liquid Chorus",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:block_menril_resin": {
+		"id": "integrateddynamics:block_menril_resin",
+		"display_name": "Menril Resin",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:cable": {
+		"id": "integrateddynamics:cable",
+		"display_name": "Logic Cable",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:coal_generator": {
+		"id": "integrateddynamics:coal_generator",
+		"display_name": "Generator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_chorus_block": {
+		"id": "integrateddynamics:crystalized_chorus_block",
+		"display_name": "Block of Crystallized Chorus",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"minecraft:mineable/mattock",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_chorus_block_slab": {
+		"id": "integrateddynamics:crystalized_chorus_block_slab",
+		"display_name": "Crystallized Chorus Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_chorus_block_stairs": {
+		"id": "integrateddynamics:crystalized_chorus_block_stairs",
+		"display_name": "Crystallized Chorus Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_chorus_brick": {
+		"id": "integrateddynamics:crystalized_chorus_brick",
+		"display_name": "Crystallized Chorus Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_chorus_brick_slab": {
+		"id": "integrateddynamics:crystalized_chorus_brick_slab",
+		"display_name": "Crystallized Chorus Brick Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_chorus_brick_stairs": {
+		"id": "integrateddynamics:crystalized_chorus_brick_stairs",
+		"display_name": "Crystallized Chorus Brick Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_menril_block": {
+		"id": "integrateddynamics:crystalized_menril_block",
+		"display_name": "Block of Crystallized Menril",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"minecraft:mineable/mattock",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_menril_block_slab": {
+		"id": "integrateddynamics:crystalized_menril_block_slab",
+		"display_name": "Crystallized Menril Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_menril_block_stairs": {
+		"id": "integrateddynamics:crystalized_menril_block_stairs",
+		"display_name": "Crystallized Menril Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_menril_brick": {
+		"id": "integrateddynamics:crystalized_menril_brick",
+		"display_name": "Crystallized Menril Brick",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_menril_brick_slab": {
+		"id": "integrateddynamics:crystalized_menril_brick_slab",
+		"display_name": "Crystallized Menril Brick Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:crystalized_menril_brick_stairs": {
+		"id": "integrateddynamics:crystalized_menril_brick_stairs",
+		"display_name": "Crystallized Menril Brick Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:delay": {
+		"id": "integrateddynamics:delay",
+		"display_name": "Delayer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:drying_basin": {
+		"id": "integrateddynamics:drying_basin",
+		"display_name": "Drying Basin",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:energy_battery": {
+		"id": "integrateddynamics:energy_battery",
+		"display_name": "Energy Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:energy_battery_creative": {
+		"id": "integrateddynamics:energy_battery_creative",
+		"display_name": "Creative Energy Battery",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:invisible_light": {
+		"id": "integrateddynamics:invisible_light",
+		"display_name": "Invisible Light",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:logic_programmer": {
+		"id": "integrateddynamics:logic_programmer",
+		"display_name": "Logic Programmer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:materializer": {
+		"id": "integrateddynamics:materializer",
+		"display_name": "Materializer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:mechanical_drying_basin": {
+		"id": "integrateddynamics:mechanical_drying_basin",
+		"display_name": "Mechanical Drying Basin",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:mechanical_squeezer": {
+		"id": "integrateddynamics:mechanical_squeezer",
+		"display_name": "Mechanical Squeezer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_door": {
+		"id": "integrateddynamics:menril_door",
+		"display_name": "Menril Door",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_doors",
+			"buildinggadgets2:deny",
+			"minecraft:doors",
+			"tacz:interact_key/whitelist",
+			"create:brittle",
+			"supplementaries:un_moveable_by_ropes",
+			"minecraft:dragon_immune",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"mekanism:cardboard_blacklist",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_fence": {
+		"id": "integrateddynamics:menril_fence",
+		"display_name": "Menril Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:fences/wooden",
+			"ad_astra:passes_flood_fill",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"minecraft:wooden_fences",
+			"create:fan_transparent",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"tacz:bullet_ignore",
+			"minecraft:fences",
+			"artifacts:mineable/digging_claws",
+			"forge:fences",
+			"supplementaries:posts"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_fence_gate": {
+		"id": "integrateddynamics:menril_fence_gate",
+		"display_name": "Menril Fence Gate",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_leaves": {
+		"id": "integrateddynamics:menril_leaves",
+		"display_name": "Menril Leaves",
+		"max_stack_size": 64,
+		"tags": [
+			"alexsmobs:potoo_perches",
+			"botania:horn_of_the_canopy_breakable",
+			"minecraft:replaceable_by_trees",
+			"alexsmobs:warped_mosco_breakables",
+			"fossil:mood_bonus",
+			"ftbessentials:ignore_rtp",
+			"minecraft:leaves",
+			"alexsmobs:hummingbird_spawns",
+			"ad_astra:destroyed_in_space",
+			"alexsmobs:void_worm_breakables",
+			"tacz:bullet_ignore",
+			"minecraft:sword_efficient",
+			"supplementaries:hang_from_ropes",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"create:fan_transparent",
+			"ad_astra:passes_flood_fill",
+			"minecraft:parrots_spawnable_on",
+			"cucumber:mineable/sickle",
+			"alexsmobs:elephant_foodblocks",
+			"supplementaries:map_tint_generic",
+			"alexsmobs:gorilla_spawns",
+			"alexsmobs:gorilla_breakables",
+			"alexsmobs:leafcutter_ant_breakables",
+			"framedblocks:frameable",
+			"minecraft:lava_pool_stone_cannot_replace"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_log": {
+		"id": "integrateddynamics:menril_log",
+		"display_name": "Menril Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"integrateddynamics:menril_logs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_log_filled": {
+		"id": "integrateddynamics:menril_log_filled",
+		"display_name": "Enriched Menril Log",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:parrots_spawnable_on",
+			"mekanism:atomic_disassembler_ore",
+			"minecraft:logs",
+			"minecraft:lava_pool_stone_cannot_replace",
+			"minecraft:completes_find_tree_tutorial",
+			"alexsmobs:capuchin_monkey_spawns",
+			"minecraft:logs_that_burn",
+			"alexsmobs:hummingbird_spawns",
+			"createbigcannons:splinter_effect_on_impact",
+			"alexsmobs:gorilla_spawns",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"alexsmobs:potoo_perches",
+			"artifacts:mineable/digging_claws",
+			"alexsmobs:soul_vulture_perches",
+			"forge:mineable/paxel",
+			"integrateddynamics:menril_logs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"alexsmobs:soul_vulture_spawns"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_log_stripped": {
+		"id": "integrateddynamics:menril_log_stripped",
+		"display_name": "Stripped Menril Log",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"integrateddynamics:menril_logs",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_planks": {
+		"id": "integrateddynamics:menril_planks",
+		"display_name": "Menril Planks",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"minecraft:planks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"createbigcannons:splinter_effect_on_impact",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_planks_stairs": {
+		"id": "integrateddynamics:menril_planks_stairs",
+		"display_name": "Menril Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wooden_stairs",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"createbigcannons:splinter_effect_on_impact",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/axe",
+			"minecraft:stairs",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_sapling": {
+		"id": "integrateddynamics:menril_sapling",
+		"display_name": "Menril Sapling",
+		"max_stack_size": 64,
+		"tags": [
+			"artifacts:mineable/digging_claws",
+			"cucumber:mineable/paxel",
+			"fossil:mood_bonus",
+			"minecraft:dragon_immune",
+			"minecraft:saplings",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:mineable/axe",
+			"create:copycat_deny",
+			"forge:mineable/paxel",
+			"minecraft:sword_efficient",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_slab": {
+		"id": "integrateddynamics:menril_slab",
+		"display_name": "Menril Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"createbigcannons:splinter_effect_on_impact",
+			"cucumber:mineable/paxel",
+			"alexsmobs:cachalot_whale_breakables",
+			"stellarity:non_solid",
+			"minecraft:wooden_slabs",
+			"minecraft:slabs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_torch": {
+		"id": "integrateddynamics:menril_torch",
+		"display_name": "Menril Torch",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"forge:torches",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_torch_stone": {
+		"id": "integrateddynamics:menril_torch_stone",
+		"display_name": "Menril Stone Torch",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"forge:torches",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_torch_stone_wall": {
+		"id": "integrateddynamics:menril_torch_stone_wall",
+		"display_name": "Menril Stone Torch",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_torch_wall": {
+		"id": "integrateddynamics:menril_torch_wall",
+		"display_name": "Menril Torch",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_wood": {
+		"id": "integrateddynamics:menril_wood",
+		"display_name": "Menril Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"integrateddynamics:menril_logs",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:menril_wood_stripped": {
+		"id": "integrateddynamics:menril_wood_stripped",
+		"display_name": "Stripped Menril Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"integrateddynamics:menril_logs",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_audio_reader": {
+		"id": "integrateddynamics:part_audio_reader",
+		"display_name": "block.integrateddynamics.part_audio_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_audio_writer": {
+		"id": "integrateddynamics:part_audio_writer",
+		"display_name": "block.integrateddynamics.part_audio_writer",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_block_reader": {
+		"id": "integrateddynamics:part_block_reader",
+		"display_name": "block.integrateddynamics.part_block_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_connector_mono_directional": {
+		"id": "integrateddynamics:part_connector_mono_directional",
+		"display_name": "block.integrateddynamics.part_connector_mono_directional",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_connector_omni_directional": {
+		"id": "integrateddynamics:part_connector_omni_directional",
+		"display_name": "block.integrateddynamics.part_connector_omni_directional",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_display_panel": {
+		"id": "integrateddynamics:part_display_panel",
+		"display_name": "block.integrateddynamics.part_display_panel",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_dynamic_light_panel": {
+		"id": "integrateddynamics:part_dynamic_light_panel",
+		"display_name": "block.integrateddynamics.part_dynamic_light_panel",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_effect_writer": {
+		"id": "integrateddynamics:part_effect_writer",
+		"display_name": "block.integrateddynamics.part_effect_writer",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_entity_reader": {
+		"id": "integrateddynamics:part_entity_reader",
+		"display_name": "block.integrateddynamics.part_entity_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_entity_writer": {
+		"id": "integrateddynamics:part_entity_writer",
+		"display_name": "block.integrateddynamics.part_entity_writer",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_extradimensional_reader": {
+		"id": "integrateddynamics:part_extradimensional_reader",
+		"display_name": "block.integrateddynamics.part_extradimensional_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_fluid_reader": {
+		"id": "integrateddynamics:part_fluid_reader",
+		"display_name": "block.integrateddynamics.part_fluid_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_inventory_reader": {
+		"id": "integrateddynamics:part_inventory_reader",
+		"display_name": "block.integrateddynamics.part_inventory_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_inventory_writer": {
+		"id": "integrateddynamics:part_inventory_writer",
+		"display_name": "block.integrateddynamics.part_inventory_writer",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_machine_reader": {
+		"id": "integrateddynamics:part_machine_reader",
+		"display_name": "block.integrateddynamics.part_machine_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_machine_writer": {
+		"id": "integrateddynamics:part_machine_writer",
+		"display_name": "block.integrateddynamics.part_machine_writer",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_network_reader": {
+		"id": "integrateddynamics:part_network_reader",
+		"display_name": "block.integrateddynamics.part_network_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_redstone_reader": {
+		"id": "integrateddynamics:part_redstone_reader",
+		"display_name": "block.integrateddynamics.part_redstone_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_redstone_writer": {
+		"id": "integrateddynamics:part_redstone_writer",
+		"display_name": "block.integrateddynamics.part_redstone_writer",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_static_light_panel": {
+		"id": "integrateddynamics:part_static_light_panel",
+		"display_name": "block.integrateddynamics.part_static_light_panel",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:part_world_reader": {
+		"id": "integrateddynamics:part_world_reader",
+		"display_name": "block.integrateddynamics.part_world_reader",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"integrateddynamics:proxy": {
+		"id": "integrateddynamics:proxy",
+		"display_name": "Proxy",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:squeezer": {
+		"id": "integrateddynamics:squeezer",
+		"display_name": "Squeezer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"integrateddynamics:variablestore": {
+		"id": "integrateddynamics:variablestore",
+		"display_name": "Variable Store",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

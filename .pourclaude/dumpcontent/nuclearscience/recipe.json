@@ -1,0 +1,2598 @@
+{
+	"nuclearscience:fluiditem2item/radioactive_processor/dirt_from_irradiated_soil": {
+		"id": "nuclearscience:fluiditem2item/radioactive_processor/dirt_from_irradiated_soil",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:dirt",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:item2item/fuel_reprocessor/reactor_salvage": {
+		"id": "nuclearscience:item2item/fuel_reprocessor/reactor_salvage",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "immersiveengineering:ingot_steel",
+			"count": 2
+		},
+		"ingredients": []
+	},
+	"nuclearscience:hazmatchestplate": {
+		"id": "nuclearscience:hazmatchestplate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:hazmatplate",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "minecraft:leather_chestplate"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:fluid2item/chemical_crystallizer/iodine_tablet_from_iodine_solution": {
+		"id": "nuclearscience:fluid2item/chemical_crystallizer/iodine_tablet_from_iodine_solution",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:iodinetablet",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:machine_cloudchamber": {
+		"id": "nuclearscience:machine_cloudchamber",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cloudchamber",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"item": "electrodynamics:coil"
+			},
+			{
+				"item": "electrodynamics:tanksteel"
+			},
+			{
+				"item": "electrodynamics:coil"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/chemical_extractor/cell_deuterium": {
+		"id": "nuclearscience:fluiditem2item/chemical_extractor/cell_deuterium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:celldeuterium",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:machine_radioactiveprocessor": {
+		"id": "nuclearscience:machine_radioactiveprocessor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:radioactiveprocessor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "electrodynamics:titaniumheatcoil"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "electrodynamics:chemicalmixer"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			}
+		]
+	},
+	"nuclearscience:machine_falloutscrubber": {
+		"id": "nuclearscience:machine_falloutscrubber",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:falloutscrubber",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"item": "minecraft:iron_bars"
+			},
+			{
+				"item": "electrodynamics:tanksteel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"item": "electrodynamics:tanksteel"
+			}
+		]
+	},
+	"nuclearscience:cellempty_clearglass": {
+		"id": "nuclearscience:cellempty_clearglass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cellempty",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			[],
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			}
+		]
+	},
+	"nuclearscience:electromagnet_steelbronze": {
+		"id": "nuclearscience:electromagnet_steelbronze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagnet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/bronze"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/radioactive_processor/thorianite_dust": {
+		"id": "nuclearscience:fluiditem2item/radioactive_processor/thorianite_dust",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:thorianitedust",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:electromagneticbooster": {
+		"id": "nuclearscience:electromagneticbooster",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagneticbooster",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "electrodynamics:coil"
+			},
+			[],
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"item": "nuclearscience:electromagneticglass"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			[],
+			{
+				"item": "electrodynamics:coil"
+			},
+			[]
+		]
+	},
+	"nuclearscience:geigercounter": {
+		"id": "nuclearscience:geigercounter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:geigercounter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"item": "electrodynamics:coil"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/msr_fuel_preprocessor/lifthf4uf4": {
+		"id": "nuclearscience:fluiditem2item/msr_fuel_preprocessor/lifthf4uf4",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:lifthf4uf4",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:fluiditem2fluid/chemical_mixer/iodine_solution_from_kelp": {
+		"id": "nuclearscience:fluiditem2fluid/chemical_mixer/iodine_solution_from_kelp",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:machine_msrreactorcore": {
+		"id": "nuclearscience:machine_msrreactorcore",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:msreactorcore",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "nuclearscience:fissionreactorcore"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:pellets/plutonium"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/chemical_extractor/yellowcake_from_rawuranium": {
+		"id": "nuclearscience:fluiditem2item/chemical_extractor/yellowcake_from_rawuranium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:yellowcake",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:machine_mscontrolrod": {
+		"id": "nuclearscience:machine_mscontrolrod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:mscontrolrod",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "minecraft:coals"
+			},
+			[],
+			{
+				"tag": "minecraft:coals"
+			},
+			{
+				"item": "nuclearscience:fissioncontrolrod"
+			},
+			{
+				"tag": "minecraft:coals"
+			},
+			[],
+			{
+				"tag": "minecraft:coals"
+			},
+			[]
+		]
+	},
+	"nuclearscience:machine_heatexchanger": {
+		"id": "nuclearscience:machine_heatexchanger",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:heatexchanger",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:ingots/silver"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"tag": "forge:ingots/silver"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/chemical_extractor/cell_heavywater": {
+		"id": "nuclearscience:fluiditem2item/chemical_extractor/cell_heavywater",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cellheavywater",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:fluiditem2fluid/chemical_mixer/ironsulfate_from_ironblock": {
+		"id": "nuclearscience:fluiditem2fluid/chemical_mixer/ironsulfate_from_ironblock",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:machine_atomicassembler": {
+		"id": "nuclearscience:machine_atomicassembler",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:atomicassembler",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"item": "nuclearscience:gascentrifuge"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:machine_nuclearboiler": {
+		"id": "nuclearscience:machine_nuclearboiler",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:nuclearboiler",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"item": "electrodynamics:electricarcfurnace"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:reinforcedhazmathelmet": {
+		"id": "nuclearscience:reinforcedhazmathelmet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:reinforcedhazmathelmet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "nuclearscience:hazmathelmet"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:electromagneticgateway": {
+		"id": "nuclearscience:electromagneticgateway",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagneticgateway",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:electromagneticswitch"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			}
+		]
+	},
+	"nuclearscience:reinforcedhazmatleggings": {
+		"id": "nuclearscience:reinforcedhazmatleggings",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:reinforcedhazmatlegs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "nuclearscience:hazmatlegs"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:antidote": {
+		"id": "nuclearscience:antidote",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:antidote",
+			"count": 3
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:glass_bottle"
+			},
+			{
+				"item": "minecraft:glass_bottle"
+			},
+			{
+				"item": "minecraft:glass_bottle"
+			},
+			{
+				"tag": "minecraft:fishes"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/radioactive_processor/coal_from_petrified_wood": {
+		"id": "nuclearscience:fluiditem2item/radioactive_processor/coal_from_petrified_wood",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "minecraft:coal",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:electromagneticdiode": {
+		"id": "nuclearscience:electromagneticdiode",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagneticdiode",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:electromagneticswitch"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			}
+		]
+	},
+	"nuclearscience:reinforcedhazmatboots": {
+		"id": "nuclearscience:reinforcedhazmatboots",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:reinforcedhazmatboots",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "nuclearscience:hazmatboots"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:cellelectromagnetic": {
+		"id": "nuclearscience:cellelectromagnetic",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cellelectromagnetic",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "electrodynamics:coil"
+			},
+			[],
+			{
+				"item": "electrodynamics:coil"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"item": "electrodynamics:coil"
+			},
+			[],
+			{
+				"item": "electrodynamics:coil"
+			},
+			[]
+		]
+	},
+	"nuclearscience:fluiditem2fluid/chemical_mixer/iodine_solution_from_eggs": {
+		"id": "nuclearscience:fluiditem2fluid/chemical_mixer/iodine_solution_from_eggs",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:machine_controlrodmodule": {
+		"id": "nuclearscience:machine_controlrodmodule",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:controlrodmodule",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:dusts/glowstone"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"item": "nuclearscience:fissioncontrolrod"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "nuclearscience:logisticscablebase"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:item2item/fuel_reprocessor/actinium_oxide": {
+		"id": "nuclearscience:item2item/fuel_reprocessor/actinium_oxide",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:actiniumoxide",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:machine_fissioncontrolrod_conversion": {
+		"id": "nuclearscience:machine_fissioncontrolrod_conversion",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fissioncontrolrod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:mscontrolrod"
+			}
+		]
+	},
+	"nuclearscience:machine_freezeplug": {
+		"id": "nuclearscience:machine_freezeplug",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:freezeplug",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:storage_blocks/copper"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:storage_blocks/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:machine_steamfunnel_steel": {
+		"id": "nuclearscience:machine_steamfunnel_steel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:steamfunnel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2fluid/chemical_mixer/methanol": {
+		"id": "nuclearscience:fluiditem2fluid/chemical_mixer/methanol",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:item2item/fuel_reprocessor/plutonium239": {
+		"id": "nuclearscience:item2item/fuel_reprocessor/plutonium239",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:plutonium239",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:canisterlead": {
+		"id": "nuclearscience:canisterlead",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:canisterlead",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "electrodynamics:canisterreinforced"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			}
+		]
+	},
+	"nuclearscience:machine_particleinjector": {
+		"id": "nuclearscience:machine_particleinjector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:particleinjector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"item": "electrodynamics:upgradetransformer"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "minecraft:dispenser"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"item": "electrodynamics:upgradetransformer"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			}
+		]
+	},
+	"nuclearscience:machine_gascentrifuge": {
+		"id": "nuclearscience:machine_gascentrifuge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:gascentrifuge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"tag": "forge:gears/steel"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			}
+		]
+	},
+	"nuclearscience:machine_monitormodule": {
+		"id": "nuclearscience:machine_monitormodule",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:monitormodule",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "nuclearscience:logisticscablebase"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:reinforcedhazmatchestplate": {
+		"id": "nuclearscience:reinforcedhazmatchestplate",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:reinforcedhazmatplate",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "nuclearscience:hazmatplate"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:machine_fissioncontrolrod": {
+		"id": "nuclearscience:machine_fissioncontrolrod",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fissioncontrolrod",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:ingots/silver"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"item": "minecraft:piston"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:machine_fissionreactorcore": {
+		"id": "nuclearscience:machine_fissionreactorcore",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fissionreactorcore",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/radioactive_processor/actinium225": {
+		"id": "nuclearscience:fluiditem2item/radioactive_processor/actinium225",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:actinium225",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:reactorlogisticscable": {
+		"id": "nuclearscience:reactorlogisticscable",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:logisticscablebase",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"item": "electrodynamics:glassclear"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			}
+		]
+	},
+	"nuclearscience:poloniumpellet_from_nuggets": {
+		"id": "nuclearscience:poloniumpellet_from_nuggets",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:polonium210",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:nuggets/polonium"
+			},
+			{
+				"tag": "forge:nuggets/polonium"
+			},
+			{
+				"tag": "forge:nuggets/polonium"
+			},
+			{
+				"tag": "forge:nuggets/polonium"
+			}
+		]
+	},
+	"nuclearscience:leadlined_block": {
+		"id": "nuclearscience:leadlined_block",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:radiationshieldingbase",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/lead"
+			}
+		]
+	},
+	"nuclearscience:machine_turbine": {
+		"id": "nuclearscience:machine_turbine",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:turbine",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"item": "electrodynamics:wiregold"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			[],
+			{
+				"tag": "forge:plates/steel"
+			},
+			[]
+		]
+	},
+	"nuclearscience:electromagneticswitch": {
+		"id": "nuclearscience:electromagneticswitch",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagneticswitch",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:electromagneticbooster"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/steel"
+			}
+		]
+	},
+	"nuclearscience:cellempty_glass": {
+		"id": "nuclearscience:cellempty_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cellempty",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			[],
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/tin"
+			},
+			{
+				"tag": "forge:glass"
+			}
+		]
+	},
+	"nuclearscience:frequencycard_new": {
+		"id": "nuclearscience:frequencycard_new",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:frequencycard",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[],
+			{
+				"item": "electrodynamics:wirecopper"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"item": "electrodynamics:wirecopper"
+			},
+			[],
+			{
+				"tag": "forge:plates/iron"
+			},
+			[]
+		]
+	},
+	"nuclearscience:machine_logisticscontroller": {
+		"id": "nuclearscience:machine_logisticscontroller",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:logisticscontroller",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:pellets/plutonium"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:fuelrod_plutonium": {
+		"id": "nuclearscience:fuelrod_plutonium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fuelplutonium",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/plutonium"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2fluid/chemical_mixer/ammonia": {
+		"id": "nuclearscience:fluiditem2fluid/chemical_mixer/ammonia",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:electromagneticglass": {
+		"id": "nuclearscience:electromagneticglass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagneticglass",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"tag": "forge:glass"
+			}
+		]
+	},
+	"nuclearscience:electromagnet_hslatitanium": {
+		"id": "nuclearscience:electromagnet_hslatitanium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:electromagnet",
+			"count": 15
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/titanium"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:plates/titanium"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:plates/titanium"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:plates/titanium"
+			}
+		]
+	},
+	"nuclearscience:frequencycard_reset": {
+		"id": "nuclearscience:frequencycard_reset",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:frequencycard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:frequencycard"
+			}
+		]
+	},
+	"nuclearscience:machine_steamfunnel_bronze": {
+		"id": "nuclearscience:machine_steamfunnel_bronze",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:steamfunnel",
+			"count": 1
+		},
+		"ingredients": [
+			[],
+			{
+				"tag": "forge:plates/bronze"
+			},
+			[],
+			{
+				"tag": "forge:plates/bronze"
+			},
+			[],
+			{
+				"tag": "forge:plates/bronze"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			},
+			[],
+			{
+				"tag": "forge:plates/bronze"
+			}
+		]
+	},
+	"nuclearscience:hazmatleggings": {
+		"id": "nuclearscience:hazmatleggings",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:hazmatlegs",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "minecraft:leather_leggings"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:fuelrod_uranium_lowenrich": {
+		"id": "nuclearscience:fuelrod_uranium_lowenrich",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fuelleuo2",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2fluid/chemical_mixer/decontamination_foam": {
+		"id": "nuclearscience:fluiditem2fluid/chemical_mixer/decontamination_foam",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:hazmathelmet": {
+		"id": "nuclearscience:hazmathelmet",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:hazmathelmet",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "minecraft:leather_helmet"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:machine_moltensaltsupplier": {
+		"id": "nuclearscience:machine_moltensaltsupplier",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:moltensaltsupplier",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "electrodynamics:titaniumheatcoil"
+			},
+			{
+				"item": "electrodynamics:titaniumheatcoil"
+			},
+			{
+				"item": "electrodynamics:titaniumheatcoil"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:leadlined_glass": {
+		"id": "nuclearscience:leadlined_glass",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:radiationshieldingglass",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			}
+		]
+	},
+	"nuclearscience:moltensaltpipe_ceramicvanadium": {
+		"id": "nuclearscience:moltensaltpipe_ceramicvanadium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:moltensaltpipevanadiumsteelceramic",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			},
+			{
+				"item": "electrodynamics:ceramicplate"
+			}
+		]
+	},
+	"nuclearscience:leadlined_trapdoor": {
+		"id": "nuclearscience:leadlined_trapdoor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:radiationshieldingtrapdoor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			}
+		]
+	},
+	"nuclearscience:machine_quantumtunnel": {
+		"id": "nuclearscience:machine_quantumtunnel",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:quantumcapacitor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:cells/dark_matter"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:cells/dark_matter"
+			},
+			{
+				"tag": "forge:ender_pearls"
+			},
+			{
+				"tag": "forge:cells/dark_matter"
+			},
+			{
+				"tag": "forge:ender_pearls"
+			},
+			{
+				"tag": "forge:cells/dark_matter"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:cells/dark_matter"
+			}
+		]
+	},
+	"nuclearscience:item2item/fuel_reprocessor/fissile_dust": {
+		"id": "nuclearscience:item2item/fuel_reprocessor/fissile_dust",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fissiledust",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:hazmatboots": {
+		"id": "nuclearscience:hazmatboots",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:hazmatboots",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "minecraft:leather_boots"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "minecraft:wool"
+			},
+			{
+				"tag": "forge:circuits/basic"
+			},
+			{
+				"tag": "minecraft:wool"
+			}
+		]
+	},
+	"nuclearscience:machine_chunkloader": {
+		"id": "nuclearscience:machine_chunkloader",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:chunkloader",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:cells/dark_matter"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			}
+		]
+	},
+	"nuclearscience:machine_siren": {
+		"id": "nuclearscience:machine_siren",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:siren",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "minecraft:note_block"
+			},
+			{
+				"tag": "forge:plates/bronze"
+			},
+			{
+				"item": "minecraft:note_block"
+			}
+		]
+	},
+	"nuclearscience:machine_msinterface": {
+		"id": "nuclearscience:machine_msinterface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:msinterface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "electrodynamics:glassaluminum"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"item": "electrodynamics:glassaluminum"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:mscontrolrod"
+			},
+			{
+				"item": "nuclearscience:logisticscablebase"
+			},
+			{
+				"item": "electrodynamics:glassaluminum"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"item": "electrodynamics:glassaluminum"
+			}
+		]
+	},
+	"nuclearscience:machine_teleporter": {
+		"id": "nuclearscience:machine_teleporter",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:teleporter",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/titaniumcarbide"
+			},
+			{
+				"item": "electrodynamics:ceramicfuse"
+			},
+			{
+				"tag": "forge:plates/titaniumcarbide"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/hslasteel"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			},
+			{
+				"tag": "forge:cells/dark_matter"
+			},
+			{
+				"item": "minecraft:ender_pearl"
+			}
+		]
+	},
+	"nuclearscience:machine_fusioninterface": {
+		"id": "nuclearscience:machine_fusioninterface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fusioninterface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:electromagneticglass"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"item": "nuclearscience:electromagneticglass"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:electromagneticglass"
+			},
+			{
+				"item": "nuclearscience:fissioncontrolrod"
+			},
+			{
+				"item": "nuclearscience:electromagneticglass"
+			}
+		]
+	},
+	"nuclearscience:cellantimatter_large": {
+		"id": "nuclearscience:cellantimatter_large",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cellantimatterlarge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			},
+			{
+				"tag": "forge:cells/anti_matter_small"
+			}
+		]
+	},
+	"nuclearscience:machine_msrfuelpreprocessor": {
+		"id": "nuclearscience:machine_msrfuelpreprocessor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:msrfuelpreprocessor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"item": "electrodynamics:chemicalmixer"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:circuits/elite"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			}
+		]
+	},
+	"nuclearscience:fuelrod_uranium_highenrich": {
+		"id": "nuclearscience:fuelrod_uranium_highenrich",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fuelheuo2",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium235"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:pellets/uranium238"
+			},
+			{
+				"tag": "forge:glass"
+			}
+		]
+	},
+	"nuclearscience:machine_radioisotopegenerator": {
+		"id": "nuclearscience:machine_radioisotopegenerator",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:radioisotopegenerator",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:cells/empty"
+			},
+			{
+				"tag": "forge:plates/lead"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			}
+		]
+	},
+	"nuclearscience:machine_fissioninterface": {
+		"id": "nuclearscience:machine_fissioninterface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fissioninterface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "electrodynamics:glassaluminum"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "electrodynamics:glassaluminum"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"item": "nuclearscience:fissioncontrolrod"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"item": "electrodynamics:glassaluminum"
+			},
+			{
+				"item": "nuclearscience:logisticscablebase"
+			},
+			{
+				"item": "electrodynamics:glassaluminum"
+			}
+		]
+	},
+	"nuclearscience:machine_fuelreprocessor": {
+		"id": "nuclearscience:machine_fuelreprocessor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fuelreprocessor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "electrodynamics:titaniumheatcoil"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/vanadiumsteel"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2gas/nuclear_boiler/uraniumhexafluoride_from_uraniumpellets": {
+		"id": "nuclearscience:fluiditem2gas/nuclear_boiler/uraniumhexafluoride_from_uraniumpellets",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:fluiditem2item/radioactive_processor/plutonium_oxide": {
+		"id": "nuclearscience:fluiditem2item/radioactive_processor/plutonium_oxide",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:plutoniumoxide",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:fluiditem2gas/nuclear_boiler/uraniumhexafluoride_from_yellowcake": {
+		"id": "nuclearscience:fluiditem2gas/nuclear_boiler/uraniumhexafluoride_from_yellowcake",
+		"type": null,
+		"serializer": null,
+		"result": null,
+		"ingredients": []
+	},
+	"nuclearscience:machine_chemicalextractor": {
+		"id": "nuclearscience:machine_chemicalextractor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:chemicalextractor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:circuits/advanced"
+			},
+			{
+				"item": "electrodynamics:motor"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			},
+			{
+				"tag": "forge:plates/steel"
+			},
+			{
+				"tag": "forge:ingots/steel"
+			}
+		]
+	},
+	"nuclearscience:cellantimatter_verylarge": {
+		"id": "nuclearscience:cellantimatter_verylarge",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:cellantimatterverylarge",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:cells/anti_matter_large"
+			},
+			{
+				"tag": "forge:cells/anti_matter_large"
+			},
+			{
+				"tag": "forge:cells/anti_matter_large"
+			}
+		]
+	},
+	"nuclearscience:machine_thermometermodule": {
+		"id": "nuclearscience:machine_thermometermodule",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:thermometermodule",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "nuclearscience:monitormodule"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:leadlined_door": {
+		"id": "nuclearscience:leadlined_door",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:radiationshieldingdoor",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			},
+			{
+				"item": "nuclearscience:radiationshieldingbase"
+			}
+		]
+	},
+	"nuclearscience:machine_supplymodule": {
+		"id": "nuclearscience:machine_supplymodule",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:supplymodule",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:pellets/polonium"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:chests"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			},
+			{
+				"item": "nuclearscience:logisticscablebase"
+			},
+			{
+				"tag": "forge:plates/stainlesssteel"
+			}
+		]
+	},
+	"nuclearscience:fluiditem2item/msr_fuel_preprocessor/flinak": {
+		"id": "nuclearscience:fluiditem2item/msr_fuel_preprocessor/flinak",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:flinak",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:item2item/fission_reactor/cell_tritium": {
+		"id": "nuclearscience:item2item/fission_reactor/cell_tritium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:celltritium",
+			"count": 1
+		},
+		"ingredients": []
+	},
+	"nuclearscience:machine_fusionreactorcore": {
+		"id": "nuclearscience:machine_fusionreactorcore",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "nuclearscience:fusionreactorcore",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"item": "nuclearscience:msreactorcore"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			},
+			{
+				"item": "nuclearscience:electromagnet"
+			},
+			{
+				"tag": "forge:circuits/ultimate"
+			}
+		]
+	}
+}

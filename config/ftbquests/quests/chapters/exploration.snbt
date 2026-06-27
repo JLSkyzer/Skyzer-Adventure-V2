@@ -1,0 +1,1318 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "exploration"
+	group: "1001000000000000"
+	icon: "minecraft:recovery_compass"
+	id: "2003000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Skyzer is built on exploration — the entire world is yours to discover."
+				""
+				"Biomes O' Plenty and Oh the Biomes add hundreds of exotic environments."
+				"Dungeons Arise and YUNG's mods fill the world with impressive structures."
+				"Waystones let you teleport between discovered locations instantly."
+				""
+				"The map is vast. Start walking — and see what you find."
+			]
+			icon: "minecraft:compass"
+			id: "3003000000000001"
+			rewards: [{
+				id: "5003000000000001"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4003000000000001"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "§e✦ Explorer's Call"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"JourneyMap gives you a real-time minimap and a fullscreen world map."
+				""
+				"Press J to open the fullscreen map. It shows all explored chunks,"
+				"waypoints you've set, and a radar of nearby mobs and players."
+				""
+				"Set your base as a waypoint immediately so you never lose it."
+				"The minimap appears in the corner — configure its size and position in the settings."
+			]
+			id: "3003000000000002"
+			rewards: [{
+				id: "5003000000000002"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "4003000000000002"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "JourneyMap"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3003000000000002"]
+			description: [
+				"Waypoints mark important locations on JourneyMap."
+				""
+				"Press B to create a waypoint at your current position."
+				"Name it and choose a color — it appears as a beacon beam in the world."
+				""
+				"Create waypoints for your base, ore deposits, special structures,"
+				"and anything you want to return to later."
+			]
+			id: "3003000000000003"
+			rewards: [{
+				id: "5003000000000003"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4003000000000003"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Set a Waypoint"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3003000000000002"]
+			description: [
+				"JourneyMap's Cave Mode activates automatically when underground."
+				""
+				"It shows only the layer you're currently on, making cave navigation easier."
+				"Scroll through layers using the slider on the left of the fullscreen map."
+				""
+				"Disable the minimap's cave mode if you want to see surface terrain while underground."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000004"
+			optional: true
+			rewards: [{
+				id: "5003000000000004"
+				type: "xp"
+				xp: 75
+			}]
+			tasks: [{
+				id: "4003000000000004"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Cave Mode"
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Waystones are magical teleport stones found in villages and structures."
+				""
+				"Right-click a Waystone to activate it and add it to your network."
+				"From any other active Waystone, you can teleport to it instantly."
+				""
+				"Skyzer has Waystones pre-placed in most villages."
+				"Activating your first one starts your fast-travel network."
+			]
+			id: "3003000000000005"
+			rewards: [{
+				id: "5003000000000005"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4003000000000005"
+				item: "waystones:waystone"
+				type: "item"
+			}]
+			title: "Waystone Network"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3003000000000005"]
+			description: [
+				"A Warp Stone is a portable Waystone you carry in your inventory."
+				""
+				"Right-click to open your entire Waystone network from anywhere — no stone nearby needed."
+				"It has a cooldown, but it's invaluable for quick escapes and returns."
+				""
+				"Craft one from 4 Amethyst Shards, 4 Ender Pearls, and 1 Waystone."
+				"Or find them as loot in village blacksmiths."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000006"
+			optional: true
+			rewards: [
+				{
+					id: "5003000000000006"
+					item: {
+						Count: 1
+						id: "waystones:warp_stone"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5003000000000007"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4003000000000006"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Warp Stone"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Biomes O' Plenty transforms the overworld with exotic, varied environments."
+				""
+				"Look for biomes you'd never find in vanilla — Cherry Blossom Groves,"
+				"Lavender Fields, Volcanic Plains, Mystic Grove, and many more."
+				""
+				"Explore beyond familiar terrain. If you see unusual colors, different trees,"
+				"or unique ground textures — you've found a Biomes O' Plenty biome."
+			]
+			id: "3003000000000007"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000008"
+					table_id: 720575940379279361L
+					type: "random"
+				}
+				{
+					id: "5003000000000009"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4003000000000007"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Exotic Biomes"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3003000000000007"]
+			description: [
+				"Oh the Biomes You'll Go adds even more biome variety to Skyzer."
+				""
+				"Combined with Biomes O' Plenty, the overworld has hundreds of distinct"
+				"environments — rainforests, volcanic wastelands, ethereal forests."
+				""
+				"Each biome has unique flora, trees, and building resources."
+				"Collect wood from unusual trees for decorative building materials."
+			]
+			id: "3003000000000008"
+			rewards: [{
+				id: "500300000000000A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4003000000000008"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Oh The Biomes"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3003000000000007"]
+			description: [
+				"Mushroom Islands are rare overworld biomes surrounded by ocean."
+				""
+				"Mycelium covers the ground and Giant Mooshrooms roam freely."
+				"No hostile mobs ever spawn naturally in this biome."
+				""
+				"It's a peaceful spot for a base if you're lucky enough to find one."
+				"Mycelium lets you grow mushrooms of any size without constraints."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000009"
+			optional: true
+			rewards: [{
+				id: "500300000000000B"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				biome: "minecraft:mushroom_fields"
+				id: "4003000000000009"
+				type: "biome"
+			}]
+			title: "Mushroom Island"
+			x: 8.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Villages are the primary source of early items, trade, and XP."
+				""
+				"Each village has a Waystone — activate it to add the village to your network."
+				"Find villagers to trade with: Farmers, Librarians, Armorers, Weaponsmiths."
+				""
+				"Also check the Blacksmith chest for early iron and armor."
+				"Villages can be defended and expanded into your first outpost."
+			]
+			id: "300300000000000A"
+			rewards: [{
+				id: "500300000000000C"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400300000000000A"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "First Village"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300300000000000A"]
+			description: [
+				"Villager trading is one of the best resource sources in Skyzer."
+				""
+				"Librarians can sell any enchanted book, including rare Apotheosis enchantments."
+				"Farmers trade food for emeralds. Armorers offer armor at good value."
+				""
+				"Level up villagers by trading repeatedly — Journeyman and Master"
+				"level trades are the most valuable."
+			]
+			id: "300300000000000B"
+			rewards: [{
+				id: "500300000000000D"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "400300000000000B"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			title: "First Trade"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300300000000000B"]
+			description: [
+				"A Librarian Villager is the most valuable trading partner in Skyzer."
+				""
+				"Librarians can trade any enchanted book — including books that can only be obtained through trading."
+				"Reset librarian trades by breaking and replacing the Lectern linked to them."
+				""
+				"Set up a trading hall with several Librarians to access any enchantment."
+				"Target: Mending, Unbreaking III, Sharpness V, Protection IV."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "300300000000000C"
+			optional: true
+			rewards: [
+				{
+					id: "500300000000000E"
+					item: "minecraft:enchanted_book"
+					type: "item"
+				}
+				{
+					id: "500300000000000F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400300000000000C"
+				item: "minecraft:bookshelf"
+				type: "item"
+			}]
+			title: "Librarian Trading"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300300000000000A"]
+			description: [
+				"Pillager Outposts are military camps filled with hostile raiders."
+				""
+				"Killing the Captain (who holds a Banner) gives you Bad Omen."
+				"Walking into a village with Bad Omen triggers a Raid — waves of raiders attack."
+				""
+				"Completing a Raid earns 'Hero of the Village': major trade discounts"
+				"from all villagers for several in-game days."
+			]
+			id: "300300000000000D"
+			rewards: [{
+				id: "5003000000000010"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400300000000000D"
+				item: {
+					Count: 1
+					id: "minecraft:crossbow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Pillager Outpost"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["300300000000000D"]
+			description: [
+				"Raids spawn waves of Pillagers, Ravagers, Vindicators, and Witches."
+				""
+				"Completing a Raid gives 'Hero of the Village': major discounts with all villagers."
+				"Fight the Raid inside the village, using buildings as cover and choke points."
+				""
+				"A good enchanted sword and shield make Raids very manageable by mid-game."
+			]
+			id: "300300000000000E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000011"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5003000000000012"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				entity: "minecraft:pillager"
+				icon: "minecraft:pillager_spawn_egg"
+				id: "3BD06C3D198081F6"
+				title: "Raid !"
+				type: "kill"
+				value: 30L
+			}]
+			title: "Raid!"
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Dungeons Arise adds enormous, highly detailed structures to the overworld."
+				""
+				"These include Castles, Fantasy Ruins, Templar Houses, Abandoned Mines,"
+				"Taverns, and many more — each with unique loot and multiple floors."
+				""
+				"They're much harder than vanilla structures but the loot is proportionally better."
+				"Clear the mobs, loot everything, then claim it as an outpost."
+			]
+			id: "300300000000000F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000013"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5003000000000014"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "400300000000000F"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Dungeons Arise"
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["300300000000000F"]
+			description: [
+				"YUNG's Better Structures completely overhaul vanilla dungeon layouts."
+				""
+				"Installed mods: YUNG's Better Mineshafts, Dungeons, Strongholds, and Oceans."
+				"They're larger, more visually interesting, and have better loot distribution."
+				""
+				"Explore cave systems to find improved Mineshafts."
+				"Search underwater for the overhauled Ocean Monuments."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000010"
+			optional: true
+			rewards: [{
+				id: "5003000000000015"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4003000000000010"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "YUNG's Structures"
+			x: 8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["300300000000000F"]
+			description: [
+				"The Jungle Temple is an overworld structure filled with tripwire traps."
+				""
+				"Deactivate the tripwires to reach the two hidden chests."
+				"The main loot chest is behind a lever puzzle — solve it without triggering arrows."
+				""
+				"Jungle Temples contain early enchanted books and valuable materials."
+				"Use a Torch to block the dispenser if you can't avoid the trigger wire."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000011"
+			optional: true
+			rewards: [{
+				id: "5003000000000016"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4003000000000011"
+				item: "minecraft:mossy_cobblestone"
+				type: "item"
+			}]
+			title: "Jungle Temple"
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"The Lush Caves biome is a beautiful underground environment."
+				""
+				"Found at around Y=-40, Lush Caves have glowing Glow Berries,"
+				"Spore Blossoms, and Azalea Trees. Find them by looking for an Azalea Tree on the surface."
+				""
+				"Lush Cave blocks are excellent for decoration."
+				"Axolotls spawn in the underground pools — useful for Ocean Monument raids."
+			]
+			id: "3003000000000012"
+			rewards: [{
+				id: "5003000000000017"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				biome: "minecraft:lush_caves"
+				id: "4003000000000012"
+				type: "biome"
+			}]
+			title: "Lush Caves"
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3003000000000012"]
+			description: [
+				"The Deep Dark is the most dangerous biome in Skyzer."
+				""
+				"Found at Y=-40 to Y=-64, it contains Ancient Cities filled with Sculk blocks."
+				"Sculk Sensors detect movement and sounds. Sculk Shriekers summon the Warden."
+				""
+				"The Warden has 500 HP and deals massive damage — do not fight it."
+				"Crouch slowly through the Ancient City to avoid triggering the Sensors."
+			]
+			id: "3003000000000013"
+			rewards: [{
+				id: "5003000000000018"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				id: "4003000000000013"
+				type: "biome"
+			}]
+			title: "Deep Dark"
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3003000000000013"]
+			description: [
+				"Ancient Cities contain unique loot including music disc fragments and Swift Sneak III."
+				""
+				"The main loot chambers are at the center of the structure."
+				"Approach with maximum caution — crouch at all times to avoid triggering Shriekers."
+				""
+				"Echo Shards combine into a Recovery Compass."
+				"Swift Sneak III is exclusively found here — it lets you walk fast while crouching."
+			]
+			id: "3003000000000014"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000019"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "500300000000001A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4003000000000014"
+				item: "minecraft:echo_shard"
+				type: "item"
+			}]
+			title: "Ancient City"
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"The Stronghold contains the End Portal — your gateway to the final dimension."
+				""
+				"Find it by throwing Eye of Enders (right-click). They fly toward the nearest Stronghold."
+				"Craft Eyes with Ender Pearls + Blaze Powder. Follow the direction they fly."
+				""
+				"The Stronghold has a Silverfish spawner room and the End Portal room."
+				"Place 12 Eyes in the portal frames (some may already be filled) to activate it."
+			]
+			id: "3003000000000015"
+			rewards: [{
+				id: "500300000000001B"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "4003000000000015"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			title: "Stronghold"
+			x: 4.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3003000000000015"]
+			description: [
+				"Build a Nether Portal by making a 4×5 frame of Obsidian."
+				""
+				"Light it with Flint and Steel or a Fire Charge."
+				"The purple portal transports you to the Nether."
+				""
+				"Essential Nether prep:"
+				"• Fire Resistance Potions (lava is everywhere)"
+				"• Shield (Blazes attack at range)"
+				"• Armor with Fire Protection enchant"
+				"• Bow and arrows for Ghasts"
+			]
+			id: "3003000000000016"
+			rewards: [{
+				id: "500300000000001C"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4003000000000016"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			title: "Nether Portal"
+			x: 8.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3003000000000016"]
+			description: [
+				"The Nether is a hellish dimension of lava seas and hostile terrain."
+				""
+				"Key Nether locations:"
+				"• Nether Fortress — Blaze Rods and Wither Skeleton Skulls"
+				"• Bastion Remnant — Piglin Brutes guard massive loot chambers"
+				"• Nether Wastes — common biome, Fortresses spawn here"
+				"• Crimson/Warped Forest — Hoglins and Endermen"
+				""
+				"Secure your portal room before venturing far."
+			]
+			id: "3003000000000017"
+			rewards: [{
+				id: "500300000000001D"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "4003000000000017"
+				type: "dimension"
+			}]
+			title: "Into the Nether"
+			x: 12.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3003000000000017"]
+			description: [
+				"Nether Fortresses are the most important Nether structure."
+				""
+				"They contain:"
+				"• Blazes (kill them for Blaze Rods → Eyes of Ender + Brewing)"
+				"• Wither Skeletons (Skulls → summon the Wither boss)"
+				"• Nether Wart (brewed into Awkward Potions — the base for all potions)"
+				""
+				"Fight Blazes at range. Wither Skeletons move fast — use hallways as a bottleneck."
+			]
+			id: "3003000000000018"
+			rewards: [
+				{
+					count: 4
+					id: "500300000000001E"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "500300000000001F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4003000000000018"
+				item: "minecraft:nether_bricks"
+				type: "item"
+			}]
+			title: "Nether Fortress"
+			x: 16.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3003000000000018"]
+			description: [
+				"Bastion Remnants are enormous Piglin fortresses filled with gold and loot."
+				""
+				"Wear at least one piece of Gold Armor — regular Piglins won't attack you."
+				"Piglin Brutes always attack regardless of your armor — kill them on sight."
+				""
+				"The central treasure room has some of the best non-boss loot in Skyzer."
+				"Bring gold blocks to barter with Piglins for valuable materials like Ender Pearls."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000019"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000020"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5003000000000021"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4003000000000019"
+				item: "minecraft:gilded_blackstone"
+				type: "item"
+			}]
+			title: "Bastion Remnant"
+			x: 20.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["3003000000000018"]
+			description: [
+				"Ancient Debris is the ore you smelt into Netherite — the best material in vanilla."
+				""
+				"Found deep in the Nether — highest concentration at Y=15."
+				"Mine it with a Diamond or Netherite Pickaxe. It's blast resistant."
+				"Smelt: Ancient Debris → Netherite Scrap → 4 Scrap + 4 Gold = Netherite Ingot."
+				""
+				"One Netherite Ingot upgrades a Diamond item to Netherite via Smithing Table."
+				"Netherite gear is fireproof and floats in lava — never lose it to a hot spring."
+			]
+			id: "300300000000001A"
+			rewards: [
+				{
+					id: "5003000000000022"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					id: "5003000000000023"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400300000000001A"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Netherite"
+			x: 20.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["3003000000000015"]
+			description: [
+				"The End Portal is inside the Stronghold. Fill all 12 frames with Eyes of Ender."
+				""
+				"Eye of Ender = Ender Pearl + Blaze Powder."
+				"You need 12 Eyes total, but some frames may already be filled (random chance)."
+				""
+				"Step through the activated portal to fall into The End dimension."
+				"You cannot return without killing the Dragon, using an Ender Pearl, or a Waystone."
+			]
+			id: "300300000000001B"
+			rewards: [{
+				id: "5003000000000024"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				count: 12L
+				id: "400300000000001B"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			title: "End Portal"
+			x: 8.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["300300000000001B"]
+			description: [
+				"The End is a dark, barren dimension floating in a void."
+				""
+				"The Ender Dragon waits in the central island."
+				"End Crystals on obsidian pillars heal the Dragon — destroy them first."
+				""
+				"Bring:"
+				"• Plenty of arrows or Spectral Arrows"
+				"• Strong armor enchanted with Protection"
+				"• Ender Pearls to reach cage pillars quickly"
+				"• Golden Apples for emergency healing"
+			]
+			id: "300300000000001C"
+			rewards: [{
+				id: "5003000000000025"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "400300000000001C"
+				type: "dimension"
+			}]
+			title: "Into the End"
+			x: 12.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["300300000000001C"]
+			description: [
+				"The Ender Dragon is the final boss of the base game."
+				""
+				"Strategy:"
+				"1. Destroy all End Crystals (she heals from them — iron golems first if caged)"
+				"2. Shoot her when she perches on the central fountain"
+				"3. Attack with your Sword when she charges through you"
+				""
+				"Killing the Dragon drops 12,000 XP and opens the End Gateway portal."
+				"In Skyzer she may have Apotheosis enhancements — prepare for a tougher fight."
+			]
+			id: "300300000000001D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000026"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "5003000000000027"
+					type: "xp"
+					xp: 3000
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "400300000000001D"
+				type: "kill"
+				value: 1L
+			}]
+			title: "§5Ender Dragon"
+			x: 16.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["300300000000001D"]
+			description: [
+				"End Cities are purple, biomechanical structures floating off the main island."
+				""
+				"They're found beyond the void, connected through End Gateway portals."
+				"Throw an Ender Pearl into a Gateway to reach the outer islands."
+				""
+				"End Cities contain:"
+				"• Shulker Boxes — the best storage item in the game (portable chests)"
+				"• Enchanted Diamond and Netherite Armor"
+				"• And most importantly: the Elytra in the End Ship's item frame"
+			]
+			id: "300300000000001E"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000028"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "5003000000000029"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "400300000000001E"
+				item: "minecraft:shulker_shell"
+				type: "item"
+			}]
+			title: "End City"
+			x: 20.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["300300000000001E"]
+			description: [
+				"The Elytra is found in the item frame inside the End Ship that floats beside End Cities."
+				""
+				"It replaces your chest armor slot and lets you glide through the air."
+				"Right-click while falling to activate it. Use Firework Rockets to boost speed."
+				""
+				"With Mending and Unbreaking III, a single Elytra lasts indefinitely."
+				"The Elytra is the most important mobility item in Skyzer."
+			]
+			id: "300300000000001F"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500300000000002A"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					id: "500300000000002B"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "400300000000001F"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "§dElytra"
+			x: 24.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["300300000000001F"]
+			description: [
+				"With your Elytra, you can reach any location at high speed."
+				""
+				"Craft Firework Rockets: Paper + Gunpowder (use 3 Gunpowder for longer boosts)."
+				"With Mending and Unbreaking III, the Elytra never breaks."
+				""
+				"Combine with a Waystone network for near-instant travel across the world."
+				"The Elytra changes how you interact with all of Skyzer's exploration content."
+			]
+			id: "3003000000000020"
+			rewards: [
+				{
+					count: 64
+					id: "500300000000002C"
+					item: "minecraft:firework_rocket"
+					type: "item"
+				}
+				{
+					id: "500300000000002D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4003000000000020"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Into the Sky"
+			x: 28.0d
+			y: -15.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Biomes O' Plenty adds over 80 new biomes to Skyzer."
+				""
+				"Lavender fields, redwood forests, crystalline caverns, tropical islands —"
+				"each biome has unique terrain shapes, trees, plants, and ambient creatures."
+				""
+				"Explore them all. JourneyMap tracks every biome you discover."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000022"
+			optional: true
+			rewards: [{
+				id: "5003000000000031"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [{
+				id: "4003000000000022"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Exotic Biome"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"The Ancient City is the rarest structure in vanilla Minecraft."
+				""
+				"Found at Y=-52 in the Deep Dark biome, it's a massive sculk-infested city."
+				"The Warden patrols it — a boss-tier blind creature that tracks vibrations."
+				""
+				"Sneak carefully and loot the treasure chests for Swift Sneak leggings and music discs."
+				"Never sprint, never fight — the Warden cannot be killed by conventional means."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000023"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000032"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					id: "5003000000000033"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [{
+				id: "4003000000000023"
+				item: "minecraft:echo_shard"
+				type: "item"
+			}]
+			title: "Ancient City"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Ocean Monuments are massive underwater temples guarded by Guardians and Elder Guardians."
+				""
+				"They drop Prismarine Shards, Crystals, and the Elder Guardian drops a Sponge."
+				"The Elder Guardian also inflicts Mining Fatigue — bring Milk Buckets to cure it."
+				""
+				"Inside: 8 Gold Blocks hidden behind the monument's walls."
+				"Use a Mekanism Digital Miner later to extract them without flooding the area."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000024"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5003000000000034"
+					item: "minecraft:prismarine_bricks"
+					type: "item"
+				}
+				{
+					id: "5003000000000035"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4003000000000024"
+				item: "minecraft:prismarine_shard"
+				type: "item"
+			}]
+			title: "Ocean Monument"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["300300000000001A"]
+			description: [
+				"The Nether has 5 distinct biomes, each with unique terrain, mobs, and resources."
+				""
+				"• Nether Wastes — classic lava sea and glowstone"
+				"• Crimson Forest — red mushroom trees, Hoglins, Piglins"
+				"• Warped Forest — teal mushroom trees, Endermen, safe from most mobs"
+				"• Soul Sand Valley — soul fire, Skeletons, Ghasts"
+				"• Basalt Deltas — rocky columns, Magma Cubes"
+				""
+				"Each biome has unique blocks and exclusive resources."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000025"
+			optional: true
+			rewards: [{
+				id: "5003000000000036"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "4003000000000025"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Nether Biomes"
+			x: 17.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["300300000000001A"]
+			description: [
+				"Bastions are massive fortress-ruins in the Nether, guarded by Piglins and Brutes."
+				""
+				"They contain treasure chests with Netherite Scraps, enchanted gear, and Piglin banner patterns."
+				"The Bastion's chest room is the most dangerous loot area in the Nether."
+				""
+				"Wear Gold Armor before entering — Piglins ignore you while you're dressed in gold."
+				"Piglin Brutes attack regardless of armor — bring a strong sword."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000026"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5003000000000037"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "5003000000000038"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "4003000000000026"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			title: "Bastion Loot"
+			x: 8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["300300000000001C"]
+			description: [
+				"End Gateways are small purple portals that appear after killing the Ender Dragon."
+				""
+				"Throw an Ender Pearl into the 1x1 gateway to teleport to the Outer End Islands."
+				"The Outer Islands span thousands of blocks — End Cities float here with Elytra and loot."
+				""
+				"Chorus Fruit grows on the outer islands — eat it to teleport randomly (ignores walls)."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000027"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "5003000000000039"
+					item: "minecraft:chorus_fruit"
+					type: "item"
+				}
+				{
+					id: "500300000000003A"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4003000000000027"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "End Gateway"
+			x: 20.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3003000000000001"]
+			description: [
+				"Dungeons Arise adds massive multi-floor structures across the world."
+				""
+				"Abandoned Cities, Warlord Towers, Infested Temples, Knight Academies —"
+				"each structure is uniquely designed with themed mobs and rare loot."
+				""
+				"These structures are much larger and more rewarding than vanilla dungeons."
+				"Look for unusual shapes on the horizon — if it looks different, investigate."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3003000000000028"
+			optional: true
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500300000000003B"
+					table_id: 720575940379279362L
+					type: "random"
+				}
+				{
+					id: "500300000000003C"
+					type: "xp"
+					xp: 400
+				}
+			]
+			tasks: [{
+				id: "4003000000000028"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "Dungeons Arise"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3003000000000020"
+				"300300000000001A"
+			]
+			description: [
+				"You have explored all three dimensions and mastered overworld travel."
+				""
+				"The overworld holds countless biomes and Dungeons Arise structures undiscovered."
+				"The Nether holds Ancient Debris, Piglin Bastions, and Wither skull farms."
+				"The End has been conquered — your Elytra makes the world reachable."
+				""
+				"Three dimensions are just the beginning."
+				"Ad Astra and Immersive Space await beyond the horizon."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:elytra"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3003000000000021"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "500300000000002E"
+					table_id: 720575940379279363L
+					type: "random"
+				}
+				{
+					count: 3
+					id: "500300000000002F"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "5003000000000030"
+					type: "xp"
+					xp: 5000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4003000000000021"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			title: "§eWorld Walker"
+			x: 32.0d
+			y: -7.5d
+		}
+	]
+	title: "§e✦ Exploration  Discovery"
+}

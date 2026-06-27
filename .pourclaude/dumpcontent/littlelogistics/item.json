@@ -1,0 +1,442 @@
+{
+	"littlelogistics:automatic_switch_rail": {
+		"id": "littlelogistics:automatic_switch_rail",
+		"display_name": "Automatic Switch Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:automatic_tee_junction_rail": {
+		"id": "littlelogistics:automatic_tee_junction_rail",
+		"display_name": "Automatic T-Junction Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:barge": {
+		"id": "littlelogistics:barge",
+		"display_name": "Chest Barge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:barge_dock": {
+		"id": "littlelogistics:barge_dock",
+		"display_name": "Barge Dock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:barrel_barge": {
+		"id": "littlelogistics:barrel_barge",
+		"display_name": "Barrel Barge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:barrel_car": {
+		"id": "littlelogistics:barrel_car",
+		"display_name": "Barrel Train Car",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:car_dock_rail": {
+		"id": "littlelogistics:car_dock_rail",
+		"display_name": "Train Car Docking Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:chest_car": {
+		"id": "littlelogistics:chest_car",
+		"display_name": "Chest Train Car",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:conductors_wrench": {
+		"id": "littlelogistics:conductors_wrench",
+		"display_name": "Conductor's Wrench",
+		"max_stack_size": 1,
+		"tags": [
+			"forge:tools/wrench",
+			"framedblocks:disable_intangible",
+			"forge:tools",
+			"bibliocraft:tool_rack_tools",
+			"create:chain_rideable",
+			"mekanism:configurators",
+			"immersiveengineering:toolbox/tools"
+		],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:creative_capacitor": {
+		"id": "littlelogistics:creative_capacitor",
+		"display_name": "Creative Capacitor",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": false
+	},
+	"littlelogistics:energy_locomotive": {
+		"id": "littlelogistics:energy_locomotive",
+		"display_name": "Energy Locomotive",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:energy_tug": {
+		"id": "littlelogistics:energy_tug",
+		"display_name": "Energy Tug",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:fishing_barge": {
+		"id": "littlelogistics:fishing_barge",
+		"display_name": "Auto-Fishing Barge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:fluid_barge": {
+		"id": "littlelogistics:fluid_barge",
+		"display_name": "Fluid Tank Barge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:fluid_car": {
+		"id": "littlelogistics:fluid_car",
+		"display_name": "Fluid Tank Train Car",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:fluid_hopper": {
+		"id": "littlelogistics:fluid_hopper",
+		"display_name": "Fluid Hopper",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:guide_rail_corner": {
+		"id": "littlelogistics:guide_rail_corner",
+		"display_name": "Vessel Corner Guide Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:guide_rail_tug": {
+		"id": "littlelogistics:guide_rail_tug",
+		"display_name": "Tug Guide Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:junction_rail": {
+		"id": "littlelogistics:junction_rail",
+		"display_name": "Junction Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:locomotive_dock_rail": {
+		"id": "littlelogistics:locomotive_dock_rail",
+		"display_name": "Locomotive Docking Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:locomotive_route": {
+		"id": "littlelogistics:locomotive_route",
+		"display_name": "Locomotive Route",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:rapid_hopper": {
+		"id": "littlelogistics:rapid_hopper",
+		"display_name": "Rapid Hopper",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:receiver_component": {
+		"id": "littlelogistics:receiver_component",
+		"display_name": "Wireless Receiver Component",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:seater_barge": {
+		"id": "littlelogistics:seater_barge",
+		"display_name": "Seater Barge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:seater_car": {
+		"id": "littlelogistics:seater_car",
+		"display_name": "Train Car",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:spring": {
+		"id": "littlelogistics:spring",
+		"display_name": "Vehicle Chain",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:steam_locomotive": {
+		"id": "littlelogistics:steam_locomotive",
+		"display_name": "Steam Locomotive",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:switch_rail": {
+		"id": "littlelogistics:switch_rail",
+		"display_name": "Switch Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:tee_junction_rail": {
+		"id": "littlelogistics:tee_junction_rail",
+		"display_name": "T-Junction Rail",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:transmitter_component": {
+		"id": "littlelogistics:transmitter_component",
+		"display_name": "Wireless Transmitter Component",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:tug": {
+		"id": "littlelogistics:tug",
+		"display_name": "Steam Tug",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:tug_dock": {
+		"id": "littlelogistics:tug_dock",
+		"display_name": "Tug Dock",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:tug_route": {
+		"id": "littlelogistics:tug_route",
+		"display_name": "Tug Route",
+		"max_stack_size": 16,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:vacuum_barge": {
+		"id": "littlelogistics:vacuum_barge",
+		"display_name": "Item Collection Barge",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:vessel_charger": {
+		"id": "littlelogistics:vessel_charger",
+		"display_name": "Vehicle Charger",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	},
+	"littlelogistics:vessel_detector": {
+		"id": "littlelogistics:vessel_detector",
+		"display_name": "Vehicle Detector",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"max_damage": null,
+			"armor_points": null,
+			"food": null
+		},
+		"has_recipe": true
+	}
+}

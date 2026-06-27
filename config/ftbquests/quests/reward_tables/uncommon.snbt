@@ -1,0 +1,117 @@
+{
+	icon: "minecraft:iron_ingot"
+	id: "0A00000000000002"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ count: 4, item: "minecraft:diamond", random_bonus: 4, weight: 8.0f }
+		{ count: 2, item: "minecraft:emerald", random_bonus: 2, weight: 5.0f }
+		{ item: "minecraft:netherite_scrap", random_bonus: 1, weight: 3.0f }
+		{ count: 4, item: "minecraft:ender_pearl", random_bonus: 4, weight: 8.0f }
+		{ count: 8, item: "minecraft:iron_ingot", random_bonus: 8, weight: 15.0f }
+		{ count: 4, item: "minecraft:gold_ingot", random_bonus: 4, weight: 12.0f }
+		{ count: 16, item: "minecraft:lapis_lazuli", random_bonus: 8, weight: 12.0f }
+		{ item: "minecraft:iron_block", weight: 8.0f }
+		{ item: "minecraft:gold_block", weight: 5.0f }
+		{ item: "minecraft:redstone_block", random_bonus: 2, weight: 10.0f }
+		{ count: 4, item: "mysticalagriculture:prudentium_essence", random_bonus: 4, weight: 12.0f }
+		{ count: 2, item: "mysticalagriculture:tertium_essence", random_bonus: 2, weight: 8.0f }
+		{ item: "mysticalagriculture:imperium_essence", weight: 3.0f }
+		{ count: 4, item: "botania:manasteel_ingot", random_bonus: 4, weight: 10.0f }
+		{ count: 2, item: "botania:mana_diamond", random_bonus: 2, weight: 6.0f }
+		{ item: "botania:mana_pool", weight: 2.0f }
+		{ count: 16, item: "create:andesite_alloy", random_bonus: 16, weight: 8.0f }
+		{ count: 8, item: "create:brass_ingot", random_bonus: 8, weight: 8.0f }
+		{ item: "create:mechanical_press", weight: 3.0f }
+		{ item: "create:mechanical_mixer", weight: 3.0f }
+		{ item: "create:encased_fan", weight: 3.0f }
+		{ count: 8, item: "mekanism:ingot_osmium", random_bonus: 8, weight: 10.0f }
+		{ count: 4, item: "mekanism:alloy_infused", weight: 5.0f }
+		{ item: "mekanism:enrichment_chamber", weight: 3.0f }
+		{ item: "mekanism:basic_tier_installer", weight: 3.0f }
+		{ item: "mekanism:upgrade_speed", weight: 3.0f }
+		{ item: "mekanism:upgrade_energy", weight: 3.0f }
+		{ item: "sophisticatedstorage:iron_chest", weight: 5.0f }
+		{ item: "sophisticatedbackpacks:stack_upgrade_tier_1", weight: 4.0f }
+		{ item: "sophisticatedstorage:stack_upgrade_tier_1", weight: 4.0f }
+		{ count: 2, item: "waystones:warp_plate", weight: 3.0f }
+		{
+			item: {
+				Count: 1
+				id: "constructionwand:iron_wand"
+				tag: {
+					Damage: 0
+					wand_options: { }
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:fortune"
+						lvl: 2s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:sharpness"
+						lvl: 2s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:protection"
+						lvl: 2s
+					}]
+				}
+			}
+			weight: 4.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:looting"
+						lvl: 2s
+					}]
+				}
+			}
+			weight: 3.0f
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:enchanted_book"
+				tag: {
+					StoredEnchantments: [{
+						id: "minecraft:mending"
+						lvl: 1s
+					}]
+				}
+			}
+			weight: 2.0f
+		}
+	]
+	title: "Uncommon Loot"
+	use_title: true
+}

@@ -1,0 +1,3604 @@
+{
+	"supplementaries:ash": {
+		"id": "supplementaries:ash",
+		"display_name": "Ash",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:inside_step_sound_blocks",
+			"minecraft:combination_step_sound_blocks",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:ash_bricks": {
+		"id": "supplementaries:ash_bricks",
+		"display_name": "Ash Bricks",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:ash_bricks_slab": {
+		"id": "supplementaries:ash_bricks_slab",
+		"display_name": "Ash Brick Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:ash_bricks_stairs": {
+		"id": "supplementaries:ash_bricks_stairs",
+		"display_name": "Ash Brick Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:ash_bricks_wall": {
+		"id": "supplementaries:ash_bricks_wall",
+		"display_name": "Ash Brick Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:ashen_basalt": {
+		"id": "supplementaries:ashen_basalt",
+		"display_name": "Basalt",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:sculk_replaceable",
+			"minecraft:nether_carver_replaceables",
+			"minecraft:base_stone_nether",
+			"forge:mineable/paxel",
+			"stellarity:the_hallow/crystal_ground",
+			"immersiveengineering:mineable/drill",
+			"stellarity:stalactites_replacable",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:sculk_replaceable_world_gen",
+			"minecraft:mineable/mattock",
+			"stellarity:carvers_replaceable",
+			"stellarity:midlands/obsidian_spike_ground",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.2
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:awning": {
+		"id": "supplementaries:awning",
+		"display_name": "Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_black": {
+		"id": "supplementaries:awning_black",
+		"display_name": "Black Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_blue": {
+		"id": "supplementaries:awning_blue",
+		"display_name": "Blue Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_brown": {
+		"id": "supplementaries:awning_brown",
+		"display_name": "Brown Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_cyan": {
+		"id": "supplementaries:awning_cyan",
+		"display_name": "Cyan Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_gray": {
+		"id": "supplementaries:awning_gray",
+		"display_name": "Gray Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_green": {
+		"id": "supplementaries:awning_green",
+		"display_name": "Green Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_light_blue": {
+		"id": "supplementaries:awning_light_blue",
+		"display_name": "Light Blue Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_light_gray": {
+		"id": "supplementaries:awning_light_gray",
+		"display_name": "Light Gray Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_lime": {
+		"id": "supplementaries:awning_lime",
+		"display_name": "Lime Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_magenta": {
+		"id": "supplementaries:awning_magenta",
+		"display_name": "Magenta Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_orange": {
+		"id": "supplementaries:awning_orange",
+		"display_name": "Orange Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_pink": {
+		"id": "supplementaries:awning_pink",
+		"display_name": "Pink Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_purple": {
+		"id": "supplementaries:awning_purple",
+		"display_name": "Purple Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_red": {
+		"id": "supplementaries:awning_red",
+		"display_name": "Red Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_white": {
+		"id": "supplementaries:awning_white",
+		"display_name": "White Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:awning_yellow": {
+		"id": "supplementaries:awning_yellow",
+		"display_name": "Yellow Awning",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/shear",
+			"supplementaries:awnings",
+			"supplementaries:bouncy_blocks"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:bamboo_spikes": {
+		"id": "supplementaries:bamboo_spikes",
+		"display_name": "Bamboo Spikes",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:bellows": {
+		"id": "supplementaries:bellows",
+		"display_name": "Bellows",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blackboard": {
+		"id": "supplementaries:blackboard",
+		"display_name": "Blackboard",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blackstone_lamp": {
+		"id": "supplementaries:blackstone_lamp",
+		"display_name": "Blackstone Lamp",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blackstone_tile": {
+		"id": "supplementaries:blackstone_tile",
+		"display_name": "Blackstone Tiles",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blackstone_tile_slab": {
+		"id": "supplementaries:blackstone_tile_slab",
+		"display_name": "Blackstone Tile Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blackstone_tile_stairs": {
+		"id": "supplementaries:blackstone_tile_stairs",
+		"display_name": "Blackstone Tile Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blackstone_tile_wall": {
+		"id": "supplementaries:blackstone_tile_wall",
+		"display_name": "Blackstone Tile Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:blaze_rod": {
+		"id": "supplementaries:blaze_rod",
+		"display_name": "Blaze Rod",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lights_gunpowder"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:block_generator": {
+		"id": "supplementaries:block_generator",
+		"display_name": "block.supplementaries.block_generator",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:book_pile": {
+		"id": "supplementaries:book_pile",
+		"display_name": "Book Pile",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:book_pile_horizontal": {
+		"id": "supplementaries:book_pile_horizontal",
+		"display_name": "Book Pile",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:bubble_block": {
+		"id": "supplementaries:bubble_block",
+		"display_name": "Bubble Block",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:cage": {
+		"id": "supplementaries:cage",
+		"display_name": "Cage",
+		"max_stack_size": 16,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder": {
+		"id": "supplementaries:candle_holder",
+		"display_name": "Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_black": {
+		"id": "supplementaries:candle_holder_black",
+		"display_name": "Black Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_blue": {
+		"id": "supplementaries:candle_holder_blue",
+		"display_name": "Blue Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_brown": {
+		"id": "supplementaries:candle_holder_brown",
+		"display_name": "Brown Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_cyan": {
+		"id": "supplementaries:candle_holder_cyan",
+		"display_name": "Cyan Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_gray": {
+		"id": "supplementaries:candle_holder_gray",
+		"display_name": "Gray Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_green": {
+		"id": "supplementaries:candle_holder_green",
+		"display_name": "Green Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_light_blue": {
+		"id": "supplementaries:candle_holder_light_blue",
+		"display_name": "Light Blue Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_light_gray": {
+		"id": "supplementaries:candle_holder_light_gray",
+		"display_name": "Light Gray Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_lime": {
+		"id": "supplementaries:candle_holder_lime",
+		"display_name": "Lime Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_magenta": {
+		"id": "supplementaries:candle_holder_magenta",
+		"display_name": "Magenta Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_orange": {
+		"id": "supplementaries:candle_holder_orange",
+		"display_name": "Orange Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_pink": {
+		"id": "supplementaries:candle_holder_pink",
+		"display_name": "Pink Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_purple": {
+		"id": "supplementaries:candle_holder_purple",
+		"display_name": "Purple Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_red": {
+		"id": "supplementaries:candle_holder_red",
+		"display_name": "Red Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_white": {
+		"id": "supplementaries:candle_holder_white",
+		"display_name": "White Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:candle_holder_yellow": {
+		"id": "supplementaries:candle_holder_yellow",
+		"display_name": "Yellow Candle Holder",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"supplementaries:candle_holders"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:cannon": {
+		"id": "supplementaries:cannon",
+		"display_name": "Cannon",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"supplementaries:turn_table_cant_shuffle",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:cannonball": {
+		"id": "supplementaries:cannonball",
+		"display_name": "Cannonball",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:checker_block": {
+		"id": "supplementaries:checker_block",
+		"display_name": "Checker Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:checker_slab": {
+		"id": "supplementaries:checker_slab",
+		"display_name": "Checker Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:clock_block": {
+		"id": "supplementaries:clock_block",
+		"display_name": "Clock Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:cog_block": {
+		"id": "supplementaries:cog_block",
+		"display_name": "Cog Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:crank": {
+		"id": "supplementaries:crank",
+		"display_name": "Crank",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:crystal_display": {
+		"id": "supplementaries:crystal_display",
+		"display_name": "Crystal Display",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:daub": {
+		"id": "supplementaries:daub",
+		"display_name": "Daub",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:daub_brace": {
+		"id": "supplementaries:daub_brace",
+		"display_name": "Wattle and Daub Brace",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"supplementaries:wattle_and_daub",
+			"supplementaries:frame_block_blacklist",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:daub_cross_brace": {
+		"id": "supplementaries:daub_cross_brace",
+		"display_name": "Wattle and Daub Cross Brace",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"supplementaries:wattle_and_daub",
+			"supplementaries:frame_block_blacklist",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:daub_frame": {
+		"id": "supplementaries:daub_frame",
+		"display_name": "Wattle and Daub Frame",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"supplementaries:wattle_and_daub",
+			"supplementaries:frame_block_blacklist",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:mineable/axe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:deepslate_lamp": {
+		"id": "supplementaries:deepslate_lamp",
+		"display_name": "Deepslate Lamp",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:doormat": {
+		"id": "supplementaries:doormat",
+		"display_name": "Doormat",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:end_stone_lamp": {
+		"id": "supplementaries:end_stone_lamp",
+		"display_name": "End Stone Lamp",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 9.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:enderman_head": {
+		"id": "supplementaries:enderman_head",
+		"display_name": "Enderman Head",
+		"max_stack_size": 64,
+		"tags": [
+			"quark:pike_trophies"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:enderman_wall_head": {
+		"id": "supplementaries:enderman_wall_head",
+		"display_name": "Enderman Head",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:faucet": {
+		"id": "supplementaries:faucet",
+		"display_name": "Faucet",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:feather_block": {
+		"id": "supplementaries:feather_block",
+		"display_name": "Feather Block",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:dampens_vibrations",
+			"forge:storage_blocks",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:dampens_vibrations",
+			"minecraft:occludes_vibration_signals"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:fine_wood": {
+		"id": "supplementaries:fine_wood",
+		"display_name": "Fine Wood",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:fine_wood_slab": {
+		"id": "supplementaries:fine_wood_slab",
+		"display_name": "Fine Wood Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/axe",
+			"artifacts:mineable/digging_claws",
+			"stellarity:non_solid",
+			"minecraft:slabs",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:fine_wood_stairs": {
+		"id": "supplementaries:fine_wood_stairs",
+		"display_name": "Fine Wood Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/axe",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"minecraft:stairs",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:fire_pit": {
+		"id": "supplementaries:fire_pit",
+		"display_name": "Fire Pit",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"farmersdelight:tray_heat_source"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_black": {
+		"id": "supplementaries:flag_black",
+		"display_name": "Black Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_blue": {
+		"id": "supplementaries:flag_blue",
+		"display_name": "Blue Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_brown": {
+		"id": "supplementaries:flag_brown",
+		"display_name": "Brown Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_cyan": {
+		"id": "supplementaries:flag_cyan",
+		"display_name": "Cyan Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_gray": {
+		"id": "supplementaries:flag_gray",
+		"display_name": "Gray Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_green": {
+		"id": "supplementaries:flag_green",
+		"display_name": "Green Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_light_blue": {
+		"id": "supplementaries:flag_light_blue",
+		"display_name": "Light Blue Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_light_gray": {
+		"id": "supplementaries:flag_light_gray",
+		"display_name": "Light Gray Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_lime": {
+		"id": "supplementaries:flag_lime",
+		"display_name": "Lime Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_magenta": {
+		"id": "supplementaries:flag_magenta",
+		"display_name": "Magenta Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_orange": {
+		"id": "supplementaries:flag_orange",
+		"display_name": "Orange Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_pink": {
+		"id": "supplementaries:flag_pink",
+		"display_name": "Pink Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_purple": {
+		"id": "supplementaries:flag_purple",
+		"display_name": "Purple Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_red": {
+		"id": "supplementaries:flag_red",
+		"display_name": "Red Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_white": {
+		"id": "supplementaries:flag_white",
+		"display_name": "White Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flag_yellow": {
+		"id": "supplementaries:flag_yellow",
+		"display_name": "Yellow Flag",
+		"max_stack_size": 16,
+		"tags": [
+			"farmersdelight:mineable/knife",
+			"supplementaries:flags"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flax": {
+		"id": "supplementaries:flax",
+		"display_name": "Flax",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:fiber/flax",
+			"minecraft:bee_growables",
+			"forge:fiber",
+			"cucumber:mineable/sickle",
+			"minecraft:crops",
+			"ad_astra:destroyed_in_space",
+			"minecraft:dragon_immune",
+			"fossil:mood_bonus",
+			"minecraft:sword_efficient",
+			"sereneseasons:spring_crops",
+			"alexsmobs:crow_foodblocks",
+			"alexsmobs:hummingbird_pollinates",
+			"forge:crops/flax",
+			"powergrid:affected_by_lamp"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:flax_block": {
+		"id": "supplementaries:flax_block",
+		"display_name": "Flax Bale",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:storage_blocks",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/hoe",
+			"cucumber:mineable/sickle",
+			"immersiveengineering:mineable/grinding_disk",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flint_block": {
+		"id": "supplementaries:flint_block",
+		"display_name": "Block of Flint",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"minecraft:mineable/mattock",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 7.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:flower_box": {
+		"id": "supplementaries:flower_box",
+		"display_name": "Flower Box",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:fodder": {
+		"id": "supplementaries:fodder",
+		"display_name": "Fodder",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/sickle",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/hoe",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:globe": {
+		"id": "supplementaries:globe",
+		"display_name": "Globe",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:globe_sepia": {
+		"id": "supplementaries:globe_sepia",
+		"display_name": "Sepia Globe",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:goblet": {
+		"id": "supplementaries:goblet",
+		"display_name": "Goblet",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:gold_door": {
+		"id": "supplementaries:gold_door",
+		"display_name": "Gold Door",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:un_moveable_by_ropes",
+			"create:brittle",
+			"stellarity:non_solid",
+			"forge:mineable/paxel",
+			"buildinggadgets2:deny",
+			"mekanism:cardboard_blacklist",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:doors",
+			"minecraft:needs_iron_tool",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:gold_gate": {
+		"id": "supplementaries:gold_gate",
+		"display_name": "Gold Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:mineable/pickaxe",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins",
+			"forge:mineable/paxel",
+			"create:fan_transparent",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"quark:non_double_doors"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:gold_trapdoor": {
+		"id": "supplementaries:gold_trapdoor",
+		"display_name": "Gold Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:trapdoors",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_iron_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"minecraft:guarded_by_piglins"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:gravel_bricks": {
+		"id": "supplementaries:gravel_bricks",
+		"display_name": "Gravel Bricks",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"supplementaries:gravel_bricks",
+			"minecraft:mineable/shovel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"supplementaries:bomb_breakable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:gunpowder": {
+		"id": "supplementaries:gunpowder",
+		"display_name": "Gunpowder",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:hourglass": {
+		"id": "supplementaries:hourglass",
+		"display_name": "Hourglass",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"supplementaries:turn_table_cant_shuffle",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:iron_gate": {
+		"id": "supplementaries:iron_gate",
+		"display_name": "Iron Gate",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"quark:non_double_doors",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"create:fan_transparent",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:item_shelf": {
+		"id": "supplementaries:item_shelf",
+		"display_name": "Item Shelf",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.1
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:jar": {
+		"id": "supplementaries:jar",
+		"display_name": "Jar",
+		"max_stack_size": 16,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:mineable/pickaxe",
+			"artifacts:mineable/digging_claws",
+			"supplementaries:brick_breakable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:jar_boat": {
+		"id": "supplementaries:jar_boat",
+		"display_name": "Boat in a Jar",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:lapis_bricks": {
+		"id": "supplementaries:lapis_bricks",
+		"display_name": "Lapis Bricks",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:lapis_bricks_slab": {
+		"id": "supplementaries:lapis_bricks_slab",
+		"display_name": "Lapis Brick Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:lapis_bricks_stairs": {
+		"id": "supplementaries:lapis_bricks_stairs",
+		"display_name": "Lapis Brick Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:lapis_bricks_wall": {
+		"id": "supplementaries:lapis_bricks_wall",
+		"display_name": "Lapis Brick Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:lock_block": {
+		"id": "supplementaries:lock_block",
+		"display_name": "Lock Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:lumisene": {
+		"id": "supplementaries:lumisene",
+		"display_name": "Lumisene",
+		"max_stack_size": null,
+		"tags": [
+			"supplementaries:lights_gunpowder"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 100.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:lunch_basket": {
+		"id": "supplementaries:lunch_basket",
+		"display_name": "Lunch Basket",
+		"max_stack_size": 1,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:moving_slidy_block": {
+		"id": "supplementaries:moving_slidy_block",
+		"display_name": "block.supplementaries.moving_slidy_block",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:moving_slidy_block_source": {
+		"id": "supplementaries:moving_slidy_block_source",
+		"display_name": "block.supplementaries.moving_slidy_block_source",
+		"max_stack_size": null,
+		"tags": [
+			"supplementaries:un_rotatable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:netherite_door": {
+		"id": "supplementaries:netherite_door",
+		"display_name": "Netherite Door",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:un_moveable_by_ropes",
+			"create:brittle",
+			"stellarity:non_solid",
+			"minecraft:needs_diamond_tool",
+			"forge:mineable/paxel",
+			"buildinggadgets2:deny",
+			"mekanism:cardboard_blacklist",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dragon_immune",
+			"cucumber:mineable/paxel",
+			"supplementaries:flint_metals",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:doors",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:netherite_trapdoor": {
+		"id": "supplementaries:netherite_trapdoor",
+		"display_name": "Netherite Trapdoor",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"supplementaries:flint_metals",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:trapdoors",
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:notice_board": {
+		"id": "supplementaries:notice_board",
+		"display_name": "Notice Board",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:pancake": {
+		"id": "supplementaries:pancake",
+		"display_name": "Pancake",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:pedestal": {
+		"id": "supplementaries:pedestal",
+		"display_name": "Pedestal",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:planter": {
+		"id": "supplementaries:planter",
+		"display_name": "Planter",
+		"max_stack_size": 64,
+		"tags": [
+			"biomeswevegone:bwg_mushroom_placeable",
+			"minecraft:bamboo_plantable_on",
+			"minecraft:mineable/mattock",
+			"minecraft:azalea_grows_on",
+			"artifacts:mineable/digging_claws",
+			"supplementaries:planters",
+			"supplementaries:prevents_offset_above",
+			"minecraft:big_dripleaf_placeable",
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:small_dripleaf_placeable",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"minecraft:dead_bush_may_place_on",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mushroom_grow_block"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:potted_flax": {
+		"id": "supplementaries:potted_flax",
+		"display_name": "Potted Flax",
+		"max_stack_size": null,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flower_pots"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present": {
+		"id": "supplementaries:present",
+		"display_name": "Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:present_black": {
+		"id": "supplementaries:present_black",
+		"display_name": "Black Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_blue": {
+		"id": "supplementaries:present_blue",
+		"display_name": "Blue Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_brown": {
+		"id": "supplementaries:present_brown",
+		"display_name": "Brown Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_cyan": {
+		"id": "supplementaries:present_cyan",
+		"display_name": "Cyan Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_gray": {
+		"id": "supplementaries:present_gray",
+		"display_name": "Gray Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_green": {
+		"id": "supplementaries:present_green",
+		"display_name": "Green Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_light_blue": {
+		"id": "supplementaries:present_light_blue",
+		"display_name": "Light Blue Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_light_gray": {
+		"id": "supplementaries:present_light_gray",
+		"display_name": "Light Gray Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_lime": {
+		"id": "supplementaries:present_lime",
+		"display_name": "Lime Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_magenta": {
+		"id": "supplementaries:present_magenta",
+		"display_name": "Magenta Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_orange": {
+		"id": "supplementaries:present_orange",
+		"display_name": "Orange Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_pink": {
+		"id": "supplementaries:present_pink",
+		"display_name": "Pink Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_purple": {
+		"id": "supplementaries:present_purple",
+		"display_name": "Purple Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_red": {
+		"id": "supplementaries:present_red",
+		"display_name": "Red Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_white": {
+		"id": "supplementaries:present_white",
+		"display_name": "White Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:present_yellow": {
+		"id": "supplementaries:present_yellow",
+		"display_name": "Yellow Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:presents",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:pulley_block": {
+		"id": "supplementaries:pulley_block",
+		"display_name": "Pulley Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:raked_gravel": {
+		"id": "supplementaries:raked_gravel",
+		"display_name": "Raked Gravel",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:redstone_illuminator": {
+		"id": "supplementaries:redstone_illuminator",
+		"display_name": "Redstone Illuminator",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.3
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:relayer": {
+		"id": "supplementaries:relayer",
+		"display_name": "Relayer",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:rope": {
+		"id": "supplementaries:rope",
+		"display_name": "Rope",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:rope_support",
+			"minecraft:fall_damage_resetting",
+			"minecraft:climbable",
+			"supplementaries:fast_fall_climbable",
+			"create:copycat_deny",
+			"supplementaries:hang_from_ropes",
+			"farmersdelight:ropes",
+			"forge:ropes"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.25
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:rope_buntings": {
+		"id": "supplementaries:rope_buntings",
+		"display_name": "block.supplementaries.rope_buntings",
+		"max_stack_size": null,
+		"tags": [
+			"supplementaries:fast_fall_climbable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.25
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:rope_knot": {
+		"id": "supplementaries:rope_knot",
+		"display_name": "Roped Post",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:sack": {
+		"id": "supplementaries:sack",
+		"display_name": "Sack",
+		"max_stack_size": 1,
+		"tags": [
+			"supplementaries:sacks",
+			"supplementaries:hang_from_ropes",
+			"minecraft:guarded_by_piglins",
+			"farmersdelight:mineable/knife",
+			"minecraft:mineable/shear"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.8
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:safe": {
+		"id": "supplementaries:safe",
+		"display_name": "Safe",
+		"max_stack_size": 1,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:needs_diamond_tool",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:wither_immune",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1200.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:sconce": {
+		"id": "supplementaries:sconce",
+		"display_name": "Sconce",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wall_post_override",
+			"minecraft:dragon_immune",
+			"supplementaries:sconces"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:sconce_green": {
+		"id": "supplementaries:sconce_green",
+		"display_name": "Cupric Sconce",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wall_post_override",
+			"minecraft:dragon_immune",
+			"supplementaries:sconces"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:sconce_lever": {
+		"id": "supplementaries:sconce_lever",
+		"display_name": "Sconce Lever",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wall_post_override",
+			"minecraft:dragon_immune",
+			"supplementaries:sconces"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:sconce_soul": {
+		"id": "supplementaries:sconce_soul",
+		"display_name": "Soul Sconce",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:sconces",
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"minecraft:piglin_repellents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:sconce_wall": {
+		"id": "supplementaries:sconce_wall",
+		"display_name": "Sconce",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wall_post_override",
+			"minecraft:dragon_immune",
+			"supplementaries:sconces"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:sconce_wall_green": {
+		"id": "supplementaries:sconce_wall_green",
+		"display_name": "block.supplementaries.sconce_wall_green",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:wall_post_override",
+			"minecraft:dragon_immune",
+			"supplementaries:sconces"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:sconce_wall_soul": {
+		"id": "supplementaries:sconce_wall_soul",
+		"display_name": "block.supplementaries.sconce_wall_soul",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:sconces",
+			"minecraft:dragon_immune",
+			"minecraft:wall_post_override",
+			"minecraft:piglin_repellents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:sign_post": {
+		"id": "supplementaries:sign_post",
+		"display_name": "Sign Post",
+		"max_stack_size": null,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"create:safe_nbt",
+			"minecraft:dragon_immune",
+			"minecraft:mineable/axe",
+			"stellarity:non_solid",
+			"artifacts:mineable/digging_claws",
+			"minecraft:all_signs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 3.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:sign_post_wall": {
+		"id": "supplementaries:sign_post_wall",
+		"display_name": "block.supplementaries.sign_post_wall",
+		"max_stack_size": 16,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 1.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:slidy_block": {
+		"id": "supplementaries:slidy_block",
+		"display_name": "Sliding Block",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:soap_block": {
+		"id": "supplementaries:soap_block",
+		"display_name": "Soap Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"minecraft:mineable/mattock",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 4.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:speaker_block": {
+		"id": "supplementaries:speaker_block",
+		"display_name": "Speaker Block",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:spring_launcher": {
+		"id": "supplementaries:spring_launcher",
+		"display_name": "Spring Launcher",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:spring_launcher_arm": {
+		"id": "supplementaries:spring_launcher_arm",
+		"display_name": "Spring Launcher Arm",
+		"max_stack_size": null,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:wither_immune",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 50.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:spring_launcher_head": {
+		"id": "supplementaries:spring_launcher_head",
+		"display_name": "Spring Launcher",
+		"max_stack_size": null,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 5.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:statue": {
+		"id": "supplementaries:statue",
+		"display_name": "Statue",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:stick": {
+		"id": "supplementaries:stick",
+		"display_name": "Stick",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:stone_lamp": {
+		"id": "supplementaries:stone_lamp",
+		"display_name": "Stone Lamp",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:stone_tile": {
+		"id": "supplementaries:stone_tile",
+		"display_name": "Stone Tiles",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:stone_tile_slab": {
+		"id": "supplementaries:stone_tile_slab",
+		"display_name": "Stone Tile Slab",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"minecraft:slabs",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"stellarity:non_solid",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:stone_tile_stairs": {
+		"id": "supplementaries:stone_tile_stairs",
+		"display_name": "Stone Tile Stairs",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"forge:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:stairs"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:stone_tile_wall": {
+		"id": "supplementaries:stone_tile_wall",
+		"display_name": "Stone Tile Wall",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"forge:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"minecraft:walls",
+			"cucumber:mineable/paxel",
+			"stellarity:non_solid",
+			"minecraft:mineable/mattock",
+			"supplementaries:walls"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:structure_temp": {
+		"id": "supplementaries:structure_temp",
+		"display_name": "0",
+		"max_stack_size": null,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:sugar_cube": {
+		"id": "supplementaries:sugar_cube",
+		"display_name": "Sugar Cube",
+		"max_stack_size": 64,
+		"tags": [
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/shovel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"forge:storage_blocks",
+			"minecraft:mineable/mattock",
+			"immersiveengineering:mineable/grinding_disk",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:suspicious_gravel_bricks": {
+		"id": "supplementaries:suspicious_gravel_bricks",
+		"display_name": "Suspicious Gravel Bricks",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"supplementaries:gravel_bricks",
+			"minecraft:mineable/shovel",
+			"immersiveengineering:mineable/drill",
+			"cucumber:mineable/paxel",
+			"minecraft:mineable/mattock",
+			"supplementaries:bomb_breakable"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.6
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:tater_in_a_jar": {
+		"id": "supplementaries:tater_in_a_jar",
+		"display_name": "Tater in a Jar",
+		"max_stack_size": 64,
+		"tags": [],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.25
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:timber_brace": {
+		"id": "supplementaries:timber_brace",
+		"display_name": "Timber Brace",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:timber_cross_brace": {
+		"id": "supplementaries:timber_cross_brace",
+		"display_name": "Timber Cross Brace",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:timber_frame": {
+		"id": "supplementaries:timber_frame",
+		"display_name": "Timber Frame",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present": {
+		"id": "supplementaries:trapped_present",
+		"display_name": "Trapped Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_black": {
+		"id": "supplementaries:trapped_present_black",
+		"display_name": "Trapped Black Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_blue": {
+		"id": "supplementaries:trapped_present_blue",
+		"display_name": "Trapped Blue Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_brown": {
+		"id": "supplementaries:trapped_present_brown",
+		"display_name": "Trapped Brown Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_cyan": {
+		"id": "supplementaries:trapped_present_cyan",
+		"display_name": "Trapped Cyan Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_gray": {
+		"id": "supplementaries:trapped_present_gray",
+		"display_name": "Trapped Gray Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_green": {
+		"id": "supplementaries:trapped_present_green",
+		"display_name": "Trapped Green Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_light_blue": {
+		"id": "supplementaries:trapped_present_light_blue",
+		"display_name": "Trapped Light Blue Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_light_gray": {
+		"id": "supplementaries:trapped_present_light_gray",
+		"display_name": "Trapped Light Gray Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_lime": {
+		"id": "supplementaries:trapped_present_lime",
+		"display_name": "Trapped Lime Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_magenta": {
+		"id": "supplementaries:trapped_present_magenta",
+		"display_name": "Trapped Magenta Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_orange": {
+		"id": "supplementaries:trapped_present_orange",
+		"display_name": "Trapped Orange Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_pink": {
+		"id": "supplementaries:trapped_present_pink",
+		"display_name": "Trapped Pink Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_purple": {
+		"id": "supplementaries:trapped_present_purple",
+		"display_name": "Trapped Purple Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_red": {
+		"id": "supplementaries:trapped_present_red",
+		"display_name": "Trapped Red Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_white": {
+		"id": "supplementaries:trapped_present_white",
+		"display_name": "Trapped White Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:trapped_present_yellow": {
+		"id": "supplementaries:trapped_present_yellow",
+		"display_name": "Trapped Yellow Present",
+		"max_stack_size": 64,
+		"tags": [
+			"supplementaries:lightable_by_gunpowder",
+			"minecraft:mineable/shear",
+			"supplementaries:trapped_presents"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:turn_table": {
+		"id": "supplementaries:turn_table",
+		"display_name": "Turn Table",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 2.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:urn": {
+		"id": "supplementaries:urn",
+		"display_name": "Urn",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/pickaxe",
+			"supplementaries:brick_breakable",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/mattock",
+			"supplementaries:bomb_breakable",
+			"minecraft:dragon_immune",
+			"forge:mineable/paxel"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:wicker_fence": {
+		"id": "supplementaries:wicker_fence",
+		"display_name": "Wicker Fence",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:mineable/axe",
+			"cucumber:mineable/paxel",
+			"artifacts:mineable/digging_claws",
+			"forge:mineable/paxel",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.5
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	},
+	"supplementaries:wild_flax": {
+		"id": "supplementaries:wild_flax",
+		"display_name": "Wild Flax",
+		"max_stack_size": 64,
+		"tags": [
+			"minecraft:dragon_immune",
+			"minecraft:flowers",
+			"minecraft:sword_efficient",
+			"ad_astra:destroyed_in_space",
+			"cucumber:mineable/sickle",
+			"minecraft:small_flowers",
+			"alexsmobs:hummingbird_pollinates",
+			"minecraft:enderman_holdable",
+			"fossil:mood_bonus",
+			"stellarity:non_solid"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 0.0
+		},
+		"has_recipe": false,
+		"spawn_data": null
+	},
+	"supplementaries:wind_vane": {
+		"id": "supplementaries:wind_vane",
+		"display_name": "Wind Vane",
+		"max_stack_size": 64,
+		"tags": [
+			"forge:mineable/paxel",
+			"cucumber:mineable/paxel",
+			"immersiveengineering:mineable/drill",
+			"artifacts:mineable/digging_claws",
+			"minecraft:mineable/pickaxe",
+			"minecraft:mineable/mattock",
+			"minecraft:dragon_immune"
+		],
+		"properties": {
+			"hardness": null,
+			"blast_resistance": 6.0
+		},
+		"has_recipe": true,
+		"spawn_data": null
+	}
+}

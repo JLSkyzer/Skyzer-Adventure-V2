@@ -1,0 +1,1348 @@
+{
+	"oc2r:charger": {
+		"id": "oc2r:charger",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:charger",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:light_weighted_pressure_plate"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:storage_blocks/redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:flash_memory_custom": {
+		"id": "oc2r:flash_memory_custom",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:flash_memory_custom",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:wrench"
+			},
+			{
+				"item": "oc2r:flash_memory"
+			}
+		]
+	},
+	"oc2r:raw_silicon_wafer": {
+		"id": "oc2r:raw_silicon_wafer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:raw_silicon_wafer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:silicon"
+			},
+			{
+				"tag": "forge:silicon"
+			},
+			{
+				"tag": "forge:silicon"
+			}
+		]
+	},
+	"oc2r:projector": {
+		"id": "oc2r:projector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:projector",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:redstone_lamp"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"oc2r:hard_drive_small": {
+		"id": "oc2r:hard_drive_small",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:hard_drive_small",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			}
+		]
+	},
+	"oc2r:bus_interface": {
+		"id": "oc2r:bus_interface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:bus_interface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:bus_cable"
+			}
+		]
+	},
+	"oc2r:network_hub": {
+		"id": "oc2r:network_hub",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:network_hub",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:network_connector"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:flash_memory_flasher": {
+		"id": "oc2r:flash_memory_flasher",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:flash_memory_flasher",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:buttons"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "minecraft:dropper"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:silicon_wafer": {
+		"id": "oc2r:silicon_wafer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:silicon_wafer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:raw_silicon_wafer"
+			}
+		]
+	},
+	"oc2r:network_cable": {
+		"id": "oc2r:network_cable",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:network_cable",
+			"count": 8
+		},
+		"ingredients": [
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:string"
+			},
+			{
+				"tag": "forge:string"
+			}
+		]
+	},
+	"oc2r:file_import_export_card": {
+		"id": "oc2r:file_import_export_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:file_import_export_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:paper"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:floppy_modern": {
+		"id": "oc2r:floppy_modern",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:floppy_modern",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			}
+		]
+	},
+	"oc2r:manual": {
+		"id": "oc2r:manual",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:manual",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:wrench"
+			},
+			{
+				"item": "minecraft:book"
+			}
+		]
+	},
+	"oc2r:network_interface_card": {
+		"id": "oc2r:network_interface_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:network_interface_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:cpu_tier_2": {
+		"id": "oc2r:cpu_tier_2",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:cpu_tier_2",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:silicon_wafer"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"oc2r:sound_card": {
+		"id": "oc2r:sound_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:sound_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:note_block"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:floppy": {
+		"id": "oc2r:floppy",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:floppy",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			}
+		]
+	},
+	"oc2r:memory_extra_large": {
+		"id": "oc2r:memory_extra_large",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:memory_extra_large",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			}
+		]
+	},
+	"oc2r:network_tunnel_module": {
+		"id": "oc2r:network_tunnel_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:network_tunnel_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ender_pearls"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:cpu_tier_4": {
+		"id": "oc2r:cpu_tier_4",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:cpu_tier_4",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:silicon_wafer"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"oc2r:memory_medium": {
+		"id": "oc2r:memory_medium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:memory_medium",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:cpu_tier_3": {
+		"id": "oc2r:cpu_tier_3",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:cpu_tier_3",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:silicon_wafer"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			}
+		]
+	},
+	"oc2r:robot": {
+		"id": "oc2r:robot",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:robot",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:chests/wooden"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "minecraft:piston"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:keyboard": {
+		"id": "oc2r:keyboard",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:keyboard",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "minecraft:buttons"
+			},
+			{
+				"tag": "minecraft:buttons"
+			},
+			{
+				"tag": "minecraft:buttons"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "minecraft:buttons"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:hard_drive_medium": {
+		"id": "oc2r:hard_drive_medium",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:hard_drive_medium",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			}
+		]
+	},
+	"oc2r:memory_small": {
+		"id": "oc2r:memory_small",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:memory_small",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:block_operations_module": {
+		"id": "oc2r:block_operations_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:block_operations_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "minecraft:diamond_pickaxe"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:inventory_operations_module": {
+		"id": "oc2r:inventory_operations_module",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:inventory_operations_module",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:chests/wooden"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:silicon_blend": {
+		"id": "oc2r:silicon_blend",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:silicon_blend",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:sand"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			},
+			{
+				"tag": "forge:gems/quartz"
+			}
+		]
+	},
+	"oc2r:wrench": {
+		"id": "oc2r:wrench",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:wrench",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[],
+			{
+				"item": "oc2r:transistor"
+			},
+			[],
+			[],
+			{
+				"tag": "forge:ingots/iron"
+			},
+			[]
+		]
+	},
+	"oc2r:redstone_interface": {
+		"id": "oc2r:redstone_interface",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:redstone_interface",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:redstone_interface_card": {
+		"id": "oc2r:redstone_interface_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:redstone_interface_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "minecraft:redstone_torch"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:network_tunnel_card": {
+		"id": "oc2r:network_tunnel_card",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:network_tunnel_card",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ender_pearls"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:transistor": {
+		"id": "oc2r:transistor",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:transistor",
+			"count": 12
+		},
+		"ingredients": [
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "minecraft:comparator"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:disk_drive": {
+		"id": "oc2r:disk_drive",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:disk_drive",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "minecraft:buttons"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "minecraft:dispenser"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:memory_large": {
+		"id": "oc2r:memory_large",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:memory_large",
+			"count": 2
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			[],
+			{
+				"item": "oc2r:circuit_board"
+			},
+			[]
+		]
+	},
+	"oc2r:bus_cable": {
+		"id": "oc2r:bus_cable",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:bus_cable",
+			"count": 16
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:hard_drive_large": {
+		"id": "oc2r:hard_drive_large",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:hard_drive_large",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			}
+		]
+	},
+	"oc2r:flash_memory": {
+		"id": "oc2r:flash_memory",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:flash_memory",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:dusts/redstone"
+			}
+		]
+	},
+	"oc2r:hard_drive_extra_large": {
+		"id": "oc2r:hard_drive_extra_large",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:hard_drive_extra_large",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/diamond"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:gems/emerald"
+			}
+		]
+	},
+	"oc2r:circuit_board": {
+		"id": "oc2r:circuit_board",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:circuit_board",
+			"count": 6
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/gold"
+			},
+			{
+				"item": "minecraft:clay_ball"
+			},
+			{
+				"item": "oc2r:transistor"
+			}
+		]
+	},
+	"oc2r:computer": {
+		"id": "oc2r:computer",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:computer",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:chests/wooden"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:bus_interface"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	},
+	"oc2r:unflash": {
+		"id": "oc2r:unflash",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:flash_memory",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:flash_memory_custom"
+			}
+		]
+	},
+	"oc2r:silicon": {
+		"id": "oc2r:silicon",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:silicon",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"item": "oc2r:silicon_blend"
+			}
+		]
+	},
+	"oc2r:cpu_tier_1": {
+		"id": "oc2r:cpu_tier_1",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:cpu_tier_1",
+			"count": 1
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"item": "oc2r:silicon_wafer"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			},
+			{
+				"item": "oc2r:circuit_board"
+			},
+			{
+				"tag": "forge:ingots/copper"
+			}
+		]
+	},
+	"oc2r:network_connector": {
+		"id": "oc2r:network_connector",
+		"type": null,
+		"serializer": null,
+		"result": {
+			"item": "oc2r:network_connector",
+			"count": 4
+		},
+		"ingredients": [
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:glass"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			},
+			{
+				"item": "oc2r:transistor"
+			},
+			{
+				"tag": "forge:ingots/iron"
+			}
+		]
+	}
+}

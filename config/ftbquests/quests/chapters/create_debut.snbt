@@ -1,0 +1,1362 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 200
+	default_quest_shape: ""
+	filename: "create_debut"
+	group: "1004000000000000"
+	icon: "create:cogwheel"
+	id: "2013000000000000"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Create is the heart of Skyzer's technological progression."
+				""
+				"This mod adds mechanical machines powered by Rotational Force —"
+				"no electricity, no power crystals. Just gears, shafts, and clever engineering."
+				""
+				"The ancient civilization's greatest factories ran on these very principles."
+			]
+			icon: "create:cogwheel"
+			id: "3013000000000001"
+			rewards: [
+				{
+					id: "5013000000000001"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "5013000000000002"
+					item: "create:cogwheel"
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "4013000000000001"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			title: "§b✦ Welcome to Create"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3013000000000001"]
+			description: [
+				"Andesite Alloy is Create's basic metal and the foundation of most machines."
+				""
+				"Craft it from Iron Nuggets and Andesite in an alternating 2×2 pattern."
+				""
+				"Stock up — you'll use hundreds of these for Shafts, Cogwheels, and machine frames."
+			]
+			id: "3013000000000002"
+			rewards: [
+				{
+					count: 16
+					id: "5013000000000003"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					id: "5013000000000004"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "4013000000000002"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "Andesite Alloy"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3013000000000002"]
+			description: [
+				"Shafts transmit Rotational Force from generators to machines."
+				""
+				"Connect any two shafts with Cogwheels to transfer rotation — larger cogwheels"
+				"connected to smaller ones increase RPM while reducing stress capacity."
+				""
+				"Understanding shaft networks is the foundation of all Create engineering."
+			]
+			id: "3013000000000010"
+			rewards: [
+				{
+					count: 16
+					id: "5013000000000020"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					id: "5013000000000021"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "4013000000000010"
+				item: "create:shaft"
+				type: "item"
+			}]
+			title: "Shafts  Transmission"
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3013000000000010"]
+			description: [
+				"The Windmill Bearing is your first source of Rotational Force."
+				""
+				"Build Windmill Sails using Wool or Cloth on the bearing, then power it."
+				"More sails = more RPM — a 6×6 Windmill gives ~160 RPM."
+				""
+				"Windmills are free, permanent power — the ideal starting generator."
+			]
+			id: "3013000000000003"
+			rewards: [
+				{
+					id: "5013000000000005"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					id: "5013000000000006"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4013000000000003"
+					item: "create:windmill_bearing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4013000000000004"
+					item: "create:white_sail"
+					type: "item"
+				}
+			]
+			title: "Windmill Power"
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3013000000000010"]
+			description: [
+				"The Water Wheel harnesses flowing water to generate Rotational Force."
+				""
+				"Place it over a water channel with water flowing in one direction."
+				"The Large Water Wheel generates significantly more power."
+				""
+				"Pair with a windmill for a redundant two-source power grid."
+			]
+			id: "3013000000000004"
+			rewards: [
+				{
+					id: "5013000000000007"
+					item: "create:water_wheel"
+					type: "item"
+				}
+				{
+					id: "5013000000000008"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4013000000000005"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Water Wheel"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3013000000000003"]
+			description: [
+				"The Millstone is the first ore processing machine in Create."
+				""
+				"Drop items on top of it while it spins to grind them into powder."
+				"Grind Wheat → Flour, Raw Ore → Crushed Ore (better yields than smelting alone)."
+				""
+				"Essential for the triple-yield ore processing line."
+			]
+			id: "3013000000000005"
+			rewards: [
+				{
+					id: "5013000000000009"
+					item: "create:millstone"
+					type: "item"
+				}
+				{
+					id: "500130000000000A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4013000000000006"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "Millstone"
+			x: 12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3013000000000004"]
+			description: [
+				"The Mechanical Press crushes or presses items when activated by a shaft."
+				""
+				"Press Iron Ingots → Iron Sheets | Press Copper → Copper Sheets."
+				"Press Dough → Bread without a furnace."
+				""
+				"Automate with a Chute above and a Depot below for continuous production."
+			]
+			id: "3013000000000006"
+			rewards: [
+				{
+					id: "500130000000000B"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "500130000000000C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4013000000000007"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "Mechanical Press"
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3013000000000005"]
+			description: [
+				"Crushed Ores from the Millstone can be washed in a Fan + Water combo."
+				""
+				"Place a Mechanical Fan pointing into a water stream, then let items flow through."
+				""
+				"Washing Crushed Iron Ore gives iron + gold nuggets — better yields than direct smelting!"
+			]
+			id: "3013000000000007"
+			rewards: [{
+				id: "500130000000000E"
+				type: "xp"
+				xp: 150
+			}]
+			tasks: [
+				{
+					id: "4013000000000008"
+					item: "create_connected:empty_fan_catalyst"
+					type: "item"
+				}
+				{
+					id: "4013000000000009"
+					item: "create:depot"
+					type: "item"
+				}
+			]
+			title: "Fan Washing"
+			x: 16.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3013000000000006"]
+			description: [
+				"The Mechanical Mixer combines ingredients in a Basin."
+				""
+				"Use it to produce Dough (Flour + Water), Chocolate, Rose Quartz, and more."
+				"Heat the Basin with a Blaze Burner to unlock additional heated recipes."
+				""
+				"The Basin also receives output from other machines — a central processing hub."
+			]
+			id: "3013000000000008"
+			rewards: [
+				{
+					id: "500130000000000F"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "5013000000000010"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "400130000000000A"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "400130000000000B"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "Mechanical Mixer"
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"3013000000000007"
+				"3013000000000008"
+			]
+			description: [
+				"The Encased Fan + Lava combo lets you smelt items with air flow."
+				""
+				"Point a Fan into a flowing lava stream — any item passing through gets smelted."
+				""
+				"Combine with the Millstone and Washer for a triple-yield ore processing line!"
+			]
+			id: "3013000000000009"
+			min_width: 300
+			rewards: [{
+				id: "5013000000000011"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "rsquare"
+			size: 1.25d
+			tasks: [{
+				id: "400130000000000C"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "Automated Ore Processing"
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3013000000000005"]
+			description: [
+				"The Mechanical Belt transports items horizontally and up/down slopes."
+				""
+				"Items placed on a belt travel in the rotation direction at belt speed."
+				"Use Funnels to insert and extract items at any point along the belt."
+				""
+				"Belts are the backbone of Create factory assembly lines."
+			]
+			id: "3013000000000011"
+			rewards: [
+				{
+					count: 4
+					id: "5013000000000022"
+					item: "create:belt_connector"
+					type: "item"
+				}
+				{
+					id: "5013000000000023"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4013000000000011"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "Mechanical Belt"
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3013000000000011"]
+			description: [
+				"Chutes transport items vertically through solid blocks."
+				""
+				"Items fall down through Chutes by gravity. Use Andesite Funnels to redirect items."
+				"Chain multiple Chutes to move items across floors in your factory."
+				""
+				"Combine with Belts for a complete horizontal + vertical item routing system."
+			]
+			id: "3013000000000012"
+			rewards: [
+				{
+					count: 8
+					id: "5013000000000024"
+					item: "create:chute"
+					type: "item"
+				}
+				{
+					id: "5013000000000025"
+					type: "xp"
+					xp: 75
+				}
+			]
+			tasks: [{
+				id: "4013000000000012"
+				item: "create:chute"
+				type: "item"
+			}]
+			title: "Chutes"
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3013000000000012"]
+			description: [
+				"Funnels insert and extract items into/from belts and containers."
+				""
+				"An Andesite Funnel pulls items from a chest and places them on a belt below."
+				"A Brass Funnel filters which items it handles — only move what you want."
+				""
+				"Funnels are how your factory's item flow becomes selective and controlled."
+			]
+			id: "3013000000000013"
+			rewards: [
+				{
+					count: 4
+					id: "5013000000000026"
+					item: "create:andesite_funnel"
+					type: "item"
+				}
+				{
+					id: "5013000000000027"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4013000000000013"
+				item: "create:andesite_funnel"
+				type: "item"
+			}]
+			title: "Funnels"
+			x: 20.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3013000000000009"]
+			description: [
+				"The Deployer is a mechanical hand that performs actions in the world."
+				""
+				"It can right-click or left-click blocks and entities on a contraption."
+				""
+				"Use it to build a mob farm, auto-harvest crops, or plant saplings."
+			]
+			id: "300130000000000A"
+			rewards: [
+				{
+					id: "5013000000000012"
+					item: "create:deployer"
+					type: "item"
+				}
+				{
+					id: "5013000000000013"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400130000000000D"
+				item: "create:deployer"
+				type: "item"
+			}]
+			title: "Deployer"
+			x: 24.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["300130000000000A"]
+			description: [
+				"The Mechanical Saw cuts wood and stone automatically."
+				""
+				"Place logs in front of a spinning Saw to process them into planks and sticks."
+				"It also cuts Logs → Planks → Slabs, with byproduct sawdust."
+				""
+				"An automated Saw + Deployer + Tree (planted by another Deployer) = infinite wood farm."
+			]
+			id: "3013000000000014"
+			rewards: [
+				{
+					id: "5013000000000028"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+				{
+					id: "5013000000000029"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4013000000000014"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			title: "Mechanical Saw"
+			x: 28.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3013000000000008"]
+			description: [
+				"The Blaze Burner provides heat for heated recipes in the Basin."
+				""
+				"Place it under a Basin and feed it Blaze Cakes (crafted from Honey Bottle + Blaze Powder)."
+				"Heated recipes: Brass (from Copper + Zinc), Rose Quartz, and many mod alloys."
+				""
+				"A superheated Burner unlocks even more powerful recipes."
+			]
+			id: "3013000000000015"
+			rewards: [
+				{
+					id: "500130000000002A"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "500130000000002B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "4013000000000015"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+				{
+					id: "4013000000000016"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+			]
+			title: "Blaze Burner"
+			x: 20.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3013000000000009"]
+			description: [
+				"Brass is Create's advanced material, crafted in a heated Mechanical Mixer."
+				""
+				"Mix Copper Ingots + Zinc Ingots with Blaze Burner heat → Brass Ingots."
+				""
+				"Brass unlocks the most powerful Create machines: Sequenced Gearshift, Mechanical Arm, and Trains."
+			]
+			id: "300130000000000B"
+			min_width: 250
+			rewards: [
+				{
+					count: 16
+					id: "5013000000000014"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					id: "5013000000000015"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "400130000000000E"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			title: "Brass Engineering"
+			x: 24.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"300130000000000A"
+				"300130000000000B"
+			]
+			description: [
+				"The Mechanical Arm picks and places items from any source to any target."
+				""
+				"Combined with Brass Funnels and Chutes, it handles complex item routing."
+				""
+				"One Arm can replace dozens of hoppers in a well-designed factory."
+			]
+			id: "300130000000000C"
+			rewards: [
+				{
+					id: "5013000000000016"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+				{
+					id: "5013000000000017"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [{
+				id: "400130000000000F"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "Mechanical Arm"
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["300130000000000B"]
+			description: [
+				"The Brass Funnel filters items entering or exiting a belt or container."
+				""
+				"Configure it with an allowlist to only extract specific items from a chest."
+				"Use multiple Brass Funnels at different points on a belt for a sorting system."
+				""
+				"Brass Funnels are the precision routing tool for Create's logistics."
+			]
+			id: "3013000000000016"
+			rewards: [
+				{
+					count: 4
+					id: "500130000000002C"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					id: "500130000000002D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4013000000000017"
+				item: "create:brass_funnel"
+				type: "item"
+			}]
+			title: "Brass Funnel"
+			x: 28.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300130000000000B"]
+			description: [
+				"The Sequenced Gearshift lets you program automated stop/start sequences."
+				""
+				"Chain multiple steps: rotate for 5 seconds, pause, reverse for 3 seconds, repeat."
+				"This drives automated contraptions that need precise timing and coordination."
+				""
+				"Essential for automated mining drills and moving elevator contraptions."
+			]
+			id: "3013000000000017"
+			rewards: [
+				{
+					id: "500130000000002E"
+					item: "create:sequenced_gearshift"
+					type: "item"
+				}
+				{
+					id: "500130000000002F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "4013000000000018"
+				item: "create:sequenced_gearshift"
+				type: "item"
+			}]
+			title: "Sequenced Gearshift"
+			x: 32.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3013000000000003"]
+			description: [
+				"The Stressometer measures the stress load on your shaft network."
+				""
+				"Every machine that uses rotation adds stress. If stress exceeds your generator's capacity,"
+				"the network bogs down and slows to a stop."
+				""
+				"Watch your Stressometer — if it's in the red, add more generators or reduce machines."
+			]
+			id: "3013000000000018"
+			rewards: [
+				{
+					id: "5013000000000030"
+					item: "create:stressometer"
+					type: "item"
+				}
+				{
+					id: "5013000000000031"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "4013000000000019"
+				item: "create:stressometer"
+				type: "item"
+			}]
+			title: "Stressometer"
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3013000000000018"]
+			description: [
+				"The Rotation Speed Controller fine-tunes RPM for any shaft connection."
+				""
+				"Normally cogwheel ratios control speed — the Speed Controller overrides this."
+				"Set any exact RPM you need for precision operations."
+				""
+				"Required for Create Trains, which need specific RPM ranges to operate correctly."
+			]
+			id: "3013000000000019"
+			rewards: [
+				{
+					id: "5013000000000032"
+					item: "create:rotation_speed_controller"
+					type: "item"
+				}
+				{
+					id: "5013000000000033"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400130000000001A"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			title: "Speed Controller"
+			x: 16.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300130000000000A"]
+			description: [
+				"Contraptions are moving structures powered by a Mechanical Bearing or Piston."
+				""
+				"A contraption can carry machines, blocks, and entities as it moves."
+				"The Mechanical Harvester on a contraption creates an automatic crop farm."
+				""
+				"Design a contraption to automate your farms, quarries, and assembly lines."
+			]
+			id: "300130000000001A"
+			rewards: [{
+				id: "5013000000000034"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "400130000000001B"
+				item: "create:mechanical_piston"
+				type: "item"
+			}]
+			title: "Contraptions"
+			x: 28.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300130000000001A"]
+			description: [
+				"The Mechanical Harvester automatically harvests fully-grown crops on a contraption."
+				""
+				"Mount it on a moving contraption — it sweeps across your farm and collects everything."
+				"The Deployer can replant seeds, and the harvested items collect in an Inventory."
+				""
+				"A Harvester contraption replaces manual farming entirely."
+			]
+			id: "300130000000001B"
+			rewards: [
+				{
+					id: "5013000000000035"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "5013000000000036"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "400130000000001C"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "Auto-Harvest Farm"
+			x: 32.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300130000000001A"]
+			description: [
+				"The Mechanical Drill bores through blocks on a contraption."
+				""
+				"Mount it on a Mechanical Piston contraption to create an automated bore-head."
+				"A drill contraption can mine tunnels, quarry strips, or dig foundations automatically."
+				""
+				"The most efficient early-game mining automation in Skyzer."
+			]
+			id: "300130000000001C"
+			rewards: [
+				{
+					id: "5013000000000037"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "5013000000000038"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "400130000000001D"
+				item: "create:mechanical_drill"
+				type: "item"
+			}]
+			title: "Mechanical Drill"
+			x: 32.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["3013000000000004"]
+			description: [
+				"The Steam Engine converts heat from lava or superheated steam into high RPM."
+				""
+				"A Furnace Engine attached to a Furnace running fuel produces significant power."
+				"Multiple Furnace Engines chained together build enormous stress capacity."
+				""
+				"Use Steam Engines when your factory outgrows windmills and water wheels."
+			]
+			id: "300130000000001D"
+			rewards: [{
+				id: "5013000000000039"
+				type: "xp"
+				xp: 300
+			}]
+			tasks: [{
+				id: "400130000000001E"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			title: "Steam Power"
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3013000000000006"]
+			description: [
+				"Fluid Tanks store large quantities of any liquid — water, lava, honey, and mod fluids."
+				""
+				"Connect multiple Fluid Tanks together by placing them adjacent — they merge storage."
+				"Use Mechanical Pumps and Fluid Pipes to move fluids between tanks and machines."
+				""
+				"Essential for automating Mekanism water intake, Botania mana fluid, and Create's honey."
+			]
+			id: "300130000000001E"
+			rewards: [
+				{
+					count: 2
+					id: "500130000000003A"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+				{
+					id: "500130000000003B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "400130000000001F"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			title: "Fluid Tank"
+			x: 16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["300130000000001E"]
+			description: [
+				"Mechanical Pumps move fluids through Fluid Pipes under pressure."
+				""
+				"A Pump connected to a shaft pulls fluid from one side and pushes to the other."
+				"Use Pipe Valves to control flow direction and stop/start individual lines."
+				""
+				"Design your fluid network before building it — fluid routing logic is complex."
+			]
+			id: "300130000000001F"
+			rewards: [
+				{
+					id: "500130000000003C"
+					item: "create:mechanical_pump"
+					type: "item"
+				}
+				{
+					id: "500130000000003D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4013000000000020"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			title: "Mechanical Pump"
+			x: 20.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["300130000000001F"]
+			description: [
+				"The Spout fills containers with fluids from a tank above it."
+				""
+				"Place bottles, buckets, or any container on a belt below the Spout."
+				"It automatically fills each container that passes under it."
+				""
+				"Use it to automate: Bottled Water production, Honey Bottle filling, and Potion bottling."
+			]
+			id: "3013000000000020"
+			rewards: [
+				{
+					id: "500130000000003E"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					id: "500130000000003F"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4013000000000021"
+				item: "create:spout"
+				type: "item"
+			}]
+			title: "Spout"
+			x: 24.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["300130000000000B"]
+			description: [
+				"The Schematic & Quill captures a section of your build as a blueprint."
+				""
+				"Right-click two corners of your build to define the area, then name the schematic."
+				"Paste it on another Schematic Cannon to rebuild the structure anywhere."
+				""
+				"Essential for replicating factory modules and sharing designs."
+			]
+			id: "3013000000000021"
+			rewards: [
+				{
+					id: "5013000000000040"
+					item: "create:schematic"
+					type: "item"
+				}
+				{
+					id: "5013000000000041"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "4013000000000022"
+				item: "create:schematic_and_quill"
+				type: "item"
+			}]
+			title: "Schematic  Quill"
+			x: 32.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3013000000000021"]
+			description: [
+				"The Schematic Cannon builds structures from saved schematics automatically."
+				""
+				"Load a schematic and supply the Cannon with materials — it places blocks precisely."
+				"Combined with an Item Vault (giant single-inventory storage) nearby,"
+				"the Cannon can build megastructures while you focus elsewhere."
+			]
+			id: "3013000000000022"
+			rewards: [
+				{
+					id: "5013000000000042"
+					item: "create:schematicannon"
+					type: "item"
+				}
+				{
+					id: "5013000000000043"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [{
+				id: "4013000000000023"
+				item: "create:schematicannon"
+				type: "item"
+			}]
+			title: "Schematic Cannon"
+			x: 36.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3013000000000001"]
+			description: [
+				"The Mechanical Drill is a Create machine that mines blocks on a contraption."
+				""
+				"Mount it on a Mechanical Piston facing a wall of stone — it drills forward on demand."
+				"Combine with a Rope Pulley for vertical strip mining."
+				""
+				"It can't mine obsidian or ancient debris, but it handles everything else."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000023"
+			optional: true
+			rewards: [
+				{
+					id: "5013000000000044"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "5013000000000045"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4013000000000024"
+				item: "create:mechanical_drill"
+				type: "item"
+			}]
+			title: "Mechanical Drill"
+			x: 4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3013000000000001"]
+			description: [
+				"The Windmill Bearing creates a windmill contraption from Sails and Shafts."
+				""
+				"Attach Sail Frames to a Bearing and place Sails on them."
+				"Connect the Shaft output to your machines — the more sails, the more stress capacity."
+				""
+				"A 16-sail windmill is a solid power source before you reach Boiler tier."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000024"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "5013000000000046"
+					item: "create:sail_frame"
+					type: "item"
+				}
+				{
+					id: "5013000000000047"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4013000000000025"
+				item: "create:windmill_bearing"
+				type: "item"
+			}]
+			title: "Windmill Bearing"
+			x: 4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300130000000001B"]
+			description: [
+				"Crushing Wheels process ores into doubled dust — like a 2x ore processor."
+				""
+				"Two Crushing Wheels spinning in opposite directions crush any item fed between them."
+				"Iron Ore → 2 Iron Crushed Ore → 2 Iron Ingots (one step processing)."
+				""
+				"Add a Mechanical Arm to feed ore in and collect dust out automatically."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000025"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5013000000000048"
+					item: "create:crushing_wheel"
+					type: "item"
+				}
+				{
+					id: "5013000000000049"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "4013000000000026"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "Crushing Wheels"
+			x: 4.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["300130000000001F"]
+			description: [
+				"The Encased Fan generates an airflow when powered — used for bulk item processing."
+				""
+				"Place a Fan facing down over a Campfire and items thrown above get smelted."
+				"Face it over water for Washing (ore to nuggets), or over powder snow for Cooling."
+				""
+				"Fan processing is the simplest bulk processing in Create."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000026"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "500130000000004A"
+					item: "create:encased_fan"
+					type: "item"
+				}
+				{
+					id: "500130000000004B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4013000000000027"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			title: "Fan Processing"
+			x: 8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3013000000000001"]
+			description: [
+				"The Mechanical Harvester cuts fully grown crops when moved over them on a contraption."
+				""
+				"Mount it facing down on a Mechanical Piston — it sweeps across your farm automatically."
+				"Pair with a Plough on the same contraption to replant in the same pass."
+				""
+				"A single harvesting contraption can farm a 10x10 field in seconds."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000027"
+			optional: true
+			rewards: [
+				{
+					id: "500130000000004C"
+					item: "create:mechanical_harvester"
+					type: "item"
+				}
+				{
+					id: "500130000000004D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4013000000000028"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "Mechanical Harvester"
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["300130000000001B"]
+			description: [
+				"The Brass Funnel is a smart item-inserter for conveyor belts."
+				""
+				"It filters which items can enter or leave a container adjacent to a belt."
+				"Set a filter and a count — the Funnel only inserts/extracts exactly what you specify."
+				""
+				"Essential for sorting factories and precise item routing to specific machines."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000028"
+			optional: true
+			rewards: [
+				{
+					count: 4
+					id: "500130000000004E"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					id: "500130000000004F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "4013000000000029"
+				item: "create:brass_funnel"
+				type: "item"
+			}]
+			title: "Brass Funnel"
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3013000000000001"]
+			description: [
+				"Chutes transport items vertically without belts or hoppers."
+				""
+				"Items fall naturally through them and can be redirected sideways with Angled Chutes."
+				"They're much quieter and more compact than hoppers."
+				""
+				"Use Chutes to drop items from an upper floor into chests below."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "3013000000000029"
+			optional: true
+			rewards: [
+				{
+					count: 8
+					id: "5013000000000050"
+					item: "create:chute"
+					type: "item"
+				}
+				{
+					id: "5013000000000051"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "401300000000002A"
+				item: "create:chute"
+				type: "item"
+			}]
+			title: "Chute"
+			x: 12.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["3013000000000021"]
+			description: [
+				"The Smart Observer emits a Redstone signal when it detects a specific item on a belt."
+				""
+				"Configure it to watch for a particular item ID — when that item passes, it pulses."
+				"Use it to trigger automated processes: if wrong item → divert; if correct → proceed."
+				""
+				"The foundation of conditional logic in Create belt systems."
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			id: "301300000000002A"
+			optional: true
+			rewards: [
+				{
+					count: 2
+					id: "5013000000000052"
+					item: "create:content_observer"
+					type: "item"
+				}
+				{
+					id: "5013000000000053"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				id: "401300000000002B"
+				item: "create:content_observer"
+				type: "item"
+			}]
+			title: "Smart Observer"
+			x: 16.0d
+			y: 14.0d
+		}
+		{
+			dependencies: [
+				"300130000000001B"
+				"300130000000001F"
+				"300130000000000C"
+			]
+			description: [
+				"You've built Create's processing pipeline and mastered Brass engineering."
+				""
+				"Your factory is alive — gears turn, ore gets processed, crops auto-harvest,"
+				"and machines work tirelessly without your input."
+				""
+				"Now unlock Create Trains, Steam Power, and Create Addons to industrialize Skyzer!"
+			]
+			icon: "create:brass_ingot"
+			id: "300130000000000D"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5013000000000018"
+					table_id: 720575940379279364L
+					type: "random"
+				}
+				{
+					count: 32
+					id: "5013000000000019"
+					item: "create:brass_ingot"
+					type: "item"
+				}
+				{
+					id: "501300000000001A"
+					type: "xp"
+					xp: 6000
+				}
+			]
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "090B4E1283C30E78"
+				item: "create:cogwheel"
+				type: "item"
+			}]
+			title: "§bFactory Master"
+			x: 40.0d
+			y: 0.0d
+		}
+	]
+	title: "§b✦ Create: Foundations"
+}
