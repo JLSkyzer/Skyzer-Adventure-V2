@@ -1,0 +1,161 @@
+#Active le générateur d'îles/archipel custom. Si false, l'overworld reste géré par Terralith/vanilla sans modification.
+enableCustomWorldgen = true
+
+#Placement et taille des îles
+[islands]
+	#Largeur (en blocs) de la transition plage/océan entre le rayon plein d'une île et l'océan profond. Plus petit = côtes/falaises abruptes, plus grand = plages qui s'étendent en pente douce.
+	#Range: 4.0 ~ 256.0
+	coastMargin = 44.0
+	#Distance minimum, en blocs, entre deux îles/chaînes voisines.
+	#Range: 16 ~ 8000
+	islandDistanceBetweenMin = 140
+	#Distance maximum, en blocs, entre deux îles/chaînes voisines. Doit être >= islandDistanceBetweenMin.
+	#Range: 16 ~ 16000
+	islandDistanceBetweenMax = 320
+	#Rayon minimum d'une île, en blocs.
+	#Range: 8 ~ 2000
+	islandSizeMin = 100
+	#Rayon maximum d'une île, en blocs. Doit être >= islandSizeMin.
+	#Range: 8 ~ 4000
+	islandSizeMax = 250
+	#Autorise la génération de chaînes d'îles (archipels locaux) autour d'une île d'origine.
+	chainIslandEnabled = true
+	#Nombre minimum d'îles supplémentaires générées dans une chaîne (si chainIslandEnabled).
+	#Range: 0 ~ 32
+	chainIslandMin = 1
+	#Nombre maximum d'îles supplémentaires générées dans une chaîne. Doit être >= chainIslandMin.
+	#Range: 0 ~ 32
+	chainIslandMax = 6
+	#Intensité (0-1) de l'ONDULATION ORGANIQUE de la grille de placement des archipels. La grille de cellules déterministe est déformée par un bruit lisse et cohérent entre cellules voisines : les rangées/colonnes régulières deviennent sinueuses et naturelles, SANS rapprocher/éloigner significativement les sacs (l'espacement relatif est préservé). 0 = grille régulière (ancien comportement), 0.35 = naturel, proche de 1 = placement très désordonné. Fraction de la taille de cellule.
+	#Range: 0.0 ~ 1.0
+	islandPlacementWarp = 0.45
+	#Probabilité (0-1) qu'une île ait un SQUELETTE MULTI-CENTRES au lieu d'un centre unique. Quand elle s'active, l'île devient l'UNION LISSE de 2 à 4 sous-cœurs (métaballes) posés sur un mini-squelette : soit une grappe compacte (île lobée, plusieurs bosses), soit un axe étiré (île sinueuse type 'medial-axis', presqu'îles et isthmes). C'est ce qui donne des silhouettes vraiment non convexes impossibles à obtenir en ne déformant que le contour. 0 = toujours un seul centre (ancien comportement), 1 = presque toutes les îles multi-centres. Les sous-cœurs restent dans l'enveloppe du rayon (espacement/rejet inchangés).
+	#Range: 0.0 ~ 1.0
+	islandShapeComplexity = 0.6
+	#Probabilité/intensité (0-1) que la MÉTRIQUE de forme d'une île s'écarte du cercle (norme L2) vers une superellipse (norme Lp, exposant tiré par île) : p<2 = losange/étoile aux pointes marquées, p>2 = carré/rectangle aux angles arrondis (orienté selon l'île et son élongation). Agit AVANT le découpage de côte, donc se combine avec lui. 0 = toujours des cercles/ellipses parfaits, 1 = déviations fréquentes et marquées.
+	#Range: 0.0 ~ 1.0
+	islandSuperellipse = 0.45
+	#Probabilité (0-1) qu'une île SUFFISAMMENT GRANDE (rayon >= 90 blocs) devienne un ATOLL : un lagon central est creusé, laissant une couronne de terre (anneau) autour d'un plan d'eau intérieur. N'affecte que les grandes îles à centre unique. 0 = jamais d'atoll, 1 = toutes les grandes îles éligibles deviennent des anneaux. À doser bas (0.1-0.25) pour rester une curiosité, pas la norme.
+	#Range: 0.0 ~ 1.0
+	islandAtollChance = 0.15
+	#Probabilité (0-1) qu'une île subisse un WARP RÉCURSIF : les coordonnées d'échantillonnage du warp macro sont elles-mêmes déformées par une couche de bruit supplémentaire ("warp du warp"). Le champ de déformation tourbillonne au lieu d'onduler régulièrement -> lobes enroulés, spirales douces, formes beaucoup plus organiques. 0 = aucun, 1 = toutes les îles.
+	#Range: 0.0 ~ 1.0
+	islandRecursiveWarp = 0.5
+	#Probabilité/intensité (0-1) de l'ASYMÉTRIE AU VENT : chaque île tire une direction de "vent" et sa façade exposée devient découpée/rocheuse tandis que sa façade abritée reste lisse. Casse la symétrie radiale restante (une vraie île a rarement deux côtes identiques). 0 = côtes symétriques, 1 = contraste au vent/sous le vent marqué et fréquent.
+	#Range: 0.0 ~ 1.0
+	islandWindAsymmetry = 0.6
+	#Probabilité (0-1) qu'une île soit entaillée de FJORDS : des chenaux d'eau longs et étroits gougés depuis la côte vers l'intérieur (bruit d'arêtes étiré + seuil), formant des doigts de terre et des bras de mer profonds, très différents des golfes radiaux. Spectaculaire : à doser bas (0.1-0.25). 0 = aucun.
+	#Range: 0.0 ~ 1.0
+	islandFjords = 0.28
+	#Probabilité (0-1) qu'une île ait un littoral FRACTURÉ en facettes droites, façon plaques tectoniques ou falaises : le déplacement de côte est constant par cellule Voronoï, donc la côte casse en segments anguleux aux frontières de cellules. Très typé : à doser bas (0.1-0.2). 0 = côtes courbes classiques.
+	#Range: 0.0 ~ 1.0
+	islandVoronoiFracture = 0.15
+	#Amplitude MAXIMALE (en blocs) du DÉPLACEMENT RADIAL des grands lobes de côte (baies, golfes, péninsules), atteinte pour les plus GROSSES îles (rayon = islandSizeMax). Le contour n'est plus une ellipse 'warpée' : chaque île retranche à sa distance au centre un bruit fractal multi-échelle QUI LUI EST PROPRE (seed/échelle/rugosité tirés par île), amplitude = coastWarpScale * rayon / islandSizeMax, modulée par un caractère aléatoire par île. Résultat : deux îles ne se ressemblent jamais. Plus grand = découpage massif (grandes péninsules, îlots détachés) ; plus petit = îles plus compactes. Plafonné en interne à 85% du rayon (sécurité anti-désintégration). 0 = cercles/ellipses.
+	#Range: 0.0 ~ 500.0
+	coastWarpScale = 74.0
+	#Amplitude (0-1) de la DENTELURE FINE (criques, rochers, micro-découpage) appliquée par-dessus les grands lobes de coastWarpScale. Haute fréquence : casse les bords trop lisses. 0 = côtes nettes/douces, 1 = côtes très rocheuses/dentelées. Comme coastWarpScale, l'échelle et l'intensité varient aléatoirement par île.
+	#Range: 0.0 ~ 1.0
+	coastRoughness = 0.4
+	#Fraction MINIMALE du rayon de l'ÎLE MÈRE utilisée pour un îlot satellite. Le rayon de chaque îlot = rayon de l'île mère × un facteur tiré aléatoirement PAR ÎLOT entre ce min et chainIslandSizeFactorMax. Ex. 0.5 = îlot deux fois plus petit que sa mère. Toujours < 1.0 pour de vrais petits satellites (une île principale + îlots de tailles variées = vrai archipel).
+	#Range: 0.1 ~ 1.5
+	chainIslandSizeFactorMin = 0.18
+	#Multiplicateur MAXIMUM appliqué au rayon des îlots satellites (voir chainIslandSizeFactorMin). Chaque îlot tire son propre facteur entre le min et ce max, ce qui donne des îlots de tailles variées dans un même archipel. Si max <= min, tous les îlots utilisent le min.
+	#Range: 0.1 ~ 1.5
+	chainIslandSizeFactorMax = 0.55
+	#Rayon MINIMUM absolu (en blocs) d'un îlot satellite, INDÉPENDANT du islandSizeMin des îles mères. Un îlot ne descend jamais sous cette valeur, même si mère × facteur donnerait plus petit. Permet d'avoir de GRANDES îles mères (islandSizeMin élevé) entourées de PETITS îlots (ce plancher bas). Mettre = islandSizeMin pour un plancher uniforme.
+	#Range: 1 ~ 4096
+	chainIslandSizeMin = 15
+	#Facteur d'élongation maximum d'une île (tiré aléatoirement entre 1.0 et cette valeur, avec un angle aléatoire par île). 1.0 = île isotrope (ronde une fois warpée). >1.0 = île étirée selon un axe aléatoire, donnant des formes allongées façon atoll/presqu'île en plus du warp de côte.
+	#Range: 1.0 ~ 4.0
+	islandElongationMax = 2.0
+	#Valeur de continentalness attribuée à l'océan profond, loin de toute île (plage standard vanilla ~-1.2 à 1.0). Plus négatif = océans plus 'profonds' au sens des biomes (favorise deep_ocean sur ocean pour les mods de biomes basés sur ce paramètre climatique).
+	#Range: -1.2 ~ -0.3
+	oceanDepthValue = -1.05
+	#Nombre maximum de 'morsures' côtières par île (tiré aléatoirement entre 0 et cette valeur) : des baies en creux (DEMI-CERCLE) mordues dans le bord de l'île. Mettre 0 pour désactiver : le nouveau contour fractal des côtes crée déjà des baies/golfes naturels. Valeurs basses (1-2) ajoutent quelques criques rondes marquées en plus du découpage fractal ; trop haut, les cercles parfaits font tache (lagons trop ronds posés sur la terre).
+	#Range: 0 ~ 6
+	coastNotchMax = 2
+	#Valeur de continentalness (plage vanilla -1.2..1.0) atteinte au CŒUR d'une île. C'est ce que Terralith/vanilla traduit ensuite en HAUTEUR de relief : ~0.0-0.15 = îles basses et vallonnées (collines douces), ~0.3-0.5 = terrain accidenté, >0.6 = montagnes hautes. Une valeur basse (~0.12) donne des îles plates/vallonnées réalistes. NE PAS mettre trop haut : à 1.0 chaque île devient un mur/pic de montagne qui tombe en falaise dans l'océan (ancien comportement bugué).
+	#Range: -0.1 ~ 1.0
+	islandInlandValue = 0.12
+	#Largeur (en blocs) du plateau continental SOUS-MARIN autour de chaque île : distance sur laquelle le fond marin descend progressivement du niveau de la côte (juste sous l'eau) jusqu'à l'océan profond. Plus grand = descente très douce et longues zones peu profondes (récifs, lagons) ; plus petit = tombant abrupt vers les abysses. Distinct de coastMargin, qui ne gère que la bande de plage émergée entre le cœur de l'île et la ligne d'eau.
+	#Range: 0.0 ~ 512.0
+	shelfMargin = 80.0
+	#Valeur de continentalness (plage vanilla -1.2..1.0) atteinte au SOMMET du massif central des GROSSES îles. islandInlandValue reste la valeur des petites îles (collines) et du reste des grandes ; cette valeur, plus élevée, n'est atteinte qu'au cœur des îles assez grandes (voir mountainIslandMinRadius), avec une montée progressive selon le rayon. ~0.6-0.9 = vraies montagnes façon Terralith. Mettre <= islandInlandValue désactive totalement les montagnes centrales (toutes les îles restent vallonnées).
+	#Range: -0.1 ~ 1.0
+	islandMountainValue = 0.55
+	#Rayon (en blocs) à partir duquel une île commence à mériter un massif montagneux central. En dessous : île purement vallonnée (plafonnée à islandInlandValue). Au-dessus : le sommet monte progressivement de islandInlandValue vers islandMountainValue, atteint pour une île de rayon islandSizeMax. Plus grand = seules les toutes plus grosses îles ont des montagnes.
+	#Range: 8 ~ 4000
+	mountainIslandMinRadius = 250
+	#Garantit une île habitable centrée sur l'origine du monde (0,0). INDISPENSABLE en monde-océan : sans terre proche de (0,0), la recherche de point d'apparition vanilla balaie/génère des millions de colonnes pour trouver une terre habitable, ce qui sature la mémoire et GÈLE la création du monde à « Preparing spawn area ». Avec cette option, la recherche trouve la terre immédiatement. Ne désactiver QUE si le monde n'est pas majoritairement océan.
+	spawnIslandEnabled = true
+	#Rayon (en blocs) de l'île de spawn garantie à l'origine (si spawnIslandEnabled). Automatiquement plafonné en interne pour que toute la côte de l'île reste dans le voisinage scanné (pas de côte tronquée), donc une valeur trop grande est silencieusement réduite. ~150-260 = île confortable.
+	#Range: 24 ~ 2000
+	spawnIslandRadius = 200
+
+#Réseau de rivières traversant les îles
+[rivers]
+	#Active un réseau de rivières dédié qui creuse des chenaux serpentants à travers les îles. Indépendant des rivières vanilla (biome minecraft:river), qui restent quasi inutilisables ici car pensées pour des continents de plusieurs milliers de blocs, pas nos îles de quelques centaines.
+	riverEnabled = true
+	#Facteur de compression des coordonnées monde avant échantillonnage du bruit de rivière (réutilise le bruit continentalness du jeu à une fréquence différente). Plus grand = réseau de rivières plus dense/tortueux (chenaux plus rapprochés), plus petit = rivières plus espacées. Valeur basse par défaut (une ou deux rivières par île, pas un delta entier).
+	#Range: 0.2 ~ 8.0
+	riverNoiseScale = 1.0
+	#Demi-largeur du chenal, en unités de valeur de bruit (pas des blocs) : le bruit de rivière est comparé à 0, et tout point où |bruit| < riverWidth est considéré 'dans le chenal'. Plus grand = rivières plus larges.
+	#Range: 0.005 ~ 0.15
+	riverWidth = 0.028
+	#Largeur de transition (mêmes unités que riverWidth) entre le chenal et la terre normale, pour une berge lisse plutôt qu'un bord tranché.
+	#Range: 0.002 ~ 0.2
+	riverMargin = 0.02
+	#Intensité du creusement (0-1) : le chenal abaisse le terrain vers un lit peu profond, juste sous la ligne d'eau (pas jusqu'aux abysses). 1.0 = rivière bien marquée avec berges nettes, plus bas = simple dépression humide. Volontairement modéré par défaut pour des berges douces et non tranchées.
+	#Range: 0.0 ~ 1.0
+	riverCarveStrength = 0.6
+
+#Répartition du climat
+[climate]
+	#Intensité (0-1) du boost d'humidité à proximité des côtes/océans (climat maritime). 0 = aucun effet, comportement vanilla.
+	#Range: 0.0 ~ 1.0
+	coastalHumidityBoost = 0.4
+
+#Génération du deepslate
+[deepslate]
+	#Si true, remplace le deepslate par de la pierre normale dans tout l'overworld.
+	disableDeepslate = true
+
+#Biome Deep Dark et structure Ancient City
+[deepDark]
+	#Multiplicateur de la plage d'érosion assignée au biome deep_dark. 1.0 = vanilla, >1 = biome plus étendu, <1 = plus rare.
+	#Range: 0.1 ~ 5.0
+	deepDarkSize = 0.2
+	#Distance minimum, en blocs, entre deux Ancient Cities (équivalent 'separation' du structure_set, arrondi au multiple de 16 le plus proche).
+	#Range: 16 ~ 16000
+	deepDarkMinDistanceBetween = 3000
+	#Distance moyenne maximum, en blocs, entre deux Ancient Cities (équivalent 'spacing' du structure_set). Doit être >= deepDarkMinDistanceBetween.
+	#Range: 16 ~ 32000
+	deepDarkMaxDistanceBetween = 5000
+
+#Capteurs de performance et diagnostic. Écrit dans des fichiers SÉPARÉS (logs/skyzer-worldgen-*.log)
+#pour ne pas encombrer latest.log. Commande en jeu : /skyzerdiag.
+[diagnostics]
+	#Active le système de diagnostic (stats périodiques + watchdog anti-freeze).
+	enabled = true
+	#Intervalle (secondes) entre deux lignes de statistiques agrégées (débit worldgen, RAM, GC, ticks).
+	#Range: 1 ~ 300
+	flushSeconds = 5
+	#Seuil (ms) sans aucune progression (ni tick ni génération) au-delà duquel un FREEZE est détecté :
+	#capture une photo (RAM, GC, piles d'exécution de tous les threads) dans skyzer-worldgen-freezes.log.
+	#Range: 200 ~ 60000
+	freezeThresholdMs = 2000
+	#Seuil (ms) au-delà duquel un tick serveur est compté comme lent dans les statistiques.
+	#Range: 20 ~ 10000
+	slowTickMs = 100
+	#Plancher de débit, en chunks/seconde, pendant la phase de chargement (« Preparing spawn area »).
+	#Si la génération descend sous ce débit pendant 20 s d'affilée, une photo LENTEUR est capturée
+	#(mêmes détails qu'un gel : RAM, GC, CPU par thread, piles d'exécution).
+	#Indispensable car un blocage réel n'arrête pas les compteurs : la barre continue de monter très
+	#lentement, donc la détection de gel franc (freezeThresholdMs) ne se déclencherait jamais.
+	#Repère : une génération saine tourne à 30-50 chunks/s ; un blocage à ~0,1 chunk/s.
+	#Range: 0.0 ~ 100.0
+	slowGenChunksPerSec = 1.0
+	#Profilage FIN du worldgen (compte chaque cellule/île visitée). Très détaillé mais ajoute un petit
+	#coût par cellule : à activer ponctuellement pour investiguer, pas en permanence.
+	deepProfiling = false
+

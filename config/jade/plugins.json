@@ -1,7 +1,4 @@
 {
-  "framedblocks": {
-    "framed_item_frame": true
-  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -54,12 +51,15 @@
     "painting": true,
     "chiseled_bookshelf": true
   },
-  "tombstone": {
-    "decorative_graves": true,
-    "player_graves": true
-  },
-  "mekajadeupgrade": {
-    "upgrades": true
+  "jadeaddons.create": {
+    "filter": true,
+    "backtank_capacity": true,
+    "goggles.requires_goggles": true,
+    "goggles": false,
+    "blaze_burner": true,
+    "exact_block": true,
+    "goggles.detailed": false,
+    "placard": true
   },
   "immersiveengineering": {
     "multiblock_icon": true
@@ -71,6 +71,59 @@
     "coordinates": false,
     "registry_name": "OFF",
     "mod_name": true
+  },
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
+  },
+  "hammerlib": {
+    "root": true
+  },
+  "car": {
+    "car": true,
+    "generator": true,
+    "tank": true,
+    "fluid_extractor": true
+  },
+  "vsch": {
+    "gyro_component_config": true,
+    "thruster_component_config": true
+  },
+  "mekanism": {
+    "infuse_type": true,
+    "gas": true,
+    "remove_builtin": true,
+    "pigment": true,
+    "fluid": true,
+    "slurry": true,
+    "energy": true,
+    "tooltip_renderer": true
+  },
+  "waystones": {
+    "waystone": true
+  },
+  "camera": {
+    "image_frame": true
+  },
+  "securitycraft": {
+    "showowner": true,
+    "showmodules": true,
+    "info": true,
+    "showcustomname": true
+  },
+  "framedblocks": {
+    "framed_item_frame": true
+  },
+  "mekajadeupgrade": {
+    "upgrades": true
   },
   "apotheosis": {
     "adventure": true,
@@ -103,25 +156,11 @@
   "modularrouters": {
     "router": true
   },
-  "car": {
-    "car": true,
-    "generator": true,
-    "tank": true,
-    "fluid_extractor": true
+  "jadeaddons": {
+    "equipment_requirement": ""
   },
-  "vsch": {
-    "gyro_component_config": true,
-    "thruster_component_config": true
-  },
-  "mekanism": {
-    "infuse_type": true,
-    "gas": true,
-    "remove_builtin": true,
-    "pigment": true,
-    "fluid": true,
-    "slurry": true,
-    "energy": true,
-    "tooltip_renderer": true
+  "jadeaddons.lootr": {
+    "info": true
   },
   "mysticalagradditions": {
     "infused_farmland": true
@@ -129,21 +168,12 @@
   "supplementaries": {
     "hat_stand": true
   },
-  "waystones": {
-    "waystone": true
-  },
-  "camera": {
-    "image_frame": true
+  "corpse": {
+    "corpse": true
   },
   "mysticalagriculture": {
     "infused_farmland": true,
     "crop": true,
     "inferium_crop": true
-  },
-  "securitycraft": {
-    "showowner": true,
-    "showmodules": true,
-    "info": true,
-    "showcustomname": true
   }
 }

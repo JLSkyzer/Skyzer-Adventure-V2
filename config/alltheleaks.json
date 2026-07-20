@@ -1,7 +1,7 @@
 {
-  "preventSearchIgnoredItems": false,
-  "ingredientDedupe": false,
-  "resourceLocationDedupe": false,
+  "preventSearchIgnoredItems": true,
+  "ingredientDedupe": true,
+  "resourceLocationDedupe": true,
   "debugItemStackModifications": false,
   "logIntervalInMinutes": 10,
   "showSummaryOnDebugScreen": true,

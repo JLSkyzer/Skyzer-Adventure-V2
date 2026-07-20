@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyzer: Adventures Beyond — Objectifs</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400;600&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#07070f;
+  --bg2:#0c0c1a;
+  --bg3:#111128;
+  --text:#ddd6ff;
+  --text2:#6b6890;
+  --text3:#3a3858;
+  --border:rgba(255,255,255,0.06);
+  --border2:rgba(255,255,255,0.1);
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Rajdhani',sans-serif;
+  font-size:15px;
+  line-height:1.5;
+  min-height:100vh;
+  position:relative;
+}
+body::before{
+  content:'';
+  position:fixed;inset:0;
+  background-image:
+    linear-gradient(rgba(124,93,250,0.03) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(124,93,250,0.03) 1px,transparent 1px);
+  background-size:40px 40px;
+  pointer-events:none;
+  z-index:0;
+}
+body>*{position:relative;z-index:1}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:#2a2850;border-radius:3px}
+
+/* ── HEADER ── */
+.header{
+  text-align:center;
+  padding:3.5rem 2rem 2rem;
+}
+.header-eyebrow{
+  font-family:'Cinzel',serif;
+  font-size:0.7rem;
+  letter-spacing:0.4em;
+  color:var(--text3);
+  text-transform:uppercase;
+  margin-bottom:1rem;
+}
+.header-title{
+  font-family:'Cinzel Decorative',serif;
+  font-size:clamp(1.4rem,4vw,2.4rem);
+  font-weight:700;
+  letter-spacing:0.06em;
+  background:linear-gradient(135deg,#b39dff 0%,#7c5dfa 40%,#00c8ff 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  margin-bottom:0.5rem;
+}
+.header-sub{
+  font-family:'Cinzel',serif;
+  font-size:0.75rem;
+  letter-spacing:0.35em;
+  color:var(--text2);
+  text-transform:uppercase;
+  margin-bottom:2rem;
+}
+.header-divider{
+  width:200px;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(124,93,250,0.6),transparent);
+  margin:0 auto;
+}
+
+/* ── GLOBAL STATS ── */
+.stats-section{
+  max-width:700px;
+  margin:2rem auto 0;
+  padding:0 2rem;
+}
+.stats-row{
+  display:flex;
+  justify-content:center;
+  gap:3rem;
+  margin-bottom:1.5rem;
+}
+.stat{text-align:center}
+.stat-num{
+  font-family:'Cinzel',serif;
+  font-size:2.2rem;
+  font-weight:600;
+  line-height:1;
+  margin-bottom:0.25rem;
+}
+.stat-num.purple{color:#a78bfa}
+.stat-num.cyan{color:#22d3ee}
+.stat-num.gold{color:#fbbf24}
+.stat-label{
+  font-size:0.7rem;
+  letter-spacing:0.2em;
+  color:var(--text2);
+  text-transform:uppercase;
+}
+.global-bar-wrap{
+  height:4px;
+  background:rgba(255,255,255,0.06);
+  border-radius:2px;
+  overflow:hidden;
+  margin-bottom:0.5rem;
+}
+.global-bar-fill{
+  height:100%;
+  background:linear-gradient(90deg,#7c5dfa,#22d3ee);
+  border-radius:2px;
+  transition:width 0.6s cubic-bezier(0.4,0,0.2,1);
+}
+.global-bar-label{
+  display:flex;
+  justify-content:space-between;
+  font-size:0.72rem;
+  color:var(--text2);
+  letter-spacing:0.05em;
+}
+
+/* ── FILTER BAR ── */
+.filter-bar{
+  display:flex;
+  justify-content:center;
+  gap:0.5rem;
+  padding:1.5rem 2rem 0;
+  flex-wrap:wrap;
+}
+.filter-btn{
+  padding:5px 14px;
+  border-radius:20px;
+  border:1px solid var(--border2);
+  background:transparent;
+  color:var(--text2);
+  font-family:'Rajdhani',sans-serif;
+  font-size:0.75rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.filter-btn:hover{border-color:rgba(124,93,250,0.5);color:var(--text)}
+.filter-btn.active{
+  background:rgba(124,93,250,0.15);
+  border-color:rgba(124,93,250,0.6);
+  color:#a78bfa;
+}
+.reset-btn{
+  padding:5px 14px;
+  border-radius:20px;
+  border:1px solid rgba(255,60,60,0.2);
+  background:transparent;
+  color:rgba(255,100,100,0.6);
+  font-family:'Rajdhani',sans-serif;
+  font-size:0.75rem;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  cursor:pointer;
+  transition:all 0.2s;
+}
+.reset-btn:hover{border-color:rgba(255,60,60,0.5);color:#ff6464}
+
+/* ── GRID ── */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+  gap:1.25rem;
+  padding:2rem;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+/* ── CARD ── */
+.card{
+  border-radius:12px;
+  background:var(--bg2);
+  border:1px solid var(--border);
+  overflow:hidden;
+  transition:border-color 0.3s,transform 0.2s;
+}
+.card:hover{
+  border-color:var(--border2);
+  transform:translateY(-1px);
+}
+.card-top-bar{
+  height:2px;
+  width:100%;
+}
+.card-header{
+  padding:1.1rem 1.25rem 0.75rem;
+  display:flex;
+  align-items:center;
+  gap:0.75rem;
+}
+.card-icon{
+  font-size:1.3rem;
+  width:2.25rem;
+  height:2.25rem;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:8px;
+  background:var(--bg3);
+  flex-shrink:0;
+}
+.card-title{
+  font-family:'Cinzel',serif;
+  font-size:0.82rem;
+  font-weight:600;
+  letter-spacing:0.04em;
+  flex:1;
+}
+.card-count{
+  font-size:0.9rem;
+  color:var(--text2);
+  font-weight:600;
+}
+.card-progress{
+  padding:0 1.25rem 0.9rem;
+}
+.card-bar-wrap{
+  height:2px;
+  background:rgba(255,255,255,0.05);
+  border-radius:1px;
+  overflow:hidden;
+}
+.card-bar-fill{
+  height:100%;
+  border-radius:1px;
+  transition:width 0.5s cubic-bezier(0.4,0,0.2,1);
+}
+.card-body{
+  padding:0 1.25rem 1.25rem;
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+}
+
+/* ── SECTION ── */
+.section-header{
+  display:flex;
+  align-items:center;
+  gap:0.5rem;
+  margin-bottom:0.45rem;
+}
+.size-badge{
+  font-size:0.6rem;
+  font-weight:700;
+  letter-spacing:0.1em;
+  padding:2px 6px;
+  border-radius:3px;
+  text-transform:uppercase;
+  flex-shrink:0;
+}
+.size-s{background:rgba(34,211,238,0.1);color:#22d3ee}
+.size-m{background:rgba(251,191,36,0.1);color:#fbbf24}
+.size-l{background:rgba(248,113,113,0.1);color:#f87171}
+.section-name{
+  font-size:0.7rem;
+  color:var(--text3);
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  flex:1;
+}
+.section-cnt{
+  font-size:0.68rem;
+  color:var(--text3);
+}
+.section-items{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+}
+
+/* ── ITEM ── */
+.item{
+  display:flex;
+  align-items:flex-start;
+  gap:0.65rem;
+  padding:0.4rem 0.5rem;
+  border-radius:6px;
+  cursor:pointer;
+  transition:background 0.15s;
+  -webkit-tap-highlight-color:transparent;
+}
+.item:hover{background:rgba(255,255,255,0.04)}
+.item.done .item-text{
+  text-decoration:line-through;
+  color:var(--text3);
+}
+.chk{
+  width:17px;height:17px;
+  border-radius:50%;
+  border:1.5px solid var(--cc,#7c5dfa);
+  flex-shrink:0;
+  margin-top:2px;
+  display:flex;align-items:center;justify-content:center;
+  transition:background 0.2s, border-color 0.2s;
+  position:relative;
+}
+.chk.on{background:var(--cc,#7c5dfa);border-color:var(--cc,#7c5dfa)}
+.chk.on::after{
+  content:'';
+  display:block;
+  width:4px;height:7px;
+  border:1.5px solid rgba(255,255,255,0.9);
+  border-top:none;border-left:none;
+  transform:rotate(45deg) translateY(-1px);
+}
+.item-text{
+  font-size:0.9rem;
+  line-height:1.4;
+  flex:1;
+  color:var(--text);
+  transition:color 0.2s;
+}
+
+/* ── COMPLETE MESSAGE ── */
+.complete-msg{
+  display:none;
+  text-align:center;
+  padding:1rem 2rem 2rem;
+  font-family:'Cinzel',serif;
+  font-size:0.9rem;
+  letter-spacing:0.1em;
+  color:#fbbf24;
+}
+
+/* ── FOOTER ── */
+.footer{
+  text-align:center;
+  padding:2rem;
+  font-size:0.7rem;
+  letter-spacing:0.15em;
+  color:var(--text3);
+  text-transform:uppercase;
+  border-top:1px solid var(--border);
+  margin-top:1rem;
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <p class="header-eyebrow">Dossier Personnel · JLSkyzer</p>
+  <h1 class="header-title">Skyzer: Adventures Beyond</h1>
+  <p class="header-sub">Objectifs Personnels · Civilisation à Ressusciter</p>
+  <div class="header-divider"></div>
+</header>
+
+<section class="stats-section">
+  <div class="stats-row">
+    <div class="stat">
+      <div class="stat-num purple" id="sDone">0</div>
+      <div class="stat-label">Complétés</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num cyan" id="sTotal">0</div>
+      <div class="stat-label">Objectifs</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num gold" id="sPct">0%</div>
+      <div class="stat-label">Progression</div>
+    </div>
+  </div>
+  <div class="global-bar-wrap">
+    <div class="global-bar-fill" id="gBar" style="width:0%"></div>
+  </div>
+  <div class="global-bar-label">
+    <span id="gLore">Civilisation en attente de résurrection...</span>
+    <span id="gCount">0 / 0</span>
+  </div>
+</section>
+
+<div class="filter-bar">
+  <button class="filter-btn active" data-filter="all">Tout</button>
+  <button class="filter-btn" data-filter="s">Petit · 1–2h</button>
+  <button class="filter-btn" data-filter="m">Moyen · Demi-j</button>
+  <button class="filter-btn" data-filter="l">Gros · Multi</button>
+  <button class="filter-btn" data-filter="todo">À faire</button>
+  <button class="reset-btn" id="resetBtn">Réinitialiser</button>
+</div>
+
+<div class="grid" id="grid"></div>
+<div class="complete-msg" id="completeMsg">✦ La civilisation est ressuscitée. Tu as tout accompli. ✦</div>
+
+<footer class="footer">Skyzer Adventure V2 · MC 1.20.1 Forge · Progression sauvegardée localement</footer>
+
+<script>
+const CATS = [
+  { id:'explorer', name:'Explorateur des Ruines', icon:'🔍', color:'#22d3ee',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Découvre un biome que tu n\'as jamais visité','Trouve une structure générée (Dungeon, temple, ruine)','Crée 5 waypoints importants sur ta carte','Photographie 3 créatures différentes d\'Alex\'s Mobs']},
+      { sz:'M', name:'Demi-journée', items:['Explore une dimension alternative (Nether, End, ou autre mod)','Cartographie entièrement un biome rare (1000+ blocs)','Localise et visite 10 structures différentes','Crée une base de campement dans 3 biomes distincts']},
+      { sz:'L', name:'Multi-sessions', items:['Explore TOUS les biomes majeurs du monde gen','Visite chaque dimension disponible et place un marqueur symbolique','Cartographie une forteresse/dungeon complexe','Crée une "Galerie d\'exploration" montrant items de chaque biome visité']},
+    ]},
+  { id:'alchimiste', name:'Alchimiste Naturel', icon:'🌿', color:'#4ade80',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Crée ta première fleur de Botania','Cultive 10 plantes magiques différentes','Craft une potion magique basique','Collecte 1000 mana']},
+      { sz:'M', name:'Demi-journée', items:['Crée une Mana Pool et un autel Botania complets','Cultive une Mystical Agriculture essence farm (3+ essences)','Craft une arme/outil enchantés avec Botania','Crée un Terrasteel complet','Cultive chaque type de fleur Botania (au moins 1 de chaque couleur)','Fabrique une Mana Tablet fonctionnelle']},
+      { sz:'L', name:'Multi-sessions', items:['Construit une mana farm automatisée massive','Crée une fusion magique géante (autel + pools + décoration florale)','Cultive 50+ essences Mystical Agriculture différentes','Fabrique tous les outils/armes Botania existants','Crée un "Jardin de l\'Alfheim" complet et fonctionnel','Atteins le Gaia Spirit et remporte le combat']},
+    ]},
+  { id:'ingenieur', name:'Ingénieur Ancien', icon:'⚙️', color:'#fb923c',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Crée ta première machine Create (simple)','Craft un creuset Mekanism','Génère 1000 FE/RF','Crée une chaîne de production Create simple (ex: stone cutting)']},
+      { sz:'M', name:'Demi-journée', items:['Construit une mini usine d\'ore processing (Create ou Mekanism)','Crée un système d\'énergie stable (500+ FE/t)','Automatise l\'extraction d\'une ressource complètement','Crée une chaîne de crafting pour un item complexe','Construit un système de pipe/transport intelligent (Create rotors + pipes)','Crée un réacteur nucléaire fonctionnel']},
+      { sz:'L', name:'Multi-sessions', items:['Construis une mégausine d\'automation (100+ étapes)','Crée un système d\'énergie totalement auto-suffisant (solaire/vent/nucléaire)','Fabrique TOUS les tiers de Mekanism au moins une fois','Crée une fusion Create-Mekanism : usine qui produit énergie ET automatise','Construit un réseau ferroviaire complet avec Create Trains','Automatise la fabrication de Terrasteel via Create']},
+    ]},
+  { id:'architecte', name:'Architecte du Renouveau', icon:'🏰', color:'#c084fc',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Construit une cabane de démarrage décente (+ décor)','Décore un room/section de ta base','Crée une terrasse/jardin avec 3+ styles architecturaux','Place 50+ blocs de décoration dans ta base']},
+      { sz:'M', name:'Demi-journée', items:['Construis une maison complète (4+ rooms, salle du trône, atelier)','Décore une section thématique entière (temple, forge, laboratoire)','Crée une statue/monument de 10+ blocs de haut','Construit un pont/structure architecturale impressionnante','Mélanges 3+ styles (Create métal + Botania organic + MCW wood)','Crée une "salle des trophées" avec tes accomplissements']},
+      { sz:'L', name:'Multi-sessions', items:['Construis une MÉGABASE (150+ blocs au sol, architecture cohérente)','Crée une fusion magique-tech visible (Botania pool + Create machines intégrés)','Construit un château/forteresse complet','Crée une ville/village avec 5+ bâtiments thématiques','Construit un "Sanctuaire de la Civilisation" (galerie de tout ce que tu as fini)','Fais une base sous l\'eau complète et fonctionnelle','Crée une tour de commandement/observatoire','Construit une base volante/flottante']},
+    ]},
+  { id:'dompteur', name:'Dompteur de Mondes', icon:'🐉', color:'#f87171',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Apprivoise 5 créatures différentes d\'Alex\'s Mobs','Collecte 10 œufs/bébés de créatures uniques','Vaincs 3 boss mineurs (Scaling Health ou dungeons)','Collecte 1000 drop d\'un mob spécifique']},
+      { sz:'M', name:'Demi-journée', items:['Crée un enclos pour 20+ créatures différentes','Fais une arène de combat et vaincs 5 boss','Breeding farm pour une créature rare','Collecte toutes les variantes de couleur d\'une créature','Crée un "Zoo de la civilisation" avec display créatif','Vaincs un boss majeur (Apotheosis ou similaire)']},
+      { sz:'L', name:'Multi-sessions', items:['Collecte 100+ créatures différentes (toutes les rares)','Crée un mégaterrarium avec écosystème complexe','Breeding farm optimale pour les créatures les plus rares','Vaincs TOUS les boss accessibles du modpack','Crée une "Arène du Renouveau" avec décor épique']},
+    ]},
+  { id:'cosmique', name:'Conquérant Cosmique', icon:'🚀', color:'#60a5fa',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Crée ta première combinaison spatiale','Atterris sur la Lune (ou premier corps céleste)','Collecte 1000 ressources spatiales']},
+      { sz:'M', name:'Demi-journée', items:['Établis une base sur la Lune ou Mars','Crée un système de traitement des ressources spatiales','Explore 5+ planètes/satellites','Crée une navette/vaisseau spatial fonctionnel','Collecte les ressources exotiques d\'au moins 3 planètes']},
+      { sz:'L', name:'Multi-sessions', items:['Construit une MÉGABASE spatiale complète (150+ blocs)','Explore TOUS les corps célestes disponibles','Crée une chaîne : extraction spatiale → processing → export vers base principale','Fusionne ta base spatiale avec Mekanism pour une usine cosmique','Atteins et bats le boss final de l\'espace (si applicable)']},
+    ]},
+  { id:'legende', name:'Légende de la Civilisation', icon:'⭐', color:'#fbbf24',
+    secs:[
+      { sz:'S', name:'1–2h', items:['Craft un item rare/épique','Crée un titre/achievement personnel (note-le quelque part)','Organise ta base avec thème global clair']},
+      { sz:'M', name:'Demi-journée', items:['Crée une "Chronique de la Civilisation" (livre/doc) racontant tes progrès','Construis un "Musée des Reliques" présentant tes items rares','Fusionne avec succès 3 mods différents en une structure unique','Crée un "Arbre technologique" montrant ton évolution','Atteins 50% des achievements du modpack']},
+      { sz:'L', name:'Multi-sessions', items:['Crée une "Prophétie Incarnée" : combine Botania+Create+Mekanism+Ad Astra en une mégastructure','Atteins 100% des achievements du modpack','Crée une "Carte finale de la civilisation" montrant tous tes accomplissements','Termine TOUS les objectifs et marque-toi Maître du Monde','Fais une vidéo/screenshot tour complet de ta world']},
+    ]},
+];
+
+const KEY = 'skyzer-obj-v1';
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e) {}
+let activeFilter = 'all';
+
+function sid(catId, si, ii){ return `${catId}|${si}|${ii}`; }
+function saveState(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+
+function render(){
+  const grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  CATS.forEach(cat => grid.appendChild(buildCard(cat)));
+  updateGlobal();
+}
+
+function buildCard(cat){
+  const card = document.createElement('div');
+  card.className = 'card';
+  card.dataset.cat = cat.id;
+
+  const {done, total} = catStats(cat);
+  const pct = total ? Math.round(done/total*100) : 0;
+
+  const topBar = document.createElement('div');
+  topBar.className = 'card-top-bar';
+  topBar.style.background = cat.color;
+  card.appendChild(topBar);
+
+  const header = document.createElement('div');
+  header.className = 'card-header';
+  header.innerHTML = `
+    <div class="card-icon">${cat.icon}</div>
+    <div class="card-title" style="color:${cat.color}">${cat.name}</div>
+    <div class="card-count" id="cc-${cat.id}">${done}/${total}</div>
+  `;
+  card.appendChild(header);
+
+  const progress = document.createElement('div');
+  progress.className = 'card-progress';
+  progress.innerHTML = `<div class="card-bar-wrap"><div class="card-bar-fill" id="cb-${cat.id}" style="width:${pct}%;background:${cat.color}"></div></div>`;
+  card.appendChild(progress);
+
+  const body = document.createElement('div');
+  body.className = 'card-body';
+  cat.secs.forEach((sec, si) => {
+    const secEl = buildSection(cat, sec, si);
+    if(secEl) body.appendChild(secEl);
+  });
+  card.appendChild(body);
+
+  return card;
+}
+
+function buildSection(cat, sec, si){
+  const szClass = `size-${sec.sz.toLowerCase()}`;
+  const filteredItems = sec.items.filter((item, ii) => {
+    const id = sid(cat.id, si, ii);
+    if(activeFilter === 'all') return true;
+    if(activeFilter === 's') return sec.sz === 'S';
+    if(activeFilter === 'm') return sec.sz === 'M';
+    if(activeFilter === 'l') return sec.sz === 'L';
+    if(activeFilter === 'todo') return !state[id];
+    return true;
+  });
+  if(!filteredItems.length) return null;
+
+  const wrap = document.createElement('div');
+  wrap.className = 'section';
+
+  const done = sec.items.filter((_, ii) => state[sid(cat.id, si, ii)]).length;
+
+  wrap.innerHTML = `
+    <div class="section-header">
+      <span class="size-badge ${szClass}">${sec.sz}</span>
+      <span class="section-name">${sec.name}</span>
+      <span class="section-cnt" id="sc-${cat.id}-${si}">${done}/${sec.items.length}</span>
+    </div>
+    <div class="section-items"></div>
+  `;
+
+  const list = wrap.querySelector('.section-items');
+  sec.items.forEach((item, ii) => {
+    const id = sid(cat.id, si, ii);
+    if(activeFilter === 'todo' && state[id]) return;
+    if(activeFilter === 's' && sec.sz !== 'S') return;
+    if(activeFilter === 'm' && sec.sz !== 'M') return;
+    if(activeFilter === 'l' && sec.sz !== 'L') return;
+
+    const el = document.createElement('div');
+    el.className = `item${state[id] ? ' done' : ''}`;
+    el.dataset.id = id;
+    el.dataset.cat = cat.id;
+    el.dataset.si = si;
+    el.dataset.color = cat.color;
+    el.innerHTML = `
+      <div class="chk${state[id] ? ' on' : ''}" style="--cc:${cat.color}"></div>
+      <div class="item-text">${item}</div>
+    `;
+    list.appendChild(el);
+  });
+
+  return wrap;
+}
+
+function catStats(cat){
+  let done = 0, total = 0;
+  cat.secs.forEach((sec, si) => {
+    sec.items.forEach((_, ii) => {
+      total++;
+      if(state[sid(cat.id, si, ii)]) done++;
+    });
+  });
+  return {done, total};
+}
+
+function updateGlobal(){
+  let done = 0, total = 0;
+  CATS.forEach(cat => {
+    const s = catStats(cat);
+    done += s.done; total += s.total;
+  });
+  const pct = total ? Math.round(done/total*100) : 0;
+  document.getElementById('sDone').textContent = done;
+  document.getElementById('sTotal').textContent = total;
+  document.getElementById('sPct').textContent = pct + '%';
+  document.getElementById('gBar').style.width = pct + '%';
+  document.getElementById('gCount').textContent = `${done} / ${total}`;
+
+  const lore = document.getElementById('gLore');
+  if(pct === 0) lore.textContent = 'Civilisation en attente de résurrection...';
+  else if(pct < 25) lore.textContent = 'L\'éveil commence à peine...';
+  else if(pct < 50) lore.textContent = 'La magie et la technologie s\'éveillent...';
+  else if(pct < 75) lore.textContent = 'La civilisation prend forme...';
+  else if(pct < 100) lore.textContent = 'La domination des mondes est proche...';
+  else lore.textContent = '✦ La civilisation est ressuscitée ✦';
+
+  document.getElementById('completeMsg').style.display = pct === 100 ? 'block' : 'none';
+}
+
+function updateCard(catId){
+  const cat = CATS.find(c => c.id === catId);
+  if(!cat) return;
+  const {done, total} = catStats(cat);
+  const pct = total ? Math.round(done/total*100) : 0;
+  const cb = document.getElementById('cb-' + catId);
+  const cc = document.getElementById('cc-' + catId);
+  if(cb) cb.style.width = pct + '%';
+  if(cc) cc.textContent = `${done}/${total}`;
+}
+
+document.getElementById('grid').addEventListener('click', e => {
+  const item = e.target.closest('.item');
+  if(!item) return;
+  const {id, cat, si} = item.dataset;
+  state[id] = !state[id];
+  saveState();
+
+  const chk = item.querySelector('.chk');
+  if(state[id]){ item.classList.add('done'); chk.classList.add('on'); }
+  else { item.classList.remove('done'); chk.classList.remove('on'); }
+
+  if(activeFilter === 'todo' && state[id]){ item.style.display = 'none'; }
+
+  updateCard(cat);
+  updateGlobal();
+
+  const secCnt = document.getElementById(`sc-${cat}-${si}`);
+  if(secCnt){
+    const sec = CATS.find(c => c.id === cat)?.secs[si];
+    if(sec){
+      const d = sec.items.filter((_,ii) => state[sid(cat, si, ii)]).length;
+      secCnt.textContent = `${d}/${sec.items.length}`;
+    }
+  }
+});
+
+document.querySelector('.filter-bar').addEventListener('click', e => {
+  const btn = e.target.closest('.filter-btn');
+  if(!btn) return;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  activeFilter = btn.dataset.filter;
+  render();
+});
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  if(!confirm('Réinitialiser toute la progression ? Cette action est irréversible.')) return;
+  state = {};
+  saveState();
+  render();
+});
+
+render();
+</script>
+</body>
+</html>

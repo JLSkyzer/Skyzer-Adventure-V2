@@ -122,6 +122,20 @@ Ton quête : **Ressusciter cette civilisation perdue** en retrouvant et maîtris
 
 ---
 
+## 🧩 Mod Custom : Skyzer Beyond Enhanced
+
+Le modpack possède son **propre mod Forge custom**, développé séparément dans un dépôt Git dédié :
+
+- **Répertoire** : `D:\Mods Minecraft\skyzerbeyondenhanced\`
+- **Mod ID** : `skyzerbeyondenhanced`
+- **Group ID** : `fr.eriniumgroup`
+- **Minecraft** : 1.20.1 (Forge)
+- **Build** : Gradle (`gradlew build`)
+
+Ce projet est **hors du répertoire de l'instance modpack** (`Skyzer Adventure V2`) — il possède son propre dépôt Git et son propre workflow de build. Toute demande de développement de code Java/Forge (nouveaux blocs, items, mécaniques custom, etc.) pour le modpack doit être traitée dans ce répertoire, pas dans l'instance elle-même.
+
+---
+
 ## 🛠️ Workflow de Développement
 
 Avant de modifier quoi que ce soit :
