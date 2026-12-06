@@ -1,0 +1,42 @@
+# Server-specific configuration for Create Ultimine
+# This file is meant for server administrators to control user behaviour.
+
+{
+	features: {
+		# Right-click on the copycat blocks with the held material to apply onto
+		# Default: true
+		copycat_application: true
+		manual_applications: {
+			"create_better_motors:items/item_application/basic_tier_upgrade": true
+			"create:item_application/railway_casing": true
+			"create:item_application/bound_cardboard_inworld": true
+			"create_better_motors:items/item_application/brass_alternator_tier_upgrade": true
+			"create_better_motors:items/item_application/copper_alternator_tier_upgrade": true
+			"create_better_motors:items/item_application/hardened_tier_upgrade": true
+			"create:item_application/copper_casing_from_wood": true
+			"create_better_motors:items/item_application/nitro_tier_upgrade": true
+			"create_connected:item_application/smoking_catalyst_from_empty": true
+			"createaddition:compat/immersiveengineering/item_application/kiln_brick": true
+			"create_better_motors:items/item_application/blazing_tier_upgrade": true
+			"create_better_motors:items/item_application/niotic_tier_upgrade": true
+			"create_better_motors:items/item_application/spirited_tier_upgrade": true
+			"create:item_application/andesite_casing_from_log": true
+			"create_better_motors:items/item_application/starter_tier_upgrade": true
+			"create:item_application/copper_casing_from_log": true
+			"create:item_application/brass_casing_from_wood": true
+			"createaddition:compat/immersiveengineering/item_application/reinforced_blast_brick": true
+			"create_better_motors:items/item_application/andesite_alternator_tier_upgrade": true
+			"powergrid:item_application/conductive_casing": true
+			"create_connected:item_application/blasting_catalyst_from_empty": true
+			"create_connected:item_application/haunting_catalyst_from_empty": true
+			"create:item_application/brass_casing_from_log": true
+			"createaddition:compat/immersiveengineering/item_application/leaded_concrete": true
+			"create_connected:item_application/splashing_catalyst_from_empty": true
+			"create:item_application/andesite_casing_from_wood": true
+		}
+		
+		# Right-click with an wrench with the Ultimine key held to interact blocks (e.g. rotate, breaking)
+		# Default: true
+		right_click_wrench: true
+	}
+}

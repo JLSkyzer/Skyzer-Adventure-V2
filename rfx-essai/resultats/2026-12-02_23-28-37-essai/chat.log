@@ -1,0 +1,128 @@
+  115.0 s | [Mekanism] Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.
+  155.8 s | Power Grid has detected outdated server configuration files, consider resetting your configs if issues occur.
+  155.8 s | [Reset now] [Disable this message]
+  155.8 s | Welcome to MaoPhone! Current Version: 1.7.367, Mod Author: DrIceTea
+  159.5 s | 
+  159.5 s | Stellarity has successfully loaded!
+  159.5 s | 
+  159.5 s | Made by kohara
+  159.5 s | Originally made by Hex
+  159.5 s | 
+  159.5 s | https://ko-fi.com/kohara
+  159.5 s | https://discord.gg/J6guYAySN8
+  159.5 s | 
+  180.8 s | RUSTFORGE-X — milestone M1 (observation)
+  180.8 s | State       : READY — native runtime active, no transformation at this milestone
+  180.8 s | Mode        : balanced
+  180.8 s | Startup     : 69 ms
+  180.8 s | Binary      : rfx_native.dll
+  180.8 s | Native ABI  : 1 (version 0.1.0)
+  180.8 s | Panics      : 0
+  180.8 s | Cores       : 8 physical / 16 logical
+  180.8 s | Memory      : 31 GiB
+  180.8 s | L3 cache    : 32768 KiB
+  180.8 s | NUMA nodes  : 1
+  180.8 s | SIMD        : SSE2 AVX2
+  180.8 s | FFI cost    : 61 ns per round trip
+  180.8 s | Transfer    : 714 ns per KiB
+  180.8 s | Ticks       : 382 (unbalanced: 0)
+  180.8 s | Anomalies   : 0 refused transitions, 74 hooks over deadline
+  180.8 s | Over deadline : begin 0, phase 0, end 74; worst hook 1657.8 µs (end)
+  180.8 s | Instrument. : armed, 15996 classes seen, 4717 methods probed
+  180.8 s | Probes      : 14732 records read, 0 lost
+  180.8 s | Native mem. : 133823 KiB used of 512 MiB
+  180.8 s | Profiler    : LIGHT, 4345 workloads tracked
+  180.8 s | Prof. cost  : 0.05 % of a core, 0.07 % of tick time
+  180.8 s | Measured    : not yet, next measurement in 1666 ticks
+  180.8 s | Components  :
+  180.8 s |   C-27 Rust Runtime Core [Stable] active
+  180.8 s |   C-45 Hardware Probe [Stable] active
+  180.8 s |   C-07 Call Graph [Stable] inactive
+  180.8 s |   C-08 Workload Profiler [Stable] inactive
+  180.8 s |   C-09 Workload Database [Stable] active
+  183.9 s | Set own game mode to Spectator Mode
+  183.9 s | Teleported JLSkyzer to -539.852468, 200.000000, -250.998684
+  189.9 s | Gamerule sendCommandFeedback is now set to: true
+  313.4 s | You are now afk, you will gain less difficulty with time.
+  348.6 s | §6Costliest workloads§r: 3 measured out of 4347 tracked — tick 11.2 ms
+  348.6 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e9.4 %§r §8(1057.9 us, échantillon, 11.1 calls/tick, CRITICAL)
+  348.6 s |   §82.§r §bjsblock§r com.lx862.mtrscripting.mod.gui.hud.MTRScriptDebugOverlay#render §e2.7 %§r §8(298.4 us, échantillon, 0.0 calls/tick, HOT)
+  348.6 s |   §83.§r §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock §e1.2 %§r §8(133.4 us, échantillon, 1.0 calls/tick, WARM)
+  352.6 s | §6Work unit §e89cf5f9ea3ae517b§r — §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection
+  352.6 s | §7MEASURED
+  352.6 s |   7.3 calls/tick, p50 0.0 us, p95 0.0 us, 3.2 % of the tick, CRITICAL, source: échantillon
+  352.6 s | §7ANALYSIS
+  352.6 s |   §8Not analysed yet: no descriptor for this unit.
+  352.6 s | §7DECISION
+  352.6 s |   §8No decision: the unit is not described yet.
+  356.6 s | §6Work unit §e86804854db007c87§r — §bjsblock§r com.lx862.mtrscripting.mod.gui.hud.MTRScriptDebugOverlay#render
+  356.6 s | §7MEASURED
+  356.6 s |   0.0 calls/tick, p50 0.0 us, p95 0.0 us, 0.9 % of the tick, HOT, source: échantillon
+  356.6 s | §7ANALYSIS
+  356.6 s |   §8Not analysed yet: no descriptor for this unit.
+  356.6 s | §7DECISION
+  356.6 s |   §8No decision: the unit is not described yet.
+  360.6 s | §6Work unit §ea9042387ef970a3b§r — §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock
+  360.6 s | §7MEASURED
+  360.6 s |   1.0 calls/tick, p50 0.0 us, p95 0.0 us, 0.5 % of the tick, WARM, source: échantillon
+  360.6 s | §7ANALYSIS
+  360.6 s |   §8Not analysed yet: no descriptor for this unit.
+  360.6 s | §7DECISION
+  360.6 s |   §8No decision: the unit is not described yet.
+  364.6 s | §aTimed profiling requested for 30 s§r. Probes now measure per-call durations, and RUSTFORGE-X costs more during that time. §7It will stop early if the cost exceeds the budget§r — §e/rfx top§r will report how long it actually lasted.
+  404.6 s | §6Costliest workloads§r: 4 measured out of 4347 tracked — tick 14.8 ms
+  404.6 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e355.7 %§r §8(52608.0 us, sonde, 12.5 calls/tick, CRITICAL)
+  404.6 s |   §82.§r §bentityculling§r dev.tr7zw.entityculling.versionless.occlusionculling.OcclusionCullingInstance#isAABBVisible §e0.2 %§r §8(30.2 us, sonde, 236.1 calls/tick, COLD)
+  404.6 s |   §83.§r §bxaeroplus§r xaeroplus.shadow.caffeine.cache.BoundedLocalCache#refreshIfNeeded §e0.2 %§r §8(25.6 us, sonde, 49.9 calls/tick, COLD)
+  404.6 s |   §84.§r §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock §e0.1 %§r §8(9.6 us, sonde, 1.2 calls/tick, COLD)
+  408.7 s | §6Work unit §e89cf5f9ea3ae517b§r — §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection
+  408.7 s | §7MEASURED
+  408.7 s |   12.5 calls/tick, p50 4194.3 us, p95 8388.6 us, 435.1 % of the tick, CRITICAL, source: sonde
+  408.7 s | §7ANALYSIS
+  408.7 s |   §8Not analysed yet: no descriptor for this unit.
+  408.7 s | §7DECISION
+  408.7 s |   §8No decision: the unit is not described yet.
+  412.7 s | §6Work unit §e50a2dcd2ef9aaf0c§r — §bentityculling§r dev.tr7zw.entityculling.versionless.occlusionculling.OcclusionCullingInstance#isAABBVisible
+  412.7 s | §7MEASURED
+  412.7 s |   236.1 calls/tick, p50 0.1 us, p95 8.2 us, 0.3 % of the tick, COLD, source: sonde
+  412.7 s | §7ANALYSIS
+  412.7 s |   §8Not analysed yet: no descriptor for this unit.
+  412.7 s | §7DECISION
+  412.7 s |   §8No decision: the unit is not described yet.
+  416.7 s | §6Work unit §ef73fb650b2b86a75§r — §bxaeroplus§r xaeroplus.shadow.caffeine.cache.BoundedLocalCache#refreshIfNeeded
+  416.7 s | §7MEASURED
+  416.7 s |   49.9 calls/tick, p50 0.5 us, p95 16.4 us, 0.2 % of the tick, COLD, source: sonde
+  416.7 s | §7ANALYSIS
+  416.7 s |   §8Not analysed yet: no descriptor for this unit.
+  416.7 s | §7DECISION
+  416.7 s |   §8No decision: the unit is not described yet.
+  420.7 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796251004351.json
+  425.7 s | RUSTFORGE-X — milestone M1 (observation)
+  425.7 s | State       : READY — native runtime active, no transformation at this milestone
+  425.7 s | Mode        : balanced
+  425.7 s | Startup     : 69 ms
+  425.7 s | Binary      : rfx_native.dll
+  425.7 s | Native ABI  : 1 (version 0.1.0)
+  425.7 s | Panics      : 0
+  425.7 s | Cores       : 8 physical / 16 logical
+  425.7 s | Memory      : 31 GiB
+  425.7 s | L3 cache    : 32768 KiB
+  425.7 s | NUMA nodes  : 1
+  425.7 s | SIMD        : SSE2 AVX2
+  425.7 s | FFI cost    : 61 ns per round trip
+  425.7 s | Transfer    : 714 ns per KiB
+  425.7 s | Ticks       : 5120 (unbalanced: 0)
+  425.7 s | Anomalies   : 0 refused transitions, 271 hooks over deadline
+  425.7 s | Over deadline : begin 0, phase 0, end 271; worst hook 1678.0 µs (end)
+  425.7 s | Instrument. : armed, 16013 classes seen, 4719 methods probed
+  425.7 s | Probes      : 323770 records read, 0 lost
+  425.7 s | Native mem. : 133823 KiB used of 512 MiB
+  425.7 s | Profiler    : LIGHT, 4347 workloads tracked
+  425.7 s | Prof. cost  : 0.01 % of a core, 0.05 % of tick time
+  425.7 s | Measured    : not yet, next measurement in 2048 ticks
+  425.7 s | Components  :
+  425.7 s |   C-27 Rust Runtime Core [Stable] active
+  425.7 s |   C-45 Hardware Probe [Stable] active
+  425.7 s |   C-07 Call Graph [Stable] inactive
+  425.7 s |   C-08 Workload Profiler [Stable] inactive
+  425.7 s |   C-09 Workload Database [Stable] active

@@ -1,0 +1,379 @@
+[04déc.2026 00:01:18.815] [Render thread/INFO] [maophone_trial/]: TimeMsSyncManager add timeSync 0ms
+[04déc.2026 00:01:29.454] [rustforgex-analysis/INFO] [rustforgex/]: Graphe d'appel : 75 graphe(s) construit(s) ; 1153 classes lues, 144 tenues pour inconnues.
+[04déc.2026 00:01:42.414] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx top 20
+[04déc.2026 00:01:42.425] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Costliest workloads: 92 measured out of 7559 tracked — tick 9.2 ms
+[04déc.2026 00:01:42.426] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   1. brute_force_rendering_culling rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection 370.0 % (34183.7 us, sonde, 16.3 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.427] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   2. xaerominimap xaero.hud.render.HudRenderer#render 91.8 % (8481.8 us, sonde, 16.2 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.427] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   3. xaerominimap xaero.common.minimap.MinimapProcessor#onRender 45.9 % (4241.0 us, sonde, 16.2 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   4. xaerominimap xaero.hud.render.HudRenderer#renderModule 45.9 % (4240.9 us, sonde, 16.2 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   5. minecraft net.minecraft.world.level.BlockCollisions#computeNext 16.9 % (1563.5 us, échantillon, 0.0 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.429] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   6. voicechat de.maxhenkel.voicechat.voice.client.ClientVoicechatConnection#run 14.4 % (1331.4 us, échantillon, 0.0 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.429] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   7. jade snownee.jade.overlay.OverlayRenderer#renderOverlay 11.5 % (1063.7 us, sonde, 16.2 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   8. jade snownee.jade.overlay.TooltipRenderer#draw 11.5 % (1063.7 us, sonde, 16.2 calls/tick, CRITICAL)
+[04déc.2026 00:01:42.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   9. xaerominimap xaero.hud.minimap.element.render.MinimapElementRendererHandler#render 8.6 % (796.6 us, sonde, 48.6 calls/tick, HOT)
+[04déc.2026 00:01:42.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   10. minecraft net.minecraft.util.CubicSampler#m_130038_ 5.8 % (532.6 us, sonde, 65.0 calls/tick, HOT)
+[04déc.2026 00:01:42.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   11. xaerominimap xaero.hud.minimap.info.render.InfoDisplayRenderer#render 5.8 % (531.7 us, sonde, 16.2 calls/tick, HOT)
+[04déc.2026 00:01:42.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   12. minecraft net.minecraft.server.network.ServerConnectionListener#m_9721_ 5.7 % (524.3 us, sonde, 1.0 calls/tick, HOT)
+[04déc.2026 00:01:42.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   13. xaerominimap xaero.hud.minimap.element.render.MinimapElementRendererHandler#renderForRenderer 4.3 % (398.3 us, sonde, 97.2 calls/tick, HOT)
+[04déc.2026 00:01:42.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   14. xaerominimap xaero.hud.render.util.RenderBufferUtil#addTexturedColoredRect 4.2 % (383.7 us, échantillon, 0.0 calls/tick, HOT)
+[04déc.2026 00:01:42.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   15. jade snownee.jade.overlay.DisplayHelper#drawGradientRect 3.2 % (299.2 us, sonde, 146.1 calls/tick, HOT)
+[04déc.2026 00:01:42.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   16. tacz com.tacz.guns.entity.sync.core.SyncedEntityData#set 3.0 % (273.6 us, échantillon, 0.0 calls/tick, COLD)
+[04déc.2026 00:01:42.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   17. jade snownee.jade.impl.Tooltip$Line#render 2.9 % (265.9 us, sonde, 32.5 calls/tick, HOT)
+[04déc.2026 00:01:42.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   18. xaerominimap xaero.common.minimap.render.MinimapRendererHelper#drawMyTexturedModalRectInternal 2.9 % (265.8 us, sonde, 32.4 calls/tick, HOT)
+[04déc.2026 00:01:42.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   19. xaerominimap xaero.hud.minimap.radar.state.RadarStateUpdater#update 2.7 % (253.7 us, sonde, 1.0 calls/tick, HOT)
+[04déc.2026 00:01:42.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   20. minecraft net.minecraft.util.StringDecomposer#m_14317_ 2.2 % (199.4 us, sonde, 389.5 calls/tick, WARM)
+[04déc.2026 00:01:46.416] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : interroger 3 unités
+[04déc.2026 00:01:46.417] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] 20 unité(s) proposée(s) par /rfx top
+[04déc.2026 00:01:46.421] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx why 89cf5f9ea3ae517b
+[04déc.2026 00:01:46.425] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Work unit 89cf5f9ea3ae517b — brute_force_rendering_culling rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection
+[04déc.2026 00:01:46.426] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] MEASURED
+[04déc.2026 00:01:46.426] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   13.1 calls/tick, p50 2097.2 us, p95 8388.6 us, 339.8 % of the tick, CRITICAL, source: sonde
+[04déc.2026 00:01:46.426] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] ANALYSIS
+[04déc.2026 00:01:46.427] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Call graph: 15 nodes, 20 resolved calls, 15 unresolved
+[04déc.2026 00:01:46.427] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Reads: ModStatics, JavaStatics, Unknown (Unknown)
+[04déc.2026 00:01:46.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Writes: ModStatics, Unknown (Unknown)
+[04déc.2026 00:01:46.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Main thread required: Yes
+[04déc.2026 00:01:46.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Deterministic: No, order-sensitive: Unknown
+[04déc.2026 00:01:46.429] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Flags: MAIN_THREAD_REQUIRED, ORDER_SENSITIVE, UNSAFE, UNKNOWN, CLIENT_ONLY, STATEFUL, SIDE_EFFECT, WRITE, HOT (confidence 0.000)
+[04déc.2026 00:01:46.429] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Stays UNKNOWN because:
+[04déc.2026 00:01:46.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - 15 calls could not be resolved
+[04déc.2026 00:01:46.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its reads are unknown
+[04déc.2026 00:01:46.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its writes are unknown
+[04déc.2026 00:01:46.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - part of its side effects is unknown
+[04déc.2026 00:01:46.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its data producers are unknown
+[04déc.2026 00:01:46.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - the units whose relative order it observes are unknown
+[04déc.2026 00:01:46.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - the external locks it takes are unknown
+[04déc.2026 00:01:46.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] DECISION
+[04déc.2026 00:01:46.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Strategy: JAVA_ONLY (TL0), mode Balanced, expected gain 0.0 µs/tick
+[04déc.2026 00:01:46.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Risk: correctness 1.000, stability 0.800, compatibility 0.000, data 1.000; blast WORLD (TL2 max); rules R1, R2, R3, R4, R5, R6
+[04déc.2026 00:01:46.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Compatibility: ALLOW (Default)
+[04déc.2026 00:01:46.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Reasons (C-43):
+[04déc.2026 00:01:46.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - unprotected shared state: JAVA_BATCH
+[04déc.2026 00:01:46.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - insufficient confidence: JAVA_BATCH
+[04déc.2026 00:01:46.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - level beyond the current milestone: JAVA_PARALLEL, RUST_OFFLOAD, RUST_BATCH, RUST_PARALLEL
+[04déc.2026 00:01:46.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - level beyond what the mode allows: RUST_TRANSFORMED, RUST_NATIVE
+[04déc.2026 00:01:46.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: unit flagged unknown: R1
+[04déc.2026 00:01:46.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: side effects partly unknown: R2
+[04déc.2026 00:01:46.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: determinism not proven: R3
+[04déc.2026 00:01:46.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: the server thread is not ruled out: R4
+[04déc.2026 00:01:46.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: writes blocks or entities: R5
+[04déc.2026 00:01:46.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: truncated graph or unresolved call: R6
+[04déc.2026 00:01:46.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    · chosen: no strategy above the threshold, the Java code stays as is, JAVA_ONLY: 0.0 µs per tick
+[04déc.2026 00:01:46.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Computed and explained, not applied (milestone M3).
+[04déc.2026 00:01:50.422] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx why 050a7d05540b847f
+[04déc.2026 00:01:50.427] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Work unit 050a7d05540b847f — xaerominimap xaero.hud.render.HudRenderer#render
+[04déc.2026 00:01:50.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] MEASURED
+[04déc.2026 00:01:50.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   14.0 calls/tick, p50 524.3 us, p95 1048.6 us, 92.5 % of the tick, CRITICAL, source: sonde
+[04déc.2026 00:01:50.428] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] ANALYSIS
+[04déc.2026 00:01:50.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Call graph: 16 nodes, 16 resolved calls, 58 unresolved
+[04déc.2026 00:01:50.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Reads: EntityState, ModStatics, Unknown (Unknown)
+[04déc.2026 00:01:50.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Writes: Unknown (Unknown)
+[04déc.2026 00:01:50.430] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Main thread required: Yes
+[04déc.2026 00:01:50.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Deterministic: Unknown, order-sensitive: Unknown
+[04déc.2026 00:01:50.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Flags: MAIN_THREAD_REQUIRED, ORDER_SENSITIVE, UNSAFE, UNKNOWN, CLIENT_ONLY, STATEFUL, SIDE_EFFECT, WRITE, HOT (confidence 0.000)
+[04déc.2026 00:01:50.431] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Stays UNKNOWN because:
+[04déc.2026 00:01:50.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - 58 calls could not be resolved
+[04déc.2026 00:01:50.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its reads are unknown
+[04déc.2026 00:01:50.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its writes are unknown
+[04déc.2026 00:01:50.432] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - part of its side effects is unknown
+[04déc.2026 00:01:50.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its data producers are unknown
+[04déc.2026 00:01:50.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - it may be a callback that a dispatcher decides to call
+[04déc.2026 00:01:50.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - the external locks it takes are unknown
+[04déc.2026 00:01:50.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its determinism is unknown
+[04déc.2026 00:01:50.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] DECISION
+[04déc.2026 00:01:50.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Strategy: JAVA_ONLY (TL0), mode Balanced, expected gain 0.0 µs/tick
+[04déc.2026 00:01:50.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Risk: correctness 1.000, stability 0.800, compatibility 0.000, data 1.000; blast WORLD (TL2 max); rules R1, R2, R3, R4, R5, R6
+[04déc.2026 00:01:50.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Compatibility: ALLOW (Default)
+[04déc.2026 00:01:50.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Reasons (C-43):
+[04déc.2026 00:01:50.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - unprotected shared state: JAVA_BATCH
+[04déc.2026 00:01:50.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - insufficient confidence: JAVA_BATCH
+[04déc.2026 00:01:50.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - level beyond the current milestone: JAVA_PARALLEL, RUST_OFFLOAD, RUST_BATCH, RUST_PARALLEL
+[04déc.2026 00:01:50.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - level beyond what the mode allows: RUST_TRANSFORMED, RUST_NATIVE
+[04déc.2026 00:01:50.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: unit flagged unknown: R1
+[04déc.2026 00:01:50.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: side effects partly unknown: R2
+[04déc.2026 00:01:50.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: determinism not proven: R3
+[04déc.2026 00:01:50.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: the server thread is not ruled out: R4
+[04déc.2026 00:01:50.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: writes blocks or entities: R5
+[04déc.2026 00:01:50.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: truncated graph or unresolved call: R6
+[04déc.2026 00:01:50.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    · chosen: no strategy above the threshold, the Java code stays as is, JAVA_ONLY: 0.0 µs per tick
+[04déc.2026 00:01:50.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Computed and explained, not applied (milestone M3).
+[04déc.2026 00:01:54.427] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx why c90a7acaa560d94b
+[04déc.2026 00:01:54.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Work unit c90a7acaa560d94b — xaerominimap xaero.common.minimap.MinimapProcessor#onRender
+[04déc.2026 00:01:54.434] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] MEASURED
+[04déc.2026 00:01:54.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   11.2 calls/tick, p50 262.1 us, p95 524.3 us, 28.1 % of the tick, CRITICAL, source: sonde
+[04déc.2026 00:01:54.435] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] ANALYSIS
+[04déc.2026 00:01:54.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Call graph: 25 nodes, 35 resolved calls, 31 unresolved
+[04déc.2026 00:01:54.436] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Reads: ModStatics, Unknown (Unknown)
+[04déc.2026 00:01:54.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Writes: Unknown (Unknown)
+[04déc.2026 00:01:54.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Main thread required: Yes
+[04déc.2026 00:01:54.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Deterministic: Unknown, order-sensitive: Unknown
+[04déc.2026 00:01:54.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Flags: MAIN_THREAD_REQUIRED, ORDER_SENSITIVE, UNSAFE, UNKNOWN, CLIENT_ONLY, STATEFUL, SIDE_EFFECT, WRITE, HOT (confidence 0.000)
+[04déc.2026 00:01:54.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Stays UNKNOWN because:
+[04déc.2026 00:01:54.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - 31 calls could not be resolved
+[04déc.2026 00:01:54.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its reads are unknown
+[04déc.2026 00:01:54.440] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its writes are unknown
+[04déc.2026 00:01:54.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - part of its side effects is unknown
+[04déc.2026 00:01:54.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its data producers are unknown
+[04déc.2026 00:01:54.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - it may be a callback that a dispatcher decides to call
+[04déc.2026 00:01:54.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - the external locks it takes are unknown
+[04déc.2026 00:01:54.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - its determinism is unknown
+[04déc.2026 00:01:54.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] DECISION
+[04déc.2026 00:01:54.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Strategy: JAVA_ONLY (TL0), mode Balanced, expected gain 0.0 µs/tick
+[04déc.2026 00:01:54.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Risk: correctness 1.000, stability 0.800, compatibility 0.000, data 1.000; blast WORLD (TL2 max); rules R1, R2, R3, R4, R5, R6
+[04déc.2026 00:01:54.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Compatibility: ALLOW (Default)
+[04déc.2026 00:01:54.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Reasons (C-43):
+[04déc.2026 00:01:54.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - unprotected shared state: JAVA_BATCH
+[04déc.2026 00:01:54.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - insufficient confidence: JAVA_BATCH
+[04déc.2026 00:01:54.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - level beyond the current milestone: JAVA_PARALLEL, RUST_OFFLOAD, RUST_BATCH, RUST_PARALLEL
+[04déc.2026 00:01:54.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - level beyond what the mode allows: RUST_TRANSFORMED, RUST_NATIVE
+[04déc.2026 00:01:54.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: unit flagged unknown: R1
+[04déc.2026 00:01:54.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: side effects partly unknown: R2
+[04déc.2026 00:01:54.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: determinism not proven: R3
+[04déc.2026 00:01:54.448] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: the server thread is not ruled out: R4
+[04déc.2026 00:01:54.448] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: writes blocks or entities: R5
+[04déc.2026 00:01:54.449] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    - risk: truncated graph or unresolved call: R6
+[04déc.2026 00:01:54.449] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]    · chosen: no strategy above the threshold, the Java code stays as is, JAVA_ONLY: 0.0 µs per tick
+[04déc.2026 00:01:54.450] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   Computed and explained, not applied (milestone M3).
+[04déc.2026 00:01:58.429] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx report
+[04déc.2026 00:01:58.441] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Enregistrements de sonde écartés par fil depuis son attachement : Render thread : 58377, Server thread : 3702, dimthread_server_overworld : 1954, dimthread_server_otherside : 1557 (mesure partielle, le jeu n'est pas affecté).
+[04déc.2026 00:01:58.450] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Report written: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796338918441.json
+[04déc.2026 00:02:03.432] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx status
+[04déc.2026 00:02:03.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] RUSTFORGE-X — milestone M1 (observation)
+[04déc.2026 00:02:03.437] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] State       : READY — native runtime active, no transformation at this milestone
+[04déc.2026 00:02:03.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Mode        : balanced
+[04déc.2026 00:02:03.438] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Startup     : 44 ms
+[04déc.2026 00:02:03.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Binary      : rfx_native.dll
+[04déc.2026 00:02:03.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Native ABI  : 1 (version 0.1.0)
+[04déc.2026 00:02:03.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Panics      : 0
+[04déc.2026 00:02:03.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Cores       : 8 physical / 16 logical
+[04déc.2026 00:02:03.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Memory      : 31 GiB
+[04déc.2026 00:02:03.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] L3 cache    : 32768 KiB
+[04déc.2026 00:02:03.441] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] NUMA nodes  : 1
+[04déc.2026 00:02:03.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] SIMD        : SSE2 AVX2
+[04déc.2026 00:02:03.442] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] FFI cost    : 90 ns per round trip
+[04déc.2026 00:02:03.443] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Transfer    : 689 ns per KiB
+[04déc.2026 00:02:03.443] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ticks       : 16306 (unbalanced: 0)
+[04déc.2026 00:02:03.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Anomalies   : 0 refused transitions, 6 hooks over deadline
+[04déc.2026 00:02:03.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Over deadline : begin 1, phase 0, end 5; worst hook 1277.4 µs (end)
+[04déc.2026 00:02:03.444] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Instrument. : armed, 14642 classes seen, 7896 methods probed
+[04déc.2026 00:02:03.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Probes      : 13112054 records read, 65590 lost
+[04déc.2026 00:02:03.445] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Native mem. : 212698 KiB used of 512 MiB
+[04déc.2026 00:02:03.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Profiler    : LIGHT, 7559 workloads tracked
+[04déc.2026 00:02:03.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Prof. cost  : 0.05 % of a core, 0.22 % of tick time
+[04déc.2026 00:02:03.446] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Measured    : not yet, next measurement in 1102 ticks
+[04déc.2026 00:02:03.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Components  :
+[04déc.2026 00:02:03.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-27 Rust Runtime Core [Stable] active
+[04déc.2026 00:02:03.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-45 Hardware Probe [Stable] active
+[04déc.2026 00:02:03.447] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-07 Call Graph [Stable] active
+[04déc.2026 00:02:03.448] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-08 Workload Profiler [Stable] active
+[04déc.2026 00:02:03.448] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-09 Workload Database [Stable] active
+[04déc.2026 00:02:06.435] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : saut 1
+[04déc.2026 00:02:06.435] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [JLSkyzer: Teleported JLSkyzer to -491.852468, 200.000000, -282.998684]
+[04déc.2026 00:02:06.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported JLSkyzer to -491.852468, 200.000000, -282.998684
+[04déc.2026 00:02:12.437] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : saut 2
+[04déc.2026 00:02:12.438] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [JLSkyzer: Teleported JLSkyzer to -443.852468, 200.000000, -250.998684]
+[04déc.2026 00:02:12.439] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported JLSkyzer to -443.852468, 200.000000, -250.998684
+[04déc.2026 00:02:18.446] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : saut 3
+[04déc.2026 00:02:18.450] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [JLSkyzer: Teleported JLSkyzer to -395.852468, 200.000000, -282.998684]
+[04déc.2026 00:02:18.478] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported JLSkyzer to -395.852468, 200.000000, -282.998684
+[04déc.2026 00:02:24.459] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : saut 4
+[04déc.2026 00:02:24.468] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [JLSkyzer: Teleported JLSkyzer to -347.852468, 200.000000, -250.998684]
+[04déc.2026 00:02:24.469] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported JLSkyzer to -347.852468, 200.000000, -250.998684
+[04déc.2026 00:02:30.463] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : saut 5
+[04déc.2026 00:02:30.480] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [JLSkyzer: Teleported JLSkyzer to -299.852468, 200.000000, -282.998684]
+[04déc.2026 00:02:30.487] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported JLSkyzer to -299.852468, 200.000000, -282.998684
+[04déc.2026 00:02:36.466] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : saut 6
+[04déc.2026 00:02:36.466] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [JLSkyzer: Teleported JLSkyzer to -251.852468, 200.000000, -250.998684]
+[04déc.2026 00:02:36.470] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Teleported JLSkyzer to -251.852468, 200.000000, -250.998684
+[04déc.2026 00:02:42.468] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx top 20
+[04déc.2026 00:02:42.477] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Costliest workloads: 86 measured out of 7566 tracked — tick 7.6 ms
+[04déc.2026 00:02:42.477] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   1. brute_force_rendering_culling rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection 647.3 % (48975.4 us, sonde, 23.4 calls/tick, CRITICAL)
+[04déc.2026 00:02:42.479] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   2. xaerominimap xaero.hud.render.HudRenderer#render 161.0 % (12186.0 us, sonde, 23.2 calls/tick, CRITICAL)
+[04déc.2026 00:02:42.479] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   3. xaerominimap xaero.hud.render.HudRenderer#renderModule 80.5 % (6093.0 us, sonde, 23.2 calls/tick, CRITICAL)
+[04déc.2026 00:02:42.480] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   4. xaerominimap xaero.common.minimap.MinimapProcessor#onRender 80.5 % (6093.0 us, sonde, 23.2 calls/tick, CRITICAL)
+[04déc.2026 00:02:42.481] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   5. xaerominimap xaero.hud.minimap.element.render.MinimapElementRendererHandler#render 15.1 % (1142.3 us, sonde, 69.7 calls/tick, CRITICAL)
+[04déc.2026 00:02:42.481] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   6. minecraft net.minecraft.world.entity.ai.behavior.AcquirePoi#m_257163_ 14.9 % (1131.0 us, échantillon, 0.0 calls/tick, COLD)
+[04déc.2026 00:02:42.482] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   7. voicechat de.maxhenkel.voicechat.voice.client.ClientVoicechatConnection#run 10.5 % (793.5 us, échantillon, 0.0 calls/tick, CRITICAL)
+[04déc.2026 00:02:42.482] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   8. minecraft net.minecraft.util.CubicSampler#m_130038_ 10.1 % (765.9 us, sonde, 93.5 calls/tick, HOT)
+[04déc.2026 00:02:42.482] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   9. xaerominimap xaero.hud.minimap.info.render.InfoDisplayRenderer#render 10.1 % (761.8 us, sonde, 23.2 calls/tick, HOT)
+[04déc.2026 00:02:42.483] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   10. xaerominimap xaero.hud.minimap.element.render.MinimapElementRendererHandler#renderForRenderer 7.5 % (571.2 us, sonde, 139.5 calls/tick, HOT)
+[04déc.2026 00:02:42.483] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   11. minecraft net.minecraft.server.network.ServerConnectionListener#m_9721_ 6.9 % (524.3 us, sonde, 1.0 calls/tick, HOT)
+[04déc.2026 00:02:42.483] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   12. xaerominimap xaero.hud.render.util.RenderBufferUtil#addTexturedColoredRect 6.1 % (459.1 us, échantillon, 0.0 calls/tick, COLD)
+[04déc.2026 00:02:42.485] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   13. minecraft net.minecraft.world.level.BlockCollisions#computeNext 5.8 % (437.1 us, échantillon, 0.0 calls/tick, COLD)
+[04déc.2026 00:02:42.485] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   14. xaerominimap xaero.common.minimap.render.MinimapRendererHelper#drawMyTexturedModalRectInternal 5.0 % (380.9 us, sonde, 46.5 calls/tick, HOT)
+[04déc.2026 00:02:42.486] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   15. xaerominimap xaero.hud.minimap.radar.state.RadarStateUpdater#update 3.5 % (262.1 us, sonde, 1.0 calls/tick, HOT)
+[04déc.2026 00:02:42.486] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   16. insanelib insane96mcp.insanelib.util.ModNBTData#get 2.8 % (212.3 us, échantillon, 0.0 calls/tick, COLD)
+[04déc.2026 00:02:42.487] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   17. apotheosis dev.shadowsoffire.apotheosis.adventure.socket.SocketHelper#getGems 2.8 % (211.1 us, échantillon, 0.0 calls/tick, WARM)
+[04déc.2026 00:02:42.487] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   18. create com.simibubi.create.foundation.utility.RaycastHelper#rayTraceUntil 2.6 % (199.7 us, sonde, 24.4 calls/tick, WARM)
+[04déc.2026 00:02:42.488] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   19. minecraft net.minecraft.util.StringDecomposer#m_14311_ 2.5 % (191.3 us, sonde, 373.6 calls/tick, WARM)
+[04déc.2026 00:02:42.488] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   20. xaerominimap xaero.hud.minimap.compass.render.CompassRenderer#drawCompass 2.5 % (190.4 us, sonde, 23.2 calls/tick, WARM)
+[04déc.2026 00:02:46.471] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx report
+[04déc.2026 00:02:46.472] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Enregistrements de sonde écartés par fil depuis son attachement : Render thread : 58377, Server thread : 3702, dimthread_server_overworld : 1954, dimthread_server_otherside : 1557 (mesure partielle, le jeu n'est pas affecté).
+[04déc.2026 00:02:46.475] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Report written: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796338966472.json
+[04déc.2026 00:02:51.474] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] étape : commande /rfx status
+[04déc.2026 00:02:51.478] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] RUSTFORGE-X — milestone M1 (observation)
+[04déc.2026 00:02:51.478] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] State       : READY — native runtime active, no transformation at this milestone
+[04déc.2026 00:02:51.479] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Mode        : balanced
+[04déc.2026 00:02:51.479] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Startup     : 44 ms
+[04déc.2026 00:02:51.480] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Binary      : rfx_native.dll
+[04déc.2026 00:02:51.480] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Native ABI  : 1 (version 0.1.0)
+[04déc.2026 00:02:51.481] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Panics      : 0
+[04déc.2026 00:02:51.481] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Cores       : 8 physical / 16 logical
+[04déc.2026 00:02:51.481] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Memory      : 31 GiB
+[04déc.2026 00:02:51.482] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] L3 cache    : 32768 KiB
+[04déc.2026 00:02:51.483] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] NUMA nodes  : 1
+[04déc.2026 00:02:51.483] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] SIMD        : SSE2 AVX2
+[04déc.2026 00:02:51.484] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] FFI cost    : 90 ns per round trip
+[04déc.2026 00:02:51.484] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Transfer    : 689 ns per KiB
+[04déc.2026 00:02:51.484] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Ticks       : 17267 (unbalanced: 0)
+[04déc.2026 00:02:51.485] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Anomalies   : 0 refused transitions, 6 hooks over deadline
+[04déc.2026 00:02:51.485] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Over deadline : begin 1, phase 0, end 5; worst hook 1277.4 µs (end)
+[04déc.2026 00:02:51.485] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Instrument. : armed, 14697 classes seen, 7903 methods probed
+[04déc.2026 00:02:51.486] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Probes      : 13411217 records read, 65590 lost
+[04déc.2026 00:02:51.486] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Native mem. : 213616 KiB used of 512 MiB
+[04déc.2026 00:02:51.486] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Profiler    : LIGHT, 7566 workloads tracked
+[04déc.2026 00:02:51.488] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Prof. cost  : 0.04 % of a core, 0.32 % of tick time
+[04déc.2026 00:02:51.488] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Measured    : not yet, next measurement in 141 ticks
+[04déc.2026 00:02:51.488] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT] Components  :
+[04déc.2026 00:02:51.489] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-27 Rust Runtime Core [Stable] active
+[04déc.2026 00:02:51.489] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-45 Hardware Probe [Stable] active
+[04déc.2026 00:02:51.489] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-07 Call Graph [Stable] active
+[04déc.2026 00:02:51.490] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-08 Workload Profiler [Stable] active
+[04déc.2026 00:02:51.490] [Render thread/INFO] [net.minecraft.client.gui.components.ChatComponent/]: [System] [CHAT]   C-09 Workload Database [Stable] active
+[04déc.2026 00:02:54.476] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] scénario terminé, fermeture du jeu
+[04déc.2026 00:02:54.477] [Render thread/INFO] [mezz.jei.library.startup.JeiStarter/]: Stopping JEI
+[04déc.2026 00:02:54.477] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable...
+[04déc.2026 00:02:54.478] [Render thread/INFO] [mezz.jei.forge.plugins.forge.ForgeGuiPlugin/]: Stopping JEI GUI
+[04déc.2026 00:02:54.480] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable took 2.727 milliseconds
+[04déc.2026 00:02:54.481] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[04déc.2026 00:02:54.485] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero hud session finalized.
+[04déc.2026 00:02:54.485] [Render thread/INFO] [xaero.map.WorldMap/]: Finalizing world map session...
+[04déc.2026 00:02:54.494] [Thread-46/INFO] [xaero.map.WorldMap/]: World map cleaned normally!
+[04déc.2026 00:02:54.494] [Thread-46/INFO] [XaeroPlus/]: Firing world change event: EXIT_WORLD from ResourceKey[minecraft:dimension / minecraft:overworld] to null
+[04déc.2026 00:02:54.507] [Render thread/INFO] [xaero.map.WorldMap/]: World map session finalized.
+[04déc.2026 00:02:54.510] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: JLSkyzer lost connection: Disconnected
+[04déc.2026 00:02:54.510] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: JLSkyzer left the game
+[04déc.2026 00:02:54.510] [Render thread/INFO] [Meringue Factory/]: Client Kelvin dumped.
+[04déc.2026 00:02:54.510] [Render thread/INFO] [maophone_trial/]: Client logging out, reset MaoPhone data
+[04déc.2026 00:02:54.510] [Render thread/INFO] [com.binaris.wizardry.core.EBLogger/]: Restoring local configuration values...
+[04déc.2026 00:02:54.510] [Render thread/INFO] [FluxNetworks/]: Released client Flux Networks cache
+[04déc.2026 00:02:54.515] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client JLSkyzer
+[04déc.2026 00:02:54.519] [Render thread/INFO] [voicechat/]: [voicechat] Clearing audio channels
+[04déc.2026 00:02:54.525] [Render thread/INFO] [voicechat/]: [voicechat] Stopping microphone thread
+[04déc.2026 00:02:54.526] [Render thread/INFO] [voicechat/]: [voicechat] Disconnecting voicechat
+[04déc.2026 00:02:54.606] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[04déc.2026 00:02:54.619] [Server thread/INFO] [maophone_trial/]: MaoPhone server stopping to save data
+[04déc.2026 00:02:54.620] [Server thread/INFO] [TransportSimulationCore/]: Stopping...
+[04déc.2026 00:02:54.630] [Server thread/INFO] [org.mtr.libraries.org.eclipse.jetty.server.AbstractConnector/]: Stopped ServerConnector@1261ea22{HTTP/1.1, (http/1.1)}{0.0.0.0:8888}
+[04déc.2026 00:02:54.631] [Server thread/INFO] [org.mtr.libraries.org.eclipse.jetty.server.handler.ContextHandler/]: Stopped o.m.l.o.e.j.s.ServletContextHandler@3b7cbf46{/,null,STOPPED}
+[04déc.2026 00:02:54.634] [Server thread/INFO] [TransportSimulationCore/]: Starting full save...
+[04déc.2026 00:02:54.634] [Server thread/INFO] [TransportSimulationCore/]: Save complete for minecraft/overworld in 0.0 second(s)
+[04déc.2026 00:02:54.635] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.635] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/moon in 0.0 second(s)
+[04déc.2026 00:02:54.635] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.635] [Server thread/INFO] [TransportSimulationCore/]: Save complete for deeperdarker/otherside in 0.0 second(s)
+[04déc.2026 00:02:54.635] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mars in 0.001 second(s)
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: Save complete for fossil/anu_lair in 0.0 second(s)
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/venus in 0.0 second(s)
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.636] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/venus_orbit in 0.0 second(s)
+[04déc.2026 00:02:54.637] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.637] [Server thread/INFO] [TransportSimulationCore/]: Save complete for arphex/the_crawling in 0.0 second(s)
+[04déc.2026 00:02:54.637] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.637] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/glacio_orbit in 0.0 second(s)
+[04déc.2026 00:02:54.637] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.637] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mars_orbit in 0.0 second(s)
+[04déc.2026 00:02:54.638] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.638] [Server thread/INFO] [TransportSimulationCore/]: Save complete for minecraft/the_nether in 0.0 second(s)
+[04déc.2026 00:02:54.638] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.638] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/glacio in 0.0 second(s)
+[04déc.2026 00:02:54.638] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.638] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mercury in 0.0 second(s)
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: Save complete for arphex/the_webrooms in 0.0 second(s)
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: Save complete for minecraft/the_end in 0.0 second(s)
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: Save complete for fossil/treasure_room in 0.0 second(s)
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/earth_orbit in 0.0 second(s)
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.640] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mercury_orbit in 0.0 second(s)
+[04déc.2026 00:02:54.641] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.641] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/moon_orbit in 0.0 second(s)
+[04déc.2026 00:02:54.641] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.641] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ae2/spatial_storage in 0.0 second(s)
+[04déc.2026 00:02:54.641] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[04déc.2026 00:02:54.641] [Server thread/INFO] [TransportSimulationCore/]: Stopped
+[04déc.2026 00:02:54.644] [Server thread/INFO] [dev.rustforgex.RustForgeX/]: RUSTFORGE-X : 7909 sondes demandées à ce stade, dont 2 sur une classe non rattachée à un mod (0.0%).
+[04déc.2026 00:02:54.645] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Base des unités de travail : 7561 unités (fichier d'un autre environnement, ignoré), 3 écritures, 0 échec(s) ; écriture finale à l'arrêt.
+[04déc.2026 00:02:54.645] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Ordonnanceur : 14 worker(s), dont 14 actif(s) ; 4 tâche(s) exécutée(s), 0 refusée(s), 0 panique(s).
+[04déc.2026 00:02:54.645] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Graphe d'appel : 77 graphe(s), 19773 appel(s) résolu(s), 7285 non résolu(s), 14 tronqué(s) ; 1183 classes lues, 146 tenues pour inconnues.
+[04déc.2026 00:02:54.645] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Profileur d'unités de travail : 77 descripteur(s), dont 77 UNKNOWN (un fait manque ou est inconnu, ADR-054, ADR-060) et 0 aux écritures exactes (C-11, ADR-055) ; 0 recalcul(s) ; 5852 dépendance(s) entre unités, dont 5852 par sûreté (C-10, ADR-056).
+[04déc.2026 00:02:54.772] [Server thread/INFO] [dev.rustforgex.RustForgeX/]: RUSTFORGE-X arrêté proprement après 17328 ticks observés (0 appels refusés).
+[04déc.2026 00:02:54.772] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[04déc.2026 00:02:54.772] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[04déc.2026 00:02:54.772] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[04déc.2026 00:02:55.223] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/minecraft:overworld
+[04déc.2026 00:02:56.665] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:moon
+[04déc.2026 00:02:56.666] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/deeperdarker:otherside
+[04déc.2026 00:02:56.667] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mars
+[04déc.2026 00:02:56.670] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/fossil:anu_lair
+[04déc.2026 00:02:56.671] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:venus
+[04déc.2026 00:02:56.673] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:venus_orbit
+[04déc.2026 00:02:56.675] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/arphex:the_crawling
+[04déc.2026 00:02:56.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:glacio_orbit
+[04déc.2026 00:02:56.679] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mars_orbit
+[04déc.2026 00:02:56.680] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_nether
+[04déc.2026 00:02:56.683] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:glacio
+[04déc.2026 00:02:56.684] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mercury
+[04déc.2026 00:02:56.686] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/arphex:the_webrooms
+[04déc.2026 00:02:56.687] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_end
+[04déc.2026 00:02:56.689] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/fossil:treasure_room
+[04déc.2026 00:02:56.691] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:earth_orbit
+[04déc.2026 00:02:56.692] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mercury_orbit
+[04déc.2026 00:02:56.693] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:moon_orbit
+[04déc.2026 00:02:56.695] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ae2:spatial_storage
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (rfx-essai): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mars): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (anu_lair): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (venus): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (venus_orbit): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (glacio_orbit): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mars_orbit): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (glacio): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mercury): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (treasure_room): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (earth_orbit): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mercury_orbit): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (moon_orbit): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
+[04déc.2026 00:02:56.925] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[04déc.2026 00:02:57.358] [Server thread/INFO] [Meringue Factory/]: Disabling Kelvin...
+[04déc.2026 00:02:57.358] [Server thread/INFO] [Meringue Factory/]: Dumping Kelvin information...
+[04déc.2026 00:02:57.358] [Server thread/INFO] [Meringue Factory/]: Dumped Kelvin information. Now get out!
+[04déc.2026 00:02:58.544] [Finalizer/WARN] [ModernFix/]: One or more BufferBuilders have been leaked, ModernFix will attempt to correct this.
+[04déc.2026 00:02:58.555] [Server thread/INFO] [li.cil.oc2.common.event.ForgeEventHandlers/]: Server stopped, cleaning up async components
+[04déc.2026 00:02:58.566] [Server thread/INFO] [Framework/]: Unloading server configs...
+[04déc.2026 00:02:58.567] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[04déc.2026 00:02:58.567] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[04déc.2026 00:02:58.568] [Server thread/INFO] [AllTheLeaks/]: ResourceLocationDedupe: 4689ms
+[04déc.2026 00:02:58.572] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:naphtha as Portable Generator Fuel. (256RF/t 9mB/t)
+[04déc.2026 00:02:58.572] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:gasoline as Portable Generator Fuel. (256RF/t 6mB/t)
+[04déc.2026 00:02:58.573] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:benzol as Portable Generator Fuel. (256RF/t 6mB/t)
+[04déc.2026 00:02:58.573] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:gasoline as Motorboat Fuel. (1 mB/t)
+[04déc.2026 00:02:58.573] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:naphtha as Motorboat Fuel. (2 mB/t)
+[04déc.2026 00:02:58.573] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:benzol as Motorboat Fuel. (2 mB/t)
+[04déc.2026 00:02:58.586] [Server thread/INFO] [FluxNetworks/Energy]: Energy blacklist loaded: 1 block entries, 0 item entries
+[04déc.2026 00:02:58.591] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[04déc.2026 00:02:58.597] [Render thread/INFO] [Entity Texture Features/]: [ETF]: emissive suffixes loaded: [_e]
+[04déc.2026 00:02:58.687] [Render thread/INFO] [FTB Chunks/]: Shutting down map thread

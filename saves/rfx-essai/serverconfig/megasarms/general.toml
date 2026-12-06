@@ -1,0 +1,26 @@
+#If false, weapons will not inflict the bleed effect.
+enableBleeding = true
+#If false, the bleed effect will not make custom particles instead defaulting to vanilla effect particles.
+enableBleedParticles = true
+#How much bleed chance is reduced per armor point (In percent) eg. 4.5 = 4.5% reduction per armor point.
+#Range: 0.0 ~ 100.0
+bleedArmorReduction = 4.5
+#Add mobs to the whitelist to make them bleed bypassing all other restrictions, example on how to add mobs to the whitelist. 'minecraft:bat', 'minecraft:rabbit'
+bleedWhitelist = []
+#Add mobs to the blacklist to make them never bleed bypassing all other restrictions, example on how to add mobs to the whitelist: 'minecraft:bat', 'minecraft:rabbit'
+bleedBlacklist = []
+#If false, weapons will not have armor penetration.
+enableArmorPenetration = true
+#If false, weapons will use standard vanilla reach.
+enableReach = true
+#If false, two-handed weapons can be used with an item in the offhand without speed/damage penalties.
+enableWieldingPenalty = true
+#If false, weapons cannot be used to block or parry attacks.
+enableBlock = true
+#If false, weapons can block but cannot parry.
+enableParry = true
+#If false, no hammers are required for forging.
+enableHammerRequirement = true
+#If false, polearm weapons will not have the 20% reduced damage penalty when attacking at close range.
+enablePolearmPenalty = true
+

@@ -1,0 +1,333 @@
+
+#Anzeige
+[display]
+	#Einheit fuer Strom: FE (wie Forge, FE/t), WATT (mW / W / kW / MW, Energie in Wh) oder AMPERE (mA / A / kA bei der Spannung unten, Energie in Ah)
+	#Allowed Values: FE, WATT, AMPERE
+	energyUnit = "WATT"
+	#So viele Watt entsprechen 1 FE/t
+	#Range: 1.0E-6 ~ 1000000.0
+	wattsPerFe = 1.0
+	#Spannung in Volt fuer die Anzeige in Ampere
+	#Range: 1.0 ~ 1000000.0
+	voltage = 230.0
+
+#Lampen
+[lamps]
+	#Stromverbrauch der Glühbirne in FE/t (0 = braucht keinen Strom)
+	#Range: 0 ~ 1000000
+	lightBulbConsumption = 4
+	#Stromverbrauch der Industrielampe in FE/t (0 = braucht keinen Strom)
+	#Range: 0 ~ 1000000
+	industrialLampConsumption = 10
+	#Stromverbrauch der Alarmlampe in FE/t, solange sie aktiv ist (0 = braucht keinen Strom)
+	#Range: 0 ~ 1000000
+	alarmLampConsumption = 6
+
+#Sicherungskasten
+[fuse_box]
+	#Energiespeicher des Sicherungskastens in FE
+	#Range: > 1
+	capacity = 50000
+	#Maximale Eingangsleistung des Sicherungskastens in FE/t
+	#Range: > 1
+	maxInput = 4096
+	#Maximale Leistung, die ein Seekabel-Konverter durch das Seekabel schickt, in FE/t
+	#Range: > 1
+	subseaThroughput = 4096
+	#Maximale Länge einer Seekabel-Strecke zwischen zwei Konvertern in Blöcken
+	#Range: 1 ~ 1000000
+	maxSubseaCableLength = 16384
+	#Ob Sicherungen bei Überlast durchbrennen können
+	fusesCanBlow = true
+	#Wie viele Ticks eine Überlast andauern muss, bis eine Sicherung durchbrennt (20 Ticks = 1 Sekunde)
+	#Range: 1 ~ 72000
+	overloadTicks = 160
+	#So viel Prozent über ihrer Belastbarkeit hält jede Sicherung dauerhaft aus, ohne durchzubrennen
+	#Range: 0 ~ 1000
+	fuseTolerance = 25
+
+#Belastbarkeit der Sicherungen in FE/t
+[fuses]
+	#Range: > 1
+	fuse16A = 160
+	#Range: > 1
+	fuse32A = 320
+	#Range: > 1
+	fuse63A = 630
+	#Range: > 1
+	fuse125A = 1250
+	#Range: > 1
+	fuse250A = 2500
+	#Range: > 1
+	fuse500A = 5000
+	#Range: > 1
+	fuse10kW = 10000
+	#Wie viele Seekabel man auf einmal verlegen kann (Rechtsklick auf ein Seekabel = Start, Rechtsklick auf das Ziel = verlegen)
+	#Range: 2 ~ 4096
+	subseaPlaceMaxLength = 128
+	#Strombox: Verbrauch pro angeschlossenem Refurbished-Möbel in FE/t
+	#Range: 0 ~ 100000
+	powerBoxCostPerNode = 2
+
+#Connectoren von Crafts & Additions
+[connectors]
+	#Connectoren automatisch richtig einstellen, damit der Strom durch alle Kabel fließt:
+	#an Stromquellen Pull, an Verbrauchern Push, an Akkumulatoren je nach Seite.
+	#Mit dem Schraubenschlüssel umgestellte Connectoren werden nicht mehr verändert.
+	autoConnectorMode = true
+	#Längste Spannweite zwischen zwei Hochspannungsmasten in Blöcken
+	#(zu einem Connector von Crafts & Additions gilt dessen kürzere Länge)
+	#Range: 4 ~ 256
+	pylonWireLength = 128
+	#Stromnetze halten ihre Chunks geladen: Strom fliesst durch Kabel, Masten und Connectors auch ohne
+	#Spieler in der Naehe (Leitungen ueber Chunk-Grenzen laden beide Chunks)
+	gridChunkLoading = true
+	#Längste Spannweite zwischen zwei kleinen Strommasten (Holzmast) in Blöcken
+	#Range: 4 ~ 128
+	poleWireLength = 32
+	#Gewitter: Blitze schlagen bevorzugt in Strommasten (Hochspannungsmast, Holzmast) ein und beschädigen sie.
+	#Ein Blitzableiter oben auf dem Mast schützt ihn.
+	mastLightning = true
+	#Aus wie vielen Blöcken Entfernung ein Mast einen Blitz anzieht
+	#Range: 0 ~ 64
+	mastLightningRadius = 16
+	#Wahrscheinlichkeit, dass ein Blitz in der Nähe in den Mast umgelenkt wird (0 bis 1)
+	#Range: 0.0 ~ 1.0
+	mastLightningChance = 0.75
+	#Wie viele Blöcke ein Einschlag höchstens von der Mastspitze zerstört (0 = Masten gehen nicht kaputt)
+	#Range: 0 ~ 16
+	mastLightningDamage = 3
+
+#Überlast, Elektrozaun und Stromzähler
+[overload]
+	#Überlastete Kabel von Crafts & Additions (mehr Strom als das Kabel trägt: Kupfer 256, Gold 1024,
+	#Elektrum 8196 FE/t) werden heiß: sie glühen, sprühen Funken und brennen am Ende durch.
+	#Eine passende Sicherung im Sicherungskasten begrenzt den Strom und verhindert das.
+	wireOverload = true
+	#So viel Prozent über der Kabelgrenze hält ein Kabel dauerhaft aus
+	#Range: 0 ~ 1000
+	wireOverloadTolerance = 25
+	#Nach wie vielen Sekunden bei doppelter Last ein Kabel durchbrennt (weniger Last = länger)
+	#Range: 5 ~ 3600
+	wireBurnSeconds = 60
+	#Ein durchgebranntes Kabel kann darunter ein Feuer entzünden (Kabelbrand)
+	wireFire = true
+	#Verbrauch eines Weidezaungeräts in FE/t
+	#Range: 0 ~ 1000000
+	fenceConsumption = 16
+	#Schaden eines Stromschlags am Elektrozaun für Tiere und Monster (2 = ein Herz)
+	#Range: 0.0 ~ 100.0
+	fenceDamageMobs = 4.0
+	#Schaden eines Stromschlags am Elektrozaun für Spieler (leicht, 1 = ein halbes Herz)
+	#Range: 0.0 ~ 100.0
+	fenceDamagePlayers = 1.0
+	#So viele Zaunblöcke versorgt ein Weidezaungerät höchstens
+	#Range: 8 ~ 4096
+	fenceMaxLength = 256
+
+#Spannungsebenen, Batterien und Transformator
+[voltage]
+	#Spannungsebenen: Hochvolt-Batterie und Transformator-Oberspannung machen ihr Netz zum Hochspannungsnetz.
+	#Niederspannungsgeräte (Lampen, Computer, Sicherungskasten, Niedervolt-Batterie ...) daran bekommen
+	#Überspannung - dazwischen gehört ein Transformator. Aus = alles passt zusammen.
+	voltageLevels = true
+	#Bei Überspannung brennt ein Niederspannungsgerät durch (wird abgebaut, das Item fällt heraus).
+	#Aus = es sprüht nur Funken und arbeitet nicht.
+	overvoltageDestroys = true
+	#Nach so vielen Sekunden Überspannung brennt ein Gerät durch
+	#Range: 1 ~ 600
+	overvoltageSeconds = 3
+	#Speicher der Niedervolt-Batterie in FE
+	#Range: > 1000
+	lowVoltageBatteryCapacity = 2000000
+	#Lade- und Entladeleistung der Niedervolt-Batterie in FE/t
+	#Range: 1 ~ 1000000
+	lowVoltageBatteryRate = 1024
+	#Speicher der Hochvolt-Batterie in FE
+	#Range: > 1000
+	highVoltageBatteryCapacity = 25000000
+	#Lade- und Entladeleistung der Hochvolt-Batterie in FE/t
+	#Range: 1 ~ 1000000
+	highVoltageBatteryRate = 16384
+	#Blöcke anderer Mods, in die eine Batterie von selbst Strom (FE) einspeist, wenn sie direkt daneben stehen.
+	#Standard: der FE Inverter von Create: Power Grid. Der Converter von Create Electro Energetics und der
+	#Device Connector von Power Grid laden und entladen die Batterie selbst über ihre FE-Seite.
+	batteryFePushTargets = ["powergrid:fe_inverter"]
+	#So viel Strom schafft ein Transformator höchstens (FE/t)
+	#Range: 1 ~ 1000000
+	transformerThroughput = 8192
+	#Verlust im Transformator in Prozent (wird zu Wärme)
+	#Range: 0 ~ 50
+	transformerLoss = 2
+
+#Computer, Server und Laptop
+[computers]
+	#WLAN-Reichweite eines Routers in Blöcken (der Router hat selbst Internet, kein Funkgerät nötig)
+	#Range: 4 ~ 2048
+	wifiRouterRange = 512
+	#Stromverbrauch eines WLAN-Routers in FE/t
+	#Range: 0 ~ 100000
+	routerConsumption = 6
+	#Daten ueber Stromleitungen (wie dLAN): Computer, Server, Drucker, Router ... im selben Stromnetz finden sich auch ohne Datenkabel
+	powerlineData = true
+	#Stromverbrauch eines Druckers in FE/t
+	#Range: 0 ~ 100000
+	printerConsumption = 8
+	#Wie lange der Ladebildschirm beim Hochfahren eines Computers oder Laptops dauert (Sekunden, 0 = aus)
+	#Range: 0 ~ 60
+	bootScreenSeconds = 15
+	#Stromverbrauch eines eingeschalteten Computers in FE/t
+	#Range: 0 ~ 100000
+	computerConsumption = 20
+	#Stromverbrauch einer Überwachungskamera in FE/t
+	#Range: 0 ~ 100000
+	cameraConsumption = 4
+	#Hoechste Bildqualitaet der Ueberwachungskameras: 0 = 320x180, 1 = 640x360, 2 = 1280x720, 3 = 1920x1080 (Full HD).
+	#Das Bild wird groesser gerechnet als angezeigt und dann geglaettet (Kantenglaettung).
+	#Hoehere Stufen kosten mehr Rechenzeit auf dem Server (eigene Threads, nicht im Server-Tick)
+	#Range: 0 ~ 3
+	cameraQuality = 3
+	#Grundverbrauch eines Server-Racks in FE/t
+	#Range: 0 ~ 100000
+	rackConsumption = 30
+	#Zusätzlicher Verbrauch je eingesetztem Server in FE/t
+	#Range: 0 ~ 100000
+	serverConsumption = 15
+	#Akku eines Laptops in FE (ohne Strom läuft er so lange davon)
+	#Range: > 0
+	laptopBattery = 200000
+	#Zahlungsmittel für Online-Shops (Item-ID)
+	shopCurrency = "minecraft:emerald"
+	#Rechenschritte pro Tick und Computer (mehr = schnellere Programme, aber mehr Last)
+	#Range: 100 ~ 1000000
+	stepsPerTick = 4000
+	#Wie viele Computer gleichzeitig eingeschaltet sein dürfen (jeder läuft in einem eigenen Thread)
+	#Range: 1 ~ 10000
+	maxRunningComputers = 256
+	#Maximale Größe einer Datei in Zeichen
+	#Range: 1024 ~ 1000000
+	maxFileSize = 65536
+	#Maximale Anzahl Dateien auf einem Computer bzw. Server
+	#Range: 1 ~ 10000
+	maxFiles = 128
+
+#Strom-Steuerung per Programm (Modul power)
+[control]
+	#In diesem Umkreis (Bloecke) findet das power-Modul der Computer Strom-Geraete. Dazu kommen alle Sicherungskaesten, Steuerpulte und Schalter im selben Stromnetz wie der Computer (egal wie weit)
+	#Range: 4 ~ 512
+	powerControlRange = 96
+
+#Elektroventil und Durchflusszähler
+[fluid_devices]
+	#Verbrauch eines Elektroventils in FE/t (ohne Strom bleibt es zu)
+	#Range: 0 ~ 1000000
+	electricValveConsumption = 24
+	#Verbrauch eines Durchflusszählers in FE/t (ohne Strom lässt er durch, zählt aber nicht)
+	#Range: 0 ~ 1000000
+	flowMeterConsumption = 12
+
+#Leitstand-Computer
+[network_monitor]
+	#Maximale Anzahl an Blöcken, die der Leitstand-Computer auf der Karte anzeigt
+	#Range: 100 ~ 50000
+	maxNodes = 20000
+
+#Taucherrüstung, Luftpumpe, Ladestation und Stromschlag
+[diving]
+	#Akku des Taucheranzugs in FE
+	#Range: > 1
+	suitCapacity = 100000
+	#Verbrauch der Luftversorgung aus dem Akku in FE/t (nur unter Wasser)
+	#Range: 0 ~ 100000
+	airConsumption = 5
+	#Verbrauch der Helmlampe in FE/t (nur unter Wasser)
+	#Range: 0 ~ 100000
+	lampConsumption = 1
+	#Verbrauch der Luftpumpe in FE/t, solange sie einen Taucher versorgt
+	#Range: 0 ~ 100000
+	airPumpConsumption = 8
+	#Reichweite des Luftschlauchs in Blöcken
+	#Range: 1 ~ 1024
+	airPumpRange = 48
+	#Ladeleistung der Ladestation in FE/t
+	#Range: 1 ~ 1000000
+	chargingStationRate = 100
+	#Sauerstofftank Stufe 1 (Kupfer): wie lange er unter Wasser Luft liefert, in Ticks (20 Ticks = 1 Sekunde, 6000 = 5 Minuten)
+	#Range: 20 ~ 1000000
+	oxygenTankCapacity = 6000
+	#Sauerstofftank Stufe 2 (Messing): Luft in Ticks (12000 = 10 Minuten)
+	#Range: 20 ~ 1000000
+	oxygenTankCapacity2 = 12000
+	#Sauerstofftank Stufe 3 (verstärkt): Luft in Ticks (18000 = 15 Minuten)
+	#Range: 20 ~ 1000000
+	oxygenTankCapacity3 = 18000
+	#Wie schnell die Luftpumpe einen Sauerstofftank füllt (Ticks Luft pro Tick)
+	#Range: 1 ~ 100000
+	oxygenTankFillRate = 40
+	#Dekompression: zu schnelles Auftauchen nach tiefen/langen Tauchgängen mit Helm macht krank (Taucherkrankheit),
+	#zu schnelles Abtauchen verursacht ein Barotrauma. Die Anzeige (Tauchcomputer) gibt es immer.
+	decompression = true
+	#Wie schnell sich das Körpergewebe mit Druck sättigt bzw. wieder entsättigt: Halbwertszeit in Sekunden
+	#Range: 1.0 ~ 3600.0
+	decoHalfTime = 30.0
+	#Grenze: Gewebedruck darf höchstens so viel mal höher sein als der Umgebungsdruck (1.8 = bis ca. 8 Blöcke Tiefe nie Deko-Stopps)
+	#Range: 1.05 ~ 10.0
+	decoLimitRatio = 1.8
+	#Ab dieser Aufstiegsgeschwindigkeit (Blöcke pro Sekunde) warnt der Tauchcomputer
+	#Range: 0.1 ~ 100.0
+	decoAscentWarning = 2.0
+	#Ab dieser Abstiegsgeschwindigkeit (Blöcke pro Sekunde) gibt es mit Helm ein Barotrauma (Schaden)
+	#Range: 0.1 ~ 100.0
+	decoDescentLimit = 3.5
+	#Ob man im Wasser neben stromführenden normalen Kabeln einen Stromschlag bekommt
+	electricShock = true
+	#Schaden pro Stromschlag (2 = ein Herz)
+	#Range: 0.0 ~ 100.0
+	electricShockDamage = 3.0
+
+#Solarpanele und Gasfackel
+[power_plants]
+	#Leistung eines kleinen Solarpanels mittags bei klarem Himmel in FE/t
+	#Range: 0 ~ 100000
+	solarPeak = 30
+	#Kleines Windrad (1,5 Bloecke): Leistung bei Nennwind in FE/t (mehr Wind = mehr Strom, Hoehe und freie Lage zaehlen)
+	#Range: 0 ~ 100000
+	windSmall = 25
+	#Mittleres Windrad (5 Bloecke): Leistung bei Nennwind in FE/t
+	#Range: 0 ~ 100000
+	windMedium = 150
+	#Grosses Windrad (15 Bloecke): Leistung bei Nennwind in FE/t
+	#Range: 0 ~ 1000000
+	windLarge = 700
+	#Leistung eines mittleren Solarpanels (3 Bloecke breit) mittags bei klarem Himmel in FE/t
+	#Range: 0 ~ 100000
+	solarPeakMedium = 110
+	#Leistung eines grossen Solarpanels (3 x 2 Bloecke) mittags bei klarem Himmel in FE/t
+	#Range: 0 ~ 100000
+	solarPeakLarge = 260
+	#Gasfackel: so viel Brennstoff verbrennt sie hoechstens (mB/t)
+	#Range: 1 ~ 10000
+	flareStackBurnRate = 100
+	#Gasfackel: weitere Brennstoffe nach Namensteil (zusaetzlich zu den Forge-Tags diesel, biodiesel,
+	#gasoline, kerosene, naphtha, lpg, ethanol, fuel, crude_oil, heavy_oil, plantoil, creosote)
+	flareStackFuels = ["diesel", "gasoline", "petrol", "kerosene", "naphtha", "lpg", "ethanol", "fuel", "crude_oil", "heavy_oil", "plant_oil", "plantoil", "seed_oil", "creosote", "napalm", "methane", "propane", "butane", "hydrogen", "natural_gas"]
+
+#Wetter "Sturm" (englisch: stormy): selten, Windräder laufen mit 100 % Wind, Spieler werden leicht
+#vom Wind verschoben. Von Hand: /weather stormy [Dauer], /weather clear beendet ihn, /stormy zeigt den Zustand.
+#Mit der Spielregel doWeatherCycle = false bleibt das Wetter wie es ist (wie Vanilla).
+[storm]
+	#Stürme kommen von selbst
+	stormEnabled = true
+	#Im Schnitt alle so viele Minecraft-Tage ein Sturm
+	#Range: 1 ~ 1000
+	stormAverageDays = 5
+	#Kürzeste Dauer eines Sturms in Sekunden
+	#Range: 10 ~ 36000
+	stormMinSeconds = 120
+	#Längste Dauer eines Sturms in Sekunden
+	#Range: 10 ~ 36000
+	stormMaxSeconds = 360
+	#Wie stark der Sturm Spieler im Freien schiebt (Blöcke/Tick², 0 = gar nicht)
+	#Range: 0.0 ~ 0.2
+	stormPush = 0.015
+

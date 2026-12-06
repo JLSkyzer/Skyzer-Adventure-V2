@@ -35,6 +35,19 @@ debugMode = false
 	# Whether to show platform/siding tooltip when hovered in MTR Dashboard.
 	# default: true
 	showDashboardTooltip = true
+	# Whether to enable a camera-lowering feature, togglable via sneaking on vehicles.
+	# Equivalent to MTR 3's sitting feature.
+	# default: true
+	allowCameraLowering = true
+	# Whether to enable Frustum Culling for Lifts
+	# default: true
+	enableLiftFrustumCulling = true
+	# Whether to enable Frustum Culling for Vehicles
+	# default: true
+	enableVehicleFrustumCulling = true
+	# Whether to enable Frustum Culling for Rails
+	# default: false
+	enableRailFrustumCulling = false
 	# Rail Culling Improvements
 	# default: false
 	railCullingImprovement = false

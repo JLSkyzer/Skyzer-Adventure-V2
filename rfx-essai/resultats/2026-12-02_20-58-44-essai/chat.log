@@ -1,0 +1,135 @@
+  143.7 s | [Mekanism] Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.
+  186.9 s | Power Grid has detected outdated server configuration files, consider resetting your configs if issues occur.
+  186.9 s | [Reset now] [Disable this message]
+  186.9 s | Welcome to MaoPhone! Current Version: 1.7.367, Mod Author: DrIceTea
+  191.4 s | 
+  191.4 s | Stellarity has successfully loaded!
+  191.4 s | 
+  191.4 s | Made by kohara
+  191.4 s | Originally made by Hex
+  191.4 s | 
+  191.4 s | https://ko-fi.com/kohara
+  191.4 s | https://discord.gg/J6guYAySN8
+  191.4 s | 
+  212.1 s | RUSTFORGE-X — milestone M1 (observation)
+  212.1 s | State       : READY — native runtime active, no transformation at this milestone
+  212.1 s | Mode        : balanced
+  212.1 s | Startup     : 54 ms
+  212.1 s | Binary      : rfx_native.dll
+  212.1 s | Native ABI  : 1 (version 0.1.0)
+  212.1 s | Panics      : 0
+  212.1 s | Cores       : 8 physical / 16 logical
+  212.1 s | Memory      : 31 GiB
+  212.1 s | L3 cache    : 32768 KiB
+  212.1 s | NUMA nodes  : 1
+  212.1 s | SIMD        : SSE2 AVX2
+  212.1 s | FFI cost    : 51 ns per round trip
+  212.1 s | Transfer    : 706 ns per KiB
+  212.1 s | Ticks       : 421 (unbalanced: 0)
+  212.1 s | Anomalies   : 0 refused transitions, 3 hooks over deadline
+  212.1 s | Over deadline : begin 0, phase 0, end 3; worst hook 1132.0 µs (end)
+  212.1 s | Instrument. : armed, 6217 classes seen, 2427 methods probed
+  212.1 s | Probes      : 9100 records read, 0 lost
+  212.1 s | Native mem. : 133567 KiB used of 512 MiB
+  212.1 s | Profiler    : LIGHT, 2254 workloads tracked
+  212.1 s | Prof. cost  : 0.02 % of a core, 0.04 % of tick time
+  212.1 s | Measured    : not yet, next measurement in 1627 ticks
+  212.1 s | Components  :
+  212.1 s |   C-27 Rust Runtime Core [Stable] active
+  212.1 s |   C-45 Hardware Probe [Stable] active
+  212.1 s |   C-07 Call Graph [Stable] inactive
+  212.1 s |   C-08 Workload Profiler [Stable] inactive
+  212.1 s |   C-09 Workload Database [Stable] active
+  280.1 s | §6Costliest workloads§r: 6 measured out of 2254 tracked — tick 29.1 ms
+  280.1 s |   §81.§r §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock §e2.9 %§r §8(833.3 us, échantillon, 1.1 calls/tick, COLD)
+  280.1 s |   §82.§r §bfusion§r com.supermartijn642.fusion.texture.types.connecting.ConnectingTextureType$1#lambda$processQuad$2 §e2.7 %§r §8(800.5 us, échantillon, 0.0 calls/tick, COLD)
+  280.1 s |   §83.§r §bmtr§r org.mtr.core.simulation.Simulator#tick §e2.4 %§r §8(684.4 us, échantillon, 20.0 calls/tick, COLD)
+  280.1 s |   §84.§r §bxaerominimap§r xaero.hud.minimap.waypoint.WaypointCollector#collect §e1.6 %§r §8(470.3 us, échantillon, 7.5 calls/tick, COLD)
+  280.1 s |   §85.§r §bftbchunks§r dev.ftb.mods.ftbchunks.client.map.MapRegionData#writeData §e0.3 %§r §8(98.7 us, échantillon, 0.0 calls/tick, COLD)
+  280.1 s |   §86.§r §bmtr§r org.mtr.core.simulation.FileLoader#writeDirtyDataToFile §e5.1 %§r §8(1476.8 us, échantillon, 1.1 calls/tick, CRITICAL)
+  284.1 s | §6Work unit §ea9042387ef970a3b§r — §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock
+  284.1 s | §7MEASURED
+  284.1 s |   1.1 calls/tick, p50 0.0 us, p95 0.0 us, 2.9 % of the tick, COLD, source: échantillon
+  284.1 s | §7ANALYSIS
+  284.1 s |   §8Not analysed yet: no descriptor for this unit.
+  284.1 s | §7DECISION
+  284.1 s |   §8No decision: the unit is not described yet.
+  288.2 s | §6Work unit §ecf75d8631b6498d0§r — §bfusion§r com.supermartijn642.fusion.texture.types.connecting.ConnectingTextureType$1#lambda$processQuad$2
+  288.2 s | §7MEASURED
+  288.2 s |   0.0 calls/tick, p50 0.0 us, p95 0.0 us, 3.0 % of the tick, COLD, source: échantillon
+  288.2 s | §7ANALYSIS
+  288.2 s |   §8Not analysed yet: no descriptor for this unit.
+  288.2 s | §7DECISION
+  288.2 s |   §8No decision: the unit is not described yet.
+  292.2 s | §6Work unit §ed84555ccfae4a2ea§r — §bmtr§r org.mtr.core.simulation.Simulator#tick
+  292.2 s | §7MEASURED
+  292.2 s |   20.0 calls/tick, p50 0.0 us, p95 0.0 us, 2.2 % of the tick, COLD, source: échantillon
+  292.2 s | §7ANALYSIS
+  292.2 s |   §8Not analysed yet: no descriptor for this unit.
+  292.2 s | §7DECISION
+  292.2 s |   §8No decision: the unit is not described yet.
+  296.2 s | §aTimed profiling requested for 30 s§r. Probes now measure per-call durations, and RUSTFORGE-X costs more during that time. §7It will stop early if the cost exceeds the budget§r — §e/rfx top§r will report how long it actually lasted.
+  298.2 s | Set own game mode to Spectator Mode
+  301.2 s | Teleported JLSkyzer to -491.384527, -2.609457, -217.522678
+  307.2 s | Teleported JLSkyzer to -443.384527, -2.609457, -249.522678
+  313.2 s | Teleported JLSkyzer to -395.384527, -2.609457, -217.522678
+  319.2 s | Teleported JLSkyzer to -347.384527, -2.609457, -249.522678
+  325.2 s | Teleported JLSkyzer to -299.384527, -2.609457, -217.522678
+  339.2 s | §6Costliest workloads§r: 6 measured out of 2256 tracked — tick 15.1 ms
+  339.2 s |   §81.§r §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock §e5.5 %§r §8(833.3 us, échantillon, 1.0 calls/tick, COLD)
+  339.2 s |   §82.§r §bfusion§r com.supermartijn642.fusion.texture.types.connecting.ConnectingTextureType$1#lambda$processQuad$2 §e5.3 %§r §8(800.5 us, échantillon, 0.0 calls/tick, COLD)
+  339.2 s |   §83.§r §bmtr§r org.mtr.core.simulation.Simulator#tick §e4.5 %§r §8(684.4 us, échantillon, 20.0 calls/tick, COLD)
+  339.2 s |   §84.§r §bxaerominimap§r xaero.hud.minimap.waypoint.WaypointCollector#collect §e3.1 %§r §8(470.3 us, échantillon, 9.0 calls/tick, COLD)
+  339.2 s |   §85.§r §bftbchunks§r dev.ftb.mods.ftbchunks.client.map.MapRegionData#writeData §e0.7 %§r §8(98.7 us, échantillon, 0.0 calls/tick, COLD)
+  339.2 s |   §86.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e14.5 %§r §8(2195.3 us, échantillon, 4.6 calls/tick, CRITICAL)
+  343.3 s | §6Work unit §ea9042387ef970a3b§r — §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock
+  343.3 s | §7MEASURED
+  343.3 s |   1.0 calls/tick, p50 0.0 us, p95 0.0 us, 10.2 % of the tick, COLD, source: échantillon
+  343.3 s | §7ANALYSIS
+  343.3 s |   §8Not analysed yet: no descriptor for this unit.
+  343.3 s | §7DECISION
+  343.3 s |   §8No decision: the unit is not described yet.
+  347.3 s | §6Work unit §ecf75d8631b6498d0§r — §bfusion§r com.supermartijn642.fusion.texture.types.connecting.ConnectingTextureType$1#lambda$processQuad$2
+  347.3 s | §7MEASURED
+  347.3 s |   0.0 calls/tick, p50 0.0 us, p95 0.0 us, 0.0 % of the tick, COLD, source: échantillon
+  347.3 s | §7ANALYSIS
+  347.3 s |   §8Not analysed yet: no descriptor for this unit.
+  347.3 s | §7DECISION
+  347.3 s |   §8No decision: the unit is not described yet.
+  351.3 s | §6Work unit §ed84555ccfae4a2ea§r — §bmtr§r org.mtr.core.simulation.Simulator#tick
+  351.3 s | §7MEASURED
+  351.3 s |   20.0 calls/tick, p50 0.0 us, p95 0.0 us, 0.0 % of the tick, COLD, source: échantillon
+  351.3 s | §7ANALYSIS
+  351.3 s |   §8Not analysed yet: no descriptor for this unit.
+  351.3 s | §7DECISION
+  351.3 s |   §8No decision: the unit is not described yet.
+  355.3 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796241953420.json
+  360.3 s | RUSTFORGE-X — milestone M1 (observation)
+  360.3 s | State       : READY — native runtime active, no transformation at this milestone
+  360.3 s | Mode        : balanced
+  360.3 s | Startup     : 54 ms
+  360.3 s | Binary      : rfx_native.dll
+  360.3 s | Native ABI  : 1 (version 0.1.0)
+  360.3 s | Panics      : 0
+  360.3 s | Cores       : 8 physical / 16 logical
+  360.3 s | Memory      : 31 GiB
+  360.3 s | L3 cache    : 32768 KiB
+  360.3 s | NUMA nodes  : 1
+  360.3 s | SIMD        : SSE2 AVX2
+  360.3 s | FFI cost    : 51 ns per round trip
+  360.3 s | Transfer    : 706 ns per KiB
+  360.3 s | Ticks       : 3210 (unbalanced: 0)
+  360.3 s | Anomalies   : 0 refused transitions, 12 hooks over deadline
+  360.3 s | Over deadline : begin 0, phase 0, end 12; worst hook 8535.1 µs (end)
+  360.3 s | Instrument. : armed, 6248 classes seen, 2429 methods probed
+  360.3 s | Probes      : 75729 records read, 0 lost
+  360.3 s | Native mem. : 133567 KiB used of 512 MiB
+  360.3 s | Profiler    : LIGHT, 2256 workloads tracked
+  360.3 s | Prof. cost  : 0.01 % of a core, 0.04 % of tick time
+  360.3 s | Measured    : not yet, next measurement in 1398 ticks
+  360.3 s | Components  :
+  360.3 s |   C-27 Rust Runtime Core [Stable] active
+  360.3 s |   C-45 Hardware Probe [Stable] active
+  360.3 s |   C-07 Call Graph [Stable] inactive
+  360.3 s |   C-08 Workload Profiler [Stable] inactive
+  360.3 s |   C-09 Workload Database [Stable] active

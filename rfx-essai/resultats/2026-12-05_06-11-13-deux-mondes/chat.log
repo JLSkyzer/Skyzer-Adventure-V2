@@ -1,0 +1,93 @@
+  124.1 s | [Mekanism] Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.
+  165.1 s | Power Grid has detected outdated server configuration files, consider resetting your configs if issues occur.
+  165.1 s | [Reset now] [Disable this message]
+  165.1 s | Welcome to MaoPhone! Current Version: 1.7.367, Mod Author: DrIceTea
+  168.9 s | 
+  168.9 s | Stellarity has successfully loaded!
+  168.9 s | 
+  168.9 s | Made by kohara
+  168.9 s | Originally made by Hex
+  168.9 s | 
+  168.9 s | https://ko-fi.com/kohara
+  168.9 s | https://discord.gg/J6guYAySN8
+  168.9 s | 
+  190.0 s | RUSTFORGE-X — milestone M1 (observation)
+  190.0 s | State       : READY — native runtime active, no transformation at this milestone
+  190.0 s | Mode        : balanced
+  190.0 s | Startup     : 69 ms
+  190.0 s | Binary      : rfx_native.dll
+  190.0 s | Native ABI  : 1 (version 0.1.0)
+  190.0 s | Panics      : 0
+  190.0 s | Cores       : 8 physical / 16 logical
+  190.0 s | Memory      : 31 GiB
+  190.0 s | L3 cache    : 32768 KiB
+  190.0 s | NUMA nodes  : 1
+  190.0 s | SIMD        : SSE2 AVX2
+  190.0 s | FFI cost    : 102 ns per round trip
+  190.0 s | Transfer    : 721 ns per KiB
+  190.0 s | Ticks       : 422 (unbalanced: 0)
+  190.0 s | Anomalies   : 0 refused transitions, 1 hooks over deadline
+  190.0 s | Over deadline : begin 0, phase 0, end 1; worst hook 560.2 µs (end)
+  190.0 s | Instrument. : armed, 14569 classes seen, 7857 methods probed
+  190.0 s | Probes      : 114212 records read, 0 lost
+  190.0 s | Native mem. : 133951 KiB used of 512 MiB
+  190.0 s | Profiler    : LIGHT, 7525 workloads tracked
+  190.0 s | Prof. cost  : 0.06 % of a core, 0.15 % of tick time
+  190.0 s | Measured    : not yet, next measurement in 1626 ticks
+  190.0 s | Components  :
+  190.0 s |   C-27 Rust Runtime Core [Stable] active
+  190.0 s |   C-45 Hardware Probe [Stable] active
+  190.0 s |   C-07 Call Graph [Stable] inactive
+  190.0 s |   C-08 Workload Profiler [Stable] inactive
+  190.0 s |   C-09 Workload Database [Stable] active
+  258.0 s | §6Costliest workloads§r: 30 measured out of 7560 tracked — tick 33.3 ms
+  258.0 s |   §81.§r §bminecraft§r net.minecraft.server.ServerFunctionManager$ExecutionContext#m_179977_ §e10.6 %§r §8(3529.7 us, sample, 3.3 calls/tick, CRITICAL)
+  258.0 s |   §82.§r §bvoicechat§r de.maxhenkel.voicechat.voice.client.ClientVoicechatConnection#run §e7.3 %§r §8(2412.4 us, sample, 0.0 calls/tick, CRITICAL)
+  258.0 s |   §83.§r §bxaerominimap§r xaero.common.minimap.MinimapProcessor#onRender §e5.6 %§r §8(1857.5 us, sample, 3.5 calls/tick, CRITICAL)
+  258.0 s |   §84.§r §bxaerominimap§r xaero.hud.minimap.element.render.MinimapElementRendererHandler#renderForRenderer §e4.7 %§r §8(1557.4 us, sample, 20.8 calls/tick, CRITICAL)
+  258.0 s |   §85.§r §bminecraft§r net.minecraft.server.network.ServerConnectionListener#m_9721_ §e2.6 %§r §8(855.2 us, sample, 1.0 calls/tick, HOT)
+  258.0 s |   §86.§r §bjade§r snownee.jade.overlay.DisplayHelper#drawGradientRect §e2.5 %§r §8(833.3 us, sample, 31.3 calls/tick, HOT)
+  258.0 s |   §87.§r §bminecraft§r net.minecraft.world.level.BlockCollisions#computeNext §e2.5 %§r §8(833.3 us, sample, 589.2 calls/tick, HOT)
+  258.0 s |   §88.§r §bapotheosis§r dev.shadowsoffire.apotheosis.adventure.socket.SocketHelper#getGems §e2.0 %§r §8(681.8 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §89.§r §bxaerominimap§r xaero.hud.minimap.compass.render.CompassRenderer#drawCompass §e2.0 %§r §8(675.1 us, sample, 3.5 calls/tick, HOT)
+  258.0 s |   §810.§r §bxaerominimap§r xaero.hud.minimap.info.render.InfoDisplayRenderer#render §e2.0 %§r §8(670.4 us, sample, 3.5 calls/tick, HOT)
+  258.0 s |   §811.§r §bminecraft§r net.minecraft.world.level.dimension.end.EndDragonFight#m_64095_ §e1.9 %§r §8(622.5 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §812.§r §bframedblocks§r xfacthd.framedblocks.api.model.util.ModelUtils#getAllCullableQuads §e1.8 %§r §8(612.2 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §813.§r §bfusion§r com.supermartijn642.fusion.model.types.base.BaseBakedModel#getRenderData §e1.7 %§r §8(577.8 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §814.§r §bminecraft§r net.minecraft.server.commands.FunctionCommand#m_137723_ §e1.7 %§r §8(551.6 us, sample, 10.0 calls/tick, HOT)
+  258.0 s |   §815.§r §bpatchouli§r vazkii.patchouli.client.book.template.BookTemplate#compile §e1.6 %§r §8(532.6 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §816.§r §bxaeroworldmap§r xaero.map.file.worldsave.WorldDataHandler#buildRegion §e1.5 %§r §8(514.5 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §817.§r §bborn_in_chaos_v1§r net.mcreator.borninchaosv.procedures.CorpseFishPriObnovlieniiTikaSushchnostiProcedure#execute §e1.5 %§r §8(506.5 us, sample, 3.0 calls/tick, HOT)
+  258.0 s |   §818.§r §bflib§r com.lothrazar.library.util.BlockstatesUtil#findBlocks §e1.5 %§r §8(486.5 us, sample, 0.8 calls/tick, HOT)
+  258.0 s |   §819.§r §bcitadel§r com.github.alexthe666.citadel.animation.AnimationHandler#updateAnimations §e1.4 %§r §8(468.7 us, sample, 0.0 calls/tick, HOT)
+  258.0 s |   §820.§r §bmtr§r org.mtr.core.data.Client#sendUpdates §e1.4 %§r §8(466.0 us, sample, 1.0 calls/tick, HOT)
+  262.0 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796447955374.json
+  267.0 s | RUSTFORGE-X — milestone M1 (observation)
+  267.0 s | State       : READY — native runtime active, no transformation at this milestone
+  267.0 s | Mode        : balanced
+  267.0 s | Startup     : 69 ms
+  267.0 s | Binary      : rfx_native.dll
+  267.0 s | Native ABI  : 1 (version 0.1.0)
+  267.0 s | Panics      : 0
+  267.0 s | Cores       : 8 physical / 16 logical
+  267.0 s | Memory      : 31 GiB
+  267.0 s | L3 cache    : 32768 KiB
+  267.0 s | NUMA nodes  : 1
+  267.0 s | SIMD        : SSE2 AVX2
+  267.0 s | FFI cost    : 102 ns per round trip
+  267.0 s | Transfer    : 721 ns per KiB
+  267.0 s | Ticks       : 1962 (unbalanced: 0)
+  267.0 s | Anomalies   : 0 refused transitions, 3 hooks over deadline
+  267.0 s | Over deadline : begin 0, phase 1, end 2; worst hook 585.6 µs (end)
+  267.0 s | Instrument. : armed, 14639 classes seen, 7894 methods probed
+  267.0 s | Probes      : 659087 records read, 0 lost
+  267.0 s | Native mem. : 133951 KiB used of 512 MiB
+  267.0 s | Profiler    : LIGHT, 7562 workloads tracked
+  267.0 s | Prof. cost  : 0.07 % of a core, 0.19 % of tick time
+  267.0 s | Measured    : not yet, next measurement in 86 ticks
+  267.0 s | Components  :
+  267.0 s |   C-27 Rust Runtime Core [Stable] active
+  267.0 s |   C-45 Hardware Probe [Stable] active
+  267.0 s |   C-07 Call Graph [Stable] inactive
+  267.0 s |   C-08 Workload Profiler [Stable] inactive
+  267.0 s |   C-09 Workload Database [Stable] active

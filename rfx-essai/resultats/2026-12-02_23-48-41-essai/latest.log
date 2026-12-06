@@ -1,0 +1,135 @@
+[03déc.2026 00:00:02.586] [Render thread/INFO] [dev.rustforgex.essai.Pilote/]: [rfxessai] scénario terminé, fermeture du jeu
+[03déc.2026 00:00:02.594] [Render thread/INFO] [mezz.jei.library.startup.JeiStarter/]: Stopping JEI
+[03déc.2026 00:00:02.594] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable...
+[03déc.2026 00:00:02.595] [Render thread/INFO] [mezz.jei.forge.plugins.forge.ForgeGuiPlugin/]: Stopping JEI GUI
+[03déc.2026 00:00:02.597] [Render thread/INFO] [mezz.jei.library.load.PluginCaller/]: Sending Runtime Unavailable took 3.128 milliseconds
+[03déc.2026 00:00:02.600] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!
+[03déc.2026 00:00:02.604] [Render thread/INFO] [xaero.hud.minimap.MinimapLogs/]: Xaero hud session finalized.
+[03déc.2026 00:00:02.604] [Render thread/INFO] [xaero.map.WorldMap/]: Finalizing world map session...
+[03déc.2026 00:00:02.607] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: JLSkyzer lost connection: Disconnected
+[03déc.2026 00:00:02.607] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: JLSkyzer left the game
+[03déc.2026 00:00:02.613] [Thread-46/INFO] [xaero.map.WorldMap/]: World map cleaned normally!
+[03déc.2026 00:00:02.613] [Server thread/INFO] [voicechat/]: [voicechat] Disconnecting client JLSkyzer
+[03déc.2026 00:00:02.613] [Thread-46/INFO] [XaeroPlus/]: Firing world change event: EXIT_WORLD from ResourceKey[minecraft:dimension / minecraft:overworld] to null
+[03déc.2026 00:00:02.625] [Render thread/INFO] [xaero.map.WorldMap/]: World map session finalized.
+[03déc.2026 00:00:02.625] [Render thread/INFO] [Meringue Factory/]: Client Kelvin dumped.
+[03déc.2026 00:00:02.625] [Render thread/INFO] [maophone_trial/]: Client logging out, reset MaoPhone data
+[03déc.2026 00:00:02.626] [Render thread/INFO] [com.binaris.wizardry.core.EBLogger/]: Restoring local configuration values...
+[03déc.2026 00:00:02.626] [Render thread/INFO] [FluxNetworks/]: Released client Flux Networks cache
+[03déc.2026 00:00:02.633] [Render thread/INFO] [voicechat/]: [voicechat] Clearing audio channels
+[03déc.2026 00:00:02.641] [Render thread/INFO] [voicechat/]: [voicechat] Stopping microphone thread
+[03déc.2026 00:00:02.653] [Render thread/INFO] [voicechat/]: [voicechat] Disconnecting voicechat
+[03déc.2026 00:00:02.715] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[03déc.2026 00:00:02.761] [Server thread/INFO] [maophone_trial/]: MaoPhone server stopping to save data
+[03déc.2026 00:00:02.764] [Server thread/INFO] [TransportSimulationCore/]: Stopping...
+[03déc.2026 00:00:02.780] [Server thread/INFO] [org.mtr.libraries.org.eclipse.jetty.server.AbstractConnector/]: Stopped ServerConnector@103a58aa{HTTP/1.1, (http/1.1)}{0.0.0.0:8888}
+[03déc.2026 00:00:02.787] [Server thread/INFO] [org.mtr.libraries.org.eclipse.jetty.server.handler.ContextHandler/]: Stopped o.m.l.o.e.j.s.ServletContextHandler@2d2ef3c7{/,null,STOPPED}
+[03déc.2026 00:00:02.794] [Server thread/INFO] [TransportSimulationCore/]: Starting full save...
+[03déc.2026 00:00:02.794] [Server thread/INFO] [TransportSimulationCore/]: Save complete for minecraft/overworld in 0.0 second(s)
+[03déc.2026 00:00:02.795] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.795] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/glacio_orbit in 0.0 second(s)
+[03déc.2026 00:00:02.796] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.796] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/glacio in 0.0 second(s)
+[03déc.2026 00:00:02.796] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.796] [Server thread/INFO] [TransportSimulationCore/]: Save complete for arphex/the_crawling in 0.0 second(s)
+[03déc.2026 00:00:02.797] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.797] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/earth_orbit in 0.0 second(s)
+[03déc.2026 00:00:02.797] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.797] [Server thread/INFO] [TransportSimulationCore/]: Save complete for fossil/treasure_room in 0.0 second(s)
+[03déc.2026 00:00:02.797] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.797] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mars_orbit in 0.0 second(s)
+[03déc.2026 00:00:02.799] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.799] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/moon in 0.0 second(s)
+[03déc.2026 00:00:02.799] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.799] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mercury in 0.0 second(s)
+[03déc.2026 00:00:02.799] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/moon_orbit in 0.0 second(s)
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: Save complete for minecraft/the_nether in 0.0 second(s)
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mercury_orbit in 0.0 second(s)
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.800] [Server thread/INFO] [TransportSimulationCore/]: Save complete for deeperdarker/otherside in 0.0 second(s)
+[03déc.2026 00:00:02.801] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.801] [Server thread/INFO] [TransportSimulationCore/]: Save complete for arphex/the_webrooms in 0.0 second(s)
+[03déc.2026 00:00:02.801] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.801] [Server thread/INFO] [TransportSimulationCore/]: Save complete for minecraft/the_end in 0.0 second(s)
+[03déc.2026 00:00:02.802] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.802] [Server thread/INFO] [TransportSimulationCore/]: Save complete for fossil/anu_lair in 0.0 second(s)
+[03déc.2026 00:00:02.802] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.802] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/mars in 0.0 second(s)
+[03déc.2026 00:00:02.803] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.803] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/venus in 0.0 second(s)
+[03déc.2026 00:00:02.803] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.803] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ad_astra/venus_orbit in 0.0 second(s)
+[03déc.2026 00:00:02.803] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.803] [Server thread/INFO] [TransportSimulationCore/]: Save complete for ae2/spatial_storage in 0.0 second(s)
+[03déc.2026 00:00:02.805] [Server thread/INFO] [TransportSimulationCore/]: - Changed settings: 1
+[03déc.2026 00:00:02.805] [Server thread/INFO] [TransportSimulationCore/]: Stopped
+[03déc.2026 00:00:02.814] [Server thread/INFO] [dev.rustforgex.RustForgeX/]: RUSTFORGE-X : 7902 sondes demandées à ce stade, dont 2 sur une classe non rattachée à un mod (0.0%).
+[03déc.2026 00:00:02.815] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Base des unités de travail : 7550 unités (aucun fichier au lancement), 1 écritures, 0 échec(s) ; écriture finale à l'arrêt.
+[03déc.2026 00:00:02.815] [Server thread/INFO] [dev.rustforgex.RfxRuntime/]: Ordonnanceur : 14 worker(s), dont 14 actif(s) ; 2 tâche(s) exécutée(s), 0 refusée(s), 0 panique(s).
+[03déc.2026 00:00:02.952] [Server thread/INFO] [dev.rustforgex.RustForgeX/]: RUSTFORGE-X arrêté proprement après 5369 ticks observés (0 appels refusés).
+[03déc.2026 00:00:02.954] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[03déc.2026 00:00:02.954] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[03déc.2026 00:00:02.954] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[03déc.2026 00:00:04.200] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/minecraft:overworld
+[03déc.2026 00:00:06.548] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:glacio_orbit
+[03déc.2026 00:00:06.552] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:glacio
+[03déc.2026 00:00:06.554] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/arphex:the_crawling
+[03déc.2026 00:00:06.556] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:earth_orbit
+[03déc.2026 00:00:06.560] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/fossil:treasure_room
+[03déc.2026 00:00:06.562] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mars_orbit
+[03déc.2026 00:00:06.565] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:moon
+[03déc.2026 00:00:06.567] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mercury
+[03déc.2026 00:00:06.571] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:moon_orbit
+[03déc.2026 00:00:06.573] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_nether
+[03déc.2026 00:00:06.576] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mercury_orbit
+[03déc.2026 00:00:06.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/deeperdarker:otherside
+[03déc.2026 00:00:06.580] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/arphex:the_webrooms
+[03déc.2026 00:00:06.583] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_end
+[03déc.2026 00:00:06.585] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/fossil:anu_lair
+[03déc.2026 00:00:06.588] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:mars
+[03déc.2026 00:00:06.591] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:venus
+[03déc.2026 00:00:06.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ad_astra:venus_orbit
+[03déc.2026 00:00:06.596] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[Test]'/ae2:spatial_storage
+[03déc.2026 00:00:06.812] [Finalizer/WARN] [ModernFix/]: One or more BufferBuilders have been leaked, ModernFix will attempt to correct this.
+[03déc.2026 00:00:06.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (rfx-essai): All chunks are saved
+[03déc.2026 00:00:06.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (glacio_orbit): All chunks are saved
+[03déc.2026 00:00:06.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (glacio): All chunks are saved
+[03déc.2026 00:00:06.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (the_crawling): All chunks are saved
+[03déc.2026 00:00:06.909] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (earth_orbit): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (treasure_room): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mars_orbit): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mercury): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (moon_orbit): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mercury_orbit): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (the_webrooms): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (anu_lair): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (mars): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (venus): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (venus_orbit): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (spatial_storage): All chunks are saved
+[03déc.2026 00:00:06.910] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[03déc.2026 00:00:07.442] [Server thread/INFO] [Meringue Factory/]: Disabling Kelvin...
+[03déc.2026 00:00:07.442] [Server thread/INFO] [Meringue Factory/]: Dumping Kelvin information...
+[03déc.2026 00:00:07.442] [Server thread/INFO] [Meringue Factory/]: Dumped Kelvin information. Now get out!
+[03déc.2026 00:00:08.785] [Server thread/INFO] [li.cil.oc2.common.event.ForgeEventHandlers/]: Server stopped, cleaning up async components
+[03déc.2026 00:00:08.794] [Server thread/INFO] [Framework/]: Unloading server configs...
+[03déc.2026 00:00:08.795] [Server thread/INFO] [Framework/]: Sending config unload event for refurbished_furniture.server.toml
+[03déc.2026 00:00:08.795] [Server thread/INFO] [Framework/]: Finished unloading server configs
+[03déc.2026 00:00:08.795] [Server thread/INFO] [AllTheLeaks/]: ResourceLocationDedupe: 4864ms
+[03déc.2026 00:00:08.799] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:naphtha as Portable Generator Fuel. (256RF/t 9mB/t)
+[03déc.2026 00:00:08.799] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:gasoline as Portable Generator Fuel. (256RF/t 6mB/t)
+[03déc.2026 00:00:08.799] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:benzol as Portable Generator Fuel. (256RF/t 6mB/t)
+[03déc.2026 00:00:08.799] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:gasoline as Motorboat Fuel. (1 mB/t)
+[03déc.2026 00:00:08.799] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:naphtha as Motorboat Fuel. (2 mB/t)
+[03déc.2026 00:00:08.799] [Server thread/INFO] [immersivepetroleum/FuelHandler/]: Added immersivepetroleum:benzol as Motorboat Fuel. (2 mB/t)
+[03déc.2026 00:00:08.815] [Server thread/INFO] [FluxNetworks/Energy]: Energy blacklist loaded: 1 block entries, 0 item entries
+[03déc.2026 00:00:08.822] [Render thread/INFO] [ChunkBuilder/]: Stopping worker threads
+[03déc.2026 00:00:08.828] [Render thread/INFO] [Entity Texture Features/]: [ETF]: emissive suffixes loaded: [_e]
+[03déc.2026 00:00:08.923] [Render thread/INFO] [FTB Chunks/]: Shutting down map thread

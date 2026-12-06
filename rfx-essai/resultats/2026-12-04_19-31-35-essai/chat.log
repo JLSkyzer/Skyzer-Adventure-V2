@@ -1,0 +1,415 @@
+  149.2 s | [Mekanism] Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.
+  191.0 s | Power Grid has detected outdated server configuration files, consider resetting your configs if issues occur.
+  191.0 s | [Reset now] [Disable this message]
+  191.1 s | Welcome to MaoPhone! Current Version: 1.7.367, Mod Author: DrIceTea
+  194.7 s | 
+  194.7 s | Stellarity has successfully loaded!
+  194.7 s | 
+  194.7 s | Made by kohara
+  194.7 s | Originally made by Hex
+  194.7 s | 
+  194.7 s | https://ko-fi.com/kohara
+  194.7 s | https://discord.gg/J6guYAySN8
+  194.7 s | 
+  216.0 s | RUSTFORGE-X — milestone M1 (observation)
+  216.0 s | State       : READY — native runtime active, no transformation at this milestone
+  216.0 s | Mode        : balanced
+  216.0 s | Startup     : 132 ms
+  216.0 s | Binary      : rfx_native.dll
+  216.0 s | Native ABI  : 1 (version 0.1.0)
+  216.0 s | Panics      : 0
+  216.0 s | Cores       : 8 physical / 16 logical
+  216.0 s | Memory      : 31 GiB
+  216.0 s | L3 cache    : 32768 KiB
+  216.0 s | NUMA nodes  : 1
+  216.0 s | SIMD        : SSE2 AVX2
+  216.0 s | FFI cost    : 89 ns per round trip
+  216.0 s | Transfer    : 750 ns per KiB
+  216.0 s | Ticks       : 423 (unbalanced: 0)
+  216.0 s | Anomalies   : 0 refused transitions, 1 hooks over deadline
+  216.0 s | Over deadline : begin 0, phase 0, end 1; worst hook 552.6 µs (end)
+  216.0 s | Instrument. : armed, 14572 classes seen, 7860 methods probed
+  216.0 s | Probes      : 120754 records read, 0 lost
+  216.0 s | Native mem. : 134015 KiB used of 512 MiB
+  216.0 s | Profiler    : LIGHT, 7528 workloads tracked
+  216.0 s | Prof. cost  : 0.13 % of a core, 0.22 % of tick time
+  216.0 s | Measured    : not yet, next measurement in 1625 ticks
+  216.0 s | Components  :
+  216.0 s |   C-27 Rust Runtime Core [Stable] active
+  216.0 s |   C-45 Hardware Probe [Stable] active
+  216.0 s |   C-07 Call Graph [Stable] inactive
+  216.0 s |   C-08 Workload Profiler [Stable] inactive
+  216.0 s |   C-09 Workload Database [Stable] active
+  219.0 s | Set own game mode to Spectator Mode
+  219.0 s | Teleported JLSkyzer to -539.852468, 200.000000, -250.998684
+  224.3 s | Gamerule sendCommandFeedback is now set to: true
+  232.9 s | RUSTFORGE-X — milestone M1 (observation)
+  232.9 s | State       : READY — native runtime active, no transformation at this milestone
+  232.9 s | Mode        : balanced
+  232.9 s | Startup     : 132 ms
+  232.9 s | Binary      : rfx_native.dll
+  232.9 s | Native ABI  : 1 (version 0.1.0)
+  232.9 s | Panics      : 0
+  232.9 s | Cores       : 8 physical / 16 logical
+  232.9 s | Memory      : 31 GiB
+  232.9 s | L3 cache    : 32768 KiB
+  232.9 s | NUMA nodes  : 1
+  232.9 s | SIMD        : SSE2 AVX2
+  232.9 s | FFI cost    : 89 ns per round trip
+  232.9 s | Transfer    : 750 ns per KiB
+  232.9 s | Ticks       : 709 (unbalanced: 0)
+  232.9 s | Anomalies   : 0 refused transitions, 3 hooks over deadline
+  232.9 s | Over deadline : begin 0, phase 0, end 3; worst hook 921.9 µs (end)
+  232.9 s | Instrument. : armed, 14626 classes seen, 7883 methods probed
+  232.9 s | Probes      : 209700 records read, 3703 lost
+  232.9 s | Native mem. : 134079 KiB used of 512 MiB
+  232.9 s | Profiler    : LIGHT, 7546 workloads tracked
+  232.9 s | Prof. cost  : 0.06 % of a core, 0.06 % of tick time
+  232.9 s | Measured    : not yet, next measurement in 1339 ticks
+  232.9 s | Components  :
+  232.9 s |   C-27 Rust Runtime Core [Stable] active
+  232.9 s |   C-45 Hardware Probe [Stable] active
+  232.9 s |   C-07 Call Graph [Stable] inactive
+  232.9 s |   C-08 Workload Profiler [Stable] inactive
+  232.9 s |   C-09 Workload Database [Stable] active
+  327.9 s | RUSTFORGE-X — milestone M1 (observation)
+  327.9 s | State       : READY — native runtime active, no transformation at this milestone
+  327.9 s | Mode        : balanced
+  327.9 s | Startup     : 132 ms
+  327.9 s | Binary      : rfx_native.dll
+  327.9 s | Native ABI  : 1 (version 0.1.0)
+  327.9 s | Panics      : 0
+  327.9 s | Cores       : 8 physical / 16 logical
+  327.9 s | Memory      : 31 GiB
+  327.9 s | L3 cache    : 32768 KiB
+  327.9 s | NUMA nodes  : 1
+  327.9 s | SIMD        : SSE2 AVX2
+  327.9 s | FFI cost    : 89 ns per round trip
+  327.9 s | Transfer    : 750 ns per KiB
+  327.9 s | Ticks       : 2541 (unbalanced: 0)
+  327.9 s | Anomalies   : 0 refused transitions, 5 hooks over deadline
+  327.9 s | Over deadline : begin 0, phase 1, end 4; worst hook 921.9 µs (end)
+  327.9 s | Instrument. : armed, 14627 classes seen, 7888 methods probed
+  327.9 s | Probes      : 613330 records read, 3703 lost
+  327.9 s | Native mem. : 134079 KiB used of 512 MiB
+  327.9 s | Profiler    : LIGHT, 7551 workloads tracked
+  327.9 s | Prof. cost  : 0.07 % of a core, 0.20 % of tick time
+  327.9 s | Measured    : not yet, next measurement in 0 ticks
+  327.9 s | Components  :
+  327.9 s |   C-27 Rust Runtime Core [Stable] active
+  327.9 s |   C-45 Hardware Probe [Stable] active
+  327.9 s |   C-07 Call Graph [Stable] inactive
+  327.9 s |   C-08 Workload Profiler [Stable] inactive
+  327.9 s |   C-09 Workload Database [Stable] active
+  330.9 s | §6Costliest workloads§r: 26 measured out of 7551 tracked — tick 61.2 ms
+  330.9 s |   §81.§r §bminecraft§r net.minecraft.server.network.ServerConnectionListener#m_9721_ §e5.7 %§r §8(3481.9 us, échantillon, 1.0 calls/tick, CRITICAL)
+  330.9 s |   §82.§r §bminecraft§r net.minecraft.server.ServerFunctionManager$ExecutionContext#m_179977_ §e5.4 %§r §8(3326.6 us, échantillon, 3.4 calls/tick, CRITICAL)
+  330.9 s |   §83.§r §bminecraft§r net.minecraft.world.level.BlockCollisions#computeNext §e3.7 %§r §8(2272.1 us, échantillon, 0.5 calls/tick, CRITICAL)
+  330.9 s |   §84.§r §bminecraft§r net.minecraft.world.entity.ai.behavior.AcquirePoi#m_257163_ §e3.6 %§r §8(2177.9 us, échantillon, 2.1 calls/tick, CRITICAL)
+  330.9 s |   §85.§r §btacz§r com.tacz.guns.entity.shooter.LivingEntityAim#tickSprint §e3.3 %§r §8(2035.0 us, échantillon, 287.1 calls/tick, CRITICAL)
+  330.9 s |   §86.§r §bxaerominimap§r xaero.common.minimap.MinimapProcessor#onRender §e2.6 %§r §8(1592.5 us, échantillon, 7.0 calls/tick, CRITICAL)
+  330.9 s |   §87.§r §bminecraft§r net.minecraft.world.ticks.LevelTicks#m_193216_ §e2.2 %§r §8(1332.3 us, échantillon, 40.0 calls/tick, CRITICAL)
+  330.9 s |   §88.§r §bcreate§r com.simibubi.create.content.equipment.toolbox.ToolboxHandler#entityTick §e1.4 %§r §8(833.3 us, échantillon, 288.1 calls/tick, HOT)
+  330.9 s |   §89.§r §bstarlight§r ca.spottedleaf.starlight.common.light.StarLightEngine#performLightIncrease §e1.4 %§r §8(833.3 us, échantillon, 0.0 calls/tick, HOT)
+  330.9 s |   §810.§r §bvoicechat§r de.maxhenkel.voicechat.voice.server.PingManager#checkTimeouts §e1.4 %§r §8(833.3 us, échantillon, 4.8 calls/tick, HOT)
+  330.9 s |   §811.§r §bxaeroworldmap§r xaero.map.region.texture.RegionTexture#setBiome §e1.4 %§r §8(833.3 us, échantillon, 17.4 calls/tick, HOT)
+  330.9 s |   §812.§r §bebwizardry§r com.binaris.wizardry.client.effect.ContainmentFieldRender#render §e1.4 %§r §8(833.3 us, échantillon, 7.0 calls/tick, HOT)
+  330.9 s |   §813.§r §bstarlight§r ca.spottedleaf.starlight.common.light.StarLightEngine#performLightDecrease §e1.4 %§r §8(833.3 us, échantillon, 0.0 calls/tick, HOT)
+  330.9 s |   §814.§r §bvoicechat§r de.maxhenkel.voicechat.voice.client.ClientVoicechatConnection#run §e1.4 %§r §8(833.3 us, échantillon, 0.0 calls/tick, CRITICAL)
+  330.9 s |   §815.§r §bminecraft§r net.minecraft.world.level.entity.PersistentEntitySectionManager$Callback#m_142044_ §e1.4 %§r §8(833.3 us, échantillon, 52.6 calls/tick, HOT)
+  330.9 s |   §816.§r §bembeddium§r me.jellysquid.mods.sodium.client.render.chunk.SharedQuadIndexBuffer$IndexType$2#createIndexBuffer §e1.4 %§r §8(833.3 us, échantillon, 0.0 calls/tick, HOT)
+  330.9 s |   §817.§r §bxaeroworldmap§r xaero.map.file.worldsave.WorldDataHandler#buildRegion §e1.4 %§r §8(833.3 us, échantillon, 0.0 calls/tick, HOT)
+  330.9 s |   §818.§r §bjade§r snownee.jade.impl.Tooltip$Line#render §e1.4 %§r §8(826.6 us, échantillon, 13.7 calls/tick, HOT)
+  330.9 s |   §819.§r §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules §e1.0 %§r §8(636.3 us, échantillon, 0.7 calls/tick, HOT)
+  330.9 s |   §820.§r §bxaerominimap§r xaero.common.minimap.render.MinimapRendererHelper#drawMyTexturedModalRectInternal §e1.0 %§r §8(590.4 us, échantillon, 13.7 calls/tick, HOT)
+  334.9 s | §6Work unit §e199a24fa51e9e453§r — §bminecraft§r net.minecraft.server.network.ServerConnectionListener#m_9721_
+  334.9 s | §7MEASURED
+  334.9 s |   1.0 calls/tick, p50 0.0 us, p95 0.0 us, 31.8 % of the tick, CRITICAL, source: échantillon
+  334.9 s | §7ANALYSIS
+  334.9 s |   §8Not analysed yet: no descriptor for this unit.
+  334.9 s | §7DECISION
+  334.9 s |   §8No decision: the unit is not described yet.
+  338.9 s | §6Work unit §e377c2af1637f6a6f§r — §bminecraft§r net.minecraft.server.ServerFunctionManager$ExecutionContext#m_179977_
+  338.9 s | §7MEASURED
+  338.9 s |   3.6 calls/tick, p50 0.0 us, p95 0.0 us, 29.9 % of the tick, CRITICAL, source: échantillon
+  338.9 s | §7ANALYSIS
+  338.9 s |   §8Not analysed yet: no descriptor for this unit.
+  338.9 s | §7DECISION
+  338.9 s |   §8No decision: the unit is not described yet.
+  342.9 s | §6Work unit §e7b3555efaff3b7b4§r — §bminecraft§r net.minecraft.world.level.BlockCollisions#computeNext
+  342.9 s | §7MEASURED
+  342.9 s |   0.0 calls/tick, p50 0.0 us, p95 0.0 us, 25.7 % of the tick, CRITICAL, source: échantillon
+  342.9 s | §7ANALYSIS
+  342.9 s |   §8Not analysed yet: no descriptor for this unit.
+  342.9 s | §7DECISION
+  342.9 s |   §8No decision: the unit is not described yet.
+  346.6 s | You are now afk, you will gain less difficulty with time.
+  346.9 s | RUSTFORGE-X — milestone M1 (observation)
+  346.9 s | State       : READY — native runtime active, no transformation at this milestone
+  346.9 s | Mode        : balanced
+  346.9 s | Startup     : 132 ms
+  346.9 s | Binary      : rfx_native.dll
+  346.9 s | Native ABI  : 1 (version 0.1.0)
+  346.9 s | Panics      : 0
+  346.9 s | Cores       : 8 physical / 16 logical
+  346.9 s | Memory      : 31 GiB
+  346.9 s | L3 cache    : 32768 KiB
+  346.9 s | NUMA nodes  : 1
+  346.9 s | SIMD        : SSE2 AVX2
+  346.9 s | FFI cost    : 89 ns per round trip
+  346.9 s | Transfer    : 750 ns per KiB
+  346.9 s | Ticks       : 2922 (unbalanced: 0)
+  346.9 s | Anomalies   : 0 refused transitions, 6 hooks over deadline
+  346.9 s | Over deadline : begin 0, phase 1, end 5; worst hook 921.9 µs (end)
+  346.9 s | Instrument. : armed, 14627 classes seen, 7888 methods probed
+  346.9 s | Probes      : 730675 records read, 3703 lost
+  346.9 s | Native mem. : 134079 KiB used of 512 MiB
+  346.9 s | Profiler    : LIGHT, 7551 workloads tracked
+  346.9 s | Prof. cost  : 0.06 % of a core, 0.21 % of tick time
+  346.9 s | Measured    : not yet, next measurement in 1686 ticks
+  346.9 s | Components  :
+  346.9 s |   C-27 Rust Runtime Core [Stable] active
+  346.9 s |   C-45 Hardware Probe [Stable] active
+  346.9 s |   C-07 Call Graph [Stable] inactive
+  346.9 s |   C-08 Workload Profiler [Stable] inactive
+  346.9 s |   C-09 Workload Database [Stable] active
+  349.9 s | §aTimed profiling requested for 180 s§r. Probes now measure per-call durations, and RUSTFORGE-X costs more during that time. §7It will stop early if the cost exceeds the budget§r — §e/rfx top§r will report how long it actually lasted.
+  539.9 s | §6Costliest workloads§r: 51 measured out of 7559 tracked — tick 7.8 ms
+  539.9 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e432.1 %§r §8(33605.0 us, sonde, 16.0 calls/tick, CRITICAL)
+  539.9 s |   §82.§r §bxaerominimap§r xaero.hud.render.HudRenderer#render §e53.8 %§r §8(4183.9 us, sonde, 16.0 calls/tick, CRITICAL)
+  539.9 s |   §83.§r §bxaerominimap§r xaero.hud.render.HudRenderer#renderModule §e53.8 %§r §8(4183.9 us, sonde, 16.0 calls/tick, CRITICAL)
+  539.9 s |   §84.§r §bxaerominimap§r xaero.common.minimap.MinimapProcessor#onRender §e53.8 %§r §8(4183.9 us, sonde, 16.0 calls/tick, CRITICAL)
+  539.9 s |   §85.§r §bvoicechat§r de.maxhenkel.voicechat.voice.client.ClientVoicechatConnection#run §e20.7 %§r §8(1610.8 us, échantillon, 0.0 calls/tick, CRITICAL)
+  539.9 s |   §86.§r §bjade§r snownee.jade.overlay.TooltipRenderer#draw §e13.5 %§r §8(1047.7 us, sonde, 16.0 calls/tick, CRITICAL)
+  539.9 s |   §87.§r §bminecraft§r net.minecraft.server.network.ServerConnectionListener#m_9721_ §e6.7 %§r §8(524.3 us, sonde, 1.0 calls/tick, HOT)
+  539.9 s |   §88.§r §bxaerominimap§r xaero.hud.minimap.info.render.InfoDisplayRenderer#render §e6.7 %§r §8(523.6 us, sonde, 16.0 calls/tick, HOT)
+  539.9 s |   §89.§r §bminecraft§r net.minecraft.world.level.BlockCollisions#computeNext §e5.3 %§r §8(411.1 us, échantillon, 0.0 calls/tick, HOT)
+  539.9 s |   §810.§r §bxaerominimap§r xaero.hud.minimap.element.render.MinimapElementRendererHandler#renderForRenderer §e5.0 %§r §8(392.2 us, sonde, 95.7 calls/tick, HOT)
+  539.9 s |   §811.§r §bjade§r snownee.jade.overlay.DisplayHelper#drawGradientRect §e3.8 %§r §8(294.7 us, sonde, 143.9 calls/tick, HOT)
+  539.9 s |   §812.§r §bminecraft§r net.minecraft.util.CubicSampler#m_130038_ §e3.4 %§r §8(262.1 us, sonde, 64.0 calls/tick, HOT)
+  539.9 s |   §813.§r §bjade§r snownee.jade.impl.Tooltip$Line#render §e3.4 %§r §8(261.9 us, sonde, 32.0 calls/tick, HOT)
+  539.9 s |   §814.§r §bxaerominimap§r xaero.common.minimap.render.MinimapRendererHelper#drawMyTexturedModalRectInternal §e3.4 %§r §8(261.6 us, sonde, 31.9 calls/tick, HOT)
+  539.9 s |   §815.§r §bxaerominimap§r xaero.hud.minimap.radar.state.RadarStateUpdater#update §e3.4 %§r §8(260.5 us, sonde, 1.0 calls/tick, HOT)
+  539.9 s |   §816.§r §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules §e3.2 %§r §8(246.3 us, échantillon, 0.0 calls/tick, COLD)
+  539.9 s |   §817.§r §bminecraft§r net.minecraft.util.StringDecomposer#m_14317_ §e2.5 %§r §8(196.4 us, sonde, 383.6 calls/tick, WARM)
+  539.9 s |   §818.§r §bembeddium§r me.jellysquid.mods.sodium.client.model.light.smooth.AoFaceData#initLightData §e1.8 %§r §8(136.5 us, échantillon, 0.0 calls/tick, COLD)
+  539.9 s |   §819.§r §bapotheosis§r dev.shadowsoffire.apotheosis.adventure.socket.SocketHelper#getGems §e1.7 %§r §8(136.0 us, échantillon, 0.0 calls/tick, WARM)
+  539.9 s |   §820.§r §bembeddium§r me.jellysquid.mods.sodium.client.render.viewport.Viewport#isBoxVisible §e1.7 %§r §8(135.0 us, échantillon, 0.0 calls/tick, WARM)
+  543.9 s | §6Work unit §e89cf5f9ea3ae517b§r — §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection
+  543.9 s | §7MEASURED
+  543.9 s |   11.2 calls/tick, p50 2097.2 us, p95 8388.6 us, 286.4 % of the tick, CRITICAL, source: sonde
+  543.9 s | §7ANALYSIS
+  543.9 s |   Call graph: 15 nodes, 20 resolved calls, 15 unresolved
+  543.9 s |   Reads: ModStatics, JavaStatics, Unknown (Unknown)
+  543.9 s |   Writes: ModStatics, Unknown (Unknown)
+  543.9 s |   Main thread required: Yes
+  543.9 s |   Deterministic: No, order-sensitive: Unknown
+  543.9 s |   Flags: MAIN_THREAD_REQUIRED, ORDER_SENSITIVE, UNSAFE, UNKNOWN, CLIENT_ONLY, STATEFUL, SIDE_EFFECT, WRITE, HOT (confidence 0.000)
+  543.9 s |   §eStays UNKNOWN because§r:
+  543.9 s |    - 15 calls could not be resolved
+  543.9 s |    - its reads are unknown
+  543.9 s |    - its writes are unknown
+  543.9 s |    - part of its side effects is unknown
+  543.9 s |    - its data producers are unknown
+  543.9 s |    - the units whose relative order it observes are unknown
+  543.9 s |    - the external locks it takes are unknown
+  543.9 s | §7DECISION
+  543.9 s |   Strategy: §eJAVA_ONLY§r (TL0), mode Balanced, expected gain 0.0 µs/tick
+  543.9 s |   Risk: correctness 1.000, stability 0.800, compatibility 0.000, data 1.000; blast WORLD (TL2 max); rules R1, R2, R3, R4, R5, R6
+  543.9 s |   Compatibility: ALLOW (Default)
+  543.9 s |   Reasons (C-43):
+  543.9 s |    - unprotected shared state: JAVA_BATCH
+  543.9 s |    - insufficient confidence: JAVA_BATCH
+  543.9 s |    - level beyond the current milestone: JAVA_PARALLEL, RUST_OFFLOAD, RUST_BATCH, RUST_PARALLEL
+  543.9 s |    - level beyond what the mode allows: RUST_TRANSFORMED, RUST_NATIVE
+  543.9 s |    - risk: unit flagged unknown: R1
+  543.9 s |    - risk: side effects partly unknown: R2
+  543.9 s |    - risk: determinism not proven: R3
+  543.9 s |    - risk: the server thread is not ruled out: R4
+  543.9 s |    - risk: writes blocks or entities: R5
+  543.9 s |    - risk: truncated graph or unresolved call: R6
+  543.9 s |    · chosen: no strategy above the threshold, the Java code stays as is, JAVA_ONLY: 0.0 µs per tick
+  543.9 s |   §8Computed and explained, not applied (milestone M3).
+  547.9 s | §6Work unit §e050a7d05540b847f§r — §bxaerominimap§r xaero.hud.render.HudRenderer#render
+  547.9 s | §7MEASURED
+  547.9 s |   12.4 calls/tick, p50 262.1 us, p95 524.3 us, 34.1 % of the tick, CRITICAL, source: sonde
+  547.9 s | §7ANALYSIS
+  547.9 s |   Call graph: 16 nodes, 16 resolved calls, 58 unresolved
+  547.9 s |   Reads: EntityState, ModStatics, Unknown (Unknown)
+  547.9 s |   Writes: Unknown (Unknown)
+  547.9 s |   Main thread required: Yes
+  547.9 s |   Deterministic: Unknown, order-sensitive: Unknown
+  547.9 s |   Flags: MAIN_THREAD_REQUIRED, ORDER_SENSITIVE, UNSAFE, UNKNOWN, CLIENT_ONLY, STATEFUL, SIDE_EFFECT, WRITE, HOT (confidence 0.000)
+  547.9 s |   §eStays UNKNOWN because§r:
+  547.9 s |    - 58 calls could not be resolved
+  547.9 s |    - its reads are unknown
+  547.9 s |    - its writes are unknown
+  547.9 s |    - part of its side effects is unknown
+  547.9 s |    - its data producers are unknown
+  547.9 s |    - it may be a callback that a dispatcher decides to call
+  547.9 s |    - the external locks it takes are unknown
+  547.9 s |    - its determinism is unknown
+  547.9 s | §7DECISION
+  547.9 s |   Strategy: §eJAVA_ONLY§r (TL0), mode Balanced, expected gain 0.0 µs/tick
+  547.9 s |   Risk: correctness 1.000, stability 0.800, compatibility 0.000, data 1.000; blast WORLD (TL2 max); rules R1, R2, R3, R4, R5, R6
+  547.9 s |   Compatibility: ALLOW (Default)
+  547.9 s |   Reasons (C-43):
+  547.9 s |    - unprotected shared state: JAVA_BATCH
+  547.9 s |    - insufficient confidence: JAVA_BATCH
+  547.9 s |    - level beyond the current milestone: JAVA_PARALLEL, RUST_OFFLOAD, RUST_BATCH, RUST_PARALLEL
+  547.9 s |    - level beyond what the mode allows: RUST_TRANSFORMED, RUST_NATIVE
+  547.9 s |    - risk: unit flagged unknown: R1
+  547.9 s |    - risk: side effects partly unknown: R2
+  547.9 s |    - risk: determinism not proven: R3
+  547.9 s |    - risk: the server thread is not ruled out: R4
+  547.9 s |    - risk: writes blocks or entities: R5
+  547.9 s |    - risk: truncated graph or unresolved call: R6
+  547.9 s |    · chosen: no strategy above the threshold, the Java code stays as is, JAVA_ONLY: 0.0 µs per tick
+  547.9 s |   §8Computed and explained, not applied (milestone M3).
+  551.9 s | §6Work unit §e7de345184d4d3f44§r — §bxaerominimap§r xaero.hud.render.HudRenderer#renderModule
+  551.9 s | §7MEASURED
+  551.9 s |   12.8 calls/tick, p50 262.1 us, p95 524.3 us, 36.1 % of the tick, CRITICAL, source: sonde
+  551.9 s | §7ANALYSIS
+  551.9 s |   Call graph: 10 nodes, 10 resolved calls, 24 unresolved
+  551.9 s |   Reads: EntityState, ModStatics, Unknown (Unknown)
+  551.9 s |   Writes: Unknown (Unknown)
+  551.9 s |   Main thread required: Yes
+  551.9 s |   Deterministic: Unknown, order-sensitive: Unknown
+  551.9 s |   Flags: MAIN_THREAD_REQUIRED, ORDER_SENSITIVE, UNSAFE, UNKNOWN, CLIENT_ONLY, STATEFUL, SIDE_EFFECT, WRITE, HOT (confidence 0.000)
+  551.9 s |   §eStays UNKNOWN because§r:
+  551.9 s |    - 24 calls could not be resolved
+  551.9 s |    - its reads are unknown
+  551.9 s |    - its writes are unknown
+  551.9 s |    - part of its side effects is unknown
+  551.9 s |    - its data producers are unknown
+  551.9 s |    - it may be a callback that a dispatcher decides to call
+  551.9 s |    - the external locks it takes are unknown
+  551.9 s |    - its determinism is unknown
+  551.9 s | §7DECISION
+  551.9 s |   Strategy: §eJAVA_ONLY§r (TL0), mode Balanced, expected gain 0.0 µs/tick
+  551.9 s |   Risk: correctness 1.000, stability 0.800, compatibility 0.000, data 1.000; blast WORLD (TL2 max); rules R1, R2, R3, R4, R5, R6
+  551.9 s |   Compatibility: ALLOW (Default)
+  551.9 s |   Reasons (C-43):
+  551.9 s |    - unprotected shared state: JAVA_BATCH
+  551.9 s |    - insufficient confidence: JAVA_BATCH
+  551.9 s |    - level beyond the current milestone: JAVA_PARALLEL, RUST_OFFLOAD, RUST_BATCH, RUST_PARALLEL
+  551.9 s |    - level beyond what the mode allows: RUST_TRANSFORMED, RUST_NATIVE
+  551.9 s |    - risk: unit flagged unknown: R1
+  551.9 s |    - risk: side effects partly unknown: R2
+  551.9 s |    - risk: determinism not proven: R3
+  551.9 s |    - risk: the server thread is not ruled out: R4
+  551.9 s |    - risk: writes blocks or entities: R5
+  551.9 s |    - risk: truncated graph or unresolved call: R6
+  551.9 s |    · chosen: no strategy above the threshold, the Java code stays as is, JAVA_ONLY: 0.0 µs per tick
+  551.9 s |   §8Computed and explained, not applied (milestone M3).
+  556.0 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796409742855.json
+  560.9 s | RUSTFORGE-X — milestone M1 (observation)
+  560.9 s | State       : READY — native runtime active, no transformation at this milestone
+  560.9 s | Mode        : balanced
+  560.9 s | Startup     : 132 ms
+  560.9 s | Binary      : rfx_native.dll
+  560.9 s | Native ABI  : 1 (version 0.1.0)
+  560.9 s | Panics      : 0
+  560.9 s | Cores       : 8 physical / 16 logical
+  560.9 s | Memory      : 31 GiB
+  560.9 s | L3 cache    : 32768 KiB
+  560.9 s | NUMA nodes  : 1
+  560.9 s | SIMD        : SSE2 AVX2
+  560.9 s | FFI cost    : 89 ns per round trip
+  560.9 s | Transfer    : 750 ns per KiB
+  560.9 s | Ticks       : 7202 (unbalanced: 0)
+  560.9 s | Anomalies   : 0 refused transitions, 9 hooks over deadline
+  560.9 s | Over deadline : begin 1, phase 1, end 7; worst hook 980.5 µs (end)
+  560.9 s | Instrument. : armed, 14639 classes seen, 7896 methods probed
+  560.9 s | Probes      : 4156627 records read, 113439 lost
+  560.9 s | Native mem. : 189472 KiB used of 512 MiB
+  560.9 s | Profiler    : LIGHT, 7559 workloads tracked
+  560.9 s | Prof. cost  : 0.05 % of a core, 0.27 % of tick time
+  560.9 s | Measured    : not yet, next measurement in 0 ticks
+  560.9 s | Components  :
+  560.9 s |   C-27 Rust Runtime Core [Stable] active
+  560.9 s |   C-45 Hardware Probe [Stable] active
+  560.9 s |   C-07 Call Graph [Stable] active
+  560.9 s |   C-08 Workload Profiler [Stable] active
+  560.9 s |   C-09 Workload Database [Stable] active
+  563.9 s | Teleported JLSkyzer to -491.852468, 200.000000, -282.998684
+  570.0 s | Teleported JLSkyzer to -443.852468, 200.000000, -250.998684
+  576.0 s | Teleported JLSkyzer to -395.852468, 200.000000, -282.998684
+  582.0 s | Teleported JLSkyzer to -347.852468, 200.000000, -250.998684
+  588.0 s | Teleported JLSkyzer to -299.852468, 200.000000, -282.998684
+  594.0 s | Teleported JLSkyzer to -251.852468, 200.000000, -250.998684
+  600.0 s | Teleported JLSkyzer to -203.852468, 200.000000, -282.998684
+  606.0 s | Teleported JLSkyzer to -155.852468, 200.000000, -250.998684
+  612.0 s | Teleported JLSkyzer to -107.852468, 200.000000, -282.998684
+  618.0 s | Teleported JLSkyzer to -59.852468, 200.000000, -250.998684
+  624.0 s | Teleported JLSkyzer to -11.852468, 200.000000, -282.998684
+  630.0 s | Teleported JLSkyzer to 36.147532, 200.000000, -250.998684
+  636.0 s | Teleported JLSkyzer to 84.147532, 200.000000, -282.998684
+  642.0 s | Teleported JLSkyzer to 132.147532, 200.000000, -250.998684
+  648.0 s | Teleported JLSkyzer to 180.147532, 200.000000, -282.998684
+  654.0 s | Teleported JLSkyzer to 228.147532, 200.000000, -250.998684
+  660.0 s | Teleported JLSkyzer to 276.147532, 200.000000, -282.998684
+  666.0 s | Teleported JLSkyzer to 324.147532, 200.000000, -250.998684
+  672.0 s | Teleported JLSkyzer to 372.147532, 200.000000, -282.998684
+  678.0 s | Teleported JLSkyzer to 420.147532, 200.000000, -250.998684
+  684.0 s | Teleported JLSkyzer to 468.147532, 200.000000, -282.998684
+  690.0 s | Teleported JLSkyzer to 516.147532, 200.000000, -250.998684
+  696.0 s | Teleported JLSkyzer to 564.147532, 200.000000, -282.998684
+  702.0 s | Teleported JLSkyzer to 612.147532, 200.000000, -250.998684
+  708.0 s | Teleported JLSkyzer to 660.147532, 200.000000, -282.998684
+  714.0 s | Teleported JLSkyzer to 708.147532, 200.000000, -250.998684
+  720.0 s | Teleported JLSkyzer to 756.147532, 200.000000, -282.998684
+  726.0 s | Teleported JLSkyzer to 804.147532, 200.000000, -250.998684
+  732.1 s | Teleported JLSkyzer to 852.147532, 200.000000, -282.998684
+  738.1 s | Teleported JLSkyzer to 900.147532, 200.000000, -250.998684
+  744.1 s | §6Costliest workloads§r: 66 measured out of 7581 tracked — tick 10.8 ms
+  744.1 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e398.4 %§r §8(42946.7 us, sonde, 20.5 calls/tick, CRITICAL)
+  744.1 s |   §82.§r §bzfastnoise§r org.codeberg.zenxarch.fastnoise.noise.FastWorldgen#populateNoise §e77.4 %§r §8(8340.6 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §83.§r §bxaerominimap§r xaero.hud.render.HudRenderer#render §e50.2 %§r §8(5409.3 us, sonde, 20.6 calls/tick, CRITICAL)
+  744.1 s |   §84.§r §bxaerominimap§r xaero.hud.render.HudRenderer#renderModule §e50.2 %§r §8(5409.3 us, sonde, 20.6 calls/tick, CRITICAL)
+  744.1 s |   §85.§r §bxaerominimap§r xaero.common.minimap.MinimapProcessor#onRender §e50.2 %§r §8(5409.3 us, sonde, 20.6 calls/tick, CRITICAL)
+  744.1 s |   §86.§r §bminecraft§r net.minecraft.world.level.levelgen.DensityFunctions$Ap2#m_207386_ §e34.3 %§r §8(3693.3 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §87.§r §bminecraft§r net.minecraft.world.level.levelgen.Aquifer$NoiseBasedAquifer#m_207104_ §e19.8 %§r §8(2132.7 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §88.§r §bftbchunks§r dev.ftb.mods.ftbchunks.client.map.RenderMapImageTask#runMapTask §e18.2 %§r §8(1956.4 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §89.§r §bvoicechat§r de.maxhenkel.voicechat.voice.client.ClientVoicechatConnection#run §e14.6 %§r §8(1572.5 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §810.§r §bminecraft§r net.minecraft.world.level.levelgen.DensityFunctions$Ap2#m_207362_ §e8.7 %§r §8(941.7 us, échantillon, 0.0 calls/tick, HOT)
+  744.1 s |   §811.§r §bzeta§r org.violetmoon.zeta.world.generator.multichunk.ClusterShape#isInside §e6.9 %§r §8(744.1 us, échantillon, 0.0 calls/tick, HOT)
+  744.1 s |   §812.§r §bminecraft§r net.minecraft.world.level.levelgen.synth.PerlinNoise#m_75417_ §e6.4 %§r §8(692.4 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §813.§r §bxaerominimap§r xaero.hud.minimap.info.render.InfoDisplayRenderer#render §e6.3 %§r §8(676.2 us, sonde, 20.6 calls/tick, HOT)
+  744.1 s |   §814.§r §bxaerominimap§r xaero.common.minimap.render.MinimapRendererHelper#prepareMyTexturedModalRect §e5.1 %§r §8(548.6 us, échantillon, 330.2 calls/tick, HOT)
+  744.1 s |   §815.§r §bminecraft§r net.minecraft.server.network.ServerConnectionListener#m_9721_ §e4.9 %§r §8(524.3 us, sonde, 1.0 calls/tick, HOT)
+  744.1 s |   §816.§r §bae2§r appeng.worldgen.meteorite.MeteoritePlacer#placeCraterLake §e4.8 %§r §8(520.4 us, échantillon, 0.0 calls/tick, HOT)
+  744.1 s |   §817.§r §bxaerominimap§r xaero.hud.minimap.element.render.MinimapElementRendererHandler#renderForRenderer §e4.7 %§r §8(507.1 us, sonde, 123.8 calls/tick, HOT)
+  744.1 s |   §818.§r §bvoltaic§r voltaic.api.radiation.RadiationManager#tick §e4.5 %§r §8(483.3 us, échantillon, 20.0 calls/tick, HOT)
+  744.1 s |   §819.§r §bftbchunks§r dev.ftb.mods.ftbchunks.client.map.MapRegionData#writeData §e4.3 %§r §8(467.7 us, échantillon, 0.0 calls/tick, CRITICAL)
+  744.1 s |   §820.§r §bxaerominimap§r xaero.common.minimap.render.MinimapRendererHelper#drawMyColoredRect §e3.5 %§r §8(381.5 us, échantillon, 0.0 calls/tick, HOT)
+  748.1 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796409934970.json
+  753.1 s | RUSTFORGE-X — milestone M1 (observation)
+  753.1 s | State       : READY — native runtime active, no transformation at this milestone
+  753.1 s | Mode        : balanced
+  753.1 s | Startup     : 132 ms
+  753.1 s | Binary      : rfx_native.dll
+  753.1 s | Native ABI  : 1 (version 0.1.0)
+  753.1 s | Panics      : 0
+  753.1 s | Cores       : 8 physical / 16 logical
+  753.1 s | Memory      : 31 GiB
+  753.1 s | L3 cache    : 32768 KiB
+  753.1 s | NUMA nodes  : 1
+  753.1 s | SIMD        : SSE2 AVX2
+  753.1 s | FFI cost    : 89 ns per round trip
+  753.1 s | Transfer    : 750 ns per KiB
+  753.1 s | Ticks       : 11045 (unbalanced: 0)
+  753.1 s | Anomalies   : 0 refused transitions, 12 hooks over deadline
+  753.1 s | Over deadline : begin 1, phase 1, end 10; worst hook 980.5 µs (end)
+  753.1 s | Instrument. : armed, 14766 classes seen, 7920 methods probed
+  753.1 s | Probes      : 5086648 records read, 113439 lost
+  753.1 s | Native mem. : 203725 KiB used of 512 MiB
+  753.1 s | Profiler    : LIGHT, 7582 workloads tracked
+  753.1 s | Prof. cost  : 0.05 % of a core, 0.34 % of tick time
+  753.1 s | Measured    : not yet, next measurement in 1243 ticks
+  753.1 s | Components  :
+  753.1 s |   C-27 Rust Runtime Core [Stable] active
+  753.1 s |   C-45 Hardware Probe [Stable] active
+  753.1 s |   C-07 Call Graph [Stable] active
+  753.1 s |   C-08 Workload Profiler [Stable] active
+  753.1 s |   C-09 Workload Database [Stable] active

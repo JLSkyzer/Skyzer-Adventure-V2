@@ -1,0 +1,95 @@
+# Configuration de RUSTFORGE-X
+# Cahier des charges, PARTIE 28. Toute valeur hors plage est rejetee,
+# signalee dans les journaux et remplacee par le defaut.
+# Surcharge possible au lancement : -Drustforgex.<section>.<cle>=<valeur>
+
+schema = 1
+
+[general]
+# false = RUSTFORGE-X ne fait rien du tout
+# valeurs : true | false  (redemarrage requis)
+enabled = true
+# Profil de risque et d'agressivité des décisions
+# valeurs : safe | balanced | performance | experimental | debug
+mode = "balanced"
+# Activer le runtime sur le client
+# valeurs : true | false  (redemarrage requis)
+side_client = true
+# Activer le runtime sur le serveur dédié
+# valeurs : true | false  (redemarrage requis)
+side_server = true
+
+[memory]
+# Plafond de mémoire native, en mébioctets
+# valeurs : 16 .. 16384  (redemarrage requis)
+max_native_mb = 512
+
+[telemetry]
+# Télémétrie de tick : chronométrage des accroches et journal de tick. Aucune donnée ne quitte la machine
+# valeurs : true | false  (redemarrage requis)
+enabled = true
+
+[runtime]
+# Panics tolérées pour un sous-système avant sa désactivation
+# valeurs : 1 .. 100
+panic_threshold = 3
+
+[profiler]
+# Unités de travail suivies simultanément ; au-delà, la plus froide est évincée
+# valeurs : 1000 .. 200000  (redemarrage requis)
+max_workloads = 20000
+# Part d'un cœur accordée au profilage, en pourcent ; au-delà, la profondeur de sondage descend
+# valeurs : 1 .. 50  (redemarrage requis)
+cpu_budget_pct = 2
+# Ticks entre deux mises en pause de mesure du coût (PARTIE 12.4)
+# valeurs : 20 .. 6000  (redemarrage requis)
+baseline_period_ticks = 2048
+# Durée d'une pause de mesure, en ticks. Fixe aussi la taille des deux fenêtres comparées : trop courte, la mesure ne distingue pas le coût du bruit
+# valeurs : 5 .. 512  (redemarrage requis)
+baseline_pause_ticks = 512
+# Cycles agrégés avant qu'une mesure de coût soit rendue. Une mesure coûte cycles × (période + pause) ticks
+# valeurs : 3 .. 64  (redemarrage requis)
+baseline_cycles = 30
+
+[cache]
+# Base des unités de travail (cache/workload.db) : relue au lancement, écrite hors tick toutes les cinq minutes et à l'arrêt. false = ni lue ni écrite
+# valeurs : true | false  (redemarrage requis)
+enabled = true
+# Mémoire de la base des unités de travail, en mébioctets, comptée aussi dans memory.max_native_mb ; au-delà, les plus froides sont évincées
+# valeurs : 8 .. 4096  (redemarrage requis)
+max_memory_mb = 128
+
+[analysis]
+# Graphe d'appel des unités les plus coûteuses (C-07), construit hors du tick à partir du bytecode des archives. false = aucun graphe
+# valeurs : true | false  (redemarrage requis)
+enabled = true
+# Part d'un cœur accordée à l'analyse, en pourcent : le fil d'analyse s'efface le reste du temps
+# valeurs : 1 .. 50  (redemarrage requis)
+cpu_budget_pct = 5
+# Profondeur d'exploration d'un graphe d'appel ; au-delà, il est marqué tronqué
+# valeurs : 1 .. 64  (redemarrage requis)
+max_call_depth = 12
+# Méthodes au plus par graphe d'appel ; au-delà, il est marqué tronqué
+# valeurs : 100 .. 20000  (redemarrage requis)
+max_nodes_per_workload = 2000
+
+[diagnostics]
+# Consigner chaque incident dans crash/rfx-crash-<ts>.json : accroche désactivée, panic native. Fichier local, chemins anonymisés
+# valeurs : true | false  (redemarrage requis)
+report_on_incident = true
+
+[instrumentation]
+# Armer le sondage dès la construction du mod plutôt qu'au setup commun. Multiplie par cinq la surface observée — et par cinq le coût, mesuré à 105 ns par sonde armée et par tick (ADR-026). Hors budget par défaut
+# valeurs : true | false  (redemarrage requis)
+early_arm = false
+
+[overrides]
+# Mods ou méthodes que RF-X laisse en Java tel quel (TL0)
+# valeurs : ["modid", "modid:paquet.Classe#methode"]  (redemarrage requis)
+force_java = []
+# Mods ou méthodes que RF-X ne transforme jamais ; leur observation n'est pas encore coupée
+# valeurs : ["modid", "modid:paquet.Classe#methode"]  (redemarrage requis)
+disable = []
+# Mods ou méthodes jamais parallélisés (TL2 au plus)
+# valeurs : ["modid", "modid:paquet.Classe#methode"]  (redemarrage requis)
+force_serial = []

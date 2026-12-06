@@ -1,7 +1,19 @@
-#Accepted item IDs for NVG helmets (format: modid:item_name)
-nvg_helmets = ["warborn:nato_sqad_leader_helmet", "warborn:nato_ukr_helmet", "warborn:nato_sqad_leader_helmet_woodland", "warborn:nato_ukr_helmet_woodland", "warborn:beta7_nvg_helmet", "warborn:beta7_nvg_helmet_slate", "warborn:beta7_nvg_helmet_ash"]
-#Enable faceplate overlay cutout for helmets with the faceplate tag
-enable_faceplate_overlay = false
-#Effects that are removed while Cure is active
+#Effects removed every tick while Cure is active.
 cure_canceled_effects = ["minecraft:poison", "minecraft:wither"]
+#Helmets from any mod that can mount goggles and a battery, as modid:item.
+#Pack helmets opt in with a goggles block and anything tagged fracturepoint:can_have_goggles
+#also works; this list is added on top. Goggles are not drawn on these helmets.
+goggle_helmets = []
+#Plates also stop damage that has no attacker, such as falls and explosions without a source.
+#Off keeps plates to hits from an entity or projectile, which is what they are rated against.
+plates_from_all_damage = false
+#How much slower each kg of intact plates makes the wearer, as a fraction of their speed.
+#0.02 is 2% per kg: a 3.7 kg steel plate front and back costs about 15%.
+#Materials that set speed_modifier use that instead.
+#Range: 0.0 ~ 0.25
+plate_speed_per_kg = 0.02
+#Seconds of protection a gas mask filter gives when it sets none itself. A filter only
+#drains during the seconds it is actually stopping something.
+#Range: 1 ~ 100000
+filter_capacity = 300
 

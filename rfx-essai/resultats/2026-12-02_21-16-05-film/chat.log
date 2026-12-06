@@ -1,0 +1,52 @@
+  107.2 s | [Mekanism] Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.
+  145.8 s | Power Grid has detected outdated server configuration files, consider resetting your configs if issues occur.
+  145.8 s | [Reset now] [Disable this message]
+  145.8 s | Welcome to MaoPhone! Current Version: 1.7.367, Mod Author: DrIceTea
+  149.8 s | 
+  149.8 s | Stellarity has successfully loaded!
+  149.8 s | 
+  149.8 s | Made by kohara
+  149.8 s | Originally made by Hex
+  149.8 s | 
+  149.8 s | https://ko-fi.com/kohara
+  149.8 s | https://discord.gg/J6guYAySN8
+  149.8 s | 
+  170.9 s | Set own game mode to Spectator Mode
+  170.9 s | Teleported JLSkyzer to -539.852468, 200.000000, -250.998684
+  175.7 s | Gamerule sendCommandFeedback is now set to: true
+  204.1 s | RUSTFORGE-X — milestone M1 (observation)
+  204.1 s | State       : READY — native runtime active, no transformation at this milestone
+  204.1 s | Mode        : balanced
+  204.1 s | Startup     : 57 ms
+  204.1 s | Binary      : rfx_native.dll
+  204.1 s | Native ABI  : 1 (version 0.1.0)
+  204.1 s | Panics      : 0
+  204.1 s | Cores       : 8 physical / 16 logical
+  204.1 s | Memory      : 31 GiB
+  204.1 s | L3 cache    : 32768 KiB
+  204.1 s | NUMA nodes  : 1
+  204.1 s | SIMD        : SSE2 AVX2
+  204.1 s | FFI cost    : 40 ns per round trip
+  204.1 s | Transfer    : 715 ns per KiB
+  204.1 s | Ticks       : 1046 (unbalanced: 0)
+  204.1 s | Anomalies   : 0 refused transitions, 2 hooks over deadline
+  204.1 s | Over deadline : begin 0, phase 0, end 2; worst hook 815.2 µs (end)
+  204.1 s | Instrument. : armed, 6232 classes seen, 2429 methods probed
+  204.1 s | Probes      : 29067 records read, 0 lost
+  204.1 s | Native mem. : 133567 KiB used of 512 MiB
+  204.1 s | Profiler    : LIGHT, 2256 workloads tracked
+  204.1 s | Prof. cost  : 0.01 % of a core, 0.03 % of tick time
+  204.1 s | Measured    : not yet, next measurement in 1002 ticks
+  204.1 s | Components  :
+  204.1 s |   C-27 Rust Runtime Core [Stable] active
+  204.1 s |   C-45 Hardware Probe [Stable] active
+  204.1 s |   C-07 Call Graph [Stable] inactive
+  204.1 s |   C-08 Workload Profiler [Stable] inactive
+  204.1 s |   C-09 Workload Database [Stable] active
+  208.1 s | Teleported JLSkyzer to -561.900000, 215.000000, -317.000000
+  224.2 s | Teleported JLSkyzer to -603.900000, 216.000000, -247.000000
+  240.2 s | Teleported JLSkyzer to -539.900000, 214.000000, -189.000000
+  252.2 s | Teleported JLSkyzer to -479.900000, 222.000000, -189.000000
+  266.2 s | §6Costliest workloads§r: 2 measured out of 2256 tracked — tick 31.5 ms
+  266.2 s |   §81.§r §bmtr§r org.mtr.core.operation.DataRequest#getData §e2.6 %§r §8(833.3 us, échantillon, 0.0 calls/tick, COLD)
+  266.2 s |   §82.§r §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules §e1.4 %§r §8(450.8 us, échantillon, 0.0 calls/tick, COLD)

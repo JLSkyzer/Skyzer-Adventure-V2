@@ -1,4 +1,7 @@
 {
+  "framedblocks": {
+    "framed_item_frame": true
+  },
   "minecraft": {
     "item_storage.show_name_amount": 5,
     "furnace": true,
@@ -61,6 +64,9 @@
     "goggles.detailed": false,
     "placard": true
   },
+  "mekajadeupgrade": {
+    "upgrades": true
+  },
   "immersiveengineering": {
     "multiblock_icon": true
   },
@@ -71,6 +77,17 @@
     "coordinates": false,
     "registry_name": "OFF",
     "mod_name": true
+  },
+  "apotheosis": {
+    "adventure": true,
+    "ench": true,
+    "spawner": true
+  },
+  "fossil": {
+    "feeder_status": true
+  },
+  "balm": {
+    "jade": true
   },
   "ae2": {
     "part_icon": true,
@@ -84,18 +101,23 @@
     "crafting_monitor": true,
     "part_name": true
   },
+  "modularrouters": {
+    "router": true
+  },
+  "jadeaddons": {
+    "equipment_requirement": ""
+  },
   "hammerlib": {
     "root": true
+  },
+  "jadeaddons.lootr": {
+    "info": true
   },
   "car": {
     "car": true,
     "generator": true,
     "tank": true,
     "fluid_extractor": true
-  },
-  "vsch": {
-    "gyro_component_config": true,
-    "thruster_component_config": true
   },
   "mekanism": {
     "infuse_type": true,
@@ -107,66 +129,20 @@
     "energy": true,
     "tooltip_renderer": true
   },
-  "waystones": {
-    "waystone": true
-  },
-  "camera": {
-    "image_frame": true
-  },
-  "securitycraft": {
-    "showowner": true,
-    "showmodules": true,
-    "info": true,
-    "showcustomname": true
-  },
-  "framedblocks": {
-    "framed_item_frame": true
-  },
-  "mekajadeupgrade": {
-    "upgrades": true
-  },
-  "apotheosis": {
-    "adventure": true,
-    "ench": true,
-    "spawner": true
-  },
-  "fossil": {
-    "feeder_status": true
-  },
-  "balm": {
-    "jade": true
-  },
-  "integrateddynamicscompat": {
-    "proxy": true,
-    "mechanical_squeezer": true,
-    "mechanical_drying_basin": true,
-    "drying_basin": true,
-    "part": true,
-    "squeezer": true
-  },
-  "jade_vs": {
-    "block_velocity.display_mode": "SPEED_ONLY",
-    "ship_angular_velocity.degrees_mode": true,
-    "ship_mass": true,
-    "ship_angular_velocity.display_mode": "SPEED_ONLY",
-    "ship_angular_velocity": true,
-    "block_velocity": true,
-    "block_mass": true
-  },
-  "modularrouters": {
-    "router": true
-  },
-  "jadeaddons": {
-    "equipment_requirement": ""
-  },
-  "jadeaddons.lootr": {
-    "info": true
+  "appliedtacz": {
+    "assembler_status": true
   },
   "mysticalagradditions": {
     "infused_farmland": true
   },
   "supplementaries": {
     "hat_stand": true
+  },
+  "waystones": {
+    "waystone": true
+  },
+  "camera": {
+    "image_frame": true
   },
   "corpse": {
     "corpse": true
@@ -175,5 +151,11 @@
     "infused_farmland": true,
     "crop": true,
     "inferium_crop": true
+  },
+  "securitycraft": {
+    "showowner": true,
+    "showmodules": true,
+    "info": true,
+    "showcustomname": true
   }
 }

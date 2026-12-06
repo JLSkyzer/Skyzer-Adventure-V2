@@ -18,4 +18,7 @@ callCd = 10
 #The maximum duration (sec) of player call-waiting time. Call-waiting refers to the state where a phone call is dialed and then waiting to be answered.
 #Range: 10 ~ 3600
 callWaitingMaxDuration = 30
+#Spread range of player's phone ring sound effects (in meters or blocks).
+#Range: 16 ~ 160
+ringSoundVolume = 24
 

@@ -54,3 +54,14 @@
 		#Range: 0.0 ~ 1000.0
 		attackDamageMultiplier = 1.0
 
+[ignathos_stats]
+
+	#Settings for the Ignathos.
+	[ignathos_stats.general]
+		#Maximum health multiplier for the Ignathos. (eg. 2 to double it, 0.5 to halve it)
+		#Range: 0.0 ~ 1000.0
+		maxHealthMultiplier = 1.0
+		#Attack damage multiplier for the Ignathos. (eg. 2 to double it, 0.5 to halve it)
+		#Range: 0.0 ~ 1000.0
+		attackDamageMultiplier = 1.0
+

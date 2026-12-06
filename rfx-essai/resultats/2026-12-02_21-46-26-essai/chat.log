@@ -1,0 +1,138 @@
+  128.3 s | [Mekanism] Broken tags in Mekanism recipes detected, please check server logs for details. You will be missing some recipes and machines may not accept expected inputs.
+  164.8 s | Power Grid has detected outdated server configuration files, consider resetting your configs if issues occur.
+  164.8 s | [Reset now] [Disable this message]
+  164.8 s | Welcome to MaoPhone! Current Version: 1.7.367, Mod Author: DrIceTea
+  168.7 s | 
+  168.7 s | Stellarity has successfully loaded!
+  168.7 s | 
+  168.7 s | Made by kohara
+  168.7 s | Originally made by Hex
+  168.7 s | 
+  168.7 s | https://ko-fi.com/kohara
+  168.7 s | https://discord.gg/J6guYAySN8
+  168.7 s | 
+  189.9 s | RUSTFORGE-X — milestone M1 (observation)
+  189.9 s | State       : READY — native runtime active, no transformation at this milestone
+  189.9 s | Mode        : balanced
+  189.9 s | Startup     : 85 ms
+  189.9 s | Binary      : rfx_native.dll
+  189.9 s | Native ABI  : 1 (version 0.1.0)
+  189.9 s | Panics      : 0
+  189.9 s | Cores       : 8 physical / 16 logical
+  189.9 s | Memory      : 31 GiB
+  189.9 s | L3 cache    : 32768 KiB
+  189.9 s | NUMA nodes  : 1
+  189.9 s | SIMD        : SSE2 AVX2
+  189.9 s | FFI cost    : 52 ns per round trip
+  189.9 s | Transfer    : 730 ns per KiB
+  189.9 s | Ticks       : 421 (unbalanced: 0)
+  189.9 s | Anomalies   : 0 refused transitions, 6 hooks over deadline
+  189.9 s | Over deadline : begin 0, phase 0, end 6; worst hook 1164.9 µs (end)
+  189.9 s | Instrument. : armed, 6217 classes seen, 2427 methods probed
+  189.9 s | Probes      : 9164 records read, 0 lost
+  189.9 s | Native mem. : 133567 KiB used of 512 MiB
+  189.9 s | Profiler    : LIGHT, 2254 workloads tracked
+  189.9 s | Prof. cost  : 0.02 % of a core, 0.03 % of tick time
+  189.9 s | Measured    : not yet, next measurement in 1627 ticks
+  189.9 s | Components  :
+  189.9 s |   C-27 Rust Runtime Core [Stable] active
+  189.9 s |   C-45 Hardware Probe [Stable] active
+  189.9 s |   C-07 Call Graph [Stable] inactive
+  189.9 s |   C-08 Workload Profiler [Stable] inactive
+  189.9 s |   C-09 Workload Database [Stable] active
+  192.9 s | Set own game mode to Spectator Mode
+  192.9 s | Teleported JLSkyzer to -539.852468, 200.000000, -250.998684
+  198.2 s | Gamerule sendCommandFeedback is now set to: true
+  319.3 s | You are now afk, you will gain less difficulty with time.
+ 1106.6 s | §6Costliest workloads§r: 2 measured out of 2256 tracked — tick 12.7 ms
+ 1106.6 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e10.3 %§r §8(1313.8 us, échantillon, 7.7 calls/tick, CRITICAL)
+ 1106.6 s |   §82.§r §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules §e4.1 %§r §8(523.9 us, échantillon, 0.0 calls/tick, HOT)
+ 1110.6 s | §6Work unit §e89cf5f9ea3ae517b§r — §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection
+ 1110.6 s | §7MEASURED
+ 1110.6 s |   5.0 calls/tick, p50 0.0 us, p95 0.0 us, 9.9 % of the tick, CRITICAL, source: échantillon
+ 1110.6 s | §7ANALYSIS
+ 1110.6 s |   §8Not analysed yet: no descriptor for this unit.
+ 1110.6 s | §7DECISION
+ 1110.6 s |   §8No decision: the unit is not described yet.
+ 1114.6 s | §6Work unit §e30f0572656cdaf28§r — §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules
+ 1114.6 s | §7MEASURED
+ 1114.6 s |   0.0 calls/tick, p50 0.0 us, p95 0.0 us, 4.1 % of the tick, HOT, source: échantillon
+ 1114.6 s | §7ANALYSIS
+ 1114.6 s |   §8Not analysed yet: no descriptor for this unit.
+ 1114.6 s | §7DECISION
+ 1114.6 s |   §8No decision: the unit is not described yet.
+ 1118.6 s | §aTimed profiling requested for 60 s§r. Probes now measure per-call durations, and RUSTFORGE-X costs more during that time. §7It will stop early if the cost exceeds the budget§r — §e/rfx top§r will report how long it actually lasted.
+ 1188.7 s | §6Costliest workloads§r: 7 measured out of 2256 tracked — tick 12.6 ms
+ 1188.7 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e334.8 %§r §8(42127.3 us, sonde, 5.0 calls/tick, CRITICAL)
+ 1188.7 s |   §82.§r §bxaeroworldmap§r xaero.map.region.LeveledRegionManager#get §e2.0 %§r §8(250.4 us, échantillon, 0.0 calls/tick, COLD)
+ 1188.7 s |   §83.§r §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules §e1.1 %§r §8(143.0 us, échantillon, 0.0 calls/tick, HOT)
+ 1188.7 s |   §84.§r §bembeddium§r me.jellysquid.mods.sodium.client.render.chunk.region.RenderRegionManager#uploadMeshes §e0.5 %§r §8(63.2 us, sonde, 1.0 calls/tick, WARM)
+ 1188.7 s |   §85.§r §bmtr§r org.mtr.core.simulation.Simulator#tick §e0.3 %§r §8(41.0 us, sonde, 20.0 calls/tick, COLD)
+ 1188.7 s |   §86.§r §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock §e0.1 %§r §8(8.0 us, sonde, 1.0 calls/tick, COLD)
+ 1188.7 s |   §87.§r §bembeddium§r me.jellysquid.mods.sodium.client.gl.arena.staging.MappedStagingBuffer#flush §e0.0 %§r §8(0.5 us, sonde, 1.9 calls/tick, COLD)
+ 1192.7 s | §6Work unit §e89cf5f9ea3ae517b§r — §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection
+ 1192.7 s | §7MEASURED
+ 1192.7 s |   5.0 calls/tick, p50 8388.6 us, p95 16777.2 us, 249.2 % of the tick, CRITICAL, source: sonde
+ 1192.7 s | §7ANALYSIS
+ 1192.7 s |   §8Not analysed yet: no descriptor for this unit.
+ 1192.7 s | §7DECISION
+ 1192.7 s |   §8No decision: the unit is not described yet.
+ 1196.7 s | §6Work unit §e968cc014e7704e4a§r — §bxaeroworldmap§r xaero.map.region.LeveledRegionManager#get
+ 1196.7 s | §7MEASURED
+ 1196.7 s |   0.0 calls/tick, p50 0.1 us, p95 0.1 us, 1.2 % of the tick, COLD, source: échantillon
+ 1196.7 s | §7ANALYSIS
+ 1196.7 s |   §8Not analysed yet: no descriptor for this unit.
+ 1196.7 s | §7DECISION
+ 1196.7 s |   §8No decision: the unit is not described yet.
+ 1200.7 s | §6Work unit §e30f0572656cdaf28§r — §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules
+ 1200.7 s | §7MEASURED
+ 1200.7 s |   1.0 calls/tick, p50 0.1 us, p95 1.0 us, 0.0 % of the tick, COLD, source: sonde
+ 1200.7 s | §7ANALYSIS
+ 1200.7 s |   §8Not analysed yet: no descriptor for this unit.
+ 1200.7 s | §7DECISION
+ 1200.7 s |   §8No decision: the unit is not described yet.
+ 1204.7 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796245642988.json
+ 1209.7 s | RUSTFORGE-X — milestone M1 (observation)
+ 1209.7 s | State       : READY — native runtime active, no transformation at this milestone
+ 1209.7 s | Mode        : balanced
+ 1209.7 s | Startup     : 85 ms
+ 1209.7 s | Binary      : rfx_native.dll
+ 1209.7 s | Native ABI  : 1 (version 0.1.0)
+ 1209.7 s | Panics      : 0
+ 1209.7 s | Cores       : 8 physical / 16 logical
+ 1209.7 s | Memory      : 31 GiB
+ 1209.7 s | L3 cache    : 32768 KiB
+ 1209.7 s | NUMA nodes  : 1
+ 1209.7 s | SIMD        : SSE2 AVX2
+ 1209.7 s | FFI cost    : 52 ns per round trip
+ 1209.7 s | Transfer    : 730 ns per KiB
+ 1209.7 s | Ticks       : 20683 (unbalanced: 0)
+ 1209.7 s | Anomalies   : 0 refused transitions, 29 hooks over deadline
+ 1209.7 s | Over deadline : begin 0, phase 0, end 29; worst hook 1273.3 µs (end)
+ 1209.7 s | Instrument. : armed, 6245 classes seen, 2429 methods probed
+ 1209.7 s | Probes      : 534466 records read, 0 lost
+ 1209.7 s | Native mem. : 137575 KiB used of 512 MiB
+ 1209.7 s | Profiler    : LIGHT, 2256 workloads tracked
+ 1209.7 s | Prof. cost  : 0.02 % of a core, 0.04 % of tick time
+ 1209.7 s | Measured    : not yet, next measurement in 1845 ticks
+ 1209.7 s | Components  :
+ 1209.7 s |   C-27 Rust Runtime Core [Stable] active
+ 1209.7 s |   C-45 Hardware Probe [Stable] active
+ 1209.7 s |   C-07 Call Graph [Stable] inactive
+ 1209.7 s |   C-08 Workload Profiler [Stable] inactive
+ 1209.7 s |   C-09 Workload Database [Stable] active
+ 1212.7 s | Teleported JLSkyzer to -491.852468, 200.000000, -282.998684
+ 1218.7 s | Teleported JLSkyzer to -443.852468, 200.000000, -250.998684
+ 1224.7 s | Teleported JLSkyzer to -395.852468, 200.000000, -282.998684
+ 1230.9 s | Teleported JLSkyzer to -347.852468, 200.000000, -250.998684
+ 1236.9 s | Teleported JLSkyzer to -299.852468, 200.000000, -282.998684
+ 1242.9 s | Teleported JLSkyzer to -251.852468, 200.000000, -250.998684
+ 1248.9 s | Teleported JLSkyzer to -203.852468, 200.000000, -282.998684
+ 1255.0 s | Teleported JLSkyzer to -155.852468, 200.000000, -250.998684
+ 1261.0 s | §6Costliest workloads§r: 5 measured out of 2257 tracked — tick 17.6 ms
+ 1261.0 s |   §81.§r §bbrute_force_rendering_culling§r rogo.renderingculling.util.SodiumSectionAsyncUtil#asyncSearchRebuildSection §e135.7 %§r §8(23915.8 us, sonde, 2.9 calls/tick, CRITICAL)
+ 1261.0 s |   §82.§r §bembeddium§r me.jellysquid.mods.sodium.client.gl.arena.staging.MappedStagingBuffer#flush §e1.5 %§r §8(269.7 us, échantillon, 0.0 calls/tick, COLD)
+ 1261.0 s |   §83.§r §bxaerominimap§r xaero.hud.category.rule.resolver.ObjectCategoryRuleResolver#followsRules §e1.1 %§r §8(191.9 us, échantillon, 0.0 calls/tick, COLD)
+ 1261.0 s |   §84.§r §bmtr§r org.mtr.core.simulation.Simulator#tick §e0.2 %§r §8(41.0 us, sonde, 20.0 calls/tick, COLD)
+ 1261.0 s |   §85.§r §btacz§r com.tacz.guns.client.gameplay.LocalPlayerDataHolder#tickStateLock §e0.1 %§r §8(8.8 us, sonde, 1.1 calls/tick, COLD)
+ 1265.0 s | §aReport written§r: C:\Users\killi\curseforge\minecraft\Instances\Skyzer Adventure V2\rustforgex\reports\rfx-report-1796245703287.json

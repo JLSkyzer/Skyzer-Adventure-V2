@@ -1,0 +1,15 @@
+
+[assembler]
+	#Render the internal TaCZ workbench and its orbital effects in compact assemblers.
+	#The frame, glass and online prismatic lights remain visible when disabled.
+	renderWorkbench = true
+	#Rotate the internal TaCZ workbench around its X, Y and Z axes.
+	#When disabled, the workbench keeps its default block-facing orientation.
+	#Orbital effects and prismatic lights continue animating. Ignored when renderWorkbench is false.
+	rotateWorkbench = true
+
+[patternTerminal]
+	#Use nine ME inventory columns instead of thirteen in the TaCZ pattern terminal.
+	#The window width and recipe encoding area stay unchanged.
+	compactLayout = true
+

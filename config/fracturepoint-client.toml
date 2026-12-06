@@ -1,0 +1,96 @@
+#Lift the light map to a minimum while a light amplifying vision is on, so goggles still
+#have something to amplify under darkness mods that push light to pure black.
+nvg_minimum_light = true
+#How much light that floor is, 0 (off) to 1 (fully lit).
+#Range: 0.0 ~ 1.0
+nvg_minimum_light_level = 0.08
+#Draw the first-person overlay of helmets and masks that define one (faceplates, visors).
+gear_overlays = true
+#Show front and back plate integrity bars above the hotbar.
+plate_hud = true
+#Show the goggles' vision (night vision, thermal) only in first person. In third person the
+#world looks plain, so you can see your own goggles' tubes lit on your head.
+vision_first_person_only = false
+
+#The glass of masks and visors: the lens, what builds up on it and how it cracks. Each part
+#can be switched off, and drawn REALISTIC or PIXEL (Minecraft style, on the overlay frames'
+#pixel grid). The glass is a full-screen effect drawn every frame: on a weak graphics card or
+#at a high resolution, switching parts off or the whole of it makes it cheaper.
+[visor_glass]
+	#Draw the glass effects at all. Off, the overlay frame is drawn plain and nothing builds up.
+	enabled = true
+	#Wipe the glass by hand once it gets too dirty to see through. The wipe key works either way.
+	auto_wipe = true
+	#The glass curving away toward the rim: the view pulled in, softened and split into colours there.
+	lens = true
+	#How lens is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	lens_style = "REALISTIC"
+	#The coating's sheen and soft highlights of what is behind you, drifting as you turn.
+	reflections = true
+	#How reflections is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	reflections_style = "REALISTIC"
+	#Smudges, fingerprints and specks of dust on worn glass.
+	smudges = true
+	#How smudges is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	smudges_style = "REALISTIC"
+	#Rain beading, running and streaming down the glass, and the wet film a wipe leaves.
+	rain = true
+	#How rain is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	rain_style = "REALISTIC"
+	#Snowflakes settling on the glass and melting into drops.
+	snow = true
+	#How snow is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	snow_style = "REALISTIC"
+	#Water washing over the glass when you go under or stand in a waterfall.
+	water = true
+	#How water is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	water_style = "REALISTIC"
+	#Your breath fogging the inside of a gas mask, and a spent filter's fog.
+	breath = true
+	#How breath is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	breath_style = "REALISTIC"
+	#Blood splattering the glass from hits up close.
+	blood = true
+	#How blood is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	blood_style = "REALISTIC"
+	#Dust and grit building up in dry places.
+	dust = true
+	#How dust is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	dust_style = "REALISTIC"
+	#Soot from fires, smoke and blasts close by.
+	soot = true
+	#How soot is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	soot_style = "REALISTIC"
+	#Frost creeping in from the rim in the cold.
+	frost = true
+	#How frost is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	frost_style = "REALISTIC"
+	#The glass cracking as the gear wears out. PIXEL is chunky cracks, REALISTIC fine hairline ones.
+	cracks = true
+	#How cracks is drawn: REALISTIC, or PIXEL, Minecraft style on the overlay frames'
+	#pixel grid.
+	#Allowed Values: REALISTIC, PIXEL
+	cracks_style = "REALISTIC"
+
