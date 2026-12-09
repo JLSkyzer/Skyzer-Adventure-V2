@@ -2,7 +2,7 @@
 
 Modpack CurseForge de Killian (JLSkyzer), destiné à devenir un **serveur en mode offline**.
 Ce dossier est l'**instance CurseForge** elle-même, versionnée sur
-`https://github.com/JLSkyzer/Skyzer-Adventure-V2` (branche `master`).
+`https://github.com/JLSkyzer/Skyzer-Adventure-V2` (branche `main`).
 
 ## Stack
 - Minecraft **1.20.1**, Forge **47.4.20** (lu dans `minecraftinstance.json`), Java 17
