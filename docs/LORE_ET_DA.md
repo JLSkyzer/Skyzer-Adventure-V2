@@ -53,6 +53,19 @@ Trois factions de PNJ (ou d'institutions) qui distribuent les contrats journalie
 Les monuments de la civilisation, en ruine, que tout le serveur restaure ensemble. Chaque Ouvrage restauré
 rallume un fragment de la Fusion et améliore le monde pour tous.
 
+### Le monde porte les traces des Skyzer (validé le 2026-12-09)
+- **Les Ruines skyzéennes** : Sanctuaires de la Sève, Ateliers de l'Engrenage, Observatoires des Étoiles.
+  Gardées par les **Sentinelles**, automates qui obéissent encore à des maîtres disparus.
+- **Les Gardiens de la Rupture** : trois colosses, un par Ordre, enfermés au cœur des plus grandes ruines.
+  Chacun garde un **Cœur** (de Sève, d'Engrenage, stellaire).
+- **La Fusion** : le **Noyau de Fusion** réunit mana, énergie et mouvement ; avec les trois Cœurs, il permet de
+  bâtir la **fusée de la Fusion** (tier 5).
+- **Le système Skyzer** : un soleil, la **Cité Figée** (la planète annelée du menu, dernière cité, figée par la
+  Rupture) et **sa lune**, riche en **Fusionite**. Des stations peuvent orbiter autour des deux.
+- **L'Écho de la Rupture** : ce qui a brisé la Fusion attend au cœur de la Cité Figée. Le vaincre rallume la
+  cité : c'est la fin des Chroniques.
+- **Les reliques** : artefacts des Skyzer, portés sur soi.
+
 ### Lexique (jeu ↔ lore)
 | Système du mod | Nom en jeu |
 |---|---|
