@@ -2,7 +2,7 @@
 // This file uses JSON5 syntax (https://json5.org/)
 {
   // Show the Dungeon Configs button next to Singleplayer on the title screen
-  "titleScreenButton": true,
+  "titleScreenButton": false,
 
   // Picture, animated GIF or video behind this settings menu: a file in config/dungeonconfig/bg, a link, a link to a .txt list of links, or empty for a random one from that folder (none turns it off). Videos need FFmpeg
   "menuBackground": "",
