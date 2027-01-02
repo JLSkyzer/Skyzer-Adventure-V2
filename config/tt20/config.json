@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "block-entity-acceleration": true,
+  "block-entity-acceleration": false,
   "block-breaking-acceleration": true,
   "potion-effect-acceleration": true,
   "fluid-acceleration": true,
@@ -13,12 +13,12 @@
   "bow-acceleration": true,
   "crossbow-acceleration": true,
   "random-tickspeed-acceleration": true,
-  "tnt-acceleration": true,
-  "vanilla-lagback": true,
-  "automatic-updater": false,
   "mob-timer-acceleration": true,
   "warden-acceleration": true,
   "shrieker-acceleration": true,
+  "tnt-acceleration": false,
   "iframe-acceleration": true,
-  "item-cooldown-acceleration": true
+  "item-cooldown-acceleration": true,
+  "vanilla-lagback": true,
+  "automatic-updater": false
 }
