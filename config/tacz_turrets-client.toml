@@ -1,0 +1,13 @@
+#Turret health bar style. GREEN_TO_RED fades green to orange to red as health drops, COLOR uses healthBarColor.
+#Allowed Values: COLOR, GREEN_TO_RED
+healthBarStyle = "GREEN_TO_RED"
+#Turret health bar colour as hex.
+healthBarColor = "#FF3030"
+#Turret recoil type. BOUNCE kicks the barrel up, PUSH slides the gun backwards.
+#Allowed Values: BOUNCE, PUSH
+recoilType = "PUSH"
+#Show a turret's laser even when it has no gun.
+laserWithoutGun = true
+#Show lasers from turrets you don't own.
+showOthersLasers = true
+
