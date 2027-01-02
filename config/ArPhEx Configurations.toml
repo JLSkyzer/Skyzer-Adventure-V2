@@ -23,7 +23,7 @@
 	#Disabled by default. If enabled, most mobs will become able to spawn in any dimension, including dimensions from other mods - may cause issues with some mod dimensions. Note, however, that the mobs will have a low spawn weight in other dimensions.
 	spawninotherdimensions = false
 	#By default, the Tormentor can spawn naturally once you defeat the first three bosses. At this point, you probably won't be ready yet to fight it, and so will be forced to seal it and locate a crawling portal (all intentional). Set to false to prevent this, and ensure the Tormentor can only spawn from being summoned. The earlier - Boss natural spawning - config option has the same effect, but also controls other bosses.
-	tormentorinitialnaturalspawning = true
+	tormentorinitialnaturalspawning = false
 	#Enabling this will significantly amplfy random-system overworld spawns from the mod, and even add crawling dimension mobs like the spider ambusher into the overworld. Even the non-overworld bosses will spawn rarely in the overworld, except for the Tormentor (this must be summoned manually). Minibosses will spawn commonly. Perfect for fast-paced, intense gameplay!
 	insanity_mode = false
 	#Enabling this boosts insanity mode further if enabled, allowing it to include some of the strongest bosses in overworld spawning
@@ -35,9 +35,11 @@
 	#Enabled by default - controls whether non-boss hallucinations (like the spider ones) can spawn. Boss hallucinations are controlled by boss spawning.
 	enablenon-bosshallucinationspawning = true
 	#If you're not getting enough spawns from the other spawn settings, you can boost them even further with this mode at the cost of reducing vanilla mob spawns on solid ground (potential performance impact). Replaces X in 10 vanilla mobs with a random arphex mob. If insanity mode is enabled, it will replace them with random insanity mode mobs (can include crawling dimension mobs). Therefore, if you set this value to 10.0, it will replace 10/10 (100%) of vanilla mobs with random arphex equivalents. 1.0 by default
-	vanilla_replacement_mode = 1.0
+	vanilla_replacement_mode = 0.0
 	#Will only work if Vanilla Replacement Mode has a value above 0. If you enable this as well, even vanilla animal mobs have a chance to be replaced.
 	vanilla_animal_replacements = false
+	#Optionally disable all spiders from the mod from spawning. If you also want to disable scorpions and the Spider Moth boss, you can do so with the "Disable Specific Mobs" list
+	disable_arachnophobia = false
 
 [difficulty]
 	#By default, the stalker bosses have hundreds of health points. Choose true to decrease their maximum to just 60 health, or 600 for Tormentor. Avoid decimal and negative numbers.
@@ -50,6 +52,8 @@
 	tormentor_max_health = 10000.0
 	#Value is in ticks. Since 20 ticks equate to a second, the default 25 ticks gives the Tormentor 1.25 seconds of immunity after each time it takes damage.
 	tormentor_damage_speed_limit = 20.0
+	#With this mode enabled, mobs with large hitboxes will become able to pass through walls to an extent while wall-climbing to get to you, making them harder to escape.
+	relentless_mode = false
 	#With this mode enabled, all mobs from the mod become unable to target players for attack! For more peaceful gameplay, this is valuable. Full bosses such as the Tormentor and Voidlasher may not follow this setting entirely, so you may want to disable them if using this setting
 	friendly_mode = false
 	#The Tormentor is an omnipresent eldritch god, so it follows you fast. However, you can change the percentage distance of teleportations to target here. 25% of the distance to target per teleportation by default, choose any percentage from 0-100% here
@@ -58,6 +62,8 @@
 	include_end_accessfrom_crawling = true
 	#This control enables you to give a resistance potion effect to all arphex mobs. None by default, resistance 5+ would mean mobs are invincible
 	ar_ph_exresistanceeffects = 0.0
+	#This control lets you increase or decrease the immunity frame lengths of all ArPhEx mobs, within their minimum and maximum tick lengths. Default multiplier is 10, accepting multiplier values from 1 to 100.
+	ar_ph_eximmunityframesmultiplier = 10.0
 
 [other]
 	#When you join a world for the first time with ArPhEx installed, it shows a welcome message, informing you about the wiki and showing that the mod is active. Set to false to disable.
@@ -83,9 +89,9 @@
 	#When the tormentor responds to a chat message, it has a 50% chance to cooldown. This config option lets you choose how many seconds it would cooldown for
 	tormentor_response_cooldown = 2400.0
 	#Set to false to disable mobs like locusts from breaking crops, and minibosses/bosses from breaking leaves. Does not affect tamed ant commands, or the Tormentor's attacks
-	ar_ph_ex_griefing = true
+	ar_ph_ex_griefing = false
 	#Set to false to disable explosions from the final Tormentor boss' attacks - note that it only attacks if attacked first, and won't target players who died within the last minute, so its terrain damage can be localised to specific areas or avoided entirely with flight.
-	tormentor_griefing = true
+	tormentor_griefing = false
 	#Enables the Crawling Castle to generate on the world surface if enabled - otherwise generates underground
 	crawling_castle_surface = true
 	#Option to disable destructive block breaking from destructive weapons like the Tormented Wrath and Genesis Rifle
@@ -100,4 +106,6 @@
 	drop_trophies_naturally = true
 	#By default, the Tormentor can render itself at night during full moons, high in the sky as a bonus scare. Set to false to disable
 	enable_tormentor_sky_hallucination = true
+	#ArPhEx includes some powerful endgame gear with flight abilities. Some modpacks may not suit this, but note that disabling may make endgame bosses near-impossible to defeat.
+	allow_flight_abilities = true
 
