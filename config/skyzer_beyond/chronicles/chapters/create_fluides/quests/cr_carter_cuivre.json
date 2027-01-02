@@ -1,0 +1,43 @@
+{
+  "id": "cr_carter_cuivre",
+  "title": {
+    "fr_fr": "Le carter de cuivre",
+    "en_us": "Copper Casing"
+  },
+  "description": {
+    "fr_fr": "Clic droit avec un lingot de cuivre sur une bûche écorcée.",
+    "en_us": "Right-click a stripped log with a copper ingot."
+  },
+  "icon": {
+    "item": "create:copper_casing"
+  },
+  "x": 2,
+  "y": 8,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:copper_casing",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_toles_autres",
+      "cr_carter",
+      "cr_plomberie"
+    ]
+  }
+}

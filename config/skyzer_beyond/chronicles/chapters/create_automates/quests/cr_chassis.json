@@ -1,0 +1,46 @@
+{
+  "id": "cr_chassis",
+  "title": {
+    "fr_fr": "Les châssis",
+    "en_us": "Chassis"
+  },
+  "description": {
+    "fr_fr": "Ils entraînent leurs voisins sans glu : la charpente des convois.",
+    "en_us": "They drag their neighbours without glue: the skeleton of contraptions."
+  },
+  "icon": {
+    "item": "create:linear_chassis"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:linear_chassis",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "create:radial_chassis",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_piston"
+    ]
+  }
+}

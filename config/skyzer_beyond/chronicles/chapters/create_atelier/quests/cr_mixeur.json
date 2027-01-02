@@ -1,0 +1,42 @@
+{
+  "id": "cr_mixeur",
+  "title": {
+    "fr_fr": "Le mixeur",
+    "en_us": "Mechanical Mixer"
+  },
+  "description": {
+    "fr_fr": "Au-dessus du bassin, il réalise des alliages et des pâtes. Il lui faut une rotation assez rapide : utilise les engrenages.",
+    "en_us": "Above a basin it makes alloys and doughs. It needs fast rotation: use your cogs."
+  },
+  "icon": {
+    "item": "create:mechanical_mixer"
+  },
+  "x": 6,
+  "y": 12,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_mixer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_bassin",
+      "cr_engrenage"
+    ]
+  }
+}

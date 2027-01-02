@@ -1,0 +1,43 @@
+{
+  "id": "cr_symetrie",
+  "title": {
+    "fr_fr": "Le bâton de symétrie",
+    "en_us": "Staff of Symmetry"
+  },
+  "description": {
+    "fr_fr": "Ce que tu poses est reproduit en miroir. Les bâtisseurs en rêvent.",
+    "en_us": "What you place is mirrored. A builder's dream."
+  },
+  "icon": {
+    "item": "create:wand_of_symmetry"
+  },
+  "x": 2,
+  "y": 10,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:wand_of_symmetry",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_precision",
+      "cr_crafteur",
+      "cr_inventions"
+    ]
+  }
+}

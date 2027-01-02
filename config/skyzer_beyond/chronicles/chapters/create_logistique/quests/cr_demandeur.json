@@ -1,0 +1,41 @@
+{
+  "id": "cr_demandeur",
+  "title": {
+    "fr_fr": "La commande automatique",
+    "en_us": "Redstone Requester"
+  },
+  "description": {
+    "fr_fr": "Une commande fixe, lancée par la redstone.",
+    "en_us": "A fixed order, triggered by redstone."
+  },
+  "icon": {
+    "item": "create:redstone_requester"
+  },
+  "x": 8,
+  "y": 2,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:redstone_requester",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_lien_stock"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cr_carter_laiton",
+  "title": {
+    "fr_fr": "Le carter de laiton",
+    "en_us": "Brass Casing"
+  },
+  "description": {
+    "fr_fr": "Clic droit avec un lingot de laiton sur une bûche écorcée. Le châssis des automates.",
+    "en_us": "Right-click a stripped log with a brass ingot. The frame of automatons."
+  },
+  "icon": {
+    "item": "create:brass_casing"
+  },
+  "x": 4,
+  "y": 8,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:brass_casing",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_laiton"
+    ]
+  }
+}

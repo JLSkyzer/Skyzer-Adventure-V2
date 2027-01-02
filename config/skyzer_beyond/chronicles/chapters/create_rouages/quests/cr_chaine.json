@@ -1,0 +1,41 @@
+{
+  "id": "cr_chaine",
+  "title": {
+    "fr_fr": "La transmission à chaîne",
+    "en_us": "Chain Drive"
+  },
+  "description": {
+    "fr_fr": "Pour porter la rotation le long d'un mur, sans enchaîner les engrenages.",
+    "en_us": "Carry rotation along a wall without long cog trains."
+  },
+  "icon": {
+    "item": "create:encased_chain_drive"
+  },
+  "x": 8,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:encased_chain_drive",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_boite"
+    ]
+  }
+}

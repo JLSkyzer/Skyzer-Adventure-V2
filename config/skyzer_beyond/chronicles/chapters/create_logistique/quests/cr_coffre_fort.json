@@ -1,0 +1,42 @@
+{
+  "id": "cr_coffre_fort",
+  "title": {
+    "fr_fr": "La réserve",
+    "en_us": "Item Vault"
+  },
+  "description": {
+    "fr_fr": "Un stockage extensible, fait pour les machines.",
+    "en_us": "Expandable storage made for machines."
+  },
+  "icon": {
+    "item": "create:item_vault"
+  },
+  "x": 2,
+  "y": 2,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:item_vault",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_toles",
+      "cr_logistique"
+    ]
+  }
+}

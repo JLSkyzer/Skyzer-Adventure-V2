@@ -1,0 +1,39 @@
+{
+  "id": "cr_logistique",
+  "title": {
+    "fr_fr": "La logistique",
+    "en_us": "Logistics"
+  },
+  "description": {
+    "fr_fr": "Stocker, emballer, envoyer, afficher, monter : tout ce qui fait circuler les choses et les gens.",
+    "en_us": "Store, pack, send, display, lift: everything that moves goods and people."
+  },
+  "icon": {
+    "item": "create:white_postbox"
+  },
+  "x": 0,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_alliage"
+    ]
+  }
+}

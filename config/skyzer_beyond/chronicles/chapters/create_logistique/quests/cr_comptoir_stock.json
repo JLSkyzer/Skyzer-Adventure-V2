@@ -1,0 +1,41 @@
+{
+  "id": "cr_comptoir_stock",
+  "title": {
+    "fr_fr": "Le magasinier",
+    "en_us": "Stock Ticker"
+  },
+  "description": {
+    "fr_fr": "Avec un Blaze ou un villageois assis à côté, tu commandes ton stock comme au Comptoir.",
+    "en_us": "With a seated keeper, order from your stock like at a counter."
+  },
+  "icon": {
+    "item": "create:stock_ticker"
+  },
+  "x": 8,
+  "y": 0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:stock_ticker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_lien_stock"
+    ]
+  }
+}

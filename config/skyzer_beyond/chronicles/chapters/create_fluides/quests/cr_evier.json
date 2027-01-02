@@ -1,0 +1,42 @@
+{
+  "id": "cr_evier",
+  "title": {
+    "fr_fr": "Le collecteur",
+    "en_us": "Item Drain"
+  },
+  "description": {
+    "fr_fr": "Il vide seaux et bouteilles qui passent dessus.",
+    "en_us": "It empties buckets and bottles that cross it."
+  },
+  "icon": {
+    "item": "create:item_drain"
+  },
+  "x": 4,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:item_drain",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_cuivre",
+      "cr_tuyau"
+    ]
+  }
+}

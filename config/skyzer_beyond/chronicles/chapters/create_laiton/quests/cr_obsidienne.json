@@ -1,0 +1,42 @@
+{
+  "id": "cr_obsidienne",
+  "title": {
+    "fr_fr": "L'obsidienne en poudre",
+    "en_us": "Powdered Obsidian"
+  },
+  "description": {
+    "fr_fr": "Passe de l'obsidienne dans les roues de broyage.",
+    "en_us": "Run obsidian through the crushing wheels."
+  },
+  "icon": {
+    "item": "create:powdered_obsidian"
+  },
+  "x": 10,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:powdered_obsidian",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_broyeur",
+      "cr_bassin"
+    ]
+  }
+}

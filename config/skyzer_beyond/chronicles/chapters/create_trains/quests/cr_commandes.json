@@ -1,0 +1,42 @@
+{
+  "id": "cr_commandes",
+  "title": {
+    "fr_fr": "Le poste de conduite",
+    "en_us": "Train Controls"
+  },
+  "description": {
+    "fr_fr": "Place-le dans la locomotive pour conduire toi-même.",
+    "en_us": "Put it in the locomotive to drive yourself."
+  },
+  "icon": {
+    "item": "create:controls"
+  },
+  "x": 2,
+  "y": 6,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:controls",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_rail",
+      "cr_precision"
+    ]
+  }
+}

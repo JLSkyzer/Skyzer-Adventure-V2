@@ -1,0 +1,41 @@
+{
+  "id": "cr_bassin",
+  "title": {
+    "fr_fr": "Le bassin",
+    "en_us": "Basin"
+  },
+  "description": {
+    "fr_fr": "Sous la presse, il compacte (blocs, plaques) ; sous le mixeur, il mélange. Il accepte objets et fluides.",
+    "en_us": "Under the press it compacts; under the mixer it mixes. It takes items and fluids."
+  },
+  "icon": {
+    "item": "create:basin"
+  },
+  "x": 4,
+  "y": 12,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:basin",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_presse"
+    ]
+  }
+}

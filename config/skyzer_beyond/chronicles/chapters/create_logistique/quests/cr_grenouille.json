@@ -1,0 +1,42 @@
+{
+  "id": "cr_grenouille",
+  "title": {
+    "fr_fr": "La grenouille postière",
+    "en_us": "Frogport"
+  },
+  "description": {
+    "fr_fr": "Elle attrape les colis au vol selon leur adresse.",
+    "en_us": "It catches packages by their address."
+  },
+  "icon": {
+    "item": "create:package_frogport"
+  },
+  "x": 4,
+  "y": 6,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:package_frogport",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_chaine_colis",
+      "cr_coffre_fort"
+    ]
+  }
+}

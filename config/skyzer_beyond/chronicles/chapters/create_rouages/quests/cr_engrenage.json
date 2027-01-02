@@ -1,0 +1,46 @@
+{
+  "id": "cr_engrenage",
+  "title": {
+    "fr_fr": "Petits et grands engrenages",
+    "en_us": "Cogwheels"
+  },
+  "description": {
+    "fr_fr": "Un petit engrenage contre un grand change la vitesse : du petit vers le grand elle est divisée par deux, dans l'autre sens elle double.",
+    "en_us": "A small cog against a large one changes speed: small to large halves it, large to small doubles it."
+  },
+  "icon": {
+    "item": "create:cogwheel"
+  },
+  "x": 4,
+  "y": 4,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:cogwheel",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "create:large_cogwheel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_arbre"
+    ]
+  }
+}

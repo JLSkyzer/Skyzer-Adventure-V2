@@ -1,0 +1,42 @@
+{
+  "id": "cr_emballeur",
+  "title": {
+    "fr_fr": "L'emballeur",
+    "en_us": "Packager"
+  },
+  "description": {
+    "fr_fr": "Il met le contenu d'un stockage en colis. Il faut d'abord du carton (pulpe pressée).",
+    "en_us": "It packs storage contents into packages. Make cardboard first."
+  },
+  "icon": {
+    "item": "create:packager"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:packager",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_coffre_fort",
+      "cr_ventilateur"
+    ]
+  }
+}

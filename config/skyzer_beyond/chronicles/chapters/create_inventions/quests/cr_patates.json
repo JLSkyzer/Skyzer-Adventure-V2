@@ -1,0 +1,44 @@
+{
+  "id": "cr_patates",
+  "title": {
+    "fr_fr": "Le canon à patates",
+    "en_us": "Potato Cannon"
+  },
+  "description": {
+    "fr_fr": "L'arme la plus sérieuse de l'atelier. Les légumes sont des munitions.",
+    "en_us": "The workshop's most serious weapon. Vegetables are ammo."
+  },
+  "icon": {
+    "item": "create:potato_cannon"
+  },
+  "x": 2,
+  "y": 8,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:potato_cannon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_precision",
+      "cr_crafteur",
+      "cr_tuyau",
+      "cr_inventions"
+    ]
+  }
+}

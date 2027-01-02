@@ -1,0 +1,42 @@
+{
+  "id": "cr_crafteur",
+  "title": {
+    "fr_fr": "Les crafteurs mécaniques",
+    "en_us": "Mechanical Crafters"
+  },
+  "description": {
+    "fr_fr": "Assemblés en grille, ils fabriquent les pièces trop grandes pour un établi. Vérifie le sens des flèches avec la clé.",
+    "en_us": "Arranged in a grid, they craft parts too big for a table. Check the arrows with your wrench."
+  },
+  "icon": {
+    "item": "create:mechanical_crafter"
+  },
+  "x": 6,
+  "y": 8,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_crafter",
+      "count": 9
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_tube",
+      "cr_carter_laiton"
+    ]
+  }
+}

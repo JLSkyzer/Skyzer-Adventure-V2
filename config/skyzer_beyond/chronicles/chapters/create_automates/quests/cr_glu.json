@@ -1,0 +1,41 @@
+{
+  "id": "cr_glu",
+  "title": {
+    "fr_fr": "La super-glu",
+    "en_us": "Super Glue"
+  },
+  "description": {
+    "fr_fr": "Colle les blocs entre eux avant de les mettre en mouvement. Le début des machines mobiles.",
+    "en_us": "Glue blocks together before moving them. The start of moving machines."
+  },
+  "icon": {
+    "item": "create:super_glue"
+  },
+  "x": 0,
+  "y": 4,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:super_glue",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_toles"
+    ]
+  }
+}

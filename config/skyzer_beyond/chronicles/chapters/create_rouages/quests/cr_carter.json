@@ -1,0 +1,41 @@
+{
+  "id": "cr_carter",
+  "title": {
+    "fr_fr": "Le carter d'andésite",
+    "en_us": "Andesite Casing"
+  },
+  "description": {
+    "fr_fr": "Clic droit avec l'alliage sur une bûche **écorcée**. Le carter est le châssis de presque toutes les premières machines.",
+    "en_us": "Right-click a **stripped** log with the alloy. The casing is the frame of nearly every early machine."
+  },
+  "icon": {
+    "item": "create:andesite_casing"
+  },
+  "x": 2,
+  "y": 8,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:andesite_casing",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_alliage"
+    ]
+  }
+}

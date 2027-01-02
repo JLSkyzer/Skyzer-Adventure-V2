@@ -1,0 +1,42 @@
+{
+  "id": "cr_rails",
+  "title": {
+    "fr_fr": "Les voies",
+    "en_us": "Train Tracks"
+  },
+  "description": {
+    "fr_fr": "Dalle, pépites de fer et presse. Les courbes se posent en visant le point d'arrivée.",
+    "en_us": "Slab, iron nuggets and press. Curves are placed by aiming at the end point."
+  },
+  "icon": {
+    "item": "create:track"
+  },
+  "x": 0,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:track",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_deployeur",
+      "cr_convoyeur"
+    ]
+  }
+}

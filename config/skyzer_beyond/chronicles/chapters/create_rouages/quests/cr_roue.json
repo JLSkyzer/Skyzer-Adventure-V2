@@ -1,0 +1,41 @@
+{
+  "id": "cr_roue",
+  "title": {
+    "fr_fr": "La roue à eau",
+    "en_us": "Water Wheel"
+  },
+  "description": {
+    "fr_fr": "Ta première énergie : de l'eau qui coule contre la roue la fait tourner, sans carburant. Aligne-en plusieurs sur le même arbre.",
+    "en_us": "Your first power: flowing water turns the wheel, no fuel needed. Line several up on one shaft."
+  },
+  "icon": {
+    "item": "create:water_wheel"
+  },
+  "x": 4,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:water_wheel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_arbre"
+    ]
+  }
+}

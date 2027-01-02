@@ -1,0 +1,43 @@
+{
+  "id": "cr_meule",
+  "title": {
+    "fr_fr": "La meule",
+    "en_us": "Millstone"
+  },
+  "description": {
+    "fr_fr": "Première machine de traitement : elle broie le blé, les fleurs, le gravier. Jette les objets dedans et alimente-la par le bas ou le côté.",
+    "en_us": "Your first processing machine: it grinds wheat, flowers, gravel. Drop items in and power it."
+  },
+  "icon": {
+    "item": "create:millstone"
+  },
+  "x": 2,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:millstone",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_engrenage",
+      "cr_carter",
+      "cr_atelier"
+    ]
+  }
+}

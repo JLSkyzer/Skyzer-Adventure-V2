@@ -1,0 +1,43 @@
+{
+  "id": "cr_vitesse",
+  "title": {
+    "fr_fr": "Le régulateur de vitesse",
+    "en_us": "Speed Controller"
+  },
+  "description": {
+    "fr_fr": "Choisis la vitesse exacte d'un réseau, sans cascade d'engrenages.",
+    "en_us": "Set a network's exact speed, no cog towers."
+  },
+  "icon": {
+    "item": "create:rotation_speed_controller"
+  },
+  "x": 2,
+  "y": 0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:rotation_speed_controller",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_precision",
+      "cr_carter_laiton",
+      "cr_inventions"
+    ]
+  }
+}

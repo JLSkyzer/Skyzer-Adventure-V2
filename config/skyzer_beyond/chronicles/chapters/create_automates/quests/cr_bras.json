@@ -1,0 +1,43 @@
+{
+  "id": "cr_bras",
+  "title": {
+    "fr_fr": "Le bras mécanique",
+    "en_us": "Mechanical Arm"
+  },
+  "description": {
+    "fr_fr": "Il sert plusieurs machines à la fois : désigne ses entrées et sorties avant de le poser. Le cœur d'une usine.",
+    "en_us": "It serves several machines: pick its inputs and outputs before placing it. The heart of a factory."
+  },
+  "icon": {
+    "item": "create:mechanical_arm"
+  },
+  "x": 2,
+  "y": 16,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_arm",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 10000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_precision",
+      "cr_carter_laiton",
+      "cr_entonnoir_laiton"
+    ]
+  }
+}

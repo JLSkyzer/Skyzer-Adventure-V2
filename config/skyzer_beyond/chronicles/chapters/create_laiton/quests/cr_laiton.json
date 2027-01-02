@@ -1,0 +1,43 @@
+{
+  "id": "cr_laiton",
+  "title": {
+    "fr_fr": "Le laiton",
+    "en_us": "Brass"
+  },
+  "description": {
+    "fr_fr": "Cuivre et zinc dans un bassin **chauffé**, sous le mixeur. Tu entres dans le Règne de l'Engrenage.",
+    "en_us": "Copper and zinc in a **heated** basin under the mixer. You enter the Reign of the Gear."
+  },
+  "icon": {
+    "item": "create:brass_ingot"
+  },
+  "x": 2,
+  "y": 6,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:brass_ingot",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_zinc",
+      "cr_mixeur",
+      "cr_bruleur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cr_zinc",
+  "title": {
+    "fr_fr": "Le zinc",
+    "en_us": "Zinc"
+  },
+  "description": {
+    "fr_fr": "Un métal gris-vert sous la surface. Avec le cuivre, il donne le laiton.",
+    "en_us": "A grey-green metal underground. With copper it becomes brass."
+  },
+  "icon": {
+    "item": "create:zinc_ingot"
+  },
+  "x": 0,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:zinc_ingot",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_alliage"
+    ]
+  }
+}

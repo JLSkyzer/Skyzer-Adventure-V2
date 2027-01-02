@@ -1,0 +1,43 @@
+{
+  "id": "cr_precision",
+  "title": {
+    "fr_fr": "Le mécanisme de précision",
+    "en_us": "Precision Mechanism"
+  },
+  "description": {
+    "fr_fr": "Sur un convoyeur, une tôle d'or reçoit engrenage, grand engrenage et pépite de fer, **cinq fois de suite**. Certains essais ratent : c'est normal.",
+    "en_us": "On a belt, a gold sheet gets a cog, a large cog and an iron nugget, **five times over**. Some attempts fail: that is normal."
+  },
+  "icon": {
+    "item": "create:precision_mechanism"
+  },
+  "x": 8,
+  "y": 2,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:precision_mechanism",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_deployeur",
+      "cr_toles_autres",
+      "cr_convoyeur"
+    ]
+  }
+}

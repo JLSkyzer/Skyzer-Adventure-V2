@@ -1,0 +1,42 @@
+{
+  "id": "cr_portique",
+  "title": {
+    "fr_fr": "Le portique",
+    "en_us": "Gantry"
+  },
+  "description": {
+    "fr_fr": "Un chariot qui court sur un axe : imprimantes et récolteuses en surface.",
+    "en_us": "A carriage running along a shaft: printers and area harvesters."
+  },
+  "icon": {
+    "item": "create:gantry_carriage"
+  },
+  "x": 2,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:gantry_carriage",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_glu",
+      "cr_carter"
+    ]
+  }
+}

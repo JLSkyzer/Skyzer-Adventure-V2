@@ -1,0 +1,39 @@
+{
+  "id": "cr_inventions",
+  "title": {
+    "fr_fr": "Les inventions",
+    "en_us": "Inventions"
+  },
+  "description": {
+    "fr_fr": "Ce que l'atelier des Skyzer sait faire de plus malin : régler, programmer, construire à ta place.",
+    "en_us": "The cleverest works of the Skyzer workshop: tune, program, and build for you."
+  },
+  "icon": {
+    "item": "create:precision_mechanism"
+  },
+  "x": 0,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter"
+    ]
+  }
+}

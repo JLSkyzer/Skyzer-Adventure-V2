@@ -1,0 +1,41 @@
+{
+  "id": "cr_toles",
+  "title": {
+    "fr_fr": "Les tôles de fer",
+    "en_us": "Iron Sheets"
+  },
+  "description": {
+    "fr_fr": "La presse aplatit les lingots. Les tôles entrent dans la plupart des machines suivantes.",
+    "en_us": "The press flattens ingots. Sheets go into most later machines."
+  },
+  "icon": {
+    "item": "create:iron_sheet"
+  },
+  "x": 4,
+  "y": 6,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:iron_sheet",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_presse"
+    ]
+  }
+}

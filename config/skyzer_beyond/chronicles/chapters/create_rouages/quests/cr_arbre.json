@@ -1,0 +1,41 @@
+{
+  "id": "cr_arbre",
+  "title": {
+    "fr_fr": "Des arbres de transmission",
+    "en_us": "Shafts"
+  },
+  "description": {
+    "fr_fr": "L'arbre transporte la rotation d'une machine à l'autre. Tu en auras besoin partout.",
+    "en_us": "A shaft carries rotation from one machine to the next. You will need them everywhere."
+  },
+  "icon": {
+    "item": "create:shaft"
+  },
+  "x": 2,
+  "y": 2,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:shaft",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_alliage"
+    ]
+  }
+}

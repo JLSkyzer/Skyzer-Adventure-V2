@@ -1,0 +1,47 @@
+{
+  "id": "cr_panneaux",
+  "title": {
+    "fr_fr": "L'affichage",
+    "en_us": "Displays"
+  },
+  "description": {
+    "fr_fr": "Panneaux à palettes et tubes Nixie.",
+    "en_us": "Split-flap boards and Nixie tubes."
+  },
+  "icon": {
+    "item": "create:display_board"
+  },
+  "x": 2,
+  "y": 12,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:display_board",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "create:nixie_tube",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_tube",
+      "cr_logistique"
+    ]
+  }
+}

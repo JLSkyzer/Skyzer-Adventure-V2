@@ -1,0 +1,41 @@
+{
+  "id": "cr_bec",
+  "title": {
+    "fr_fr": "Le bec verseur",
+    "en_us": "Spout"
+  },
+  "description": {
+    "fr_fr": "Il remplit ce qui passe dessous : seaux, bouteilles, et certaines fabrications.",
+    "en_us": "It fills what passes below: buckets, bottles, and some crafts."
+  },
+  "icon": {
+    "item": "create:spout"
+  },
+  "x": 4,
+  "y": 8,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:spout",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_cuivre"
+    ]
+  }
+}

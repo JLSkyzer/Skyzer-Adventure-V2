@@ -1,0 +1,46 @@
+{
+  "id": "cr_moulin",
+  "title": {
+    "fr_fr": "Le moulin à vent",
+    "en_us": "Windmill"
+  },
+  "description": {
+    "fr_fr": "Pose des voiles sur un palier de moulin, colle-les, puis clic droit pour l'assembler. Plus il y a de voiles, plus il tourne vite.",
+    "en_us": "Put sails on a windmill bearing, glue them, then right-click to assemble. More sails, more speed."
+  },
+  "icon": {
+    "item": "create:windmill_bearing"
+  },
+  "x": 4,
+  "y": 8,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:windmill_bearing",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:white_sail",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter"
+    ]
+  }
+}

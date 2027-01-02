@@ -1,0 +1,41 @@
+{
+  "id": "cr_broyeur",
+  "title": {
+    "fr_fr": "Les roues de broyage",
+    "en_us": "Crushing Wheels"
+  },
+  "description": {
+    "fr_fr": "Deux roues face à face qui tournent vers l'intérieur : elles **doublent les minerais** et réduisent la roche en poudre.",
+    "en_us": "Two wheels turning inward: they **double ores** and grind rock to powder."
+  },
+  "icon": {
+    "item": "create:crushing_wheel"
+  },
+  "x": 8,
+  "y": 8,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:crushing_wheel",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 10000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_crafteur"
+    ]
+  }
+}

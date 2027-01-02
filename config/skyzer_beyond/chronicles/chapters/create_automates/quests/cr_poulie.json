@@ -1,0 +1,42 @@
+{
+  "id": "cr_poulie",
+  "title": {
+    "fr_fr": "La poulie",
+    "en_us": "Rope Pulley"
+  },
+  "description": {
+    "fr_fr": "Descend une plate-forme : puits de mine automatique et ascenseurs de fortune.",
+    "en_us": "Lower a platform: automatic mine shafts and simple lifts."
+  },
+  "icon": {
+    "item": "create:rope_pulley"
+  },
+  "x": 2,
+  "y": 4,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:rope_pulley",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_glu",
+      "cr_carter"
+    ]
+  }
+}

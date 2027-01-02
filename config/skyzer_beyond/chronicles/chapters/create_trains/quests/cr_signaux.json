@@ -1,0 +1,47 @@
+{
+  "id": "cr_signaux",
+  "title": {
+    "fr_fr": "Signaux et détecteurs",
+    "en_us": "Signals"
+  },
+  "description": {
+    "fr_fr": "Les signaux découpent la ligne en cantons : plus de collisions.",
+    "en_us": "Signals split the line into blocks: no more crashes."
+  },
+  "icon": {
+    "item": "create:track_signal"
+  },
+  "x": 4,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:track_signal",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "create:track_observer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_gare",
+      "cr_tube"
+    ]
+  }
+}

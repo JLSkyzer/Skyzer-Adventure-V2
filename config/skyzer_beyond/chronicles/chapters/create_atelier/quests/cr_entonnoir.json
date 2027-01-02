@@ -1,0 +1,46 @@
+{
+  "id": "cr_entonnoir",
+  "title": {
+    "fr_fr": "Entonnoirs et goulottes",
+    "en_us": "Funnels and Chutes"
+  },
+  "description": {
+    "fr_fr": "L'entonnoir fait entrer et sortir les objets des coffres ; la goulotte les fait tomber d'un étage à l'autre.",
+    "en_us": "Funnels move items in and out of chests; chutes drop them between floors."
+  },
+  "icon": {
+    "item": "create:andesite_funnel"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:andesite_funnel",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "create:chute",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_convoyeur"
+    ]
+  }
+}

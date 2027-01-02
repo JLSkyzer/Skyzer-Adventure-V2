@@ -1,0 +1,42 @@
+{
+  "id": "cr_carter_rail",
+  "title": {
+    "fr_fr": "Le carter ferroviaire",
+    "en_us": "Railway Casing"
+  },
+  "description": {
+    "fr_fr": "Plaque robuste appliquée sur un carter de laiton. La porte du réseau ferré.",
+    "en_us": "Sturdy sheet applied to a brass casing. The gateway to railways."
+  },
+  "icon": {
+    "item": "create:railway_casing"
+  },
+  "x": 0,
+  "y": 4,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:railway_casing",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_laiton",
+      "cr_plaque_robuste"
+    ]
+  }
+}

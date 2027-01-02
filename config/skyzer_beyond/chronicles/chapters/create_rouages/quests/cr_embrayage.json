@@ -1,0 +1,46 @@
+{
+  "id": "cr_embrayage",
+  "title": {
+    "fr_fr": "Couper et inverser",
+    "en_us": "Stop and Reverse"
+  },
+  "description": {
+    "fr_fr": "Sous signal de redstone, l'embrayage coupe la transmission et l'inverseur change de sens.",
+    "en_us": "With a redstone signal, the clutch cuts power and the gearshift reverses it."
+  },
+  "icon": {
+    "item": "create:clutch"
+  },
+  "x": 8,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:clutch",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:gearshift",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_boite"
+    ]
+  }
+}

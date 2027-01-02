@@ -1,0 +1,42 @@
+{
+  "id": "cr_tube",
+  "title": {
+    "fr_fr": "Le tube à électrons",
+    "en_us": "Electron Tube"
+  },
+  "description": {
+    "fr_fr": "Quartz rose poli sur une tôle de fer. Il pilote les machines intelligentes.",
+    "en_us": "Polished rose quartz on an iron sheet. It drives the smart machines."
+  },
+  "icon": {
+    "item": "create:electron_tube"
+  },
+  "x": 2,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:electron_tube",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_quartz_rose",
+      "cr_toles"
+    ]
+  }
+}

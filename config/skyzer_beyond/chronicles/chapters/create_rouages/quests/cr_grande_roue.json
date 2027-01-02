@@ -1,0 +1,41 @@
+{
+  "id": "cr_grande_roue",
+  "title": {
+    "fr_fr": "La grande roue",
+    "en_us": "Large Water Wheel"
+  },
+  "description": {
+    "fr_fr": "Plus lente mais bien plus puissante : elle supporte davantage de machines à la fois.",
+    "en_us": "Slower but far stronger: it can drive many more machines at once."
+  },
+  "icon": {
+    "item": "create:large_water_wheel"
+  },
+  "x": 6,
+  "y": 0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:large_water_wheel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_roue"
+    ]
+  }
+}

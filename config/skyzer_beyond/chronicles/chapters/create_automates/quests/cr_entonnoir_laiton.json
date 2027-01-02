@@ -1,0 +1,48 @@
+{
+  "id": "cr_entonnoir_laiton",
+  "title": {
+    "fr_fr": "Le tri en laiton",
+    "en_us": "Brass Logistics"
+  },
+  "description": {
+    "fr_fr": "Entonnoirs et tunnels de laiton comptent et filtrent ce qui passe.",
+    "en_us": "Brass funnels and tunnels count and filter."
+  },
+  "icon": {
+    "item": "create:brass_funnel"
+  },
+  "x": 0,
+  "y": 14,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:brass_funnel",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "create:brass_tunnel",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_tube",
+      "cr_laiton",
+      "cr_entonnoir"
+    ]
+  }
+}

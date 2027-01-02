@@ -1,0 +1,42 @@
+{
+  "id": "cr_cle",
+  "title": {
+    "fr_fr": "La clé",
+    "en_us": "Wrench"
+  },
+  "description": {
+    "fr_fr": "Elle pivote les machines et les démonte d'un accroupi + clic. Indispensable avant de construire grand.",
+    "en_us": "It rotates machines and picks them up with sneak + click. Essential before building big."
+  },
+  "icon": {
+    "item": "create:wrench"
+  },
+  "x": 6,
+  "y": 4,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_engrenage",
+      "cr_carter"
+    ]
+  }
+}

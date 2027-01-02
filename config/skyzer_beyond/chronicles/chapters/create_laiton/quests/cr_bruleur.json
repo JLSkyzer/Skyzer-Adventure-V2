@@ -1,0 +1,41 @@
+{
+  "id": "cr_bruleur",
+  "title": {
+    "fr_fr": "Le brûleur à Blaze",
+    "en_us": "Blaze Burner"
+  },
+  "description": {
+    "fr_fr": "Fabrique un brûleur vide, puis clic droit sur un **Blaze** dans le Nether. Nourri en combustible, il chauffe bassins et chaudières.",
+    "en_us": "Craft an empty burner, then right-click a **Blaze** in the Nether. Fed with fuel, it heats basins and boilers."
+  },
+  "icon": {
+    "item": "create:blaze_burner"
+  },
+  "x": 0,
+  "y": 6,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:blaze_burner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_toles"
+    ]
+  }
+}

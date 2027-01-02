@@ -1,0 +1,43 @@
+{
+  "id": "cr_deployeur",
+  "title": {
+    "fr_fr": "Le déployeur",
+    "en_us": "Deployer"
+  },
+  "description": {
+    "fr_fr": "Une main mécanique qui utilise un objet à ta place : poser, frapper, appliquer. C'est lui qui assemble.",
+    "en_us": "A mechanical hand that uses items for you: place, punch, apply. It does the assembling."
+  },
+  "icon": {
+    "item": "create:deployer"
+  },
+  "x": 6,
+  "y": 2,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:deployer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_tube",
+      "cr_tole_laiton",
+      "cr_carter"
+    ]
+  }
+}

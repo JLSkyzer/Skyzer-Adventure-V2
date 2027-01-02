@@ -1,0 +1,43 @@
+{
+  "id": "cr_ascenseur",
+  "title": {
+    "fr_fr": "L'ascenseur",
+    "en_us": "Elevator"
+  },
+  "description": {
+    "fr_fr": "Un vrai ascenseur à étages, avec boutons d'appel.",
+    "en_us": "A real multi-floor lift with call buttons."
+  },
+  "icon": {
+    "item": "create:elevator_pulley"
+  },
+  "x": 2,
+  "y": 14,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:elevator_pulley",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_laiton",
+      "cr_toles",
+      "cr_logistique"
+    ]
+  }
+}

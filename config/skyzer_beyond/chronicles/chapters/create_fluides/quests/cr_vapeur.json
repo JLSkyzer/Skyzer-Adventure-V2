@@ -1,0 +1,43 @@
+{
+  "id": "cr_vapeur",
+  "title": {
+    "fr_fr": "La machine à vapeur",
+    "en_us": "Steam Engine"
+  },
+  "description": {
+    "fr_fr": "Brûleurs sous la cuve, eau pompée dedans, moteurs sur les côtés : la plus forte source de rotation de Create.",
+    "en_us": "Burners under the tank, water pumped in, engines on the sides: Create's strongest rotation source."
+  },
+  "icon": {
+    "item": "create:steam_engine"
+  },
+  "x": 6,
+  "y": 0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:steam_engine",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 10000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_cuve",
+      "cr_bruleur",
+      "cr_toles_autres"
+    ]
+  }
+}

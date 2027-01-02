@@ -1,0 +1,42 @@
+{
+  "id": "cr_liaison",
+  "title": {
+    "fr_fr": "La liaison sans fil",
+    "en_us": "Redstone Link"
+  },
+  "description": {
+    "fr_fr": "De la redstone à distance, réglée par une paire d'objets.",
+    "en_us": "Wireless redstone, tuned by a pair of items."
+  },
+  "icon": {
+    "item": "create:redstone_link"
+  },
+  "x": 2,
+  "y": 4,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:redstone_link",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter",
+      "cr_inventions"
+    ]
+  }
+}

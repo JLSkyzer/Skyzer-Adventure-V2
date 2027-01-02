@@ -1,0 +1,46 @@
+{
+  "id": "cr_farine",
+  "title": {
+    "fr_fr": "Farine et pâte",
+    "en_us": "Flour and Dough"
+  },
+  "description": {
+    "fr_fr": "La meule donne la farine ; avec de l'eau, elle devient une pâte à cuire. Le pain à la chaîne commence.",
+    "en_us": "The millstone makes flour; add water for dough. Bread production begins."
+  },
+  "icon": {
+    "item": "create:wheat_flour"
+  },
+  "x": 4,
+  "y": 0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:wheat_flour",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "create:dough",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_meule"
+    ]
+  }
+}

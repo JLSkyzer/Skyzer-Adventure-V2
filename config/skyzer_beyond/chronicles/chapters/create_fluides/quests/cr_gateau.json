@@ -1,0 +1,43 @@
+{
+  "id": "cr_gateau",
+  "title": {
+    "fr_fr": "Le gâteau de Blaze",
+    "en_us": "Blaze Cake"
+  },
+  "description": {
+    "fr_fr": "Rempli de lave au bec, il **surchauffe** le brûleur pour les recettes les plus exigeantes.",
+    "en_us": "Filled with lava, it **superheats** the burner for demanding recipes."
+  },
+  "icon": {
+    "item": "create:blaze_cake"
+  },
+  "x": 6,
+  "y": 10,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:blaze_cake",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_gateau_base",
+      "cr_bec",
+      "cr_bruleur"
+    ]
+  }
+}

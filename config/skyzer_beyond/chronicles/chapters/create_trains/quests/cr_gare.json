@@ -1,0 +1,42 @@
+{
+  "id": "cr_gare",
+  "title": {
+    "fr_fr": "La gare",
+    "en_us": "Train Station"
+  },
+  "description": {
+    "fr_fr": "Posée près d'une voie, elle assemble ta locomotive. Le réseau des Comptoirs n'avait pas mieux.",
+    "en_us": "Near a track, it assembles your locomotive."
+  },
+  "icon": {
+    "item": "create:track_station"
+  },
+  "x": 2,
+  "y": 2,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:track_station",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 10000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_rail",
+      "cr_rails"
+    ]
+  }
+}

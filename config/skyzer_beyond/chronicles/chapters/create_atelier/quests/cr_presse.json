@@ -1,0 +1,43 @@
+{
+  "id": "cr_presse",
+  "title": {
+    "fr_fr": "La presse mécanique",
+    "en_us": "Mechanical Press"
+  },
+  "description": {
+    "fr_fr": "La machine qui change tout. Place-la avec un bloc de vide au-dessus d'un dépôt, d'un convoyeur ou d'un bassin.",
+    "en_us": "The machine that changes everything. Leave one empty block below it, above a depot, belt or basin."
+  },
+  "icon": {
+    "item": "create:mechanical_press"
+  },
+  "x": 2,
+  "y": 6,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_press",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter",
+      "cr_arbre",
+      "cr_atelier"
+    ]
+  }
+}

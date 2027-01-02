@@ -1,0 +1,46 @@
+{
+  "id": "cr_toles_autres",
+  "title": {
+    "fr_fr": "Cuivre et or en tôle",
+    "en_us": "Copper and Gold Sheets"
+  },
+  "description": {
+    "fr_fr": "Le cuivre ouvre la voie des fluides, l'or celle de l'assemblage de précision.",
+    "en_us": "Copper opens the way to fluids, gold to precision assembly."
+  },
+  "icon": {
+    "item": "create:copper_sheet"
+  },
+  "x": 6,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:copper_sheet",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "create:golden_sheet",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_toles"
+    ]
+  }
+}

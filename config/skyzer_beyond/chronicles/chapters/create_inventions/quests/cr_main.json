@@ -1,0 +1,43 @@
+{
+  "id": "cr_main",
+  "title": {
+    "fr_fr": "La main extensible",
+    "en_us": "Extendo Grip"
+  },
+  "description": {
+    "fr_fr": "Portée bien plus longue pour construire confortablement.",
+    "en_us": "Much longer reach for comfortable building."
+  },
+  "icon": {
+    "item": "create:extendo_grip"
+  },
+  "x": 2,
+  "y": 6,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:extendo_grip",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_precision",
+      "cr_crafteur",
+      "cr_inventions"
+    ]
+  }
+}

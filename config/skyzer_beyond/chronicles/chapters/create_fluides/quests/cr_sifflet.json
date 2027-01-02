@@ -1,0 +1,41 @@
+{
+  "id": "cr_sifflet",
+  "title": {
+    "fr_fr": "Le sifflet",
+    "en_us": "Steam Whistle"
+  },
+  "description": {
+    "fr_fr": "Posé sur la chaudière, il annonce la pause aux ouvriers.",
+    "en_us": "On the boiler, it calls the workers to break."
+  },
+  "icon": {
+    "item": "create:steam_whistle"
+  },
+  "x": 8,
+  "y": 0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:steam_whistle",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_vapeur"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cr_scie",
+  "title": {
+    "fr_fr": "La scie",
+    "en_us": "Mechanical Saw"
+  },
+  "description": {
+    "fr_fr": "Elle débite le bois en planches et abat un arbre entier quand elle avance sur un piston ou un convoi.",
+    "en_us": "It cuts logs and fells whole trees when moved by a piston or contraption."
+  },
+  "icon": {
+    "item": "create:mechanical_saw"
+  },
+  "x": 6,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_saw",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_toles",
+      "cr_carter"
+    ]
+  }
+}

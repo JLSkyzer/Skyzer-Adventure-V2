@@ -1,0 +1,43 @@
+{
+  "id": "cr_plaque_robuste",
+  "title": {
+    "fr_fr": "La plaque robuste",
+    "en_us": "Sturdy Sheet"
+  },
+  "description": {
+    "fr_fr": "La poudre pressée devient une ébauche, qu'on arrose de lave au **bec verseur** puis qu'on presse. Indispensable aux trains.",
+    "en_us": "Pressed powder becomes a blank, filled with lava at the **spout** and pressed. Vital for trains."
+  },
+  "icon": {
+    "item": "create:sturdy_sheet"
+  },
+  "x": 12,
+  "y": 8,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:sturdy_sheet",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 10000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_obsidienne",
+      "cr_deployeur",
+      "cr_bec"
+    ]
+  }
+}

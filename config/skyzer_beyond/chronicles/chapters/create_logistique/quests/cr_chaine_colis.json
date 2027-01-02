@@ -1,0 +1,43 @@
+{
+  "id": "cr_chaine_colis",
+  "title": {
+    "fr_fr": "La chaîne aérienne",
+    "en_us": "Chain Conveyor"
+  },
+  "description": {
+    "fr_fr": "Elle transporte les colis, et toi aussi si tu t'y accroches avec une clé.",
+    "en_us": "It carries packages, and you, if you hang on with a wrench."
+  },
+  "icon": {
+    "item": "create:chain_conveyor"
+  },
+  "x": 2,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:chain_conveyor",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter",
+      "cr_engrenage",
+      "cr_logistique"
+    ]
+  }
+}

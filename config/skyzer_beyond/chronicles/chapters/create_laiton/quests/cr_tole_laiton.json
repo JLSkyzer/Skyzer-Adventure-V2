@@ -1,0 +1,41 @@
+{
+  "id": "cr_tole_laiton",
+  "title": {
+    "fr_fr": "La tôle de laiton",
+    "en_us": "Brass Sheet"
+  },
+  "description": {
+    "fr_fr": "Un passage sous la presse. Elle sert à la main mécanique et aux filtres intelligents.",
+    "en_us": "One pass under the press. Used for the brass hand and smart parts."
+  },
+  "icon": {
+    "item": "create:brass_sheet"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:brass_sheet",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_laiton"
+    ]
+  }
+}

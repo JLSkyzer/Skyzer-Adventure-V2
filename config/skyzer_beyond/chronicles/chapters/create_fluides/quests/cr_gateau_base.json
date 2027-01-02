@@ -1,0 +1,44 @@
+{
+  "id": "cr_gateau_base",
+  "title": {
+    "fr_fr": "La base de gâteau",
+    "en_us": "Blaze Cake Base"
+  },
+  "description": {
+    "fr_fr": "Œuf, sucre et poussière de braise (du netherrack broyé), compactés au-dessus d'un brûleur allumé.",
+    "en_us": "Egg, sugar and cinder flour (crushed netherrack), compacted over a lit burner."
+  },
+  "icon": {
+    "item": "create:blaze_cake_base"
+  },
+  "x": 2,
+  "y": 10,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:blaze_cake_base",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_mixeur",
+      "cr_broyeur",
+      "cr_bruleur",
+      "cr_plomberie"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cr_flexible",
+  "title": {
+    "fr_fr": "La poulie à flexible",
+    "en_us": "Hose Pulley"
+  },
+  "description": {
+    "fr_fr": "Elle aspire un lac entier, de lave ou d'eau.",
+    "en_us": "It drains a whole lake of lava or water."
+  },
+  "icon": {
+    "item": "create:hose_pulley"
+  },
+  "x": 4,
+  "y": 4,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:hose_pulley",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_cuivre",
+      "cr_tuyau"
+    ]
+  }
+}

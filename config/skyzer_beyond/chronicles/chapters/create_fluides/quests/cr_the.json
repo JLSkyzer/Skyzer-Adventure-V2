@@ -1,0 +1,41 @@
+{
+  "id": "cr_the",
+  "title": {
+    "fr_fr": "Le thé des bâtisseurs",
+    "en_us": "Builder's Tea"
+  },
+  "description": {
+    "fr_fr": "Du lait, des feuilles, une bouteille remplie au bec : de quoi travailler vite.",
+    "en_us": "Milk, leaves and a bottle filled at the spout: work faster."
+  },
+  "icon": {
+    "item": "create:builders_tea"
+  },
+  "x": 6,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:builders_tea",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_bec"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cr_interface",
+  "title": {
+    "fr_fr": "L'interface portable",
+    "en_us": "Storage Interface"
+  },
+  "description": {
+    "fr_fr": "Elle vide et remplit les coffres d'un convoi en marche.",
+    "en_us": "It loads and unloads a moving contraption."
+  },
+  "icon": {
+    "item": "create:portable_storage_interface"
+  },
+  "x": 4,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:portable_storage_interface",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_wagonnet",
+      "cr_entonnoir"
+    ]
+  }
+}

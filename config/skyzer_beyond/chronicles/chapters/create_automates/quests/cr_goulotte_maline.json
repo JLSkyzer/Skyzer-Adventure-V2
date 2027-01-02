@@ -1,0 +1,42 @@
+{
+  "id": "cr_goulotte_maline",
+  "title": {
+    "fr_fr": "La goulotte intelligente",
+    "en_us": "Smart Chute"
+  },
+  "description": {
+    "fr_fr": "Elle ne laisse passer que ce que tu choisis, au rythme que tu choisis.",
+    "en_us": "It only lets through what you choose, at the pace you choose."
+  },
+  "icon": {
+    "item": "create:smart_chute"
+  },
+  "x": 2,
+  "y": 12,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:smart_chute",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_entonnoir_laiton",
+      "cr_tole_laiton"
+    ]
+  }
+}

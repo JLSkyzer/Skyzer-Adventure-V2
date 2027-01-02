@@ -1,0 +1,41 @@
+{
+  "id": "cr_cuve",
+  "title": {
+    "fr_fr": "La cuve",
+    "en_us": "Fluid Tank"
+  },
+  "description": {
+    "fr_fr": "Empile-les : une seule grande cuve, qui devient aussi une chaudière.",
+    "en_us": "Stack them: one big tank, which can also be a boiler."
+  },
+  "icon": {
+    "item": "create:fluid_tank"
+  },
+  "x": 4,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:fluid_tank",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_tuyau"
+    ]
+  }
+}

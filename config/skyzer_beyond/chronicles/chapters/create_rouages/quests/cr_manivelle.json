@@ -1,0 +1,41 @@
+{
+  "id": "cr_manivelle",
+  "title": {
+    "fr_fr": "La manivelle",
+    "en_us": "Hand Crank"
+  },
+  "description": {
+    "fr_fr": "Quand l'eau manque, on tourne à la main. Fatigant, mais parfait pour un premier essai.",
+    "en_us": "No water? Turn it by hand. Tiring, but perfect for a first test."
+  },
+  "icon": {
+    "item": "create:hand_crank"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:hand_crank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_arbre"
+    ]
+  }
+}

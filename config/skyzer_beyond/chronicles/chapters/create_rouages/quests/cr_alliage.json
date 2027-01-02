@@ -1,0 +1,35 @@
+{
+  "id": "cr_alliage",
+  "title": {
+    "fr_fr": "L'alliage d'andésite",
+    "en_us": "Andesite Alloy"
+  },
+  "description": {
+    "fr_fr": "Tout Create commence ici : andésite et pépites de fer (ou de zinc) donnent l'**alliage d'andésite**. Les premiers Skyzer en faisaient leurs outils de fortune.",
+    "en_us": "All of Create starts here: andesite and iron (or zinc) nuggets give **andesite alloy**. The first Skyzer built their makeshift tools from it."
+  },
+  "icon": {
+    "item": "create:andesite_alloy"
+  },
+  "x": 0,
+  "y": 4,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:andesite_alloy",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

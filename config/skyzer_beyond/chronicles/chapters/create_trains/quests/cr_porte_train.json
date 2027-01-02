@@ -1,0 +1,41 @@
+{
+  "id": "cr_porte_train",
+  "title": {
+    "fr_fr": "La porte de train",
+    "en_us": "Train Door"
+  },
+  "description": {
+    "fr_fr": "Elle s'ouvre seule à quai.",
+    "en_us": "It opens by itself at the platform."
+  },
+  "icon": {
+    "item": "create:train_door"
+  },
+  "x": 2,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:train_door",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter_rail"
+    ]
+  }
+}

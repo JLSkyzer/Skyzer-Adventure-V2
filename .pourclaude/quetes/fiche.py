@@ -1,0 +1,26 @@
+"""Écriture des fiches. Textes : paires (français, anglais)."""
+
+
+def chapter(id, order, icon, title, text, quests, grid, prefix, group='technologie'):
+    """grid : une ligne de texte par rangée, ids sans préfixe, « . » pour une case vide."""
+    spots = {}
+    for row, line in enumerate(grid.strip().split('\n')):
+        for col, name in enumerate(line.split()):
+            if name != '.':
+                spots[prefix + name] = (col, row)
+    if set(spots) != {q['id'] for q in quests}:
+        raise SystemExit(f"{id} : grille et quêtes différentes : {set(spots) ^ {q['id'] for q in quests}}")
+    for q in quests:
+        col, row = spots[q['id']]
+        q['x'], q['y'] = col * 2, row * 2
+    return {'id': id, 'order': order, 'icon': icon, 'group': group, 'title': title, 'text': text, 'quests': quests}
+
+
+def quest(id, after, tier, goals, title, text, icon=None, gifts=(), any=False):
+    """tier : p petite, n notable, g palier, f fin de chaîne."""
+    if isinstance(goals, str):
+        goals = [('item', goals)]
+    elif isinstance(goals, tuple):
+        goals = [goals]
+    return {'id': id, 'after': after.split() if isinstance(after, str) else after, 'tier': tier, 'goals': goals,
+            'title': title, 'text': text, 'icon': icon or goals[0][1], 'gifts': list(gifts), 'any': any}

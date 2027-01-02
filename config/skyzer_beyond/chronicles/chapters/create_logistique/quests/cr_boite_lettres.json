@@ -1,0 +1,42 @@
+{
+  "id": "cr_boite_lettres",
+  "title": {
+    "fr_fr": "La boîte à colis",
+    "en_us": "Postbox"
+  },
+  "description": {
+    "fr_fr": "Une adresse pour envoyer des colis par train.",
+    "en_us": "An address to send packages by train."
+  },
+  "icon": {
+    "item": "create:white_postbox"
+  },
+  "x": 2,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:white_postbox",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_alliage",
+      "cr_logistique"
+    ]
+  }
+}

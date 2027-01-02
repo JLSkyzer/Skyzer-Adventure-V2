@@ -1,0 +1,46 @@
+{
+  "id": "cr_filtres",
+  "title": {
+    "fr_fr": "Les filtres",
+    "en_us": "Filters"
+  },
+  "description": {
+    "fr_fr": "Par objet, ou par **attribut** (comestible, enchanté, d'un mod donné).",
+    "en_us": "By item, or by **attribute** (food, enchanted, from a given mod)."
+  },
+  "icon": {
+    "item": "create:filter"
+  },
+  "x": 2,
+  "y": 10,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:filter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:attribute_filter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_entonnoir_laiton"
+    ]
+  }
+}

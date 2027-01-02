@@ -1,0 +1,42 @@
+{
+  "id": "cr_etalage",
+  "title": {
+    "fr_fr": "La boutique",
+    "en_us": "Table Cloth Shop"
+  },
+  "description": {
+    "fr_fr": "Une nappe pour vendre ou exposer.",
+    "en_us": "A cloth to sell or display."
+  },
+  "icon": {
+    "item": "create:white_table_cloth"
+  },
+  "x": 2,
+  "y": 10,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:white_table_cloth",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_alliage",
+      "cr_logistique"
+    ]
+  }
+}

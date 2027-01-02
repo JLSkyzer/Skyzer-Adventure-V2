@@ -1,0 +1,41 @@
+{
+  "id": "cr_lien_stock",
+  "title": {
+    "fr_fr": "Le lien de stock",
+    "en_us": "Stock Link"
+  },
+  "description": {
+    "fr_fr": "Il relie plusieurs réserves en un seul réseau commandable.",
+    "en_us": "It joins several vaults into one orderable network."
+  },
+  "icon": {
+    "item": "create:stock_link"
+  },
+  "x": 6,
+  "y": 2,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:stock_link",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_emballeur"
+    ]
+  }
+}

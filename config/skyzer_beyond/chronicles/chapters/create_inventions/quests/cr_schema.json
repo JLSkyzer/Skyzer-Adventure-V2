@@ -1,0 +1,42 @@
+{
+  "id": "cr_schema",
+  "title": {
+    "fr_fr": "La table à schémas",
+    "en_us": "Schematic Table"
+  },
+  "description": {
+    "fr_fr": "Importe un plan de construction pour l'imprimer.",
+    "en_us": "Load a building plan to print it."
+  },
+  "icon": {
+    "item": "create:schematic_table"
+  },
+  "x": 2,
+  "y": 12,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:schematic_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter",
+      "cr_inventions"
+    ]
+  }
+}

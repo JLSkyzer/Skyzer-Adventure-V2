@@ -1,0 +1,42 @@
+{
+  "id": "cr_foreuse",
+  "title": {
+    "fr_fr": "La foreuse",
+    "en_us": "Mechanical Drill"
+  },
+  "description": {
+    "fr_fr": "Montée sur un convoi, elle creuse seule. La base des mines automatiques.",
+    "en_us": "On a contraption it digs by itself. The base of automatic mines."
+  },
+  "icon": {
+    "item": "create:mechanical_drill"
+  },
+  "x": 2,
+  "y": 14,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_drill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter",
+      "cr_atelier"
+    ]
+  }
+}

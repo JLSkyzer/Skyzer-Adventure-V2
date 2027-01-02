@@ -1,0 +1,43 @@
+{
+  "id": "cr_tuyau_malin",
+  "title": {
+    "fr_fr": "Le tuyau intelligent",
+    "en_us": "Smart Pipe"
+  },
+  "description": {
+    "fr_fr": "Un filtre à fluides dans la canalisation.",
+    "en_us": "A fluid filter inside your piping."
+  },
+  "icon": {
+    "item": "create:smart_fluid_pipe"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:smart_fluid_pipe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_tuyau",
+      "cr_tube",
+      "cr_tole_laiton"
+    ]
+  }
+}

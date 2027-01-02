@@ -1,0 +1,39 @@
+{
+  "id": "cr_plomberie",
+  "title": {
+    "fr_fr": "La plomberie",
+    "en_us": "Plumbing"
+  },
+  "description": {
+    "fr_fr": "Le cuivre ouvre le monde des fluides : transporter, stocker, remplir, chauffer.",
+    "en_us": "Copper opens the world of fluids: move, store, fill, heat."
+  },
+  "icon": {
+    "item": "create:copper_casing"
+  },
+  "x": 0,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter"
+    ]
+  }
+}

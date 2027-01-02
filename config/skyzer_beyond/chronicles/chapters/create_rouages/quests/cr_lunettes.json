@@ -1,0 +1,41 @@
+{
+  "id": "cr_lunettes",
+  "title": {
+    "fr_fr": "Les lunettes d'ingénieur",
+    "en_us": "Engineer's Goggles"
+  },
+  "description": {
+    "fr_fr": "Portées sur la tête, elles montrent la vitesse et la **contrainte** du réseau : c'est elle qui bloque tout quand elle dépasse la capacité.",
+    "en_us": "Worn on your head, they show speed and **stress**: when stress exceeds capacity, everything stops."
+  },
+  "icon": {
+    "item": "create:goggles"
+  },
+  "x": 8,
+  "y": 4,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:goggles",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_cle"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cr_wagonnet",
+  "title": {
+    "fr_fr": "Le convoi sur rails",
+    "en_us": "Cart Assembler"
+  },
+  "description": {
+    "fr_fr": "Il transforme un wagonnet en machine roulante.",
+    "en_us": "It turns a minecart into a rolling machine."
+  },
+  "icon": {
+    "item": "create:cart_assembler"
+  },
+  "x": 2,
+  "y": 8,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:cart_assembler",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_glu"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cr_boite",
+  "title": {
+    "fr_fr": "La boîte de renvoi",
+    "en_us": "Gearbox"
+  },
+  "description": {
+    "fr_fr": "Elle fait tourner la rotation à angle droit et alimente plusieurs axes.",
+    "en_us": "It turns rotation around corners and feeds several axes."
+  },
+  "icon": {
+    "item": "create:gearbox"
+  },
+  "x": 6,
+  "y": 6,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:gearbox",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_engrenage",
+      "cr_carter"
+    ]
+  }
+}

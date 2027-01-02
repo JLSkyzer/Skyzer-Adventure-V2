@@ -1,0 +1,46 @@
+{
+  "id": "cr_mesures",
+  "title": {
+    "fr_fr": "Les cadrans",
+    "en_us": "Gauges"
+  },
+  "description": {
+    "fr_fr": "Vitesse et contrainte affichées en permanence, lisibles aussi par un comparateur : de quoi protéger une usine de la surcharge.",
+    "en_us": "Speed and stress on display, readable by a comparator: protect your factory from overload."
+  },
+  "icon": {
+    "item": "create:speedometer"
+  },
+  "x": 10,
+  "y": 4,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:speedometer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:stressometer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_lunettes"
+    ]
+  }
+}

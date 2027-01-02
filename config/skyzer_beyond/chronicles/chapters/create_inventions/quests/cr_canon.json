@@ -1,0 +1,41 @@
+{
+  "id": "cr_canon",
+  "title": {
+    "fr_fr": "Le canon à schémas",
+    "en_us": "Schematicannon"
+  },
+  "description": {
+    "fr_fr": "Il construit ton plan bloc par bloc, avec la poudre à canon et les matériaux fournis.",
+    "en_us": "It builds your plan block by block, fed with gunpowder and materials."
+  },
+  "icon": {
+    "item": "create:schematicannon"
+  },
+  "x": 4,
+  "y": 12,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:schematicannon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_schema"
+    ]
+  }
+}

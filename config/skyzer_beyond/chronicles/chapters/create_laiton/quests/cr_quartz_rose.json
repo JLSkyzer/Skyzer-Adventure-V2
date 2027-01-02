@@ -1,0 +1,41 @@
+{
+  "id": "cr_quartz_rose",
+  "title": {
+    "fr_fr": "Le quartz rose",
+    "en_us": "Rose Quartz"
+  },
+  "description": {
+    "fr_fr": "Du quartz du Nether gorgé de redstone, puis poli au **papier de verre**. Le premier pas vers l'électronique des Skyzer.",
+    "en_us": "Nether quartz soaked in redstone, then polished with **sand paper**. The first step into Skyzer electronics."
+  },
+  "icon": {
+    "item": "create:polished_rose_quartz"
+  },
+  "x": 0,
+  "y": 0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:polished_rose_quartz",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_presse"
+    ]
+  }
+}

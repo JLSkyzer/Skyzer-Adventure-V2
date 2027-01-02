@@ -1,0 +1,41 @@
+{
+  "id": "cr_horaire",
+  "title": {
+    "fr_fr": "L'horaire",
+    "en_us": "Train Schedule"
+  },
+  "description": {
+    "fr_fr": "Donné au conducteur (un Blaze ou une créature assise), il rend le train autonome.",
+    "en_us": "Handed to a driver (a Blaze or seated mob), the train runs itself."
+  },
+  "icon": {
+    "item": "create:schedule"
+  },
+  "x": 4,
+  "y": 2,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:schedule",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 2000
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_gare"
+    ]
+  }
+}

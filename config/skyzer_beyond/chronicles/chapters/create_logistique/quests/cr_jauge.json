@@ -1,0 +1,42 @@
+{
+  "id": "cr_jauge",
+  "title": {
+    "fr_fr": "La jauge d'usine",
+    "en_us": "Factory Gauge"
+  },
+  "description": {
+    "fr_fr": "Fixe un stock voulu : l'usine fabrique jusqu'à l'atteindre. L'automatisation totale.",
+    "en_us": "Set a target stock: the factory crafts until it is met."
+  },
+  "icon": {
+    "item": "create:factory_gauge"
+  },
+  "x": 8,
+  "y": 4,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:factory_gauge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 10000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_lien_stock",
+      "cr_precision"
+    ]
+  }
+}

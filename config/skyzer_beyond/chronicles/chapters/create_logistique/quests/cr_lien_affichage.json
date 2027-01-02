@@ -1,0 +1,42 @@
+{
+  "id": "cr_lien_affichage",
+  "title": {
+    "fr_fr": "La source d'affichage",
+    "en_us": "Display Link"
+  },
+  "description": {
+    "fr_fr": "Envoie heure, quantités ou niveaux vers un panneau.",
+    "en_us": "Send time, counts or levels to a board."
+  },
+  "icon": {
+    "item": "create:display_link"
+  },
+  "x": 4,
+  "y": 12,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:display_link",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 200
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_panneaux",
+      "cr_carter_laiton"
+    ]
+  }
+}

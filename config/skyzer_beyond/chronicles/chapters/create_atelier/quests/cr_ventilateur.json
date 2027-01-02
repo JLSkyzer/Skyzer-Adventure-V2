@@ -1,0 +1,41 @@
+{
+  "id": "cr_ventilateur",
+  "title": {
+    "fr_fr": "Le ventilateur",
+    "en_us": "Encased Fan"
+  },
+  "description": {
+    "fr_fr": "Son souffle traite les objets selon ce qu'il traverse : **eau** pour laver, **feu** pour fumer, **lave** pour fondre, **feu des âmes** pour hanter.",
+    "en_us": "Its airflow processes items depending on what it passes: **water** washes, **fire** smokes, **lava** smelts, **soul fire** haunts."
+  },
+  "icon": {
+    "item": "create:encased_fan"
+  },
+  "x": 4,
+  "y": 4,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:encased_fan",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_presse"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cr_convoyeur",
+  "title": {
+    "fr_fr": "Le convoyeur",
+    "en_us": "Belts"
+  },
+  "description": {
+    "fr_fr": "Relie deux arbres avec un ruban : il déplace objets et créatures. Le **dépôt** reçoit un objet à traiter.",
+    "en_us": "Link two shafts with a belt: it moves items and mobs. A **depot** holds one item to process."
+  },
+  "icon": {
+    "item": "create:belt_connector"
+  },
+  "x": 2,
+  "y": 2,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:belt_connector",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "create:depot",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_carter",
+      "cr_arbre",
+      "cr_atelier"
+    ]
+  }
+}
