@@ -2,7 +2,7 @@
 enabled = true
 #Optimization profile.
 #Allowed Values: QUALITY, BALANCED, PERFORMANCE
-profile = "PERFORMANCE"
+profile = "BALANCED"
 #Show the GpuShift diagnostic overlay.
 overlayEnabled = false
 #Tighten render budgets when average frame time is high.
@@ -53,5 +53,5 @@ uiBackgroundBlurEnabled = true
 #Range: 1 ~ 6
 uiMaxOpenWindows = 4
 #Saved draggable desktop window positions.
-uiWindowPositions = "settings=197,6,460,445"
+uiWindowPositions = ""
 
