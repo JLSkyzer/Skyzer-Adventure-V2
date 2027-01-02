@@ -1,0 +1,34 @@
+{
+  "id": "act_cite_arrivee",
+  "title": {
+    "fr_fr": "La Cité Figée",
+    "en_us": "The Frozen City"
+  },
+  "description": {
+    "fr_fr": "La planète du système Skyzer : des îles suspendues dans le vide, figées depuis la Rupture. Fusée de rang 5, Équipement spatial complet. **Tomber, c'est mourir** ; ton corps revient sur le dernier sol sûr.",
+    "en_us": "The planet of the Skyzer system: islands hanging in the void, frozen since the Rupture. Tier 5 rocket and full Space Equipment. **Falling kills**; your body returns to the last safe ground."
+  },
+  "icon": {
+    "item": "skyzer_beyond:eternal_frost"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "skyzer_beyond:frozen_city"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ]
+}

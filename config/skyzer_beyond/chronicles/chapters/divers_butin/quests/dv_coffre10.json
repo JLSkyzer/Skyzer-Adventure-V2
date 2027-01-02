@@ -1,0 +1,40 @@
+{
+  "id": "dv_coffre10",
+  "title": {
+    "fr_fr": "Dix trouvailles",
+    "en_us": "Ten Finds"
+  },
+  "description": {
+    "fr_fr": "Dix conteneurs de butin ouverts.",
+    "en_us": "Ten loot containers opened."
+  },
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "lootr:10loot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coffre1"
+    ]
+  }
+}

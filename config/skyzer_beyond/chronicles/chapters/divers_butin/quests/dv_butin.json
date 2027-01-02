@@ -1,0 +1,33 @@
+{
+  "id": "dv_butin",
+  "title": {
+    "fr_fr": "Le butin des Skyzer",
+    "en_us": "Skyzer Loot"
+  },
+  "description": {
+    "fr_fr": "Dans les ruines et donjons, les coffres sont **personnels** : chacun y trouve sa part (**Lootr**). Inutile de les casser ni de courir avant les autres.",
+    "en_us": "In ruins and dungeons, chests are **personal**: everyone finds their own share (**Lootr**). No need to break them or race others."
+  },
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_lecteur",
+  "title": {
+    "fr_fr": "Le lecteur de cartes",
+    "en_us": "Card Reader"
+  },
+  "description": {
+    "fr_fr": "Fer, cuivre et redstone. Au tournevis sonique, choisis le niveau exigé, exact ou « au moins ».",
+    "en_us": "Iron, copper and redstone. With the sonic screwdriver, pick the required level, exact or 'or higher'."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:access_card_reader"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:access_card_reader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_clavier_code"
+    ]
+  }
+}

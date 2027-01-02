@@ -1,0 +1,41 @@
+{
+  "id": "dv_technique",
+  "title": {
+    "fr_fr": "La tôle technique",
+    "en_us": "Technical Block"
+  },
+  "description": {
+    "fr_fr": "Pierres et redstone alternées : bandes de danger.",
+    "en_us": "Alternate stone and redstone: hazard stripes."
+  },
+  "icon": {
+    "item": "chisel_chipped_integration:technical_caution_framed_plates"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chisel_chipped_integration:technical_caution_framed_plates",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_chisel"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "act_ent_depot",
+  "title": {
+    "fr_fr": "La fabrication",
+    "en_us": "Auto Crafting"
+  },
+  "description": {
+    "fr_fr": "La **Station de craft** fabrique à l'établi ; ce qui sort t'attend au **Terminal de dépôt**. Dessine la recette, dis combien, les Porteurs apportent les ingrédients.",
+    "en_us": "The **Craft Station** crafts table recipes; results wait at the **Output Terminal**. Draw the recipe, pick a count, Porters bring the ingredients."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_output"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_output",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_craft_station",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_panneau"
+    ]
+  }
+}

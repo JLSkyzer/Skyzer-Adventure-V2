@@ -1,0 +1,41 @@
+{
+  "id": "act_ciel_parachute",
+  "title": {
+    "fr_fr": "Module parachute",
+    "en_us": "Parachute Module"
+  },
+  "description": {
+    "fr_fr": "Laine, ficelle et plaques d'acier. Trois places de modules : celui-ci s'ouvre seul après quatre blocs de chute.",
+    "en_us": "Wool, string and steel plates. One of three module slots: it opens by itself after a four-block fall."
+  },
+  "icon": {
+    "item": "skyzer_beyond:parachute_module"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:parachute_module",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_masque"
+    ]
+  }
+}

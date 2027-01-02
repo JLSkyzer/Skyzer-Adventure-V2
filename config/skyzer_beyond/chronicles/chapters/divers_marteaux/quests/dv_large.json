@@ -1,0 +1,41 @@
+{
+  "id": "dv_large",
+  "title": {
+    "fr_fr": "Le marteau large",
+    "en_us": "Reinforced Hammer"
+  },
+  "description": {
+    "fr_fr": "Blocs de fer et cœur renforcé : **5×5** sur une épaisseur.",
+    "en_us": "Iron blocks and a reinforced core: **5×5**, one deep."
+  },
+  "icon": {
+    "item": "justhammers:iron_reinforced_hammer"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:iron_reinforced_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coeur_renforce"
+    ]
+  }
+}

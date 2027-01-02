@@ -1,0 +1,33 @@
+{
+  "id": "dv_metiers",
+  "title": {
+    "fr_fr": "Nouveaux métiers",
+    "en_us": "New Trades"
+  },
+  "description": {
+    "fr_fr": "**More Villagers** ajoute des métiers. Pose le poste de travail près d'un villageois sans emploi : il l'adopte.",
+    "en_us": "**More Villagers** adds professions. Place the workstation near a jobless villager and he takes it up."
+  },
+  "icon": {
+    "item": "morevillagers:blueprint_table"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

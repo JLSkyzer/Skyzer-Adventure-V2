@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_echo",
+  "title": {
+    "fr_fr": "L'Écho de la Rupture",
+    "en_us": "Echo of the Rupture"
+  },
+  "description": {
+    "fr_fr": "L'entité née de la Rupture, au Palais. Équipe de combat complète et amis. La première victoire donne la **Couronne de l'Écho** et **clôt les Chroniques** ; le butin complet revient chaque jour.",
+    "en_us": "The being born of the Rupture, in the Palace. Full combat gear and friends. The first victory grants the **Echo Crown** and **closes the Chronicles**; full loot returns daily."
+  },
+  "icon": {
+    "item": "skyzer_beyond:rupture_altar"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "city_boss",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_quatre"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "dv_commerce",
+  "title": {
+    "fr_fr": "Premier échange",
+    "en_us": "First Trade"
+  },
+  "description": {
+    "fr_fr": "Conclus un échange avec n'importe quel villageois.",
+    "en_us": "Make a trade with any villager."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "morevillagers:first_trade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_bois",
+      "dv_jardin",
+      "dv_chasse"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dv_images",
+  "title": {
+    "fr_fr": "Écrans et images",
+    "en_us": "Screens and Images"
+  },
+  "description": {
+    "fr_fr": "Deux inventions pour garder et montrer : des **écrans** qui affichent le web et un **appareil photo**.",
+    "en_us": "Two inventions to keep and show: **screens** that browse the web and a **camera**."
+  },
+  "icon": {
+    "item": "webdisplays:screen"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

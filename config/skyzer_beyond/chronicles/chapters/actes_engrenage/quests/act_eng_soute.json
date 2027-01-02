@@ -1,0 +1,43 @@
+{
+  "id": "act_eng_soute",
+  "title": {
+    "fr_fr": "Messager : soute",
+    "en_us": "Bigger Cargo"
+  },
+  "description": {
+    "fr_fr": "Quatre lingots de laiton, quatre goulottes et une réserve : chaque vol emporte davantage.",
+    "en_us": "Four brass ingots, four chutes and an item vault: each flight carries more."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_cargo_upgrade_1"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_cargo_upgrade_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_debut",
+      "cr_crafteur",
+      "cr_laiton"
+    ]
+  }
+}

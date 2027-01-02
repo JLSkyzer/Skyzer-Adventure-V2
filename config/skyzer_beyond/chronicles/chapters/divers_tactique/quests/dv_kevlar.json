@@ -1,0 +1,42 @@
+{
+  "id": "dv_kevlar",
+  "title": {
+    "fr_fr": "Le kevlar tissé",
+    "en_us": "Woven Kevlar"
+  },
+  "description": {
+    "fr_fr": "Deux fibres et une résine donnent la fibre de **kevlar** ; un second passage la tisse.",
+    "en_us": "Two fibers and resin make **kevlar** fiber; a second pass weaves it."
+  },
+  "icon": {
+    "item": "fracturepoint:woven_kevlar"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:woven_kevlar",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_fibre",
+      "dv_resine"
+    ]
+  }
+}

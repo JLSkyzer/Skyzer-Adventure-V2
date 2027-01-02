@@ -1,0 +1,41 @@
+{
+  "id": "dv_carte",
+  "title": {
+    "fr_fr": "La carte d'accès",
+    "en_us": "Access Card"
+  },
+  "description": {
+    "fr_fr": "Cuivre, redstone et teinture verte : le niveau 1. Les niveaux montent jusqu'à 5 pour ton équipage.",
+    "en_us": "Copper, redstone and green dye: level 1. Levels go up to 5 for your crew."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:access_card_01"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:access_card_01",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_lecteur"
+    ]
+  }
+}

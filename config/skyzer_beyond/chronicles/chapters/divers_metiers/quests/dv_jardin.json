@@ -1,0 +1,41 @@
+{
+  "id": "dv_jardin",
+  "title": {
+    "fr_fr": "Le fleuriste",
+    "en_us": "Florist"
+  },
+  "description": {
+    "fr_fr": "Fleurs et planches : la table du **fleuriste**.",
+    "en_us": "Flowers and planks: the **Florist**'s table."
+  },
+  "icon": {
+    "item": "morevillagers:gardening_table"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "morevillagers:gardening_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_metiers"
+    ]
+  }
+}

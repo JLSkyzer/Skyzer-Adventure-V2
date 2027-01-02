@@ -1,0 +1,41 @@
+{
+  "id": "dv_megatorche",
+  "title": {
+    "fr_fr": "La méga-torche",
+    "en_us": "Mega Torch"
+  },
+  "description": {
+    "fr_fr": "Torches, bûches, diamants et blocs d'or. Elle empêche l'apparition naturelle des monstres jusqu'à **64 blocs** : ta base est tranquille.",
+    "en_us": "Torches, logs, diamonds and gold blocks. It stops natural monster spawns within **64 blocks**: your base is safe."
+  },
+  "icon": {
+    "item": "torchmaster:megatorch"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "torchmaster:megatorch",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_butin"
+    ]
+  }
+}

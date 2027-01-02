@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_colosse",
+  "title": {
+    "fr_fr": "Le Colosse",
+    "en_us": "The Colossus"
+  },
+  "description": {
+    "fr_fr": "La plus lourde des Sentinelles. Viens avec une armure enchantée et de quoi manger ; elle laisse de la Sève et de la Fusionite brute.",
+    "en_us": "The heaviest Sentinel. Bring enchanted armour and food; it drops Sap and raw Fusionite."
+  },
+  "icon": {
+    "item": "skyzer_beyond:polished_skyzer_stone"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "skyzer_beyond:sentinel_colossus",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_complexe"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "dv_copie_enchant",
+  "title": {
+    "fr_fr": "Copier un enchantement",
+    "en_us": "Clone Enchantments"
+  },
+  "description": {
+    "fr_fr": "Donne à la presse de l'**expérience**, pose un livre enchanté comme modèle et un livre vierge : elle le recopie. Les enchantements au trésor coûtent double.",
+    "en_us": "Give the press **experience**, set an enchanted book as the template plus a blank book: it makes a copy. Treasure enchantments cost double."
+  },
+  "icon": {
+    "item": "minecraft:enchanted_book"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_imprimante"
+    ]
+  }
+}

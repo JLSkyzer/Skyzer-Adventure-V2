@@ -1,0 +1,41 @@
+{
+  "id": "dv_horloge",
+  "title": {
+    "fr_fr": "L'horloge",
+    "en_us": "Fancy Clock"
+  },
+  "description": {
+    "fr_fr": "Dalles, horloge, bâton et cuivre. Programme des **déclencheurs** à l'heure voulue : un signal de redstone ou un carillon.",
+    "en_us": "Slabs, a clock, a stick and copper. Set **triggers** at chosen times: a redstone signal or a chime."
+  },
+  "icon": {
+    "item": "bibliocraft:oak_fancy_clock"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:oak_fancy_clock",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_rayons"
+    ]
+  }
+}

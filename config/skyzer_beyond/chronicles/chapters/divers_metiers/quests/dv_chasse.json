@@ -1,0 +1,41 @@
+{
+  "id": "dv_chasse",
+  "title": {
+    "fr_fr": "Le chasseur",
+    "en_us": "Hunter"
+  },
+  "description": {
+    "fr_fr": "Cuir, flèche et bûches : le poste du **chasseur**.",
+    "en_us": "Leather, an arrow and logs: the **Hunter**'s post."
+  },
+  "icon": {
+    "item": "morevillagers:hunting_post"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "morevillagers:hunting_post",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_metiers"
+    ]
+  }
+}

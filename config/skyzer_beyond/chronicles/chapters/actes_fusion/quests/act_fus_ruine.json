@@ -1,0 +1,34 @@
+{
+  "id": "act_fus_ruine",
+  "title": {
+    "fr_fr": "Observatoire brisé",
+    "en_us": "Broken Observatory"
+  },
+  "description": {
+    "fr_fr": "Les **Observatoires des Étoiles** se dressent dans les badlands, les déserts et les montagnes. Leurs coffres sont la première source de **Fusionite brute** : pilles-en plusieurs.",
+    "en_us": "**Star Observatories** stand in badlands, deserts and mountains. Their chests are your first source of **raw Fusionite**: raid several."
+  },
+  "icon": {
+    "item": "skyzer_beyond:skyzer_bricks"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:ruins/etoiles/medium"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

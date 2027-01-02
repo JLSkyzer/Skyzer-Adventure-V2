@@ -1,0 +1,41 @@
+{
+  "id": "act_eng_coeur",
+  "title": {
+    "fr_fr": "Forgeaxe",
+    "en_us": "Forgeaxe"
+  },
+  "description": {
+    "fr_fr": "**Forgeaxe** charge, frappe le sol en onde de choc et surchauffe. Plus armé que Vélarbre : esquive de côté, frappe entre deux charges. Il donne le **Cœur d'Engrenage**, nécessaire à la Fusion.",
+    "en_us": "**Forgeaxe** charges, slams shockwaves and overheats. Tougher than Velarbre: sidestep and strike between charges. It gives the **Gear Heart**, needed for Fusion."
+  },
+  "icon": {
+    "item": "skyzer_beyond:gear_heart"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:gear_heart",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_complexe"
+    ]
+  }
+}

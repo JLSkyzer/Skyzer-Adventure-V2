@@ -1,0 +1,41 @@
+{
+  "id": "dv_thermique",
+  "title": {
+    "fr_fr": "La vision thermique",
+    "en_us": "Thermal Vision"
+  },
+  "description": {
+    "fr_fr": "Netherite, diamant, éclat d'écho, or, redstone et composite (céramique, polyéthylène et kevlar à la presse). Le vivant se découpe dans la nuit.",
+    "en_us": "Netherite, diamond, echo shard, gold, redstone and composite (ceramic, polyethylene and kevlar at the press). Living things stand out in the dark."
+  },
+  "icon": {
+    "item": "fracturepoint:thermal_goggles"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:thermal_goggles",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_vision"
+    ]
+  }
+}

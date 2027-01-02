@@ -1,0 +1,40 @@
+{
+  "id": "act_seve_petite",
+  "title": {
+    "fr_fr": "Un autel envahi",
+    "en_us": "Overgrown Shrine"
+  },
+  "description": {
+    "fr_fr": "Forêts et jungles cachent les **Sanctuaires de la Sève**. La petite ruine n'a qu'un coffre. Ouvrir un coffre ou casser un bloc fait de toi un **pillard** : les Sentinelles du lieu t'en voudront pour de bon.",
+    "en_us": "Forests and jungles hide the **Sap Sanctuaries**. The small ruin holds one chest. Opening a chest or breaking a block makes you a **looter**: its Sentinels will hold it against you."
+  },
+  "icon": {
+    "item": "skyzer_beyond:skyzer_stone"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:ruins/seve/small"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_debut"
+    ]
+  }
+}

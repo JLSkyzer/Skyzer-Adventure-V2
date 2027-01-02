@@ -1,0 +1,41 @@
+{
+  "id": "dv_imprimante",
+  "title": {
+    "fr_fr": "La presse à livres",
+    "en_us": "Printing Table"
+  },
+  "description": {
+    "fr_fr": "Cuivre, planches, deux blocs de fer et redstone. Elle **copie** un livre, en **fusionne** deux, ou **relie** tes pages avec du cuir.",
+    "en_us": "Copper, planks, two iron blocks and redstone. It **clones** a book, **merges** two, or **binds** your pages with leather."
+  },
+  "icon": {
+    "item": "bibliocraft:printing_table"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:printing_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_machine"
+    ]
+  }
+}

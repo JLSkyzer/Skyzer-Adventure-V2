@@ -1,0 +1,41 @@
+{
+  "id": "dv_machine",
+  "title": {
+    "fr_fr": "La machine à écrire",
+    "en_us": "Typewriter"
+  },
+  "description": {
+    "fr_fr": "Deux blocs de fer, deux lingots, du papier, une teinture noire et trois terres cuites. Mets-y du **papier**, puis tape.",
+    "en_us": "Two iron blocks, two ingots, paper, black dye and three terracotta. Feed it **paper**, then type."
+  },
+  "icon": {
+    "item": "bibliocraft:typewriter"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:typewriter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_rayons"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_nether",
+  "title": {
+    "fr_fr": "Le netherologue",
+    "en_us": "Netherologist"
+  },
+  "description": {
+    "fr_fr": "Briques du Nether et planches biscornues. Il vend notamment une **carte de bastion**.",
+    "en_us": "Nether bricks and warped planks. He sells, among other things, a **bastion map**."
+  },
+  "icon": {
+    "item": "morevillagers:decayed_workbench"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "morevillagers:decayed_workbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_commerce"
+    ]
+  }
+}

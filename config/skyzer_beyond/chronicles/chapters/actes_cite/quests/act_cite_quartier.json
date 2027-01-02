@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_quartier",
+  "title": {
+    "fr_fr": "Rallumer un quartier",
+    "en_us": "Light a Quarter"
+  },
+  "description": {
+    "fr_fr": "Quatre phares : l'énigme du **Marché**, les étoiles de l'**Observatoire**, les trois vagues de l'**Atelier**, la Gardienne du givre des **Jardins**. Allume un pont d'un clic droit sur son ancre, Fusionite raffinée ou Sève en main.",
+    "en_us": "Four beacons: the **Market** riddle, the **Observatory** stars, the **Workshop**'s three waves, the Frost Warden of the **Gardens**. Light a bridge by right-clicking its anchor with refined Fusionite or Sap."
+  },
+  "icon": {
+    "item": "skyzer_beyond:quarter_beacon"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "city_quarter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_arrivee"
+    ]
+  }
+}

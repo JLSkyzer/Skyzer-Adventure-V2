@@ -1,0 +1,41 @@
+{
+  "id": "dv_destructeur",
+  "title": {
+    "fr_fr": "Le destructeur",
+    "en_us": "Destructor"
+  },
+  "description": {
+    "fr_fr": "La version netherite : **5×5×5**, cent vingt-cinq blocs par coup. Les montagnes s'effacent.",
+    "en_us": "The netherite version: **5×5×5**, a hundred and twenty-five blocks a swing. Mountains vanish."
+  },
+  "icon": {
+    "item": "justhammers:netherite_destructor_hammer"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:netherite_destructor_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coeur_destruction"
+    ]
+  }
+}

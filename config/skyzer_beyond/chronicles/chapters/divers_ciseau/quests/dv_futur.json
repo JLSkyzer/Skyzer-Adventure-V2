@@ -1,0 +1,41 @@
+{
+  "id": "dv_futur",
+  "title": {
+    "fr_fr": "L'écran futuriste",
+    "en_us": "Futura Screen"
+  },
+  "description": {
+    "fr_fr": "Huit pierres autour d'une poudre de redstone.",
+    "en_us": "Eight stone around redstone dust."
+  },
+  "icon": {
+    "item": "chisel_chipped_integration:futura_gray_screen"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chisel_chipped_integration:futura_gray_screen",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_chisel"
+    ]
+  }
+}

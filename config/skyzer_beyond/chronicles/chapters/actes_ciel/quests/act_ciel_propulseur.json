@@ -1,0 +1,41 @@
+{
+  "id": "act_ciel_propulseur",
+  "title": {
+    "fr_fr": "Le propulseur",
+    "en_us": "Propulsor"
+  },
+  "description": {
+    "fr_fr": "Calorite et un bloc de redstone. Maintiens **Saut** en l'air pour monter ; il vide sa batterie. Il remplace le vol de la tenue à réacteurs.",
+    "en_us": "Calorite and a redstone block. Hold **Jump** in the air to rise; it drains its battery. It replaces the jet suit's flight."
+  },
+  "icon": {
+    "item": "skyzer_beyond:propulsor_module"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:propulsor_module",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_bouteille"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dv_tonneau",
+  "title": {
+    "fr_fr": "Premier tonneau",
+    "en_us": "First Barrel"
+  },
+  "description": {
+    "fr_fr": "Certains butins dorment dans des **tonneaux** : villages, épaves, camps.",
+    "en_us": "Some loot sleeps in **barrels**: villages, wrecks, camps."
+  },
+  "icon": {
+    "item": "minecraft:barrel"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "lootr:1barrel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_butin"
+    ]
+  }
+}

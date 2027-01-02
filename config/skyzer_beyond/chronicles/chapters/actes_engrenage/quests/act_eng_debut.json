@@ -1,0 +1,33 @@
+{
+  "id": "act_eng_debut",
+  "title": {
+    "fr_fr": "Règne de l'Engrenage",
+    "en_us": "Reign of the Gear"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer ont bâti des ateliers qui tournaient seuls. Leurs ruines, leur Gardien et leurs **Messagers** sont à reprendre. Les machines Create et Mekanism ont leurs propres chapitres en Technologie.",
+    "en_us": "The Skyzer built workshops that ran themselves. Their ruins, Guardian and **Messengers** are yours to reclaim. Create and Mekanism machines have their own Technology chapters."
+  },
+  "icon": {
+    "item": "skyzer_beyond:gear_heart"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

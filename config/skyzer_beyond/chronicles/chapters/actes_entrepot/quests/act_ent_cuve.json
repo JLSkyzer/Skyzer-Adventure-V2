@@ -1,0 +1,46 @@
+{
+  "id": "act_ent_cuve",
+  "title": {
+    "fr_fr": "Cuves et compacteur",
+    "en_us": "Tanks and Compactor"
+  },
+  "description": {
+    "fr_fr": "La **Cuve** range quatre fluides à la place d'un rack. Le **Rack compacteur** tient pépites, lingots et blocs ensemble : dépose des lingots, demande des blocs.",
+    "en_us": "The **Tank** holds four fluids in place of a rack. The **Compactor** keeps nuggets, ingots and blocks together: deposit ingots, ask for blocks."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_tank"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_tank",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_compactor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_kitfer"
+    ]
+  }
+}

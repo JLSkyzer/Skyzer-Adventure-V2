@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_export",
+  "title": {
+    "fr_fr": "L'Exporteur",
+    "en_us": "Exporter"
+  },
+  "description": {
+    "fr_fr": "Le sens inverse : il remplit un coffre avec les objets choisis, en laissant toujours dans l'Entrepôt le stock que tu veux garder.",
+    "en_us": "The reverse: it fills a chest with chosen items, always leaving the stock you want to keep."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_exporter"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_exporter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_coupler"
+    ]
+  }
+}

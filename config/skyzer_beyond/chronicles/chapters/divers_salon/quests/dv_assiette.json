@@ -1,0 +1,41 @@
+{
+  "id": "dv_assiette",
+  "title": {
+    "fr_fr": "L'assiette",
+    "en_us": "Dinner Plate"
+  },
+  "description": {
+    "fr_fr": "Trois dalles de quartz lisse. Sers-y un plat sur la table : on peut le manger directement.",
+    "en_us": "Three smooth quartz slabs. Serve food on it: you can eat straight from the plate."
+  },
+  "icon": {
+    "item": "bibliocraft:dinner_plate"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:dinner_plate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_table"
+    ]
+  }
+}

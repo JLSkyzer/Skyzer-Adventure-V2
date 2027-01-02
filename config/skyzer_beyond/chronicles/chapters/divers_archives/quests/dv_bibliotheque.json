@@ -1,0 +1,41 @@
+{
+  "id": "dv_bibliotheque",
+  "title": {
+    "fr_fr": "La bibliothèque",
+    "en_us": "Bookcase"
+  },
+  "description": {
+    "fr_fr": "Six planches et trois dalles. Contrairement à la bibliothèque vanilla, elle **garde** les livres que tu y poses et les montre sur ses rayons.",
+    "en_us": "Six planks and three slabs. Unlike the vanilla one, it **keeps** the books you put in and shows them on its shelves."
+  },
+  "icon": {
+    "item": "bibliocraft:oak_bookcase"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:oak_bookcase",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_rayons"
+    ]
+  }
+}

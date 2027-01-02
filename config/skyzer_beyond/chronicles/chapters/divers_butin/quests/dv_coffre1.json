@@ -1,0 +1,40 @@
+{
+  "id": "dv_coffre1",
+  "title": {
+    "fr_fr": "Premier coffre",
+    "en_us": "First Chest"
+  },
+  "description": {
+    "fr_fr": "Trouve un coffre de structure et ouvre-le.",
+    "en_us": "Find a structure chest and open it."
+  },
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "lootr:1chest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_butin"
+    ]
+  }
+}

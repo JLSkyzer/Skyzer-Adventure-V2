@@ -1,0 +1,46 @@
+{
+  "id": "act_ent_moteur",
+  "title": {
+    "fr_fr": "Porteurs rapides",
+    "en_us": "Faster Porters"
+  },
+  "description": {
+    "fr_fr": "Clic droit sur le Garage avec un **Moteur rapide** ou un **Bras rapide** : jusqu'à trois de chaque. Et un second Garage ajoute un second Porteur.",
+    "en_us": "Right-click the Garage with a **Fast Motor** or **Fast Arm**: up to three of each. A second Garage adds a second Porter."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_motor"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_motor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_arm",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_panneau"
+    ]
+  }
+}

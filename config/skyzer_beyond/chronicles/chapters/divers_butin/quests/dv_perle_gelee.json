@@ -1,0 +1,41 @@
+{
+  "id": "dv_perle_gelee",
+  "title": {
+    "fr_fr": "La perle gelée",
+    "en_us": "Frozen Pearl"
+  },
+  "description": {
+    "fr_fr": "Glace et perle de l'Ender. Elle efface les lumières invisibles quand tu veux les retirer.",
+    "en_us": "Ice and an ender pearl. It removes the invisible lights when you want them gone."
+  },
+  "icon": {
+    "item": "torchmaster:frozen_pearl"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "torchmaster:frozen_pearl",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_lanterne_feu"
+    ]
+  }
+}

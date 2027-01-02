@@ -1,0 +1,41 @@
+{
+  "id": "dv_end",
+  "title": {
+    "fr_fr": "L'enderologue",
+    "en_us": "Enderologist"
+  },
+  "description": {
+    "fr_fr": "Purpur et pierre de l'End. Il vend notamment une **carte de cité de l'End**.",
+    "en_us": "Purpur and end stone. He sells, among other things, an **End City map**."
+  },
+  "icon": {
+    "item": "morevillagers:purpur_altar"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "morevillagers:purpur_altar",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_commerce"
+    ]
+  }
+}

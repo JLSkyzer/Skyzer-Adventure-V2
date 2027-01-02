@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_double",
+  "title": {
+    "fr_fr": "Le grand portail",
+    "en_us": "Large Double Door"
+  },
+  "description": {
+    "fr_fr": "Quatre portes de chêne donnent une immense porte à deux battants. L'entrée d'un hall.",
+    "en_us": "Four oak doors make a huge double door. The entrance of a great hall."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:large_oak_double_door"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:large_oak_double_door",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_portes"
+    ]
+  }
+}

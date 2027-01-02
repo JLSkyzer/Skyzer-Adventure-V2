@@ -1,0 +1,40 @@
+{
+  "id": "act_cite_ruines",
+  "title": {
+    "fr_fr": "Quartiers effondrés",
+    "en_us": "Collapsed Wards"
+  },
+  "description": {
+    "fr_fr": "Des maisons brisées dans les quartiers et les jardins figés : coffres, Fusionite raffinée et pages de la Cité.",
+    "en_us": "Broken houses in the collapsed quarters and frozen gardens: chests, refined Fusionite and City pages."
+  },
+  "icon": {
+    "item": "skyzer_beyond:cracked_skyzer_bricks"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:city_ruins"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_arrivee"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dv_carte_bastion",
+  "title": {
+    "fr_fr": "Carte au trésor",
+    "en_us": "Bastion Map"
+  },
+  "description": {
+    "fr_fr": "Fais monter un netherologue et achète sa carte de bastion, la route des richesses du Nether.",
+    "en_us": "Level up a Netherologist and buy his bastion map, the road to Nether riches."
+  },
+  "icon": {
+    "item": "minecraft:filled_map"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "morevillagers:map_bastion"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_nether"
+    ]
+  }
+}

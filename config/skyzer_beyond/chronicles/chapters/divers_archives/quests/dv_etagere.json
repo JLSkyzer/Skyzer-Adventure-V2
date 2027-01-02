@@ -1,0 +1,41 @@
+{
+  "id": "dv_etagere",
+  "title": {
+    "fr_fr": "L'étagère",
+    "en_us": "Shelf"
+  },
+  "description": {
+    "fr_fr": "Des dalles et une planche : les objets posés dessus restent visibles, Il existe aussi des rayons à potions, des râteliers à outils, des porte-disques et un bocal à cookies.",
+    "en_us": "Slabs and a plank: items placed on it stay visible, There are also potion shelves, tool racks, disc racks and a cookie jar."
+  },
+  "icon": {
+    "item": "bibliocraft:oak_shelf"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:oak_shelf",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_rayons"
+    ]
+  }
+}

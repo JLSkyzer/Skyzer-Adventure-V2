@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_panneau",
+  "title": {
+    "fr_fr": "Le Panneau",
+    "en_us": "Management Panel"
+  },
+  "description": {
+    "fr_fr": "Stock, plan, commandes en cours, zones des Porteurs : tout se règle ici. Un rack presque plein fait rougir sa jauge.",
+    "en_us": "Stock, map, running orders, Porter zones: everything is set here. Nearly full racks turn its gauge red."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_panel"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_panel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_cable"
+    ]
+  }
+}

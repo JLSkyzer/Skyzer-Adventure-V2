@@ -1,0 +1,43 @@
+{
+  "id": "act_ent_hub",
+  "title": {
+    "fr_fr": "Le Hub d'échange",
+    "en_us": "Exchange Hub"
+  },
+  "description": {
+    "fr_fr": "Posé contre le rail, c'est là que tu déposes et que tu demandes. Un objet demandé t'est réservé 5 minutes.",
+    "en_us": "Placed against the rail, this is where you deposit and request. A requested item is held for you for 5 minutes."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_hub"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_hub",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_rail",
+      "cr_tube",
+      "cr_carter_laiton"
+    ]
+  }
+}

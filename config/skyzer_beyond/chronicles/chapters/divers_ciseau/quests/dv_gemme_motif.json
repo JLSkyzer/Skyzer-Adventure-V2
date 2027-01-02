@@ -1,0 +1,41 @@
+{
+  "id": "dv_gemme_motif",
+  "title": {
+    "fr_fr": "Le carrelage de diamant",
+    "en_us": "Diamond Tiles"
+  },
+  "description": {
+    "fr_fr": "Le luxe absolu : un sol de diamant. Il se reconvertit en gemmes à l'établi.",
+    "en_us": "Ultimate luxury: a diamond floor. It converts back into gems at the crafting table."
+  },
+  "icon": {
+    "item": "minecraft:diamond_block"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:diamond_block",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_metal_motif"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_anneau",
+  "title": {
+    "fr_fr": "Anneau de Fusion",
+    "en_us": "Fusion Ring"
+  },
+  "description": {
+    "fr_fr": "Deux alliages stellaires et un diamant de mana : une relique d'armure et de robustesse pour le dernier voyage.",
+    "en_us": "Two stellar alloy and a mana diamond: a relic of armour and toughness for the last journey."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_ring"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_ring",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_stellaire"
+    ]
+  }
+}

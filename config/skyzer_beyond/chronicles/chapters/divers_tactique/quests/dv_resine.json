@@ -1,0 +1,41 @@
+{
+  "id": "dv_resine",
+  "title": {
+    "fr_fr": "La résine",
+    "en_us": "Resin"
+  },
+  "description": {
+    "fr_fr": "À la presse : une boule de slime et du charbon. Elle lie presque tout.",
+    "en_us": "At the press: a slime ball and coal. It binds nearly everything."
+  },
+  "icon": {
+    "item": "fracturepoint:resin"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:resin",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_presse"
+    ]
+  }
+}

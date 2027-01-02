@@ -1,0 +1,41 @@
+{
+  "id": "dv_lien",
+  "title": {
+    "fr_fr": "Le relieur sans fil",
+    "en_us": "Linker"
+  },
+  "description": {
+    "fr_fr": "Redstone, bâton, perle de l'Ender et bouton. Clic sur l'écran puis sur le clavier : ils sont liés.",
+    "en_us": "Redstone, stick, ender pearl and button. Click the screen, then the keyboard: linked."
+  },
+  "icon": {
+    "item": "webdisplays:linker"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "webdisplays:linker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_clavier"
+    ]
+  }
+}

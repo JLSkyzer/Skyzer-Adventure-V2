@@ -1,0 +1,58 @@
+{
+  "id": "act_ciel_tenue",
+  "title": {
+    "fr_fr": "Tenue de Fusion",
+    "en_us": "Fusion Suit"
+  },
+  "description": {
+    "fr_fr": "Au Noyau : chaque pièce de la combinaison de netherite avec des alliages stellaires et des blindages. **Vol plané**, sauts propulsés, réserve d'oxygène et grand froid bravé : faite pour les îles.",
+    "en_us": "In the Core: each netherite suit piece with stellar alloy and plating. **Gliding**, boosted jumps, an oxygen reserve and cold resistance: made for the islands."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_suit_helmet"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_suit_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_suit_chest",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_suit_legs",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_suit_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_masque",
+      "exp_combinether",
+      "act_fus_blindage"
+    ]
+  }
+}

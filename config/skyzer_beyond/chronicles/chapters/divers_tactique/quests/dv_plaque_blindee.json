@@ -1,0 +1,41 @@
+{
+  "id": "dv_plaque_blindee",
+  "title": {
+    "fr_fr": "Les plaques d'acier",
+    "en_us": "Steel Plates"
+  },
+  "description": {
+    "fr_fr": "Quatre tôles par plaque, niveau III. Clic droit gilet porté. Lourdes : elles te ralentissent, et s'usent sous les tirs.",
+    "en_us": "Four plates each, level III. Right-click while wearing the carrier. Heavy: they slow you and wear out under fire."
+  },
+  "icon": {
+    "item": "packengine:fracturepoint_steel_plate_level_iii"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packengine:fracturepoint_steel_plate_level_iii",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_gilet"
+    ]
+  }
+}

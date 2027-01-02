@@ -1,0 +1,41 @@
+{
+  "id": "act_ciel_bouteille",
+  "title": {
+    "fr_fr": "Réservoirs d’oxygène",
+    "en_us": "Oxygen Tanks"
+  },
+  "description": {
+    "fr_fr": "Plaques de desh et grande bouteille, ou essence d'ombre lunaire. Remplis-les au **chargeur d'oxygène**, glisses-en deux : « Respiration assurée » doit s'afficher. L'oxygène interne des combinaisons ne sert plus.",
+    "en_us": "Desh plates and a large gas tank, or lunar umbral essence. Fill them at the **oxygen loader**, slot two: the screen must say you can breathe. Suits' internal oxygen is no longer used."
+  },
+  "icon": {
+    "item": "skyzer_beyond:oxygen_tank"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:oxygen_tank",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_masque"
+    ]
+  }
+}

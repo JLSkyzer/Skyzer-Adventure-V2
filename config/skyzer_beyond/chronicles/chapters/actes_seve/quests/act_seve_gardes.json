@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_gardes",
+  "title": {
+    "fr_fr": "Les veilleurs",
+    "en_us": "The Wardens"
+  },
+  "description": {
+    "fr_fr": "La **Sentinelle gardienne** combat au corps à corps. Elle reste calme tant que tu ne frappes ni ne pilles. Elle laisse du cuivre et de la Sève.",
+    "en_us": "The **Sentinel Warden** fights in melee. It stays calm until you strike or loot. It drops copper and Sap."
+  },
+  "icon": {
+    "item": "skyzer_beyond:cracked_skyzer_bricks"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "skyzer_beyond:sentinel_warden",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_petite"
+    ]
+  }
+}

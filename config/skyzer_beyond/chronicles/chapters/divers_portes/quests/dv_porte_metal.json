@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_metal",
+  "title": {
+    "fr_fr": "La vitrée en fer",
+    "en_us": "Iron Sliding Door"
+  },
+  "description": {
+    "fr_fr": "Fer et verre. Elle ne s'ouvre qu'à la **redstone** : prévois une plaque ou un levier.",
+    "en_us": "Iron and glass. Only **redstone** opens it: plan a plate or a lever."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:iron_sliding_door"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:iron_sliding_door",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_porte_coulisse"
+    ]
+  }
+}

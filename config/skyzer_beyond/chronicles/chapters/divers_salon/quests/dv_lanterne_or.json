@@ -1,0 +1,41 @@
+{
+  "id": "dv_lanterne_or",
+  "title": {
+    "fr_fr": "La lanterne dorée",
+    "en_us": "Gold Lantern"
+  },
+  "description": {
+    "fr_fr": "Quatre lingots d'or, quatre vitres et une bougie : la lanterne des salons riches.",
+    "en_us": "Four gold ingots, four panes and a candle: the lantern of wealthy halls."
+  },
+  "icon": {
+    "item": "bibliocraft:fancy_gold_lantern"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:fancy_gold_lantern",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_lampe"
+    ]
+  }
+}

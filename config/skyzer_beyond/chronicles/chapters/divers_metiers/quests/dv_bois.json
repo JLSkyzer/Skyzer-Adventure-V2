@@ -1,0 +1,41 @@
+{
+  "id": "dv_bois",
+  "title": {
+    "fr_fr": "Le forestier",
+    "en_us": "Forester"
+  },
+  "description": {
+    "fr_fr": "Feuilles, planches et bûches : la **table du forestier**.",
+    "en_us": "Leaves, planks and logs: the **Forester**'s table."
+  },
+  "icon": {
+    "item": "morevillagers:woodworking_table"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "morevillagers:woodworking_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_metiers"
+    ]
+  }
+}

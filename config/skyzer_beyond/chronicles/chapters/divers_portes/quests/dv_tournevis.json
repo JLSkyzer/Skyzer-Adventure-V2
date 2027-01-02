@@ -1,0 +1,41 @@
+{
+  "id": "dv_tournevis",
+  "title": {
+    "fr_fr": "Le tournevis sonique",
+    "en_us": "Sonic Screwdriver"
+  },
+  "description": {
+    "fr_fr": "Fer et lapis. Accroupi, clic droit sur une porte compatible pour changer son **apparence** ou son comportement redstone.",
+    "en_us": "Iron and lapis. Sneak and right-click a compatible door to change its **skin** or redstone behaviour."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:hbm_screwdriver"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:hbm_screwdriver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_porte_metal"
+    ]
+  }
+}

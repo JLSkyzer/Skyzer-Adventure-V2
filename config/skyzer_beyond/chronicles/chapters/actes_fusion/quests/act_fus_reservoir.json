@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_reservoir",
+  "title": {
+    "fr_fr": "Réservoirs de Fusion",
+    "en_us": "Fusion Tanks"
+  },
+  "description": {
+    "fr_fr": "Trois alliages stellaires autour d'un réservoir de calorite. Il en faut deux pour la fusée.",
+    "en_us": "Three stellar alloy around a calorite tank. The rocket needs two."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_tank"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_tank",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_stellaire"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_distant",
+  "title": {
+    "fr_fr": "Terminal distant",
+    "en_us": "Remote Terminal"
+  },
+  "description": {
+    "fr_fr": "Mets-y ta puce et de l'énergie : il reçoit et envoie des objets, même depuis une autre dimension (50 000 FE la pile, 200 000 d'un monde à l'autre). Emporte-le sur la Lune.",
+    "en_us": "Give it your chip and power: it sends and receives items, even across dimensions (50,000 FE per stack, 200,000 between worlds). Take it to the Moon."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_remote"
+  },
+  "x": 10,
+  "y": 20.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_remote",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_puce"
+    ]
+  }
+}

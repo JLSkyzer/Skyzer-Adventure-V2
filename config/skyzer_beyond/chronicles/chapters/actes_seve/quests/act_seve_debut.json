@@ -1,0 +1,33 @@
+{
+  "id": "act_seve_debut",
+  "title": {
+    "fr_fr": "L'Éveil de la Sève",
+    "en_us": "The Sap Awakens"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer ont disparu en une nuit, la **Rupture**. La Sève remonte, et avec elle leurs ruines et leurs Gardiens.\nCes trois Actes sont le fil de ton histoire : rien n'est verrouillé. Le **Nether** ouvre l'Acte II, ton premier voyage dans l'espace ouvre l'Acte III. Le livre s'ouvre avec la touche **K**.",
+    "en_us": "The Skyzer vanished overnight: the **Rupture**. The Sap is rising again, and with it their ruins and Guardians.\nThese three Acts are the thread of your story: nothing is locked. The **Nether** opens Act II, your first trip into space opens Act III. Press **K** to open the book."
+  },
+  "icon": {
+    "item": "skyzer_beyond:chronicles_book"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

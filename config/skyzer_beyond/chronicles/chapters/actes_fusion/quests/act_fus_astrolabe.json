@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_astrolabe",
+  "title": {
+    "fr_fr": "L'Astrolabe",
+    "en_us": "Broken Astrolabe"
+  },
+  "description": {
+    "fr_fr": "La relique d'Astréon, une chance sur quatre : tes chutes font deux fois moins mal. Précieux sur les îles de la Cité.",
+    "en_us": "Astreon's relic, one chance in four: falls hurt half as much. Precious on the City's islands."
+  },
+  "icon": {
+    "item": "skyzer_beyond:broken_astrolabe"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:broken_astrolabe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_astreon"
+    ]
+  }
+}

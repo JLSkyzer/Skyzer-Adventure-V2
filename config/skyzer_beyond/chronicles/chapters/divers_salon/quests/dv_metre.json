@@ -1,0 +1,41 @@
+{
+  "id": "dv_metre",
+  "title": {
+    "fr_fr": "Le mètre ruban",
+    "en_us": "Tape Measure"
+  },
+  "description": {
+    "fr_fr": "Une bobine (ficelle et teinture jaune) et quatre fers. Clique deux blocs : il donne la distance. Le fil à plomb, lui, mesure les hauteurs.",
+    "en_us": "A reel (string and yellow dye) and four iron. Click two blocks: it gives the distance. The plumb line measures heights."
+  },
+  "icon": {
+    "item": "bibliocraft:tape_measure"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:tape_measure",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_salon"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_sac",
+  "title": {
+    "fr_fr": "Le sac IZ",
+    "en_us": "IZ Backpack"
+  },
+  "description": {
+    "fr_fr": "Cuir, kevlar, résine et teintures. Neuf cases de plus ; des améliorations en ouvrent jusqu'à 54.",
+    "en_us": "Leather, kevlar, resin and dyes. Nine extra slots; upgrades raise it to 54."
+  },
+  "icon": {
+    "item": "packengine:fracturepoint_iz_backpack_forest"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packengine:fracturepoint_iz_backpack_forest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_banc"
+    ]
+  }
+}

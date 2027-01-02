@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_coffre",
+  "title": {
+    "fr_fr": "La porte de coffre",
+    "en_us": "Vault Door"
+  },
+  "description": {
+    "fr_fr": "Blocs de fer et de redstone, pistons et un lingot de netherite. La porte ronde des grands abris, avec plusieurs numéros au choix du tournevis.",
+    "en_us": "Iron and redstone blocks, pistons and a netherite ingot. The round door of great shelters, with several numbers via the screwdriver."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:hbm_vault_door"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:hbm_vault_door",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_porte_secure"
+    ]
+  }
+}

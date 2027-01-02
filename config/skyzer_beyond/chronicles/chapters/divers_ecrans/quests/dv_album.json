@@ -1,0 +1,41 @@
+{
+  "id": "dv_album",
+  "title": {
+    "fr_fr": "L'album",
+    "en_us": "Album"
+  },
+  "description": {
+    "fr_fr": "Ficelle, cuir et papier. Il garde les photos, et se range dans une bibliothèque.",
+    "en_us": "String, leather and paper. It keeps your photos and fits in a bookcase."
+  },
+  "icon": {
+    "item": "camera:album"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "camera:album",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_appareil"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dv_maitre",
+  "title": {
+    "fr_fr": "Maître marchand",
+    "en_us": "Master Trader"
+  },
+  "description": {
+    "fr_fr": "Monte un villageois au rang de **maître** à force d'échanges, puis achète-lui quelque chose.",
+    "en_us": "Raise a villager to **Master** through trading, then buy from him."
+  },
+  "icon": {
+    "item": "minecraft:emerald_block"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "morevillagers:master_trade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_end"
+    ]
+  }
+}

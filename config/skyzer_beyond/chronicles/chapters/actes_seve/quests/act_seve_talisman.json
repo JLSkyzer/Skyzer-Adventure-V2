@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_talisman",
+  "title": {
+    "fr_fr": "Talisman de la Sève",
+    "en_us": "Sap Talisman"
+  },
+  "description": {
+    "fr_fr": "Une chance sur quatre à chaque victoire ; l'arène se réarme après 30 minutes. Porté en relique, il te soigne quand personne ne te frappe depuis quelques secondes.",
+    "en_us": "One chance in four per victory; the arena rearms after 30 minutes. Worn as a relic, it heals you once you have taken no damage for a few seconds."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_talisman"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:sap_talisman",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_coeur"
+    ]
+  }
+}

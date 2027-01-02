@@ -1,0 +1,41 @@
+{
+  "id": "dv_amelio",
+  "title": {
+    "fr_fr": "L'entrée redstone",
+    "en_us": "Redstone Input"
+  },
+  "description": {
+    "fr_fr": "Carte d'extension, quartz et redstone. Installée sur l'écran, elle lui permet de lire la redstone.",
+    "en_us": "Extension card, quartz and redstone. Installed on a screen, it lets it read redstone."
+  },
+  "icon": {
+    "item": "webdisplays:upgrade_redinput"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "webdisplays:upgrade_redinput",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_casse"
+    ]
+  }
+}

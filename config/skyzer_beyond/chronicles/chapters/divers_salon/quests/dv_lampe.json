@@ -1,0 +1,41 @@
+{
+  "id": "dv_lampe",
+  "title": {
+    "fr_fr": "La lampe de bureau",
+    "en_us": "Fancy Lamp"
+  },
+  "description": {
+    "fr_fr": "Fer, verre et pierre lumineuse. Avec un verre teinté à la place, la lampe prend sa couleur.",
+    "en_us": "Iron, glass and glowstone. Use stained glass instead and the lamp takes its colour."
+  },
+  "icon": {
+    "item": "bibliocraft:fancy_iron_lamp"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:fancy_iron_lamp",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_salon"
+    ]
+  }
+}

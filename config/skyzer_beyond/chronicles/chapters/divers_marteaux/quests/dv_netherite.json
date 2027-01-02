@@ -1,0 +1,41 @@
+{
+  "id": "dv_netherite",
+  "title": {
+    "fr_fr": "Le marteau de netherite",
+    "en_us": "Netherite Hammer"
+  },
+  "description": {
+    "fr_fr": "Trois lingots de netherite. C'est aussi l'ingrédient du cœur d'impact : prévois-en un de plus.",
+    "en_us": "Three netherite ingots. It is also the core ingredient of the impact core: plan a spare."
+  },
+  "icon": {
+    "item": "justhammers:netherite_hammer"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:netherite_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_diamant"
+    ]
+  }
+}

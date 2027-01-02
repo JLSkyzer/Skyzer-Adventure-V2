@@ -128,7 +128,7 @@ def check(chapters, sources):
                 if abs(q['x'] - other['x']) < size and abs(q['y'] - other['y']) < size:
                     errors.append(f"{i} : chevauche {other['id']}")
             spots.append(q)
-            if not re.fullmatch(r'[a-z0-9_.:]+', q['icon']) or q['icon'] not in known:
+            if not re.fullmatch(r'[a-z0-9_.:/-]+', q['icon']) or q['icon'] not in known:
                 errors.append(f"{i} : icône inconnue {q['icon']}")
             before = {o[1] for a in up(i) for o in quests[a]['goals'] if o[0] in ('item', 'deliver')}
             for goal in q['goals']:

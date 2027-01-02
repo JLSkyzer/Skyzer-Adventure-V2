@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_bloc",
+  "title": {
+    "fr_fr": "La réserve de Sève",
+    "en_us": "Sap Stores"
+  },
+  "description": {
+    "fr_fr": "Quatre cristaux font un bloc. Garde une réserve : les portes à Sève en consomment, les ponts de la Cité Figée aussi, bien plus tard.",
+    "en_us": "Four crystals make a block. Keep a stock: sap doors consume them, and so do the Frozen City bridges, much later."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_crystal_block"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:sap_crystal_block",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_cristal"
+    ]
+  }
+}

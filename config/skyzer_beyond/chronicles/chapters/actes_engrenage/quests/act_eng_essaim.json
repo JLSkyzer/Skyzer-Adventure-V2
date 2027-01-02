@@ -1,0 +1,42 @@
+{
+  "id": "act_eng_essaim",
+  "title": {
+    "fr_fr": "L'Essaim",
+    "en_us": "The Swarm Upgrade"
+  },
+  "description": {
+    "fr_fr": "Quatre circuits avancés, quatre hélices et un carter de laiton : plusieurs Messagers volent à la fois pour toi.",
+    "en_us": "Four advanced circuits, four propellers and a brass casing: several Messengers fly for you at once."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_swarm_upgrade"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_swarm_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_vitesse",
+      "act_eng_soute"
+    ]
+  }
+}

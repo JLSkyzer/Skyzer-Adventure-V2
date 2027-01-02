@@ -1,0 +1,40 @@
+{
+  "id": "act_seve_moyenne",
+  "title": {
+    "fr_fr": "La porte à Sève",
+    "en_us": "The Sap Door"
+  },
+  "description": {
+    "fr_fr": "Une ruine moyenne a une énigme. Près de la porte, un **socle** : sans levier, donne-lui un cristal ; avec trois leviers, tire-les dans l'ordre des bougies, une, deux puis trois.",
+    "en_us": "A medium ruin has a puzzle. Near the door stands a **socket**: without levers, feed it a crystal; with three levers, pull them in candle order, one, two then three."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_door"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:ruins/seve/medium"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_petite"
+    ]
+  }
+}

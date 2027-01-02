@@ -1,0 +1,41 @@
+{
+  "id": "dv_coeur_impact",
+  "title": {
+    "fr_fr": "Le cœur d'impact",
+    "en_us": "Impact Core"
+  },
+  "description": {
+    "fr_fr": "Un marteau de netherite, redstone, bloc de fer et bloc d'or. Il donne de la **profondeur** aux marteaux.",
+    "en_us": "A netherite hammer, redstone, an iron block and a gold block. It gives hammers **depth**."
+  },
+  "icon": {
+    "item": "justhammers:impact_core"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:impact_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_netherite"
+    ]
+  }
+}

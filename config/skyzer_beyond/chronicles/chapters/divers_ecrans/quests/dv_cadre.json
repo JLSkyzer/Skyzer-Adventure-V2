@@ -1,0 +1,41 @@
+{
+  "id": "dv_cadre",
+  "title": {
+    "fr_fr": "Le cadre photo",
+    "en_us": "Image Frame"
+  },
+  "description": {
+    "fr_fr": "Bâtons, ficelle et cuir. Accroche tes souvenirs au mur, redimensionne-les.",
+    "en_us": "Sticks, string and leather. Hang your memories on the wall and resize them."
+  },
+  "icon": {
+    "item": "camera:image_frame"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "camera:image_frame",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_appareil"
+    ]
+  }
+}

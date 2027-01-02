@@ -1,0 +1,41 @@
+{
+  "id": "dv_clavier",
+  "title": {
+    "fr_fr": "Le clavier",
+    "en_us": "Keyboard"
+  },
+  "description": {
+    "fr_fr": "Touches de pierre et composant périphérique. Tout ce que tu tapes passe **en clair** par le serveur : jamais de mot de passe.",
+    "en_us": "Stone keys and a peripheral part. Whatever you type reaches the server **in plain text**: never a password."
+  },
+  "icon": {
+    "item": "webdisplays:keyboard"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "webdisplays:keyboard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_ecran"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_labo_motif",
+  "title": {
+    "fr_fr": "Les écrans de labo",
+    "en_us": "Lab Screens"
+  },
+  "description": {
+    "fr_fr": "La table de bricolage allume des écrans dans les murs.",
+    "en_us": "The tinkering table lights screens into your walls."
+  },
+  "icon": {
+    "item": "chisel_chipped_integration:laboratory_screen"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chisel_chipped_integration:laboratory_screen",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_labo"
+    ]
+  }
+}

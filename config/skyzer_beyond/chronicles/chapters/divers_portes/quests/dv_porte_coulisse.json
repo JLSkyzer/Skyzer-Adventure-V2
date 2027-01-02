@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_coulisse",
+  "title": {
+    "fr_fr": "La porte vitrée",
+    "en_us": "Sliding Glass Door"
+  },
+  "description": {
+    "fr_fr": "Planches et verre : une porte de bois à panneau vitré qui coulisse.",
+    "en_us": "Planks and glass: a wooden glazed door that slides."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:wood_sliding_door"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:wood_sliding_door",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_portes"
+    ]
+  }
+}

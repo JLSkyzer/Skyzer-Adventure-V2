@@ -1,0 +1,41 @@
+{
+  "id": "dv_fibre",
+  "title": {
+    "fr_fr": "La fibre brute",
+    "en_us": "Raw Fiber"
+  },
+  "description": {
+    "fr_fr": "Trois ficelles à l'établi donnent deux fibres.",
+    "en_us": "Three string in a crafting grid give two fibers."
+  },
+  "icon": {
+    "item": "fracturepoint:raw_fiber"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:raw_fiber",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_presse"
+    ]
+  }
+}

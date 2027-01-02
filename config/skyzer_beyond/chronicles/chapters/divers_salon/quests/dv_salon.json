@@ -1,0 +1,33 @@
+{
+  "id": "dv_salon",
+  "title": {
+    "fr_fr": "La maison du scribe",
+    "en_us": "The Scribe's Home"
+  },
+  "description": {
+    "fr_fr": "Meubler, éclairer, exposer et mesurer : le reste des créations de BiblioCraft.",
+    "en_us": "Furnish, light, display and measure: the rest of BiblioCraft."
+  },
+  "icon": {
+    "item": "bibliocraft:white_oak_seat"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

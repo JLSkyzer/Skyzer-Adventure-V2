@@ -1,0 +1,40 @@
+{
+  "id": "act_ciel_masque",
+  "title": {
+    "fr_fr": "Masque et harnais",
+    "en_us": "Mask and Harness"
+  },
+  "description": {
+    "fr_fr": "**À faire avant tout vol, Lune d'Ad Astra comprise.** Une combinaison ne protège que dans l'**Équipement spatial** (dernier bouton à côté de l'inventaire), avec masque, harnais et réservoir. Ton armure reste sur toi.",
+    "en_us": "**Do this before any flight, Ad Astra's Moon included.** A space suit only protects inside **Space Equipment** (last button beside the inventory), with mask, harness and tank. Your armour stays on."
+  },
+  "icon": {
+    "item": "skyzer_beyond:oxygen_mask"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:oxygen_mask",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:oxygen_harness",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

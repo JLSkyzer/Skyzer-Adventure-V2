@@ -1,0 +1,46 @@
+{
+  "id": "act_ciel_cryo",
+  "title": {
+    "fr_fr": "Le cryo-carburant",
+    "en_us": "Cryo Fuel"
+  },
+  "description": {
+    "fr_fr": "La fusée de rang 5 ne boit **que** du cryo-carburant. Le **congélateur cryogénique** le tire de la glace, mieux des éclats de glace de la Lune. Fais-en plusieurs seaux.",
+    "en_us": "The tier 5 rocket drinks **only** cryo fuel. The **cryo freezer** makes it from ice, best from Moon ice shards. Make several buckets."
+  },
+  "icon": {
+    "item": "ad_astra:cryo_freezer"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:cryo_freezer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:cryo_fuel_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_masque"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_tablette",
+  "title": {
+    "fr_fr": "La Tablette",
+    "en_us": "The Tablet"
+  },
+  "description": {
+    "fr_fr": "Ton stock dans la poche, où que tu sois : consulte et lance des fabrications. Aucun objet n'y passe.",
+    "en_us": "Your stock in your pocket, wherever you are: browse and start crafts. No item travels through it."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_tablet"
+  },
+  "x": 10,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_tablet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_puce"
+    ]
+  }
+}

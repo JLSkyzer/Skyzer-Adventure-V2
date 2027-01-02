@@ -1,0 +1,52 @@
+{
+  "id": "act_ent_auto",
+  "title": {
+    "fr_fr": "Machines liées",
+    "en_us": "Linked Machines"
+  },
+  "description": {
+    "fr_fr": "Un **Coupleur** par machine (four, Create, Mekanism...), puis des **cartes de recette** dans la **Station d'automatisation**. L'Entrepôt enchaîne alors seul les étapes d'un objet demandé. L'énergie de la machine reste à ta charge.",
+    "en_us": "One **Coupler** per machine (furnace, Create, Mekanism...), then **recipe cards** in the **Automation Station**. The Warehouse then chains the steps by itself. Powering the machine is still on you."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_coupler"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_coupler",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_automation",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:recipe_card",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_depot",
+      "act_ent_coupler"
+    ]
+  }
+}

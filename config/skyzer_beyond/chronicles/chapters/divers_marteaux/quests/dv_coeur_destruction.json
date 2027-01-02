@@ -1,0 +1,41 @@
+{
+  "id": "dv_coeur_destruction",
+  "title": {
+    "fr_fr": "Le cœur destructeur",
+    "en_us": "Destruction Core"
+  },
+  "description": {
+    "fr_fr": "Le cœur lourd entre des blocs de diamant et de redstone.",
+    "en_us": "The reinforced impact core among diamond and redstone blocks."
+  },
+  "icon": {
+    "item": "justhammers:destructor_core"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:destructor_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coeur_double"
+    ]
+  }
+}

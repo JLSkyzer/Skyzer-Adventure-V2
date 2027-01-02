@@ -1,0 +1,35 @@
+{
+  "id": "dv_presse",
+  "title": {
+    "fr_fr": "La presse industrielle",
+    "en_us": "Industrial Press"
+  },
+  "description": {
+    "fr_fr": "Fer, piston, pierre lisse, fourneau et redstone. La première machine de **Fracture Point** : elle brûle du combustible comme un four.",
+    "en_us": "Iron, a piston, smooth stone, a furnace and redstone. The first **Fracture Point** machine: it burns fuel like a furnace."
+  },
+  "icon": {
+    "item": "fracturepoint:industrial_press"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:industrial_press",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

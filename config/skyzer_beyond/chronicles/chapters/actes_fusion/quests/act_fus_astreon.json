@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_astreon",
+  "title": {
+    "fr_fr": "Astréon",
+    "en_us": "Astreon"
+  },
+  "description": {
+    "fr_fr": "Dans le grand complexe des Étoiles. **Astréon** vole, tire des traits stellaires, fait pleuvoir des étoiles et inverse la gravité. Arc puissant, amortisseur de chute, et des amis. Il laisse le **Cœur stellaire** et de la Fusionite.",
+    "en_us": "In the great Star complex. **Astreon** flies, fires star bolts, calls star rain and flips gravity. A strong bow, fall protection and friends. It drops the **Stellar Heart** and Fusionite."
+  },
+  "icon": {
+    "item": "skyzer_beyond:stellar_heart"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:stellar_heart",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_ruine"
+    ]
+  }
+}

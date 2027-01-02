@@ -1,0 +1,41 @@
+{
+  "id": "dv_plaque_acier",
+  "title": {
+    "fr_fr": "La tôle d'acier",
+    "en_us": "Steel Plate"
+  },
+  "description": {
+    "fr_fr": "Le mélange d'acier pressé une seconde fois.",
+    "en_us": "Steel blend pressed a second time."
+  },
+  "icon": {
+    "item": "fracturepoint:steel_plate"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:steel_plate",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_melange_acier"
+    ]
+  }
+}

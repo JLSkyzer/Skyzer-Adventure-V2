@@ -1,0 +1,46 @@
+{
+  "id": "act_ent_etages",
+  "title": {
+    "fr_fr": "Les étages",
+    "en_us": "Floors"
+  },
+  "description": {
+    "fr_fr": "La **pente** monte d'un bloc par bloc ; le **monte-charge** s'arrête à chaque hauteur où un rail le touche. Ton Entrepôt peut grimper.",
+    "en_us": "The **slope** climbs one block per block; the **lift** stops at every height a rail reaches. Your Warehouse can grow upward."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_slope"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_slope",
+      "count": 3
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_lift",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_panneau"
+    ]
+  }
+}

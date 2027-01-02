@@ -1,0 +1,43 @@
+{
+  "id": "act_ent_cable",
+  "title": {
+    "fr_fr": "Les câbles",
+    "en_us": "Data Cables"
+  },
+  "description": {
+    "fr_fr": "Cuivre et redstone. Le câble relie Garage, Hub et terminaux ; des blocs collés n'en ont pas besoin. Ton premier Entrepôt tourne !",
+    "en_us": "Copper and redstone. Cables link the Garage, Hub and terminals; touching blocks need none. Your first Warehouse runs!"
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_cable"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_cable",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_rack",
+      "act_ent_garage",
+      "act_ent_hub"
+    ]
+  }
+}

@@ -5,8 +5,8 @@
     "en_us": "Space Suit"
   },
   "description": {
-    "fr_fr": "Acier, laine, masque et bouteille. Elle donne l'oxygène et protège du froid. **Remplis-la avant de partir.**",
-    "en_us": "Steel, wool, gear and tank. It gives oxygen and shields from the cold. **Fill it before leaving.**"
+    "fr_fr": "Acier et laine. Glisse les quatre pièces dans l'**Équipement spatial** (dernier bouton à côté de l'inventaire), avec **masque, harnais et réservoirs pleins** : portée sur toi, elle ne donne pas d'air.",
+    "en_us": "Steel and wool. Put all four pieces in **Space Equipment** (last button beside the inventory), with **mask, harness and filled tanks**: simply worn, it gives no air."
   },
   "icon": {
     "item": "ad_astra:space_helmet"
@@ -50,7 +50,8 @@
   "dependencies": {
     "mode": "all",
     "quests": [
-      "exp_oxygene"
+      "exp_oxygene",
+      "act_ciel_bouteille"
     ]
   }
 }

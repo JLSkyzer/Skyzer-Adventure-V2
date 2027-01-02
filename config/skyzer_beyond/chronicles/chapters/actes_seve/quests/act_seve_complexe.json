@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_complexe",
+  "title": {
+    "fr_fr": "Le grand Sanctuaire",
+    "en_us": "Great Sanctuary"
+  },
+  "description": {
+    "fr_fr": "Le **grand complexe** est rare : compte quelques milliers de blocs. La boussole et le **Tableau des rumeurs** de la Taverne aident. Un Colosse le garde, et son cœur abrite une arène.",
+    "en_us": "The **great complex** is rare: expect a few thousand blocks. The compass and the Tavern **rumour board** help. A Colossus guards it, and its heart holds an arena."
+  },
+  "icon": {
+    "item": "skyzer_beyond:chiseled_skyzer_stone"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:ruins/seve/complex"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_lanceurs",
+      "act_seve_drones"
+    ]
+  }
+}

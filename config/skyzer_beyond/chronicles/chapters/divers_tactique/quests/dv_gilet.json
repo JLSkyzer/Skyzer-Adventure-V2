@@ -1,0 +1,41 @@
+{
+  "id": "dv_gilet",
+  "title": {
+    "fr_fr": "Le porte-plaques",
+    "en_us": "Plate Carrier"
+  },
+  "description": {
+    "fr_fr": "Acier, kevlar et composite. Il a des poches et deux logements : **plaque avant** et **plaque arrière**.",
+    "en_us": "Steel, kevlar and composite. Pockets and two slots: **front** and **back plate**."
+  },
+  "icon": {
+    "item": "packengine:fracturepoint_iz_chestplate_forest"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packengine:fracturepoint_iz_chestplate_forest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_banc"
+    ]
+  }
+}

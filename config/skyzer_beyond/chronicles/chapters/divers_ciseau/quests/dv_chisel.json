@@ -1,0 +1,35 @@
+{
+  "id": "dv_chisel",
+  "title": {
+    "fr_fr": "Les motifs retrouvés",
+    "en_us": "Lost Patterns"
+  },
+  "description": {
+    "fr_fr": "Les blocs de l'ancien mod **Chisel** reviennent dans les établis Chipped. La **table de bricolage** taille les familles usine, laboratoire, technique et futuriste.",
+    "en_us": "Blocks from the old **Chisel** mod return in the Chipped benches. The **tinkering table** carves the factory, laboratory, technical and futura families."
+  },
+  "icon": {
+    "item": "chipped:tinkering_table"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:tinkering_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

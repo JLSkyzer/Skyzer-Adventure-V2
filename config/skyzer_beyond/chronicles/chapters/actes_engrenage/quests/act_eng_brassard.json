@@ -1,0 +1,41 @@
+{
+  "id": "act_eng_brassard",
+  "title": {
+    "fr_fr": "Le brassard",
+    "en_us": "Gear Bracer"
+  },
+  "description": {
+    "fr_fr": "La relique de Forgeaxe, une chance sur quatre : tu mines 20 % plus vite.",
+    "en_us": "Forgeaxe's relic, one chance in four: you mine 20% faster."
+  },
+  "icon": {
+    "item": "skyzer_beyond:gear_bracer"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:gear_bracer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_coeur"
+    ]
+  }
+}

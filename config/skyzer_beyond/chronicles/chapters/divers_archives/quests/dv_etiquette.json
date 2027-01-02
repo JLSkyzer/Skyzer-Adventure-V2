@@ -1,0 +1,41 @@
+{
+  "id": "dv_etiquette",
+  "title": {
+    "fr_fr": "L'étiquette",
+    "en_us": "Label"
+  },
+  "description": {
+    "fr_fr": "Six dalles. Fixe-la près d'un coffre et glisse-y des objets : on lit le contenu sans ouvrir.",
+    "en_us": "Six slabs. Put it by a chest and slot items in: read the contents without opening."
+  },
+  "icon": {
+    "item": "bibliocraft:oak_label"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:oak_label",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_bibliotheque"
+    ]
+  }
+}

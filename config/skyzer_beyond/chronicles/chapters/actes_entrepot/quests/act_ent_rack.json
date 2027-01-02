@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_rack",
+  "title": {
+    "fr_fr": "Les racks",
+    "en_us": "Racks"
+  },
+  "description": {
+    "fr_fr": "Fer, planches et un coffre. Empile-les le long du rail, façade vers lui : le Porteur monte jusqu'à 16 blocs. Quatre cases par rack, un type d'objet par case ; cassé, il garde tout.",
+    "en_us": "Iron, planks and a chest. Stack them along the rail, facing it: the Porter reaches 16 blocks up. Four slots per rack, one item type each; broken, it keeps everything."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_rack"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_rack",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_rail"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_catalogue",
+  "title": {
+    "fr_fr": "Le catalogue",
+    "en_us": "Stockroom Catalog"
+  },
+  "description": {
+    "fr_fr": "Papier, teinture verte et un livre. Clic droit sur chaque coffre à inscrire, puis ouvre-le : tu **cherches un objet** et il te dit dans quel coffre il dort, et à quelle distance.",
+    "en_us": "Paper, green dye and a book. Right-click each chest to register it, then open it: **search an item** and it tells you which chest holds it and how far."
+  },
+  "icon": {
+    "item": "bibliocraft:stockroom_catalog"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:stockroom_catalog",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_etiquette"
+    ]
+  }
+}

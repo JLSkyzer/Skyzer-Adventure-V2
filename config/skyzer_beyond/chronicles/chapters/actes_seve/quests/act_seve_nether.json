@@ -1,0 +1,40 @@
+{
+  "id": "act_seve_nether",
+  "title": {
+    "fr_fr": "Au-delà de la Sève",
+    "en_us": "Beyond the Sap"
+  },
+  "description": {
+    "fr_fr": "Franchis un portail du **Nether**. Ton équipe passe à l'**Acte II** : les Contrats demandent alors aussi Create, Mekanism et l'ingénierie. Le brûleur à Blaze, clé du laiton, t'attend là-bas.",
+    "en_us": "Step through a **Nether** portal. Your team reaches **Act II**: Contracts then also ask for Create, Mekanism and engineering. The Blaze Burner, key to brass, waits there."
+  },
+  "icon": {
+    "item": "minecraft:flint_and_steel"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "minecraft:the_nether"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_tablette",
+  "title": {
+    "fr_fr": "La tablette",
+    "en_us": "minePad"
+  },
+  "description": {
+    "fr_fr": "Vitre, teintures, deux diamants et une pile. Accroupi, clic droit pour l'allumer : le web dans la main.",
+    "en_us": "Pane, dyes, two diamonds and a battery cell. Sneak and right-click to turn on: the web in your hand."
+  },
+  "icon": {
+    "item": "webdisplays:minepad"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "webdisplays:minepad",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_retro"
+    ]
+  }
+}

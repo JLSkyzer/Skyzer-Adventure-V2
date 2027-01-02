@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_drones",
+  "title": {
+    "fr_fr": "L'essaim",
+    "en_us": "The Swarm"
+  },
+  "description": {
+    "fr_fr": "Les **drones** sont fragiles mais nombreux, et laissent des tôles de fer. Une arme rapide fait mieux qu'une lourde.",
+    "en_us": "**Drones** are frail but many, and drop iron sheets. A quick weapon beats a heavy one."
+  },
+  "icon": {
+    "item": "create:iron_sheet"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "skyzer_beyond:sentinel_drone",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_moyenne"
+    ]
+  }
+}

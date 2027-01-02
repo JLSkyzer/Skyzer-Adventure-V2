@@ -1,0 +1,41 @@
+{
+  "id": "dv_siege",
+  "title": {
+    "fr_fr": "Le siège",
+    "en_us": "Seat"
+  },
+  "description": {
+    "fr_fr": "Laine, dalles et bâtons. Clic droit pour t'asseoir. La laine donne la couleur, les dalles l'essence du bois.",
+    "en_us": "Wool, slabs and sticks. Right-click to sit. Wool sets the colour, slabs the wood."
+  },
+  "icon": {
+    "item": "bibliocraft:white_oak_seat"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:white_oak_seat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_salon"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_filtre",
+  "title": {
+    "fr_fr": "Les filtres",
+    "en_us": "Gas Filters"
+  },
+  "description": {
+    "fr_fr": "Charbon de bois, papier, fer et ficelle. Il ne s'use que lorsqu'il arrête quelque chose.",
+    "en_us": "Charcoal, paper, iron and string. It only wears while actually stopping something."
+  },
+  "icon": {
+    "item": "packengine:fracturepoint_gas_filter"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packengine:fracturepoint_gas_filter",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_masque"
+    ]
+  }
+}

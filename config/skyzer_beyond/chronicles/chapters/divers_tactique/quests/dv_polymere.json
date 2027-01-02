@@ -1,0 +1,41 @@
+{
+  "id": "dv_polymere",
+  "title": {
+    "fr_fr": "Le polymère",
+    "en_us": "Polymer"
+  },
+  "description": {
+    "fr_fr": "Résine et charbon à la presse. Il entre dans les casques et les optiques.",
+    "en_us": "Resin and coal at the press. Used in helmets and optics."
+  },
+  "icon": {
+    "item": "fracturepoint:polymer_compound"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:polymer_compound",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_resine"
+    ]
+  }
+}

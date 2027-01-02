@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_couronne",
+  "title": {
+    "fr_fr": "La Couronne",
+    "en_us": "Echo Crown"
+  },
+  "description": {
+    "fr_fr": "Porte-la : plus de vie, et le Wither ne t'atteint plus. Le **sanctuaire** du Palais s'ouvre aussi à toi.",
+    "en_us": "Wear it: more health, and Wither no longer touches you. The Palace **sanctum** also opens to you."
+  },
+  "icon": {
+    "item": "skyzer_beyond:echo_crown"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:echo_crown",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_echo"
+    ]
+  }
+}

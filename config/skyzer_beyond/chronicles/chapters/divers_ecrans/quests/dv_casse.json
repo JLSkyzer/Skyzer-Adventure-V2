@@ -1,0 +1,40 @@
+{
+  "id": "dv_casse",
+  "title": {
+    "fr_fr": "Rétro-ingénierie",
+    "en_us": "Reverse Engineering"
+  },
+  "description": {
+    "fr_fr": "Laisse tomber une tablette de **très haut**. En voyant ses entrailles, tu apprends à fabriquer les cartes d'extension. C'est cher, mais c'est la seule voie.",
+    "en_us": "Drop a minePad from **very high**. Seeing its insides teaches you the extension cards. Costly, but the only way."
+  },
+  "icon": {
+    "item": "webdisplays:craftcomp_extcard"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "webdisplays:pad_break"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_tablette"
+    ]
+  }
+}

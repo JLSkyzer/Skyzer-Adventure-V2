@@ -1,0 +1,41 @@
+{
+  "id": "dv_masque",
+  "title": {
+    "fr_fr": "Le masque à gaz",
+    "en_us": "Gas Mask"
+  },
+  "description": {
+    "fr_fr": "Kevlar, fibre, verre et teintures (la **cagoule** est sa petite sœur). Il lui faut des filtres. Une vitre brisée se remplace avec un verre de rechange.",
+    "en_us": "Kevlar, fiber, glass and dyes (the **balaclava** is its little sister). It needs filters. A broken lens is replaced with a spare."
+  },
+  "icon": {
+    "item": "fracturepoint:spare_lens"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packengine:fracturepoint_ratnik_pmk-4",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_banc"
+    ]
+  }
+}

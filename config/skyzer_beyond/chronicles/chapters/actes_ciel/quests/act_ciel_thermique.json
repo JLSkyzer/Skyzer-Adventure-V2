@@ -1,0 +1,41 @@
+{
+  "id": "act_ciel_thermique",
+  "title": {
+    "fr_fr": "Doublure thermique",
+    "en_us": "Thermal Padding"
+  },
+  "description": {
+    "fr_fr": "Contre le froid des tempêtes de givre, et la chaleur avec une combinaison. La toison de régolithe la rend moins chère.",
+    "en_us": "Against the cold of frost storms, and heat with a suit. Regolith fleece makes it cheaper."
+  },
+  "icon": {
+    "item": "skyzer_beyond:thermal_padding_module"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:thermal_padding_module",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_bouteille"
+    ]
+  }
+}

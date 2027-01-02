@@ -1,0 +1,41 @@
+{
+  "id": "dv_vision",
+  "title": {
+    "fr_fr": "La vision nocturne",
+    "en_us": "Night Vision"
+  },
+  "description": {
+    "fr_fr": "Verre, quartz, cuivre, redstone, fer et résine. Fixe-les au casque avec une **batterie** (cuivre, redstone, charbon), rechargée au banc avec un bloc de redstone.",
+    "en_us": "Glass, quartz, copper, redstone, iron and resin. Fit them to the helmet with a **battery** (copper, redstone, coal), recharged at the bench with a redstone block."
+  },
+  "icon": {
+    "item": "fracturepoint:nvg_goggles"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:nvg_goggles",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_casque"
+    ]
+  }
+}

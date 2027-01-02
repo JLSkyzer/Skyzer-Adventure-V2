@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_elites",
+  "title": {
+    "fr_fr": "Sentinelles d'élite",
+    "en_us": "Elite Sentinels"
+  },
+  "description": {
+    "fr_fr": "Elles veillent toujours sur la Cité, et laissent parfois de la Fusionite raffinée : de quoi allumer les ponts.",
+    "en_us": "They still watch over the City, and sometimes drop refined Fusionite: enough to light bridges."
+  },
+  "icon": {
+    "item": "skyzer_beyond:city_lamp"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "skyzer_beyond:elite_sentinel",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_ruines"
+    ]
+  }
+}

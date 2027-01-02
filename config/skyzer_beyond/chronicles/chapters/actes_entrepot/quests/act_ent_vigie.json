@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_vigie",
+  "title": {
+    "fr_fr": "La Vigie",
+    "en_us": "Watchtower"
+  },
+  "description": {
+    "fr_fr": "Reliée par câble, elle émet de la redstone quand un stock passe sous ou au-dessus d'un seuil : de quoi lancer une ferme ou allumer une alerte.",
+    "en_us": "Linked by cable, it emits redstone when a stock goes below or above a threshold: start a farm or light an alarm."
+  },
+  "icon": {
+    "item": "skyzer_beyond:stock_watcher"
+  },
+  "x": 8,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:stock_watcher",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_panneau"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "act_fus_alliage",
+  "title": {
+    "fr_fr": "Alliage de fusion",
+    "en_us": "Fusion Alloy"
+  },
+  "description": {
+    "fr_fr": "Deux Fusionites raffinées, un manacier et un laiton, à 32 tr/min. La base de tout ce qui suit.",
+    "en_us": "Two refined Fusionite, one manasteel and one brass at 32 RPM. The base of everything that follows."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_alloy_ingot"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_alloy_ingot",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_raffinee",
+      "mag_manaacier"
+    ]
+  }
+}

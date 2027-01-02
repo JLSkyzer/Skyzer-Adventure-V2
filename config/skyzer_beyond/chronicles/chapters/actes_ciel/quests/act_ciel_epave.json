@@ -1,0 +1,40 @@
+{
+  "id": "act_ciel_epave",
+  "title": {
+    "fr_fr": "Messager écrasé",
+    "en_us": "Messenger Wreck"
+  },
+  "description": {
+    "fr_fr": "Des drones vieux d'un âge. Démonte l'épave : améliorations de Messager et plans.",
+    "en_us": "Drones an age old. Break the wreck open: Messenger upgrades and plans."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_wreck"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:moon_messenger_wreck"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_lune"
+    ]
+  }
+}

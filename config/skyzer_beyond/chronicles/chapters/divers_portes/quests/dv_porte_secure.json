@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_secure",
+  "title": {
+    "fr_fr": "La porte de sécurité",
+    "en_us": "Security Door"
+  },
+  "description": {
+    "fr_fr": "Fer, vitre et teinture blanche. Une porte renforcée à mettre derrière le digicode.",
+    "en_us": "Iron, a pane and white dye. A reinforced door to put behind the keypad."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:white_security_door"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:white_security_door",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_portes"
+    ]
+  }
+}

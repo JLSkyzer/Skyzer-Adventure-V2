@@ -1,0 +1,40 @@
+{
+  "id": "dv_wagon",
+  "title": {
+    "fr_fr": "Wagon au trésor",
+    "en_us": "Treasure Cart"
+  },
+  "description": {
+    "fr_fr": "Les mines abandonnées cachent des **wagonnets à coffre**.",
+    "en_us": "Abandoned mineshafts hide **chest minecarts**."
+  },
+  "icon": {
+    "item": "minecraft:chest_minecart"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "lootr:1cart"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_butin"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "act_seve_relais",
+  "title": {
+    "fr_fr": "Le Relais postal",
+    "en_us": "Post Relay"
+  },
+  "description": {
+    "fr_fr": "Papier, deux tôles de fer, un coffre et de l'alliage d'andésite. Envoie des colis aux autres joueurs, même absents ; le butin que tu ne peux pas prendre t'arrive aussi par le **courrier**.",
+    "en_us": "Paper, two iron sheets, a chest and andesite alloy. Send parcels to other players, even offline; loot you cannot carry also reaches you by **mail**."
+  },
+  "icon": {
+    "item": "skyzer_beyond:relais_postal"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:relais_postal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_debut",
+      "cr_toles"
+    ]
+  }
+}

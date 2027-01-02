@@ -1,0 +1,46 @@
+{
+  "id": "act_fus_stellaire",
+  "title": {
+    "fr_fr": "Alliage stellaire",
+    "en_us": "Stellar Alloy"
+  },
+  "description": {
+    "fr_fr": "Deux alliages de fusion, un **terracier** et une **calorite**, avec les **trois Cœurs** dans leurs cases : ils ne sont pas consommés. 128 tr/min, soit un réseau Create de 2 048 SU.",
+    "en_us": "Two fusion alloy, one **terrasteel** and one **calorite**, with the **three Hearts** in their slots: they are not consumed. 128 RPM, that is a 2,048 SU Create network."
+  },
+  "icon": {
+    "item": "skyzer_beyond:stellar_alloy_ingot"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:stellar_alloy_ingot",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_alliage",
+      "act_fus_astreon",
+      "mag_terrasteel",
+      "exp_calorite",
+      "act_seve_coeur",
+      "act_eng_coeur"
+    ]
+  }
+}

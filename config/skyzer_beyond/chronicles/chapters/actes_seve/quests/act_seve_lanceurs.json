@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_lanceurs",
+  "title": {
+    "fr_fr": "Les lanceurs de Sève",
+    "en_us": "The Sapcasters"
+  },
+  "description": {
+    "fr_fr": "La **Sentinelle à Sève** tire de loin : cherche un mur, approche par les angles, ou réponds à l'arc.",
+    "en_us": "The **Sapcaster** shoots from afar: use walls, close in from the corners, or answer with a bow."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_crystal_cluster"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "skyzer_beyond:sentinel_sapcaster",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_moyenne"
+    ]
+  }
+}

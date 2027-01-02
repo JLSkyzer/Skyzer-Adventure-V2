@@ -1,0 +1,41 @@
+{
+  "id": "dv_clavier_code",
+  "title": {
+    "fr_fr": "Le digicode",
+    "en_us": "Keypad"
+  },
+  "description": {
+    "fr_fr": "Fer, cuivre, redstone et quartz. Seul son propriétaire le configure : un code à **quatre chiffres** ouvre la porte reliée.",
+    "en_us": "Iron, copper, redstone and quartz. Only its owner can set it: a **four-digit** code opens the wired door."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:access_keypad"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:access_keypad",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_portes"
+    ]
+  }
+}

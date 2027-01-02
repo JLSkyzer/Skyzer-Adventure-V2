@@ -1,0 +1,41 @@
+{
+  "id": "dv_livre_redstone",
+  "title": {
+    "fr_fr": "Le livre de redstone",
+    "en_us": "Redstone Book"
+  },
+  "description": {
+    "fr_fr": "Un livre et une torche de redstone. Rangé dans une bibliothèque, il change le signal lu par un **comparateur** selon sa case : la porte secrète des scribes.",
+    "en_us": "A book and a redstone torch. Placed in a bookcase, it changes the **comparator** signal according to its slot: the scribes' secret door."
+  },
+  "icon": {
+    "item": "bibliocraft:redstone_book"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:redstone_book",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_bibliotheque"
+    ]
+  }
+}

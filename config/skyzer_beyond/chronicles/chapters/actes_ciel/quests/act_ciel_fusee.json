@@ -1,0 +1,47 @@
+{
+  "id": "act_ciel_fusee",
+  "title": {
+    "fr_fr": "Fusée de rang 5",
+    "en_us": "Tier 5 Rocket"
+  },
+  "description": {
+    "fr_fr": "À l'**établi de la NASA** : un nez, quatre ailerons, six blindages, deux réservoirs et un moteur de Fusion. Elle seule atteint le **système Skyzer**.",
+    "en_us": "On the **NASA workbench**: a nose cone, four fins, six plates, two Fusion tanks and a Fusion engine. Only she reaches the **Skyzer system**."
+  },
+  "icon": {
+    "item": "skyzer_beyond:tier_5_rocket"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:tier_5_rocket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_cryo",
+      "act_ciel_bouteille",
+      "exp_etabli",
+      "exp_nez",
+      "act_fus_blindage",
+      "act_fus_moteur",
+      "act_fus_reservoir"
+    ]
+  }
+}

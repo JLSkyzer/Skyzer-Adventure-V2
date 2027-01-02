@@ -20,7 +20,7 @@ def quest(id, after, tier, goals, title, text, icon=None, gifts=(), any=False, s
     """tier : p petite, n notable, g palier, f fin de chaîne, r répétable (24 h).
     icon est obligatoire quand le premier objectif ne porte pas sur un objet."""
     if isinstance(goals, str):
-        goals = [('item', goals)]
+        goals = [('item', goals, 1)]
     elif isinstance(goals, tuple):
         goals = [goals]
     if not icon:

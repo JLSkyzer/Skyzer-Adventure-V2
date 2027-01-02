@@ -1,0 +1,41 @@
+{
+  "id": "dv_usine_motif",
+  "title": {
+    "fr_fr": "Les circuits",
+    "en_us": "Circuit Plates"
+  },
+  "description": {
+    "fr_fr": "À la table de bricolage, transforme tes plaques en **circuits**.",
+    "en_us": "At the tinkering table, turn plates into **circuits**."
+  },
+  "icon": {
+    "item": "chisel_chipped_integration:factory_circuit"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chisel_chipped_integration:factory_circuit",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_usine"
+    ]
+  }
+}

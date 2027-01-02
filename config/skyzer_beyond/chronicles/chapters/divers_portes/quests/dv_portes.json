@@ -1,0 +1,33 @@
+{
+  "id": "dv_portes",
+  "title": {
+    "fr_fr": "De vraies portes",
+    "en_us": "Real Doors"
+  },
+  "description": {
+    "fr_fr": "**MalisisDoors** anime les portes : elles coulissent, se replient ou montent. Beaucoup n'obéissent qu'à la **redstone** : lis leur info-bulle.",
+    "en_us": "**MalisisDoors** animates doors: they slide, fold or lift. Many only answer to **redstone**: read their tooltip."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:saloon_door"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

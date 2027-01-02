@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_coeur",
+  "title": {
+    "fr_fr": "Vélarbre",
+    "en_us": "Velarbre"
+  },
+  "description": {
+    "fr_fr": "**Vélarbre**, Gardien de la Sève : mêlée, racines, pollen empoisonné. Les coups d'une machine ou de l'extérieur ne comptent pas. Chacun qui inflige 2 % de sa vie reçoit **son** Cœur, jamais consommé par la Fusion. Garde-le.",
+    "en_us": "**Velarbre**, Guardian of the Sap: melee, roots, poisonous pollen. Damage from machines or from outside does not count. Everyone dealing 2% of its health gets **their own** Heart, never consumed by Fusion. Keep it."
+  },
+  "icon": {
+    "item": "skyzer_beyond:seve_heart"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:seve_heart",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_complexe"
+    ]
+  }
+}

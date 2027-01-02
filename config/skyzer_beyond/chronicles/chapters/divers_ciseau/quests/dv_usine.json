@@ -1,0 +1,41 @@
+{
+  "id": "dv_usine",
+  "title": {
+    "fr_fr": "La tôle d'usine",
+    "en_us": "Factory Block"
+  },
+  "description": {
+    "fr_fr": "Quatre pierres et quatre fers en anneau : 24 plaques rouillées.",
+    "en_us": "Four stone and four iron in a ring: 24 rusty plates."
+  },
+  "icon": {
+    "item": "chisel_chipped_integration:factory_dotted_rusty_plate"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chisel_chipped_integration:factory_dotted_rusty_plate",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_chisel"
+    ]
+  }
+}

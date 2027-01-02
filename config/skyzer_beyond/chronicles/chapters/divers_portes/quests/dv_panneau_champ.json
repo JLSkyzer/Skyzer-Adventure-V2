@@ -1,0 +1,41 @@
+{
+  "id": "dv_panneau_champ",
+  "title": {
+    "fr_fr": "Champs de force",
+    "en_us": "Forcefields"
+  },
+  "description": {
+    "fr_fr": "Vitre, redstone et lapis. Deux panneaux font une porte d'énergie ; le **relieur de champ** étend le champ entre deux panneaux posés.",
+    "en_us": "Glass pane, redstone and lapis. Two panels make an energy door; the **forcefield linker** stretches a field between two placed panels."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:forcefield_panel"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:forcefield_panel",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_portes"
+    ]
+  }
+}

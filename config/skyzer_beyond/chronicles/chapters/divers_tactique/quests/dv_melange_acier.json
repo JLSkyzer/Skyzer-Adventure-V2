@@ -1,0 +1,41 @@
+{
+  "id": "dv_melange_acier",
+  "title": {
+    "fr_fr": "Le mélange d'acier",
+    "en_us": "Steel Blend"
+  },
+  "description": {
+    "fr_fr": "Fer et charbon passés sous la presse.",
+    "en_us": "Iron and coal run through the press."
+  },
+  "icon": {
+    "item": "fracturepoint:steel_blend"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:steel_blend",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_presse"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "act_ciel_avantposte",
+  "title": {
+    "fr_fr": "Avant-poste oublié",
+    "en_us": "Lost Outpost"
+  },
+  "description": {
+    "fr_fr": "Des bases abandonnées : Fusionite, pièces d'oxygène, plans du Codex, toison et essence d'ombre.",
+    "en_us": "Abandoned bases: Fusionite, oxygen parts, Codex plans, fleece and umbral essence."
+  },
+  "icon": {
+    "item": "skyzer_beyond:lunar_stone"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:moon_outpost"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_lune"
+    ]
+  }
+}

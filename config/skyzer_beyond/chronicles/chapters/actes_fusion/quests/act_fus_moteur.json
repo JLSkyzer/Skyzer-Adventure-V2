@@ -1,0 +1,42 @@
+{
+  "id": "act_fus_moteur",
+  "title": {
+    "fr_fr": "Le moteur de Fusion",
+    "en_us": "Fusion Engine"
+  },
+  "description": {
+    "fr_fr": "Quatre alliages stellaires, un moteur d'ostrum et deux mécanismes de précision. Gourmande : 250 000 de mana, 500 000 FE, à 128 tr/min.",
+    "en_us": "Four stellar alloy, an ostrum engine and two precision mechanisms. Hungry: 250,000 mana, 500,000 FE at 128 RPM."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_engine"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_engine",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_stellaire",
+      "cr_precision"
+    ]
+  }
+}

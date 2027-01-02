@@ -1,0 +1,41 @@
+{
+  "id": "dv_etabli_auto",
+  "title": {
+    "fr_fr": "L'établi automatique",
+    "en_us": "Fancy Crafter"
+  },
+  "description": {
+    "fr_fr": "Établi, plume, encre, verre et planches. Réglé sur une recette, il la fabrique sur signal de redstone : branche-le sur l'horloge.",
+    "en_us": "Crafting table, feather, ink, glass and planks. Set a recipe and it crafts on a redstone signal: wire it to the clock."
+  },
+  "icon": {
+    "item": "bibliocraft:oak_fancy_crafter"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:oak_fancy_crafter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_horloge"
+    ]
+  }
+}

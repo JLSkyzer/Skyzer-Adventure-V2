@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_atelier",
+  "title": {
+    "fr_fr": "La fabrique à portes",
+    "en_us": "Door Factory"
+  },
+  "description": {
+    "fr_fr": "Fer, porte en fer, redstone et piston. Choisis le cadre, les matériaux, le **mouvement**, le son, la fermeture automatique ou un digicode : ta porte unique.",
+    "en_us": "Iron, an iron door, redstone and a piston. Pick frame, materials, **movement**, sound, auto-close or a code: your own door."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:door_factory"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:door_factory",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_porte_double"
+    ]
+  }
+}

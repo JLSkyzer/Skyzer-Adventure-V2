@@ -1,0 +1,41 @@
+{
+  "id": "dv_cadenas",
+  "title": {
+    "fr_fr": "Le cadenas",
+    "en_us": "Lock and Key"
+  },
+  "description": {
+    "fr_fr": "De l'or forgé. Nomme-le à l'**enclume**, puis clic droit sur un coffre : seul celui qui tient la clé de ce nom pourra l'ouvrir. Garde-la bien.",
+    "en_us": "Forged gold. Name it at an **anvil**, then right-click a chest: only someone holding the key with that name can open it. Keep it safe."
+  },
+  "icon": {
+    "item": "bibliocraft:lock_and_key"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:lock_and_key",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_catalogue"
+    ]
+  }
+}

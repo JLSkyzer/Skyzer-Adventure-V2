@@ -1,0 +1,41 @@
+{
+  "id": "dv_ecran",
+  "title": {
+    "fr_fr": "L'écran géant",
+    "en_us": "Web Screen"
+  },
+  "description": {
+    "fr_fr": "Vitre, trois teintures et trois rétroéclairages. Monte un mur plat d'au moins **2×2** blocs, allume-le d'un clic droit : il affiche des pages web, jusqu'à 16×16. Le **configurateur** (vitres, torche, diamant) règle résolution et amis.",
+    "en_us": "Pane, three dyes and three backlights. Build a flat wall at least **2×2**, right-click to turn it on: it shows web pages, up to 16×16. The **configurator** (panes, torch, diamond) sets resolution and friends."
+  },
+  "icon": {
+    "item": "webdisplays:screen"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "webdisplays:screen",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_retro"
+    ]
+  }
+}

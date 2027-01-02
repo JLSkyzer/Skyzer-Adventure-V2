@@ -1,0 +1,41 @@
+{
+  "id": "dv_impact",
+  "title": {
+    "fr_fr": "Le marteau profond",
+    "en_us": "Impact Hammer"
+  },
+  "description": {
+    "fr_fr": "Blocs de fer et cœur d'impact : **3×3×3**. Chaque qualité de marteau a sa version.",
+    "en_us": "Iron blocks and an impact core: **3×3×3**. Every tier has its version."
+  },
+  "icon": {
+    "item": "justhammers:iron_impact_hammer"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:iron_impact_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coeur_impact"
+    ]
+  }
+}

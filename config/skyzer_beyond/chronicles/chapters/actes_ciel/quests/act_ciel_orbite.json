@@ -1,0 +1,40 @@
+{
+  "id": "act_ciel_orbite",
+  "title": {
+    "fr_fr": "En orbite",
+    "en_us": "In Orbit"
+  },
+  "description": {
+    "fr_fr": "Rejoins l'orbite de la Lune skyzéenne. Une **station** s'y construit avec des blindages de Fusion, de la calorite, de l'ostrum et de la Fusionite raffinée.",
+    "en_us": "Reach orbit around the Skyzer Moon. A **station** can be built there with Fusion plating, calorite, ostrum and refined Fusionite."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_glass"
+  },
+  "x": 10,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "skyzer_beyond:skyzer_moon_orbit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_lune"
+    ]
+  }
+}

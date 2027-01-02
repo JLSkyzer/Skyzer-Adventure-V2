@@ -1,0 +1,41 @@
+{
+  "id": "dv_garage",
+  "title": {
+    "fr_fr": "La porte de garage",
+    "en_us": "Garage Door"
+  },
+  "description": {
+    "fr_fr": "Planches et verre. De grands panneaux repliables, à la redstone, assez larges pour un véhicule.",
+    "en_us": "Planks and glass. Big folding panels, redstone-driven, wide enough for a vehicle."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:oak_garage_door"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:oak_garage_door",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_porte_coulisse"
+    ]
+  }
+}

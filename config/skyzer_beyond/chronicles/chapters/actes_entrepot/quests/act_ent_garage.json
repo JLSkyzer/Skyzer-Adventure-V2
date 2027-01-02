@@ -1,0 +1,43 @@
+{
+  "id": "act_ent_garage",
+  "title": {
+    "fr_fr": "Le Garage",
+    "en_us": "Porter Garage"
+  },
+  "description": {
+    "fr_fr": "Tôles de fer, piston, deux tubes, carter de laiton et bloc de redstone. Sa porte touche le rail : le Porteur y habite. Branche de l'énergie, sinon il va quatre fois moins vite.",
+    "en_us": "Iron sheets, a piston, two tubes, a brass casing and a redstone block. Its door touches the rail: the Porter lives there. Power it, or it moves four times slower."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_garage"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_garage",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_rail",
+      "cr_tube",
+      "cr_carter_laiton"
+    ]
+  }
+}

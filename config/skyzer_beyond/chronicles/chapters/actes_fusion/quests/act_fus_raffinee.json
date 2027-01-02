@@ -1,0 +1,42 @@
+{
+  "id": "act_fus_raffinee",
+  "title": {
+    "fr_fr": "Première fusion",
+    "en_us": "First Fusion"
+  },
+  "description": {
+    "fr_fr": "Cube 3×3×3 au centre **vide** ; l'écran du Noyau dit ce qui manque. Une brute donne une raffinée pour 5 000 de mana et 10 000 FE, à 16 tr/min. Aucun Cœur requis.",
+    "en_us": "A 3×3×3 cube with an **empty** centre; the Core screen says what is missing. One raw gives one refined for 5,000 mana and 10,000 FE at 16 RPM. No Heart needed."
+  },
+  "icon": {
+    "item": "skyzer_beyond:refined_fusionite"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:refined_fusionite",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_ports",
+      "act_fus_brute"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_socle",
+  "title": {
+    "fr_fr": "Le socle d'épée",
+    "en_us": "Sword Pedestal"
+  },
+  "description": {
+    "fr_fr": "Dalles de pierre et laine noire. Plante ta plus belle lame ; il se teint à la couleur de ton choix.",
+    "en_us": "Stone slabs and black wool. Plant your finest blade; dye it any colour."
+  },
+  "icon": {
+    "item": "bibliocraft:sword_pedestal"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:sword_pedestal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_mannequin"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_plans",
+  "title": {
+    "fr_fr": "L'ingénieur",
+    "en_us": "Engineer"
+  },
+  "description": {
+    "fr_fr": "Papier, teinture bleue et planches : la table de l'**ingénieur**. Le mineur et l'océanographe ont aussi leur poste.",
+    "en_us": "Paper, blue dye and planks: the **Engineer**'s table. Miner and Oceanographer have their own too."
+  },
+  "icon": {
+    "item": "morevillagers:blueprint_table"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "morevillagers:blueprint_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_metiers"
+    ]
+  }
+}

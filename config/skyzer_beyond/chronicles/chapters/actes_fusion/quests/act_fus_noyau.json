@@ -1,0 +1,43 @@
+{
+  "id": "act_fus_noyau",
+  "title": {
+    "fr_fr": "Le Noyau de Fusion",
+    "en_us": "Fusion Core"
+  },
+  "description": {
+    "fr_fr": "Quatre carcasses, un diamant de mana, un mécanisme de précision et un cristal de Sève. Il se place au milieu d'un côté du cube, face vers l'extérieur.",
+    "en_us": "Four casings, a mana diamond, a precision mechanism and a Sap crystal. It sits in the middle of one side of the cube, facing out."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_core"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_carcasse",
+      "mag_diamant",
+      "cr_precision"
+    ]
+  }
+}

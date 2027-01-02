@@ -1,0 +1,41 @@
+{
+  "id": "act_eng_automate",
+  "title": {
+    "fr_fr": "L'Automate dévoyé",
+    "en_us": "Rogue Automaton"
+  },
+  "description": {
+    "fr_fr": "Un mini-boss qui erre dans les montagnes et les badlands. Il charge, puis passe en surtension à mi-vie. Chaque combattant a son butin : laiton, chitine, parfois une relique.",
+    "en_us": "A mini-boss roaming mountains and badlands. It charges, then overloads at half health. Every fighter gets their own loot: brass, chitin, sometimes a relic."
+  },
+  "icon": {
+    "item": "create:brass_ingot"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "skyzer_beyond:rogue_automaton",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_moyenne"
+    ]
+  }
+}

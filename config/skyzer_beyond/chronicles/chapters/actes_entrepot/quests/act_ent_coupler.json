@@ -1,0 +1,41 @@
+{
+  "id": "act_ent_coupler",
+  "title": {
+    "fr_fr": "L'Importeur",
+    "en_us": "Importer"
+  },
+  "description": {
+    "fr_fr": "Collé à un coffre ou à une machine, il vide son contenu dans l'Entrepôt. Il lui faut un rail devant et un câble. Tu peux choisir quoi prendre.",
+    "en_us": "Placed against a chest or machine, it empties it into the Warehouse. It needs a rail in front and a cable. You may filter what it takes."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_importer"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_importer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_cable"
+    ]
+  }
+}

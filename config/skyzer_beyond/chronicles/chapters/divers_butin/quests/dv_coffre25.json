@@ -1,0 +1,40 @@
+{
+  "id": "dv_coffre25",
+  "title": {
+    "fr_fr": "Fouilleur",
+    "en_us": "Delver"
+  },
+  "description": {
+    "fr_fr": "Vingt-cinq. Les grandes structures en cachent des dizaines.",
+    "en_us": "Twenty-five. Large structures hide dozens."
+  },
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "lootr:25loot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coffre10"
+    ]
+  }
+}

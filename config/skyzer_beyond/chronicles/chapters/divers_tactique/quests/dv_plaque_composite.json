@@ -1,0 +1,41 @@
+{
+  "id": "dv_plaque_composite",
+  "title": {
+    "fr_fr": "La plaque de niveau IV",
+    "en_us": "Level IV Plate"
+  },
+  "description": {
+    "fr_fr": "Composite (céramique, polyéthylène et kevlar à la presse), kevlar et résine : la meilleure protection du banc.",
+    "en_us": "Composite (ceramic, polyethylene and kevlar at the press), kevlar and resin: the best protection the bench makes."
+  },
+  "icon": {
+    "item": "packengine:fracturepoint_composite_plate_level_iv"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packengine:fracturepoint_composite_plate_level_iv",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_plaque_blindee"
+    ]
+  }
+}

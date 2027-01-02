@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_cadre",
+  "title": {
+    "fr_fr": "Les cadres vitrés",
+    "en_us": "Fusion Frames"
+  },
+  "description": {
+    "fr_fr": "Quatre carcasses et quatre verres font huit cadres : la coque tient, et tu vois la machine tourner.",
+    "en_us": "Four casings and four glass make eight frames: the shell holds and you can watch it run."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_frame"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_frame",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_carcasse"
+    ]
+  }
+}

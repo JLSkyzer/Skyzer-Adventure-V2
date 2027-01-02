@@ -1,0 +1,41 @@
+{
+  "id": "act_eng_soute3",
+  "title": {
+    "fr_fr": "Soute III",
+    "en_us": "Cargo III"
+  },
+  "description": {
+    "fr_fr": "Même chemin dans l'infuseur : de l'or pour la soute II, de l'obsidienne raffinée pour la III.",
+    "en_us": "Same path in the infuser: gold for Cargo II, refined obsidian for Cargo III."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_cargo_upgrade_3"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_cargo_upgrade_3",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_soute"
+    ]
+  }
+}

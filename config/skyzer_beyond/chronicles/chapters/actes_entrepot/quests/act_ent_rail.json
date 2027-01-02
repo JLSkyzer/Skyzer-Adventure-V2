@@ -1,0 +1,35 @@
+{
+  "id": "act_ent_rail",
+  "title": {
+    "fr_fr": "L'Entrepôt : le rail",
+    "en_us": "Warehouse Rails"
+  },
+  "description": {
+    "fr_fr": "L'**Entrepôt** range et rapporte tes objets avec des robots, les **Porteurs**. Tout commence par des rails : six lingots de fer et une dalle de bois en donnent douze.",
+    "en_us": "The **Warehouse** stores and fetches your items with robots called **Porters**. It starts with rails: six iron ingots and a wooden slab give twelve."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_rail"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_rail",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

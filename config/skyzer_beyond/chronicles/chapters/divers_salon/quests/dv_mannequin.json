@@ -1,0 +1,41 @@
+{
+  "id": "dv_mannequin",
+  "title": {
+    "fr_fr": "Le porte-armure",
+    "en_us": "Armor Stand"
+  },
+  "description": {
+    "fr_fr": "Fer et dalles de pierre lisse. On l'habille par son menu : tes armures exposées proprement.",
+    "en_us": "Iron and smooth stone slabs. Dress it through its menu: your armors, neatly shown."
+  },
+  "icon": {
+    "item": "bibliocraft:iron_fancy_armor_stand"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:iron_fancy_armor_stand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_vitrine"
+    ]
+  }
+}

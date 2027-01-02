@@ -1,0 +1,41 @@
+{
+  "id": "dv_retro",
+  "title": {
+    "fr_fr": "Le rétroéclairage",
+    "en_us": "Backlight"
+  },
+  "description": {
+    "fr_fr": "Une vitre et de la poudre lumineuse. La brique des écrans de **WebDisplays**.",
+    "en_us": "A glass pane and glowstone dust. The building block of **WebDisplays** screens."
+  },
+  "icon": {
+    "item": "webdisplays:craftcomp_backlight"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "webdisplays:craftcomp_backlight",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_images"
+    ]
+  }
+}

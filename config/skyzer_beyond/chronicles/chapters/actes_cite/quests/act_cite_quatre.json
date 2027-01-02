@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_quatre",
+  "title": {
+    "fr_fr": "Les quatre quartiers",
+    "en_us": "All Four Quarters"
+  },
+  "description": {
+    "fr_fr": "Réussis les quatre : l'autel du Palais t'appelle alors. Ta progression est la tienne, personne ne te la prend.",
+    "en_us": "Complete all four: the Palace altar will then answer you. Your progress is yours alone."
+  },
+  "icon": {
+    "item": "skyzer_beyond:city_lamp"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "city_quarter",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_quartier"
+    ]
+  }
+}

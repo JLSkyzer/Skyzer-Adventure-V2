@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_saloon",
+  "title": {
+    "fr_fr": "La porte de saloon",
+    "en_us": "Saloon Door"
+  },
+  "description": {
+    "fr_fr": "Planches et bâtons. Ses battants s'ouvrent quand on approche : parfaite pour la taverne.",
+    "en_us": "Planks and sticks. It swings open as you approach: perfect for the tavern."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:saloon_door"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:saloon_door",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_portes"
+    ]
+  }
+}

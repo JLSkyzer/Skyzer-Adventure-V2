@@ -1,0 +1,41 @@
+{
+  "id": "act_eng_saut",
+  "title": {
+    "fr_fr": "Saut dimensionnel",
+    "en_us": "Dimensional Jump"
+  },
+  "description": {
+    "fr_fr": "Quatre perles de l'Ender, quatre cœurs de téléportation et un mécanisme de précision. Les commandes venues d'une autre dimension sont bien moins pénalisées.",
+    "en_us": "Four ender pearls, four teleportation cores and a precision mechanism. Orders coming from another dimension are penalised far less."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_dimensional_jump_upgrade"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_dimensional_jump_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_essaim"
+    ]
+  }
+}

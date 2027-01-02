@@ -1,0 +1,46 @@
+{
+  "id": "act_ent_kitfer",
+  "title": {
+    "fr_fr": "Des racks plus grands",
+    "en_us": "Bigger Racks"
+  },
+  "description": {
+    "fr_fr": "Un **kit** améliore un rack posé et plein d'un simple clic droit : huit lingots ou gemmes et des barreaux de fer. Cuivre, fer, or, diamant, netherite, émeraude, puis les kits des trois Ordres.",
+    "en_us": "A **kit** upgrades a placed, full rack with one right-click: eight ingots or gems and iron bars. Copper, iron, gold, diamond, netherite, emerald, then the three Order kits."
+  },
+  "icon": {
+    "item": "skyzer_beyond:warehouse_kit_iron"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_kit_iron",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:warehouse_kit_diamond",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ent_cable"
+    ]
+  }
+}

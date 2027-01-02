@@ -1,0 +1,41 @@
+{
+  "id": "dv_appareil",
+  "title": {
+    "fr_fr": "L'appareil photo",
+    "en_us": "Camera"
+  },
+  "description": {
+    "fr_fr": "Fer, redstone, bouton et vitre. Chaque cliché consomme **un papier** et te rend la photo, avec filtres au choix.",
+    "en_us": "Iron, redstone, button and pane. Each shot uses **one paper** and gives you the picture, with optional filters."
+  },
+  "icon": {
+    "item": "camera:camera"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "camera:camera",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_images"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_coeur_double",
+  "title": {
+    "fr_fr": "Le cœur lourd",
+    "en_us": "Reinforced Impact"
+  },
+  "description": {
+    "fr_fr": "Cœur renforcé, redstone, diamant et or en blocs. Avec des blocs de fer, il forge un marteau **5×5×3**.",
+    "en_us": "Reinforced core with redstone, diamond and gold blocks. With iron blocks it forges a **5×5×3** hammer."
+  },
+  "icon": {
+    "item": "justhammers:reinforced_impact_core"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:reinforced_impact_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coeur_renforce"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_memoire",
+  "title": {
+    "fr_fr": "Cristaux de mémoire",
+    "en_us": "Memory Crystals"
+  },
+  "description": {
+    "fr_fr": "Ils poussent dans les îles ; les Échos des tempêtes en laissent aussi. Ce que la Cité se rappelle.",
+    "en_us": "They grow on the islands; storm Echoes drop them too. What the City remembers."
+  },
+  "icon": {
+    "item": "skyzer_beyond:memory_crystal"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:memory_crystal",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_arrivee"
+    ]
+  }
+}

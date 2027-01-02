@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_blindage",
+  "title": {
+    "fr_fr": "Le blindage",
+    "en_us": "Fusion Plating"
+  },
+  "description": {
+    "fr_fr": "Deux alliages stellaires et quatre de fusion donnent deux blindages. La fusée de rang 5 en prend six ; les stations et la tenue davantage.",
+    "en_us": "Two stellar alloy and four fusion alloy give two plates. The tier 5 rocket takes six; stations and the suit take more."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_plating"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_plating",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_stellaire"
+    ]
+  }
+}

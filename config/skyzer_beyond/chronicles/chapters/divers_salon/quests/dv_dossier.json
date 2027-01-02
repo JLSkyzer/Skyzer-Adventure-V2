@@ -1,0 +1,41 @@
+{
+  "id": "dv_dossier",
+  "title": {
+    "fr_fr": "Le dossier",
+    "en_us": "Seat Back"
+  },
+  "description": {
+    "fr_fr": "Une dalle et de la laine, à poser sur le siège. Il en existe de plus hauts et de plus ouvragés.",
+    "en_us": "A slab and wool, to fit on the seat. Taller and fancier ones exist."
+  },
+  "icon": {
+    "item": "bibliocraft:white_oak_small_seat_back"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:white_oak_small_seat_back",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_siege"
+    ]
+  }
+}

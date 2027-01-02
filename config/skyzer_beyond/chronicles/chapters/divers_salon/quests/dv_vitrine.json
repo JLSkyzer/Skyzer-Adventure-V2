@@ -1,0 +1,41 @@
+{
+  "id": "dv_vitrine",
+  "title": {
+    "fr_fr": "La vitrine",
+    "en_us": "Display Case"
+  },
+  "description": {
+    "fr_fr": "Dalles, vitre et laine. Elle s'ouvre pour recevoir un objet rare et le montre sous verre.",
+    "en_us": "Slabs, glass and wool. Open it, set a rare item inside and show it under glass."
+  },
+  "icon": {
+    "item": "bibliocraft:white_oak_display_case"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "bibliocraft:white_oak_display_case",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_salon"
+    ]
+  }
+}

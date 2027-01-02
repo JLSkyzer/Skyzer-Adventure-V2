@@ -1,0 +1,42 @@
+{
+  "id": "dv_banc",
+  "title": {
+    "fr_fr": "Le banc balistique",
+    "en_us": "Ballistics Bench"
+  },
+  "description": {
+    "fr_fr": "Tôles d'acier, kevlar tissé, établi, fer et redstone. Ici se fabriquent et se **règlent** les équipements : plaques, optiques, écussons.",
+    "en_us": "Steel plates, woven kevlar, a crafting table, iron and redstone. Gear is built and **fitted** here: plates, optics, patches."
+  },
+  "icon": {
+    "item": "fracturepoint:ballistics_bench"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fracturepoint:ballistics_bench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_kevlar",
+      "dv_plaque_acier"
+    ]
+  }
+}

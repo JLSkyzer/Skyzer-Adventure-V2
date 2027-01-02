@@ -1,0 +1,40 @@
+{
+  "id": "act_eng_complexe",
+  "title": {
+    "fr_fr": "La grande Forge",
+    "en_us": "The Great Forge"
+  },
+  "description": {
+    "fr_fr": "Le grand complexe de l'Engrenage, rare et bien gardé. Boussole de résonance et rumeurs de la Taverne mènent à son arène.",
+    "en_us": "The great Gear complex, rare and well guarded. The Resonance Compass and Tavern rumours lead to its arena."
+  },
+  "icon": {
+    "item": "skyzer_beyond:chiseled_skyzer_stone"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:ruins/engrenage/complex"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_moyenne"
+    ]
+  }
+}

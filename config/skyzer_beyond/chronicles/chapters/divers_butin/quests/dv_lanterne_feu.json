@@ -1,0 +1,41 @@
+{
+  "id": "dv_lanterne_feu",
+  "title": {
+    "fr_fr": "La lanterne folle",
+    "en_us": "Feral Flare"
+  },
+  "description": {
+    "fr_fr": "Or, verre et poudre lumineuse. Elle sème des lumières **invisibles** dans les recoins sombres autour d'elle.",
+    "en_us": "Gold, glass and glowstone dust. It scatters **invisible** lights into dark corners around it."
+  },
+  "icon": {
+    "item": "torchmaster:feral_flare_lantern"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "torchmaster:feral_flare_lantern",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_megatorche"
+    ]
+  }
+}

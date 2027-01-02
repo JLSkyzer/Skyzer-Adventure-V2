@@ -1,0 +1,41 @@
+{
+  "id": "act_ciel_meteores",
+  "title": {
+    "fr_fr": "Le plein de Fusionite",
+    "en_us": "Fusionite Rush"
+  },
+  "description": {
+    "fr_fr": "Minerai au fond des cratères, et **pluies de météores** annoncées à l'avance : abrite-toi, puis ramasse les météorites. Le minerai pris avec Toucher de soie rend plus au broyeur Create, et le double à l'enrichisseur Mekanism.",
+    "en_us": "Ore in crater bottoms, and announced **meteor showers**: take cover, then collect the meteorites. Silk-touched ore yields more in Create crushing wheels, and double in a Mekanism enrichment chamber."
+  },
+  "icon": {
+    "item": "skyzer_beyond:raw_fusionite"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:raw_fusionite",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_lune"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dv_coeur_renforce",
+  "title": {
+    "fr_fr": "Le cœur renforcé",
+    "en_us": "Reinforced Core"
+  },
+  "description": {
+    "fr_fr": "Le cœur d'impact entouré de blocs de redstone et d'or.",
+    "en_us": "The impact core wrapped in redstone and gold blocks."
+  },
+  "icon": {
+    "item": "justhammers:reinforced_core"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:reinforced_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_coeur_impact"
+    ]
+  }
+}

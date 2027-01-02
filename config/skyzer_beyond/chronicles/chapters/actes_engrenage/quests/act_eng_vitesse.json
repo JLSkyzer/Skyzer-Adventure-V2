@@ -1,0 +1,43 @@
+{
+  "id": "act_eng_vitesse",
+  "title": {
+    "fr_fr": "Messager : vitesse",
+    "en_us": "Faster Messenger"
+  },
+  "description": {
+    "fr_fr": "Hélice, laiton, mécanisme de précision et tube, aux **crafteurs mécaniques**. Place l'amélioration dans ton terminal : tes commandes arrivent plus vite. Les épaves de la Lune en laissent aussi.",
+    "en_us": "Propeller, brass, precision mechanism and electron tube, in **mechanical crafters**. Slot it into your terminal: orders arrive sooner. Moon wrecks drop them too."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_speed_upgrade_1"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_speed_upgrade_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_debut",
+      "cr_crafteur",
+      "cr_precision"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_objets",
+  "title": {
+    "fr_fr": "Les ports d'objets",
+    "en_us": "Item Ports"
+  },
+  "description": {
+    "fr_fr": "Une carcasse et un entonnoir vanilla. Deux au plus par réacteur, pour l'alimenter et le vider sans les mains.",
+    "en_us": "A casing and a hopper. Two per reactor at most, to feed and empty it hands-free."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_item_port"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_item_port",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_ports"
+    ]
+  }
+}

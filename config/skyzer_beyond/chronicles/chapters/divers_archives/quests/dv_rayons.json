@@ -1,0 +1,33 @@
+{
+  "id": "dv_rayons",
+  "title": {
+    "fr_fr": "Les archives",
+    "en_us": "The Archives"
+  },
+  "description": {
+    "fr_fr": "Les scribes des Comptoirs rangeaient, écrivaient et comptaient les heures. **BiblioCraft** reprend leurs meubles, presque tous faits de planches et de dalles.",
+    "en_us": "The Counter scribes shelved, wrote and kept the hours. **BiblioCraft** brings back their furniture, mostly made of planks and slabs."
+  },
+  "icon": {
+    "item": "bibliocraft:oak_bookcase"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

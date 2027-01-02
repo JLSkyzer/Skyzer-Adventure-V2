@@ -1,0 +1,41 @@
+{
+  "id": "act_eng_vitesse3",
+  "title": {
+    "fr_fr": "Vitesse III",
+    "en_us": "Speed III"
+  },
+  "description": {
+    "fr_fr": "Dans un **infuseur métallurgique** de Mekanism : la vitesse I infusée de redstone donne la II, puis de diamant la III. Les améliorations ultimes partiront de là.",
+    "en_us": "In a Mekanism **metallurgic infuser**: Speed I infused with redstone gives II, then with diamond III. The ultimate upgrades start from it."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_speed_upgrade_3"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_speed_upgrade_3",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_vitesse"
+    ]
+  }
+}

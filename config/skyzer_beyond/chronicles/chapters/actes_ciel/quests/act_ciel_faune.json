@@ -1,0 +1,46 @@
+{
+  "id": "act_ciel_faune",
+  "title": {
+    "fr_fr": "Habitants lunaires",
+    "en_us": "Lunar Fauna"
+  },
+  "description": {
+    "fr_fr": "Le brouteur de régolithe donne sa toison ; le **rôdeur d'ombre**, qui chasse la nuit, son essence.",
+    "en_us": "The regolith grazer gives fleece; the **umbral stalker**, which hunts at night, gives its essence."
+  },
+  "icon": {
+    "item": "skyzer_beyond:regolith_fleece"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:regolith_fleece",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:umbral_essence",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_lune"
+    ]
+  }
+}

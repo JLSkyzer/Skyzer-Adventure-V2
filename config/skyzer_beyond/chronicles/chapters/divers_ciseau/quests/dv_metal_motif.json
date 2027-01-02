@@ -1,0 +1,41 @@
+{
+  "id": "dv_metal_motif",
+  "title": {
+    "fr_fr": "Le fer boulonné",
+    "en_us": "Bolted Iron"
+  },
+  "description": {
+    "fr_fr": "Les blocs de **métal** et de **gemme** se déclinent à la paillasse d'alchimie de Chipped : le fer boulonné, par exemple.",
+    "en_us": "**Metal** and **gem** blocks get variants at Chipped's alchemy bench: bolted iron, for instance."
+  },
+  "icon": {
+    "item": "minecraft:iron_block"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_block",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_chisel"
+    ]
+  }
+}

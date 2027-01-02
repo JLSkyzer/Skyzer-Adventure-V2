@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_boussole",
+  "title": {
+    "fr_fr": "La boussole",
+    "en_us": "Resonance Compass"
+  },
+  "description": {
+    "fr_fr": "Trois fragments de la collection **Résonance** du Codex la donnent : coffres des ruines moyennes et grandes, parfois des grands donjons. Elle pointe l'arène d'un Gardien et dit si tu l'as déjà vaincu. Utile, pas obligatoire.",
+    "en_us": "Three fragments of the Codex **Resonance** collection grant it: medium and large ruin chests, sometimes big dungeons. It points to a Guardian arena and says if you already beat it. Handy, not required."
+  },
+  "icon": {
+    "item": "skyzer_beyond:resonance_compass"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:resonance_compass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_moyenne"
+    ]
+  }
+}

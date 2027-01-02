@@ -1,0 +1,50 @@
+{
+  "id": "act_cite_ultimes",
+  "title": {
+    "fr_fr": "Messagers ultimes",
+    "en_us": "Ultimate Messengers"
+  },
+  "description": {
+    "fr_fr": "Au Noyau de Fusion, avec les trois Cœurs : amélioration III, alliage stellaire, givre et cristal de mémoire. Le saut dimensionnel ultime suit le même chemin.",
+    "en_us": "In the Fusion Core, with the three Hearts: a level III upgrade, stellar alloy, frost and a memory crystal. The ultimate dimensional jump follows the same path."
+  },
+  "icon": {
+    "item": "skyzer_beyond:messenger_upgrade_speed_ultimate"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_upgrade_speed_ultimate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:messenger_upgrade_cargo_ultimate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_givre",
+      "act_cite_memoire",
+      "act_eng_vitesse3",
+      "act_eng_soute3",
+      "act_fus_stellaire"
+    ]
+  }
+}

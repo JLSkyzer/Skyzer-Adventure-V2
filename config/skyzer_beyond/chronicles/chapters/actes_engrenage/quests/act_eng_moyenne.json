@@ -1,0 +1,40 @@
+{
+  "id": "act_eng_moyenne",
+  "title": {
+    "fr_fr": "Atelier enfoui",
+    "en_us": "Buried Workshop"
+  },
+  "description": {
+    "fr_fr": "Les **Ateliers de l'Engrenage** dorment sous les montagnes et les collines. Leurs coffres gardent du laiton, de l'alliage d'andésite et, rarement, un mécanisme de précision.",
+    "en_us": "**Gear Workshops** sleep under mountains and hills. Their chests hold brass, andesite alloy and, rarely, a precision mechanism."
+  },
+  "icon": {
+    "item": "create:brass_ingot"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "skyzer_beyond:ruins/engrenage/medium"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_eng_debut"
+    ]
+  }
+}

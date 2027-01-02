@@ -1,0 +1,41 @@
+{
+  "id": "act_seve_cristal",
+  "title": {
+    "fr_fr": "La Sève cristallisée",
+    "en_us": "Crystal Sap"
+  },
+  "description": {
+    "fr_fr": "Des **géodes** enfouies entre les altitudes -16 et 40 en sont tapissées, comme l'améthyste. Les coffres des Ruines de Sève en gardent aussi. Elle sert aux terminaux, aux portes des Ruines et à la Fusion.",
+    "en_us": "**Geodes** buried between Y 40 and -16 are lined with it, like amethyst. Sap Ruin chests hold some too. It feeds the terminals, the ruin doors and Fusion."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_crystal"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:sap_crystal",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_seve_debut"
+    ]
+  }
+}

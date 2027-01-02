@@ -1,0 +1,41 @@
+{
+  "id": "dv_porte_hitech",
+  "title": {
+    "fr_fr": "La porte high-tech",
+    "en_us": "Hi-Tech Door"
+  },
+  "description": {
+    "fr_fr": "Quatre ors et deux portes vitrées en fer. Plusieurs habillages au choix du tournevis.",
+    "en_us": "Four gold and two iron sliding doors. Several skins, chosen with the screwdriver."
+  },
+  "icon": {
+    "item": "malisisdoorsreborn:hitech_door"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "malisisdoorsreborn:hitech_door",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_tournevis"
+    ]
+  }
+}

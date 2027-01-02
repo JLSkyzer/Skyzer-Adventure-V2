@@ -1,0 +1,41 @@
+{
+  "id": "dv_technique_motif",
+  "title": {
+    "fr_fr": "Le mur à rouages",
+    "en_us": "Gear Wall"
+  },
+  "description": {
+    "fr_fr": "Des rouages dans la façade, en hommage au Règne de l'Engrenage.",
+    "en_us": "Cogs in the wall, a nod to the Reign of the Gear."
+  },
+  "icon": {
+    "item": "chisel_chipped_integration:technical_gears"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chisel_chipped_integration:technical_gears",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "dv_technique"
+    ]
+  }
+}

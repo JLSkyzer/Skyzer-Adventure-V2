@@ -1,0 +1,35 @@
+{
+  "id": "dv_diamant",
+  "title": {
+    "fr_fr": "Le marteau de diamant",
+    "en_us": "Diamond Hammer"
+  },
+  "description": {
+    "fr_fr": "Trois diamants et trois bâtons : il mine **3×3** d'un coup. Les versions pierre, fer et or ont la même forme et coûtent moins.",
+    "en_us": "Three diamonds and three sticks: it mines **3×3** at once. Stone, iron and gold versions share the shape and cost less."
+  },
+  "icon": {
+    "item": "justhammers:diamond_hammer"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "justhammers:diamond_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

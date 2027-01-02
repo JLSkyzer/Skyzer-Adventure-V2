@@ -1,0 +1,40 @@
+{
+  "id": "act_ciel_lune",
+  "title": {
+    "fr_fr": "La Lune skyzéenne",
+    "en_us": "The Skyzer Moon"
+  },
+  "description": {
+    "fr_fr": "Dans l'écran des planètes, choisis **Système Skyzer**. Gravité faible, ni air ni chaleur. Maintiens **Espace** pour freiner à la descente. Les Contrats de la Cité s'ouvrent.",
+    "en_us": "In the planet screen pick **Skyzer System**. Low gravity, no air, no warmth. Hold **Space** to brake on descent. City Contracts unlock."
+  },
+  "icon": {
+    "item": "skyzer_beyond:lunar_regolith"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "skyzer_beyond:skyzer_moon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_ciel_fusee"
+    ]
+  }
+}

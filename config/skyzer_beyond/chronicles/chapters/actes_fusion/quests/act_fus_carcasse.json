@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_carcasse",
+  "title": {
+    "fr_fr": "Les carcasses",
+    "en_us": "Fusion Casings"
+  },
+  "description": {
+    "fr_fr": "Pour rejoindre le **système Skyzer**, il faut la **Fusion** : mana, énergie et rotation réunies. Lingots de laiton, ardoise des abîmes polie et un cristal de Sève donnent quatre carcasses ; la coque du réacteur en demande 22, cadres compris.",
+    "en_us": "To reach the **Skyzer system** you need **Fusion**: mana, energy and rotation together. Brass ingots, polished deepslate and a Sap crystal make four casings; the reactor shell needs 22, frames included."
+  },
+  "icon": {
+    "item": "skyzer_beyond:fusion_casing"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:fusion_casing",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cr_laiton"
+    ]
+  }
+}

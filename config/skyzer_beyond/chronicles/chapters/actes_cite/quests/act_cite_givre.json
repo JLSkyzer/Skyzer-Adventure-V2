@@ -1,0 +1,41 @@
+{
+  "id": "act_cite_givre",
+  "title": {
+    "fr_fr": "Le givre éternel",
+    "en_us": "Eternal Frost"
+  },
+  "description": {
+    "fr_fr": "Casse le givre, affronte les Raies du vide et les Sentinelles d'élite. Il sert à la Perle d'apnée, aux blocs skyzéens et aux améliorations ultimes.",
+    "en_us": "Break the frost, fight void rays and elite Sentinels. It goes into the Breath Pearl, Skyzer blocks and ultimate upgrades."
+  },
+  "icon": {
+    "item": "skyzer_beyond:eternal_frost_shard"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:eternal_frost_shard",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_cite_arrivee"
+    ]
+  }
+}

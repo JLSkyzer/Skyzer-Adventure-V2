@@ -1,0 +1,41 @@
+{
+  "id": "act_fus_brute",
+  "title": {
+    "fr_fr": "Fusionite brute",
+    "en_us": "Raw Fusionite"
+  },
+  "description": {
+    "fr_fr": "Coffres d'Étoiles, Colosses, Héraut de la Rupture, Astréon. Plus tard, la Lune skyzéenne en regorge. La fusée en demandera beaucoup : prévois large.",
+    "en_us": "Star chests, Colossi, the Rupture Herald, Astreon. Later, the Skyzer Moon is full of it. The rocket will ask for a lot: plan ahead."
+  },
+  "icon": {
+    "item": "skyzer_beyond:raw_fusionite"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:raw_fusionite",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "act_fus_ruine"
+    ]
+  }
+}
