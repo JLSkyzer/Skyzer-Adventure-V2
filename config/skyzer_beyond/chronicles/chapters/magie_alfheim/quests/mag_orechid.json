@@ -1,0 +1,41 @@
+{
+  "id": "mag_orechid",
+  "title": {
+    "fr_fr": "Le jasminerai",
+    "en_us": "Orechid"
+  },
+  "description": {
+    "fr_fr": "Runes d'orgueil et d'avarice, poudre féerique, racine de redstone. Avec du mana, elle change la **pierre** voisine en minerais.",
+    "en_us": "Runes of pride and greed, pixie dust, redstone root. With mana, it turns nearby **stone** into ores."
+  },
+  "icon": {
+    "item": "botania:orechid"
+  },
+  "x": 12,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:orechid",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_poussiere"
+    ]
+  }
+}

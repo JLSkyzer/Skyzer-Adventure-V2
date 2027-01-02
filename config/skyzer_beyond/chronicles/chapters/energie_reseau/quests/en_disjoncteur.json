@@ -1,0 +1,41 @@
+{
+  "id": "en_disjoncteur",
+  "title": {
+    "fr_fr": "Le disjoncteur",
+    "en_us": "Circuit Breaker"
+  },
+  "description": {
+    "fr_fr": "Un relais qui s'ouvre **tout seul** quand la tension ou l'intensité menace un fil ou une machine. Il coûte un peu d'énergie et sauve des usines.",
+    "en_us": "A relay that opens **on its own** when voltage or current threatens a wire or machine. It costs a little power and saves factories."
+  },
+  "icon": {
+    "item": "electrodynamics:circuitbreaker"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:circuitbreaker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_relais"
+    ]
+  }
+}

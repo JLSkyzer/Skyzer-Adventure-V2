@@ -1,0 +1,41 @@
+{
+  "id": "co_echangeur",
+  "title": {
+    "fr_fr": "L'échangeur",
+    "en_us": "Exchanging Gadget"
+  },
+  "description": {
+    "fr_fr": "Il remplace des blocs posés par d'autres : refaire un sol sans le casser.",
+    "en_us": "It swaps placed blocks for others: redo a floor without breaking it."
+  },
+  "icon": {
+    "item": "buildinggadgets2:gadget_exchanging"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "buildinggadgets2:gadget_exchanging",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_gadget"
+    ]
+  }
+}

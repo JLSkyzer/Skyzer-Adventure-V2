@@ -1,0 +1,33 @@
+{
+  "id": "co_chantier",
+  "title": {
+    "fr_fr": "Le chantier",
+    "en_us": "The Building Site"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer ne bâtissaient pas en cubes nus. Chaque établi de **Chipped** reprend une famille de blocs (pierre, bois, verre, laine...) et en tire des dizaines de variantes. Choisis ton premier métier.",
+    "en_us": "The Skyzer never built with bare cubes. Each **Chipped** bench takes one family of blocks (stone, wood, glass, wool...) and offers dozens of variants. Pick your first craft."
+  },
+  "icon": {
+    "item": "minecraft:stone_bricks"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

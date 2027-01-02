@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_limier",
+  "title": {
+    "fr_fr": "Limiers effroyables",
+    "en_us": "Dread Hounds"
+  },
+  "description": {
+    "fr_fr": "Rapides et en meute. Leur peau de monstre fait les armures sombres.",
+    "en_us": "Fast pack hunters. Their monster skin makes dark armor."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:monster_skin"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:dread_hound",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_squelette"
+    ]
+  }
+}

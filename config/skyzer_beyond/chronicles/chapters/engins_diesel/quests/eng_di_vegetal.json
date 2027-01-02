@@ -1,0 +1,46 @@
+{
+  "id": "eng_di_vegetal",
+  "title": {
+    "fr_fr": "La voie végétale",
+    "en_us": "Plant Route"
+  },
+  "description": {
+    "fr_fr": "Compacte des graines pour l'**huile végétale** ; fermente des végétaux avec de la poudre d'os pour l'**éthanol**. Aucun puits nécessaire.",
+    "en_us": "Compact seeds for **plant oil**; ferment crops with bone meal for **ethanol**. No well needed."
+  },
+  "icon": {
+    "item": "createdieselgenerators:plant_oil_bucket"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:plant_oil_bucket",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createdieselgenerators:ethanol_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_fermenteur"
+    ]
+  }
+}

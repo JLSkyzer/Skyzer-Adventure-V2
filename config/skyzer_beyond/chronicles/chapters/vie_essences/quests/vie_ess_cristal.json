@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_cristal",
+  "title": {
+    "fr_fr": "Le cristal d'infusion",
+    "en_us": "Infusion Crystal"
+  },
+  "description": {
+    "fr_fr": "Fragments, essences et un diamant. Entouré de quatre essences, il en fait une du **rang supérieur**. Il s'use à force.",
+    "en_us": "Shards, essence and a diamond. Surrounded by four essences it makes one of the **next tier**. It wears out."
+  },
+  "icon": {
+    "item": "mysticalagriculture:infusion_crystal"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:infusion_crystal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_inferium"
+    ]
+  }
+}

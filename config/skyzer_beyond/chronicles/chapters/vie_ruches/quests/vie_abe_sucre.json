@@ -1,0 +1,41 @@
+{
+  "id": "vie_abe_sucre",
+  "title": {
+    "fr_fr": "Déménager un nid",
+    "en_us": "Move a Nest"
+  },
+  "description": {
+    "fr_fr": "Une pioche ou une hache **Toucher de soie** emporte un nid avec ses abeilles. Faites-le de nuit ou après la fumée.",
+    "en_us": "A **Silk Touch** tool carries a nest with its bees. Do it at night or after smoking them."
+  },
+  "icon": {
+    "item": "minecraft:bee_nest"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:bee_nest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_fleurs"
+    ]
+  }
+}

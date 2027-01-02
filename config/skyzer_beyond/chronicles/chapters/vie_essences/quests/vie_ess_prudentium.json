@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_prudentium",
+  "title": {
+    "fr_fr": "Le Prudentium",
+    "en_us": "Prudentium"
+  },
+  "description": {
+    "fr_fr": "Quatre inferium et le cristal. Rang 2 : charbon, animaux, teintures.",
+    "en_us": "Four inferium and the crystal. Tier 2: coal, animals, dyes."
+  },
+  "icon": {
+    "item": "mysticalagriculture:prudentium_essence"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:prudentium_essence",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_cristal"
+    ]
+  }
+}

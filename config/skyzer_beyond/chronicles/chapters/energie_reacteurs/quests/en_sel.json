@@ -1,0 +1,52 @@
+{
+  "id": "en_sel",
+  "title": {
+    "fr_fr": "Réacteur à sels",
+    "en_us": "Molten Salt Reactor"
+  },
+  "description": {
+    "fr_fr": "Bouchon froid dessous, cœur dessus, alimentateur en face du port vert. Il brûle un sel fondu et **ne peut pas fondre**.",
+    "en_us": "Freeze plug below, core above, supplier facing the green port. It burns molten salt and **cannot melt down**."
+  },
+  "icon": {
+    "item": "nuclearscience:msreactorcore"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:msreactorcore",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:freezeplug",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:moltensaltsupplier",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_retraitement",
+      "en_actinides"
+    ]
+  }
+}

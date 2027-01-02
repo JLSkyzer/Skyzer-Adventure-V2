@@ -1,0 +1,41 @@
+{
+  "id": "en_pa_encodeur",
+  "title": {
+    "fr_fr": "L'encodeur",
+    "en_us": "Recipe Encoder"
+  },
+  "description": {
+    "fr_fr": "Choisis le type, place entrées et sorties, glisse le porteur et sauvegarde.",
+    "en_us": "Pick a type, set inputs and outputs, insert the holder and save."
+  },
+  "icon": {
+    "item": "packagedauto:encoder"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:encoder",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_porteur"
+    ]
+  }
+}

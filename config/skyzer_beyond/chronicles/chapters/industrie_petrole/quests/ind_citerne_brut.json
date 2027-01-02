@@ -1,0 +1,40 @@
+{
+  "id": "ind_citerne_brut",
+  "title": {
+    "fr_fr": "La cuve à pétrole",
+    "en_us": "Oil Tank"
+  },
+  "description": {
+    "fr_fr": "1024 seaux par cuve, et les cuves voisines s'équilibrent.",
+    "en_us": "1024 buckets each, and neighbouring tanks level out."
+  },
+  "icon": {
+    "item": "immersivepetroleum:oiltank"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersivepetroleum:main/mb_oiltank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_pumpjack"
+    ]
+  }
+}

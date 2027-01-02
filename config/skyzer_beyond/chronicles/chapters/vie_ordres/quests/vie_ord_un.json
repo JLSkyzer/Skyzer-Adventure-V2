@@ -1,0 +1,41 @@
+{
+  "id": "vie_ord_un",
+  "title": {
+    "fr_fr": "Premier Contrat",
+    "en_us": "First Contract"
+  },
+  "description": {
+    "fr_fr": "Remplissez un Contrat. Lisez « ce qui compte » : ramasser au sol ne compte jamais. Un changement gratuit par jour si l'un ne vous plaît pas.",
+    "en_us": "Complete a contract. Read what counts: picking up never does. One free reroll a day."
+  },
+  "icon": {
+    "item": "skyzer_beyond:tableau_contrats"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "contract_done",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_debut"
+    ]
+  }
+}

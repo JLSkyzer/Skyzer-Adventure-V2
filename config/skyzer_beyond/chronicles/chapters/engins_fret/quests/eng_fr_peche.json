@@ -1,0 +1,46 @@
+{
+  "id": "eng_fr_peche",
+  "title": {
+    "fr_fr": "Pêche et ramassage",
+    "en_us": "Fishing and Sweeping"
+  },
+  "description": {
+    "fr_fr": "La péniche de pêche lance en pleine mer, la ramasseuse avale les objets : attelle une péniche-coffre derrière.",
+    "en_us": "The fishing barge casts at sea, the collector sweeps items: hitch a chest barge behind."
+  },
+  "icon": {
+    "item": "littlelogistics:fishing_barge"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:fishing_barge",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:vacuum_barge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_quais"
+    ]
+  }
+}

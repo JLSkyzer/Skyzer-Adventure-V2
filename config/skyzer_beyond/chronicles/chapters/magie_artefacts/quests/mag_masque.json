@@ -1,0 +1,41 @@
+{
+  "id": "mag_masque",
+  "title": {
+    "fr_fr": "Le tuba",
+    "en_us": "Snorkel"
+  },
+  "description": {
+    "fr_fr": "Respirer sous l'eau, le temps d'explorer les ruines englouties.",
+    "en_us": "Breathe underwater long enough to explore sunken ruins."
+  },
+  "icon": {
+    "item": "artifacts:snorkel"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:snorkel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_mimic"
+    ]
+  }
+}

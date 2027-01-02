@@ -1,0 +1,42 @@
+{
+  "id": "en_renforce",
+  "title": {
+    "fr_fr": "Forge renforcée",
+    "en_us": "Reinforced Alloyer"
+  },
+  "description": {
+    "fr_fr": "Avec plaques composites et inox, elle produit l'**acier HSLA**, le carbure de titane et les supraconducteurs.",
+    "en_us": "With composite plating and stainless, it makes **HSLA steel**, titanium carbide and superconductors."
+  },
+  "icon": {
+    "item": "electrodynamics:reinforcedalloyer"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:reinforcedalloyer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_inox",
+      "en_plastique"
+    ]
+  }
+}

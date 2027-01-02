@@ -1,0 +1,41 @@
+{
+  "id": "ind_eolienne",
+  "title": {
+    "fr_fr": "L'éolienne",
+    "en_us": "Wind Generator"
+  },
+  "description": {
+    "fr_fr": "Plus elle est haute, plus elle produit. Plante-la au sommet d'une montagne.",
+    "en_us": "The higher it stands, the more it makes. Plant it on a mountaintop."
+  },
+  "icon": {
+    "item": "mekanismgenerators:wind_generator"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:wind_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_tablette"
+    ]
+  }
+}

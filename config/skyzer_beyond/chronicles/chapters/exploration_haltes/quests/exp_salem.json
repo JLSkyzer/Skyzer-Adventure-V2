@@ -1,0 +1,40 @@
+{
+  "id": "exp_salem",
+  "title": {
+    "fr_fr": "Le village de Salem",
+    "en_us": "Salem Village"
+  },
+  "description": {
+    "fr_fr": "Sous la forêt pleureuse, un village aux airs de conte de sorcières.",
+    "en_us": "Under the weeping forest, a village straight out of a witch tale."
+  },
+  "icon": {
+    "item": "minecraft:cauldron"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "biomeswevegone:village/salem"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bwgvillage"
+    ]
+  }
+}

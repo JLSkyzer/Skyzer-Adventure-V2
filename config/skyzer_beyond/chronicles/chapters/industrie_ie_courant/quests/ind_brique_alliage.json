@@ -1,0 +1,41 @@
+{
+  "id": "ind_brique_alliage",
+  "title": {
+    "fr_fr": "Le four à alliages",
+    "en_us": "Alloy Kiln"
+  },
+  "description": {
+    "fr_fr": "Huit briques en 2x2x2, un coup de marteau : cuivre et nickel font le constantan, or et argent l'électrum.",
+    "en_us": "Eight bricks in 2x2x2, a hammer blow: copper and nickel make constantan, gold and silver electrum."
+  },
+  "icon": {
+    "item": "immersiveengineering:alloybrick"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:alloybrick",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_courant"
+    ]
+  }
+}

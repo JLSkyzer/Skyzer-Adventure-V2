@@ -1,0 +1,41 @@
+{
+  "id": "ind_tournevis",
+  "title": {
+    "fr_fr": "Le tournevis",
+    "en_us": "Screwdriver"
+  },
+  "description": {
+    "fr_fr": "Il règle le sens des signaux de redstone des machines et des faces.",
+    "en_us": "It sets how machines react to redstone and configures sides."
+  },
+  "icon": {
+    "item": "immersiveengineering:screwdriver"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:screwdriver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_marteau"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_etagere",
+  "title": {
+    "fr_fr": "Les étagères",
+    "en_us": "Shelves"
+  },
+  "description": {
+    "fr_fr": "Pose un objet dessus : il reste en vue.",
+    "en_us": "Put an item on it and it stays on show."
+  },
+  "icon": {
+    "item": "supplementaries:item_shelf"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "supplementaries:item_shelf",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_bocal_deco"
+    ]
+  }
+}

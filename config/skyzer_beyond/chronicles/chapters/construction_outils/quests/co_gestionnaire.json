@@ -1,0 +1,41 @@
+{
+  "id": "co_gestionnaire",
+  "title": {
+    "fr_fr": "Les modèles",
+    "en_us": "Template Manager"
+  },
+  "description": {
+    "fr_fr": "Gadget copieur en haut, papier en bas : ta construction devient un modèle à garder ou partager.",
+    "en_us": "Copy-paste gadget on top, paper below: your build becomes a template to keep or share."
+  },
+  "icon": {
+    "item": "buildinggadgets2:template_manager"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "buildinggadgets2:template_manager",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_copieur"
+    ]
+  }
+}

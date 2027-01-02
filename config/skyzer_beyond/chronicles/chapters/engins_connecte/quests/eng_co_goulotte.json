@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_goulotte",
+  "title": {
+    "fr_fr": "La goulotte express",
+    "en_us": "Brass Chute"
+  },
+  "description": {
+    "fr_fr": "Jusqu'à 64 objets d'un coup : le goulet des grandes usines disparaît.",
+    "en_us": "Up to 64 items at once: no more chute bottleneck."
+  },
+  "icon": {
+    "item": "create_connected:brass_chute"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:brass_chute",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_pont"
+    ]
+  }
+}

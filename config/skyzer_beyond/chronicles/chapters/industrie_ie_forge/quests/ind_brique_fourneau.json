@@ -1,0 +1,41 @@
+{
+  "id": "ind_brique_fourneau",
+  "title": {
+    "fr_fr": "Briques réfractaires",
+    "en_us": "Blast Bricks"
+  },
+  "description": {
+    "fr_fr": "Briques, briques du Nether et magma. Le Nether est nécessaire.",
+    "en_us": "Bricks, nether bricks and magma. You need the Nether."
+  },
+  "icon": {
+    "item": "immersiveengineering:blastbrick"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:blastbrick",
+      "count": 27
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_marteau"
+    ]
+  }
+}

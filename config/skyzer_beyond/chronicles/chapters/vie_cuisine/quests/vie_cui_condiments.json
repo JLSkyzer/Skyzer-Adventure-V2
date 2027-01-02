@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_condiments",
+  "title": {
+    "fr_fr": "Mayo et ketchup",
+    "en_us": "Mayo and Ketchup"
+  },
+  "description": {
+    "fr_fr": "À la presse : un œuf pour la mayonnaise, une tomate pour le ketchup. Les burgers demandent un condiment.",
+    "en_us": "In the juicer: an egg makes mayonnaise, a tomato makes ketchup. Burgers need a condiment."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:mayonaiseitem"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:mayonaiseitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:ketchupitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_four"
+    ]
+  }
+}

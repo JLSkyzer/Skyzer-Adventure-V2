@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_dragon",
+  "title": {
+    "fr_fr": "Le dragon de l'End",
+    "en_us": "Ender Dragon"
+  },
+  "description": {
+    "fr_fr": "Brise d'abord les cristaux. Quand il tombe, les portes des cités de l'End s'ouvrent.",
+    "en_us": "Break the crystals first. When it falls, the End city gateways open."
+  },
+  "icon": {
+    "item": "minecraft:dragon_head"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:ender_dragon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_end"
+    ]
+  }
+}

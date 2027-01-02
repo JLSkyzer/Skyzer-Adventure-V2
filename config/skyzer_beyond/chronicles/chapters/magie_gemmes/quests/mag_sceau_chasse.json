@@ -1,0 +1,41 @@
+{
+  "id": "mag_sceau_chasse",
+  "title": {
+    "fr_fr": "Sceaux de sertissage",
+    "en_us": "Sigils of Socketing"
+  },
+  "description": {
+    "fr_fr": "Souffle de dragon, améthyste, ardoise gemmée et poussière : ils ajoutent un emplacement à un objet.",
+    "en_us": "Dragon's breath, amethyst, gem-fused slate and dust: they add a socket to an item."
+  },
+  "icon": {
+    "item": "apotheosis:sigil_of_socketing"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:sigil_of_socketing",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_ardoise"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_citerne",
+  "title": {
+    "fr_fr": "La gourde géante",
+    "en_us": "Tank Upgrade"
+  },
+  "description": {
+    "fr_fr": "Une partie du sac devient réservoir de fluide.",
+    "en_us": "Part of the bag becomes a fluid tank."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:tank_upgrade"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:tank_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac"
+    ]
+  }
+}

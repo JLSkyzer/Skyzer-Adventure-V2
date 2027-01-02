@@ -1,0 +1,41 @@
+{
+  "id": "mag_cocktail",
+  "title": {
+    "fr_fr": "L'entropinnyum",
+    "en_us": "Entropinnyum"
+  },
+  "description": {
+    "fr_fr": "Runes de colère et de feu. Une **TNT** qui explose près d'elle devient une énorme bouffée de mana, sans dégâts, tant que la fleur est vide.",
+    "en_us": "Runes of wrath and fire. **TNT** exploding next to it becomes a huge burst of mana, harmlessly, as long as the flower is empty."
+  },
+  "icon": {
+    "item": "botania:entropinnyum"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:entropinnyum",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_peches"
+    ]
+  }
+}

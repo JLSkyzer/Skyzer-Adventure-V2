@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_diamant",
+  "title": {
+    "fr_fr": "L'épée de diamant",
+    "en_us": "Diamond Sword"
+  },
+  "description": {
+    "fr_fr": "Deux diamants. Première vraie arme contre les élites, et la base de bien des lames à venir.",
+    "en_us": "Two diamonds. Your first real weapon against elites, and the base of many blades to come."
+  },
+  "icon": {
+    "item": "minecraft:diamond_sword"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:diamond_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_armure"
+    ]
+  }
+}

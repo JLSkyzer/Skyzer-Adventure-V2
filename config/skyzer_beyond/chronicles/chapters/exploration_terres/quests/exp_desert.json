@@ -1,0 +1,45 @@
+{
+  "id": "exp_desert",
+  "title": {
+    "fr_fr": "Le désert",
+    "en_us": "Desert"
+  },
+  "description": {
+    "fr_fr": "Chaleur et soif : emporte de quoi boire. Pyramides et tombes s'y enfouissent.",
+    "en_us": "Heat and thirst: bring drinks. Pyramids and tombs lie there."
+  },
+  "icon": {
+    "item": "minecraft:cactus"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:desert"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cactus",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_terres"
+    ]
+  }
+}

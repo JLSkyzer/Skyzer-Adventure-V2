@@ -1,0 +1,40 @@
+{
+  "id": "cb_ill_hutte",
+  "title": {
+    "fr_fr": "La hutte",
+    "en_us": "Sorcerer Hut"
+  },
+  "description": {
+    "fr_fr": "Petites huttes assez communes, habitées par un sorcier.",
+    "en_us": "Fairly common small huts, home to a sorcerer."
+  },
+  "icon": {
+    "item": "minecraft:bookshelf"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "illagerinvasion:sorcerer_hut"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_debut"
+    ]
+  }
+}

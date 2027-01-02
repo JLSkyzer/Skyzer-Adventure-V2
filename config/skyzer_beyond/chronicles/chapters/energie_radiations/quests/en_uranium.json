@@ -1,0 +1,46 @@
+{
+  "id": "en_uranium",
+  "title": {
+    "fr_fr": "Les isotopes",
+    "en_us": "Isotopes"
+  },
+  "description": {
+    "fr_fr": "De quoi façonner tes premiers barreaux de combustible. Rangés, ils irradient toujours : pense au blindage.",
+    "en_us": "Enough to shape your first fuel rods. Even stored they irradiate: remember shielding."
+  },
+  "icon": {
+    "item": "nuclearscience:uranium235"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:uranium235",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:uranium238",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_centrifugeuse"
+    ]
+  }
+}

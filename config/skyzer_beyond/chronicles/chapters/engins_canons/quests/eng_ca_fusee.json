@@ -1,0 +1,46 @@
+{
+  "id": "eng_ca_fusee",
+  "title": {
+    "fr_fr": "Les fusées",
+    "en_us": "Fuzes"
+  },
+  "description": {
+    "fr_fr": "À impact : explose au choc, vissée à l'avant. Chronométrée : explose après le délai choisi.",
+    "en_us": "Impact: bursts on contact, fitted at the front. Timed: bursts after a set delay."
+  },
+  "icon": {
+    "item": "createbigcannons:impact_fuze"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:impact_fuze",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:timed_fuze",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_obus"
+    ]
+  }
+}

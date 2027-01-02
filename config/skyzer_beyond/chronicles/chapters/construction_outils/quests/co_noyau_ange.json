@@ -1,0 +1,41 @@
+{
+  "id": "co_noyau_ange",
+  "title": {
+    "fr_fr": "Le noyau d'ange",
+    "en_us": "Angel Core"
+  },
+  "description": {
+    "fr_fr": "Combiné à la baguette, il pose derrière les blocs et en plein vide.",
+    "en_us": "Crafted onto the wand, it places behind blocks and in mid air."
+  },
+  "icon": {
+    "item": "constructionwand:core_angel"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "constructionwand:core_angel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_baguette_fer"
+    ]
+  }
+}

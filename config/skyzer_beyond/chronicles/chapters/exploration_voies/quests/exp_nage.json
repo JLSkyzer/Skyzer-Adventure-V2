@@ -1,0 +1,41 @@
+{
+  "id": "exp_nage",
+  "title": {
+    "fr_fr": "Le nageur",
+    "en_us": "Swimmer"
+  },
+  "description": {
+    "fr_fr": "Nage **2 km** en sprintant dans l'eau. Surveille ton air avant de plonger vers les épaves.",
+    "en_us": "Swim **2 km** by sprinting in water. Watch your air before diving to wrecks."
+  },
+  "icon": {
+    "item": "minecraft:turtle_helmet"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:swim_one_cm",
+      "value": 200000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bateau5"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "df_prairie",
+  "title": {
+    "fr_fr": "La mélodie de l'herbe",
+    "en_us": "Sound of the Meadow"
+  },
+  "description": {
+    "fr_fr": "Offre un disque aux fleurs d'une prairie de montagne.",
+    "en_us": "Play a record to the flowers of a mountain meadow."
+  },
+  "icon": {
+    "item": "minecraft:jukebox"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:adventure/play_jukebox_in_meadows"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_musicien"
+    ]
+  }
+}

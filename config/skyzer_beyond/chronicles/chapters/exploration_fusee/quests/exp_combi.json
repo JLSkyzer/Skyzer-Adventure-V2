@@ -1,0 +1,56 @@
+{
+  "id": "exp_combi",
+  "title": {
+    "fr_fr": "La combinaison",
+    "en_us": "Space Suit"
+  },
+  "description": {
+    "fr_fr": "Acier, laine, masque et bouteille. Elle donne l'oxygène et protège du froid. **Remplis-la avant de partir.**",
+    "en_us": "Steel, wool, gear and tank. It gives oxygen and shields from the cold. **Fill it before leaving.**"
+  },
+  "icon": {
+    "item": "ad_astra:space_helmet"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:space_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:space_suit",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:space_pants",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:space_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_oxygene"
+    ]
+  }
+}

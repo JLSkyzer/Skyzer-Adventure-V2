@@ -1,0 +1,41 @@
+{
+  "id": "ind_connecteur",
+  "title": {
+    "fr_fr": "Connecteurs LV",
+    "en_us": "LV Connectors"
+  },
+  "description": {
+    "fr_fr": "Les prises du réseau.",
+    "en_us": "The sockets of the grid."
+  },
+  "icon": {
+    "item": "immersiveengineering:connector_lv"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:connector_lv",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_courant"
+    ]
+  }
+}

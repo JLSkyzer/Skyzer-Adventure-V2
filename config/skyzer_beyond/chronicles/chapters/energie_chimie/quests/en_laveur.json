@@ -1,0 +1,42 @@
+{
+  "id": "en_laveur",
+  "title": {
+    "fr_fr": "Le laveur de minerai",
+    "en_us": "Mineral Washer"
+  },
+  "description": {
+    "fr_fr": "Minerai et acide sulfurique donnent des sulfates, que le cristallisoir change en cristaux : le meilleur rendement de minerai. Circuits ultimes requis.",
+    "en_us": "Ore and sulfuric acid make sulfates, crystallized into crystals: the best ore yield. Ultimate circuits required."
+  },
+  "icon": {
+    "item": "electrodynamics:mineralwasher"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:mineralwasher",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_melangeur",
+      "en_tuyaux"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_ostrum",
+  "title": {
+    "fr_fr": "L'ostrum",
+    "en_us": "Ostrum"
+  },
+  "description": {
+    "fr_fr": "Le métal de Mars : la coque de la troisième fusée et la tenue anti-feu.",
+    "en_us": "Mars metal: the third hull and the fire suit."
+  },
+  "icon": {
+    "item": "ad_astra:ostrum_ingot"
+  },
+  "x": 10,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:ostrum_ingot",
+      "count": 54
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mars"
+    ]
+  }
+}

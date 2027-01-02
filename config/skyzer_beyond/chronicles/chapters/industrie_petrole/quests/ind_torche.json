@@ -1,0 +1,41 @@
+{
+  "id": "ind_torche",
+  "title": {
+    "fr_fr": "La torchère",
+    "en_us": "Flarestack"
+  },
+  "description": {
+    "fr_fr": "Elle brûle les surplus pour que la distillation ne bloque pas. Ne marche pas dessus.",
+    "en_us": "It burns off excess so distillation never stalls. Don't stand on it."
+  },
+  "icon": {
+    "item": "immersivepetroleum:flarestack"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:flarestack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_distillation"
+    ]
+  }
+}

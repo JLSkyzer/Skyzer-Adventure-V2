@@ -1,0 +1,41 @@
+{
+  "id": "df_debris",
+  "title": {
+    "fr_fr": "Les débris",
+    "en_us": "Ancient Debris"
+  },
+  "description": {
+    "fr_fr": "Extrais quarante-huit débris antiques du Nether.",
+    "en_us": "Mine forty-eight ancient debris in the Nether."
+  },
+  "icon": {
+    "item": "minecraft:ancient_debris"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "break",
+      "block": "minecraft:ancient_debris",
+      "count": 48
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_emeraudes"
+    ]
+  }
+}

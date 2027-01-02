@@ -1,0 +1,41 @@
+{
+  "id": "mag_gpoussiere",
+  "title": {
+    "fr_fr": "La poussière de gemme",
+    "en_us": "Gem Dust"
+  },
+  "description": {
+    "fr_fr": "Jette une gemme au sol et laisse tomber une **enclume** dessus.",
+    "en_us": "Drop a gem on the ground and let an **anvil** fall on it."
+  },
+  "icon": {
+    "item": "apotheosis:gem_dust"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:gem_dust",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_gemme"
+    ]
+  }
+}

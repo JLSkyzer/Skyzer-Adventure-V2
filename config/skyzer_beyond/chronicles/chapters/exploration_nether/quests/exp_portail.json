@@ -1,0 +1,39 @@
+{
+  "id": "exp_portail",
+  "title": {
+    "fr_fr": "Le portail",
+    "en_us": "Nether Portal"
+  },
+  "description": {
+    "fr_fr": "Un cadre d'obsidienne allumé au briquet. Dans le Nether, un bloc parcouru en vaut huit à la surface.",
+    "en_us": "An obsidian frame lit with flint and steel. One block walked in the Nether equals eight above."
+  },
+  "icon": {
+    "item": "minecraft:obsidian"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "minecraft:the_nether"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:flint_and_steel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

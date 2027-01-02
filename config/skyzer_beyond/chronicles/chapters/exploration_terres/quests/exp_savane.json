@@ -1,0 +1,45 @@
+{
+  "id": "exp_savane",
+  "title": {
+    "fr_fr": "La savane",
+    "en_us": "Savanna"
+  },
+  "description": {
+    "fr_fr": "Acacias et chevaux : un bon endroit pour chercher une monture.",
+    "en_us": "Acacias and horses: a good place to find a mount."
+  },
+  "icon": {
+    "item": "minecraft:acacia_log"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:savanna"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:acacia_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_badlands"
+    ]
+  }
+}

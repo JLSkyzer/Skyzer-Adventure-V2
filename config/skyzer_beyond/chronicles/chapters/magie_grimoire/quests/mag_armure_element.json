@@ -1,0 +1,40 @@
+{
+  "id": "mag_armure_element",
+  "title": {
+    "fr_fr": "L'armure élémentaire",
+    "en_us": "Elemental Armor"
+  },
+  "description": {
+    "fr_fr": "Une pièce de sorcier au centre, quatre poussières autour : elle prend l'élément et le renforce.",
+    "en_us": "A wizard piece in the middle, four dusts around: it takes on the element and boosts it."
+  },
+  "icon": {
+    "item": "ebwizardry:wizard_hat_fire"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:create_elemental_armor"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_imbuement"
+    ]
+  }
+}

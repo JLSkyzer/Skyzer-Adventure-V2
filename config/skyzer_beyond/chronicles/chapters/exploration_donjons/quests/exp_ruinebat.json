@@ -1,0 +1,40 @@
+{
+  "id": "exp_ruinebat",
+  "title": {
+    "fr_fr": "Bâtiment en ruine",
+    "en_us": "Ruined Building"
+  },
+  "description": {
+    "fr_fr": "Un vestige courant des forêts et des plaines.",
+    "en_us": "A common remain of forests and plains."
+  },
+  "icon": {
+    "item": "minecraft:cracked_stone_bricks"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:ruined_building"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_donjons"
+    ]
+  }
+}

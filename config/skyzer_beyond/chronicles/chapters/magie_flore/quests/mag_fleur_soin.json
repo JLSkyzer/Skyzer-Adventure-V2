@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_soin",
+  "title": {
+    "fr_fr": "L’angélique",
+    "en_us": "Fallen Kanade"
+  },
+  "description": {
+    "fr_fr": "Rune du printemps. Une aura de régénération pour les joueurs et les animaux apprivoisés : plante-la à la base.",
+    "en_us": "A rune of spring. A regeneration aura for players and tamed pets: plant it at home."
+  },
+  "icon": {
+    "item": "botania:fallen_kanade"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:fallen_kanade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_flore"
+    ]
+  }
+}

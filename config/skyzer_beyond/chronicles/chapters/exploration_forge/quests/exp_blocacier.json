@@ -1,0 +1,41 @@
+{
+  "id": "exp_blocacier",
+  "title": {
+    "fr_fr": "Les blocs d'acier",
+    "en_us": "Steel Blocks"
+  },
+  "description": {
+    "fr_fr": "Neuf lingots par bloc. Mets-en six de côté pour la coque de la fusée.",
+    "en_us": "Nine ingots per block. Set six aside for the rocket hull."
+  },
+  "icon": {
+    "item": "immersiveengineering:storage_steel"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:storage_steel",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_acier"
+    ]
+  }
+}

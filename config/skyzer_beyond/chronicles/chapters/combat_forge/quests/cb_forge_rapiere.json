@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_rapiere",
+  "title": {
+    "fr_fr": "La rapière d'or",
+    "en_us": "Golden Rapier"
+  },
+  "description": {
+    "fr_fr": "Première arme forgée : rapide et élégante, mais fragile.",
+    "en_us": "Your first forged weapon: quick and elegant, but fragile."
+  },
+  "icon": {
+    "item": "megasarms:golden_rapier"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:golden_rapier",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_cuivre_m"
+    ]
+  }
+}

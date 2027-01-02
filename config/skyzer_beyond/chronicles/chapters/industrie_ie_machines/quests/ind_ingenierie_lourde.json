@@ -1,0 +1,46 @@
+{
+  "id": "ind_ingenierie_lourde",
+  "title": {
+    "fr_fr": "Ingénierie lourde",
+    "en_us": "Heavy Engineering"
+  },
+  "description": {
+    "fr_fr": "Acier et électrum pour les géants ; le radiateur refroidit le générateur diesel et les raffineries.",
+    "en_us": "Steel and electrum for giants; radiators cool the diesel generator and refineries."
+  },
+  "icon": {
+    "item": "immersiveengineering:heavy_engineering"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:heavy_engineering",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:radiator",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie"
+    ]
+  }
+}

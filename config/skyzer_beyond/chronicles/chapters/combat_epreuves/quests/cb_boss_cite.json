@@ -1,0 +1,40 @@
+{
+  "id": "cb_boss_cite",
+  "title": {
+    "fr_fr": "La cité antique",
+    "en_us": "Ancient City"
+  },
+  "description": {
+    "fr_fr": "Au plus profond, dans le noir profond. Avance accroupi, la laine étouffe tes pas.",
+    "en_us": "Deep below, in the deep dark. Sneak, wool muffles your steps."
+  },
+  "icon": {
+    "item": "minecraft:sculk_shrieker"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:ancient_city"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_debut"
+    ]
+  }
+}

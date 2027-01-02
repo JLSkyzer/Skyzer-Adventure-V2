@@ -1,0 +1,41 @@
+{
+  "id": "co_compacteur",
+  "title": {
+    "fr_fr": "Le compacteur",
+    "en_us": "Compacting"
+  },
+  "description": {
+    "fr_fr": "Il transforme tout seul pépites et lingots en blocs.",
+    "en_us": "It turns nuggets and ingots into blocks by itself."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:compacting_upgrade"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:compacting_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_pile"
+    ]
+  }
+}

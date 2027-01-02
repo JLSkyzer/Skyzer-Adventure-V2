@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_slime",
+  "title": {
+    "fr_fr": "Les slimes",
+    "en_us": "Slimes"
+  },
+  "description": {
+    "fr_fr": "Marais de pleine lune, ou certaines zones souterraines. Les boules collantes servent aux pistons et à la mécanique.",
+    "en_us": "Full-moon swamps or certain underground spots. Slimeballs make sticky pistons and machinery."
+  },
+  "icon": {
+    "item": "minecraft:slime_ball"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:slime",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_creeper"
+    ]
+  }
+}

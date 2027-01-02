@@ -1,0 +1,47 @@
+{
+  "id": "cb_armure_nether_torse",
+  "title": {
+    "fr_fr": "Netherite : torse",
+    "en_us": "Netherite Body"
+  },
+  "description": {
+    "fr_fr": "Forge à la table de forgeron. Résistance au recul et objets qui flottent dans la lave.",
+    "en_us": "Upgrade at the smithing table. Knockback resistance and items that float on lava."
+  },
+  "icon": {
+    "item": "minecraft:netherite_chestplate"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:netherite_leggings",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_gabarit",
+      "cb_armure_debris"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_acier",
+  "title": {
+    "fr_fr": "L'acier",
+    "en_us": "Steel"
+  },
+  "description": {
+    "fr_fr": "La charge d'acier (fer, deux charbons de bois, argile) se cuit au haut fourneau. Le métal des armes sérieuses.",
+    "en_us": "Steel charge (iron, two charcoal, clay) is smelted in a blast furnace. The metal of serious weapons."
+  },
+  "icon": {
+    "item": "megasarms:steel_ingot"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:steel_ingot",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_forge"
+    ]
+  }
+}

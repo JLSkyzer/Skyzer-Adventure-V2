@@ -1,0 +1,41 @@
+{
+  "id": "en_cy_crafteur",
+  "title": {
+    "fr_fr": "Le crafteur 3x3",
+    "en_us": "Crafter"
+  },
+  "description": {
+    "fr_fr": "Il fabrique tout seul une recette d'établi tant qu'il a ressources et courant.",
+    "en_us": "It repeats a crafting-table recipe while it has parts and power."
+  },
+  "icon": {
+    "item": "cyclic:crafter"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:crafter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_ambre"
+    ]
+  }
+}

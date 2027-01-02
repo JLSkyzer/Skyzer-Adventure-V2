@@ -1,0 +1,47 @@
+{
+  "id": "eng_au_carburant",
+  "title": {
+    "fr_fr": "La raffinerie",
+    "en_us": "Refinery"
+  },
+  "description": {
+    "fr_fr": "Le réacteur mêle huile de colza et méthanol ; la cuve de séparation rend le **biodiesel** et la glycérine.",
+    "en_us": "The reactor blends canola oil and methanol; the split tank yields **biodiesel** and glycerin."
+  },
+  "icon": {
+    "item": "car:backmix_reactor"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:backmix_reactor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:split_tank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_methanol",
+      "eng_au_colza"
+    ]
+  }
+}

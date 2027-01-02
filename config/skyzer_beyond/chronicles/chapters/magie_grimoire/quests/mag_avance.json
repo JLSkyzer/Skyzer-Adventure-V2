@@ -1,0 +1,40 @@
+{
+  "id": "mag_avance",
+  "title": {
+    "fr_fr": "La baguette avancée",
+    "en_us": "Advanced Wand"
+  },
+  "description": {
+    "fr_fr": "Continue à faire progresser ta baguette et applique un tome plus puissant.",
+    "en_us": "Keep growing your wand and apply a stronger tome."
+  },
+  "icon": {
+    "item": "ebwizardry:arcane_tome_advanced"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:advanced"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_baguette_element"
+    ]
+  }
+}

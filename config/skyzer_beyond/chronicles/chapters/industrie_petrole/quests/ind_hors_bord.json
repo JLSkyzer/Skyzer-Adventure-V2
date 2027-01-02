@@ -1,0 +1,41 @@
+{
+  "id": "ind_hors_bord",
+  "title": {
+    "fr_fr": "Le hors-bord",
+    "en_us": "Motorboat"
+  },
+  "description": {
+    "fr_fr": "Le bateau à moteur : file sur l'eau, et ajoute des améliorations à l'établi.",
+    "en_us": "The motorboat: race across water and fit upgrades at the workbench."
+  },
+  "icon": {
+    "item": "immersivepetroleum:speedboat"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:speedboat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_generateur_portable"
+    ]
+  }
+}

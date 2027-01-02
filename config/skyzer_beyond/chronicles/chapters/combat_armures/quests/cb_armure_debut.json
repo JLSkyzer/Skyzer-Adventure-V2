@@ -1,0 +1,33 @@
+{
+  "id": "cb_armure_debut",
+  "title": {
+    "fr_fr": "L'armurerie",
+    "en_us": "The Armoury"
+  },
+  "description": {
+    "fr_fr": "Une bonne armure fait la différence entre une chasse et une sépulture. Du diamant à la netherite, puis aux tenues des commandos.",
+    "en_us": "Good armor is the difference between a hunt and a grave. From diamond to netherite, then commando gear."
+  },
+  "icon": {
+    "item": "minecraft:diamond_chestplate"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_campillager",
+  "title": {
+    "fr_fr": "Campement illageois",
+    "en_us": "Illager Camp"
+  },
+  "description": {
+    "fr_fr": "Un campement d'illageois sur les plaines et les hautes terres.",
+    "en_us": "An illager camp on plains and highlands."
+  },
+  "icon": {
+    "item": "minecraft:white_banner"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:illager_campsite"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_forts"
+    ]
+  }
+}

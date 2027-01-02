@@ -1,0 +1,41 @@
+{
+  "id": "vie_fau_phalene",
+  "title": {
+    "fr_fr": "La poussière astrale",
+    "en_us": "Astral Dust"
+  },
+  "description": {
+    "fr_fr": "Une **fiole vide** sur une phalène stellaire (plaines, forêts) recueille sa poussière. Laissez-lui quelques minutes avant de recommencer.",
+    "en_us": "An **empty bottle** on a star moth (plains, forests) collects its dust. Give it a few minutes before trying again."
+  },
+  "icon": {
+    "item": "skyzer_beyond:astral_dust"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:astral_dust",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_debut"
+    ]
+  }
+}

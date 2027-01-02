@@ -1,0 +1,57 @@
+{
+  "id": "ind_mekasuit",
+  "title": {
+    "fr_fr": "La MekaSuit",
+    "en_us": "MekaSuit"
+  },
+  "description": {
+    "fr_fr": "Netherite, PEHD, polonium et cellules d'induction : l'armure la plus avancée de l'industrie.",
+    "en_us": "Netherite, HDPE, polonium and induction cells: industry's most advanced armour."
+  },
+  "icon": {
+    "item": "mekanism:mekasuit_helmet"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:mekasuit_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:mekasuit_bodyarmor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:mekasuit_pants",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:mekasuit_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_station",
+      "ind_polonium_usage"
+    ]
+  }
+}

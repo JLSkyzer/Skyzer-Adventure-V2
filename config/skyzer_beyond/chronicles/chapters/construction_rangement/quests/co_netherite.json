@@ -1,0 +1,41 @@
+{
+  "id": "co_netherite",
+  "title": {
+    "fr_fr": "Le coffre de netherite",
+    "en_us": "Netherite Chest"
+  },
+  "description": {
+    "fr_fr": "Le dernier palier : un coffre de diamant et un lingot de netherite.",
+    "en_us": "The final tier: a diamond chest and a netherite ingot."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:netherite_chest"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:netherite_chest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_diamant"
+    ]
+  }
+}

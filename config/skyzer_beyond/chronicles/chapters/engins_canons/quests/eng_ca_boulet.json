@@ -1,0 +1,46 @@
+{
+  "id": "eng_ca_boulet",
+  "title": {
+    "fr_fr": "Le boulet plein",
+    "en_us": "Solid Shot"
+  },
+  "description": {
+    "fr_fr": "Le projectile de base, pour ouvrir les murs. Monte des crafteurs mécaniques pour les obus qui suivent.",
+    "en_us": "The basic projectile, for breaking walls. Set up mechanical crafters for the shells to come."
+  },
+  "icon": {
+    "item": "create:mechanical_crafter"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_crafter",
+      "count": 3
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:solid_shot",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_poudre"
+    ]
+  }
+}

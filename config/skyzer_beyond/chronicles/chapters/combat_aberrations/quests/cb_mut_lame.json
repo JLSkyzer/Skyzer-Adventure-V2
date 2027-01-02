@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_lame",
+  "title": {
+    "fr_fr": "Épée de cristal",
+    "en_us": "Crystal Sword"
+  },
+  "description": {
+    "fr_fr": "Deux cristaux et un os.",
+    "en_us": "Two crystals and a bone."
+  },
+  "icon": {
+    "item": "monsterplus:crystal_sword"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterplus:crystal_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_cristal"
+    ]
+  }
+}

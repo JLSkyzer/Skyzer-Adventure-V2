@@ -1,0 +1,41 @@
+{
+  "id": "co_pile",
+  "title": {
+    "fr_fr": "Les grosses piles",
+    "en_us": "Stack Upgrade"
+  },
+  "description": {
+    "fr_fr": "Deux fois plus d'objets par case. Les paliers suivants multiplient bien davantage.",
+    "en_us": "Twice as many items per slot. Higher tiers multiply far more."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:stack_upgrade_tier_1"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:stack_upgrade_tier_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_base_amelio"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_oeil",
+  "title": {
+    "fr_fr": "Les yeux de l'Ender",
+    "en_us": "Eyes of Ender"
+  },
+  "description": {
+    "fr_fr": "Poudre de Blaze et perle. Lance-les : ils filent vers la forteresse enfouie.",
+    "en_us": "Blaze powder and pearl. Throw them: they fly to the buried stronghold."
+  },
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:ender_eye",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_abime"
+    ]
+  }
+}

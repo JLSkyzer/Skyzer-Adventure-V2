@@ -1,0 +1,45 @@
+{
+  "id": "exp_infernal",
+  "title": {
+    "fr_fr": "Sous-bois infernal",
+    "en_us": "Undergrowth"
+  },
+  "description": {
+    "fr_fr": "Biomes O' Plenty : du bois **d'écorce infernale**.",
+    "en_us": "Biomes O' Plenty: **hellbark** wood."
+  },
+  "icon": {
+    "item": "biomesoplenty:hellbark_log"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:undergrowth"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:hellbark_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_portail"
+    ]
+  }
+}

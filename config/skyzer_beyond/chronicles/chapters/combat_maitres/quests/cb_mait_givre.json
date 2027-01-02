@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_givre",
+  "title": {
+    "fr_fr": "Lame du gel",
+    "en_us": "Frostbitten Blade"
+  },
+  "description": {
+    "fr_fr": "Éclats de permafrost, métal et manche : clic droit pour geler tout autour.",
+    "en_us": "Permafrost shards, metal and a handle: right-click freezes the area."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:frostbitten_blade"
+  },
+  "x": 4,
+  "y": 20.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:frostbitten_blade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_krampus"
+    ]
+  }
+}

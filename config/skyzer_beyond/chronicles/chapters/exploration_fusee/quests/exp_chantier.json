@@ -1,0 +1,35 @@
+{
+  "id": "exp_chantier",
+  "title": {
+    "fr_fr": "Le chantier",
+    "en_us": "The Launch Yard"
+  },
+  "description": {
+    "fr_fr": "Avec l'acier de la forge : carburant, combinaison, fusée et pas de tir. Rien ne se laisse au hasard dans le vide.",
+    "en_us": "With forge steel: fuel, suit, rocket and pad. Nothing is left to chance in the void."
+  },
+  "icon": {
+    "item": "immersiveengineering:plate_steel"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:plate_steel",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_obsidienne_motif",
+  "title": {
+    "fr_fr": "La salle noire",
+    "en_us": "The Black Hall"
+  },
+  "description": {
+    "fr_fr": "Trente-deux briques d'obsidienne : une salle que les explosions ne dérangent pas.",
+    "en_us": "Thirty-two obsidian bricks: a room explosions cannot bother."
+  },
+  "icon": {
+    "item": "rechiseled:obsidian_brick_pattern"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "rechiseled:obsidian_brick_pattern",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_obsidienne"
+    ]
+  }
+}

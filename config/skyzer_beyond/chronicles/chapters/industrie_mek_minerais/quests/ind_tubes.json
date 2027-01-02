@@ -1,0 +1,41 @@
+{
+  "id": "ind_tubes",
+  "title": {
+    "fr_fr": "Les tubes à gaz",
+    "en_us": "Pressurized Tubes"
+  },
+  "description": {
+    "fr_fr": "Acier et verre : ils transportent les gaz entre les machines.",
+    "en_us": "Steel and glass: they carry gases between machines."
+  },
+  "icon": {
+    "item": "mekanism:basic_pressurized_tube"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_pressurized_tube",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_electrolyse"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_canon",
+  "title": {
+    "fr_fr": "Le pistolet à mana",
+    "en_us": "Mana Blaster"
+  },
+  "description": {
+    "fr_fr": "Rune de mana, diffuseur à impulsion, TNT, vifbois et diamant de mana. Il tire des salves, et accepte les lentilles.",
+    "en_us": "Rune of mana, pulse spreader, TNT, livingwood and a mana diamond. It fires bursts and accepts lenses."
+  },
+  "icon": {
+    "item": "botania:mana_gun"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_gun",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sourcier"
+    ]
+  }
+}

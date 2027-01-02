@@ -1,0 +1,42 @@
+{
+  "id": "ind_foreuse_tete",
+  "title": {
+    "fr_fr": "La tête de foreuse",
+    "en_us": "Drill Head"
+  },
+  "description": {
+    "fr_fr": "Elle fixe la vitesse, la taille et le niveau de minage ; l'enclume la répare.",
+    "en_us": "It sets speed, size and mining level; an anvil repairs it."
+  },
+  "icon": {
+    "item": "immersiveengineering:drillhead_iron"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:drillhead_iron",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_outils",
+      "ind_acier_ie"
+    ]
+  }
+}

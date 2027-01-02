@@ -1,0 +1,56 @@
+{
+  "id": "eng_ca_moules",
+  "title": {
+    "fr_fr": "Les moules",
+    "en_us": "Cast Moulds"
+  },
+  "description": {
+    "fr_fr": "Découpés à la scie. Chacun donne une forme : le petit pour le fût, le moyen pour la chambre, puis la culasse et le fond.",
+    "en_us": "Cut on the saw. Each gives a shape: small for the barrel, medium for the chamber, then breech and end."
+  },
+  "icon": {
+    "item": "createbigcannons:very_small_cast_mould"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:very_small_cast_mould",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:medium_cast_mould",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:cannon_end_cast_mould",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:sliding_breech_cast_mould",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_atelier"
+    ]
+  }
+}

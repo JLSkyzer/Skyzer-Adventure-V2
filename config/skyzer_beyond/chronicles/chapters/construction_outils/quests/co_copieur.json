@@ -1,0 +1,41 @@
+{
+  "id": "co_copieur",
+  "title": {
+    "fr_fr": "Le copieur",
+    "en_us": "Copy-Paste Gadget"
+  },
+  "description": {
+    "fr_fr": "Marque deux coins, copie, colle : une tour en vaut quatre.",
+    "en_us": "Mark two corners, copy, paste: one tower makes four."
+  },
+  "icon": {
+    "item": "buildinggadgets2:gadget_copy_paste"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "buildinggadgets2:gadget_copy_paste",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_echangeur"
+    ]
+  }
+}

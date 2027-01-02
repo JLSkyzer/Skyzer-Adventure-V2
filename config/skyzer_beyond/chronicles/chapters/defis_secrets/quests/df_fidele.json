@@ -1,0 +1,41 @@
+{
+  "id": "df_fidele",
+  "title": {
+    "fr_fr": "Le rendez-vous",
+    "en_us": "The Appointment"
+  },
+  "description": {
+    "fr_fr": "Quatorze visites à qui n'attend qu'une fois par jour.",
+    "en_us": "Fourteen visits to one who waits only once a day."
+  },
+  "icon": {
+    "item": "minecraft:clock"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "daily_claimed",
+      "count": 14
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

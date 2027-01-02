@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_moteur",
+  "title": {
+    "fr_fr": "Le moteur électrique",
+    "en_us": "Electric Motor"
+  },
+  "description": {
+    "fr_fr": "L'inverse de l'alternateur : du FE, il fait de la rotation, avec une vitesse réglable jusqu'à 256 tr/min. De quoi animer une usine loin de toute rivière.",
+    "en_us": "The alternator in reverse: FE becomes rotation, with adjustable speed up to 256 RPM. Run a factory far from any river."
+  },
+  "icon": {
+    "item": "createaddition:electric_motor"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:electric_motor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_alternateur"
+    ]
+  }
+}

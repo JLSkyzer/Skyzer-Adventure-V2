@@ -1,0 +1,40 @@
+{
+  "id": "exp_colisee",
+  "title": {
+    "fr_fr": "Le Colisée",
+    "en_us": "Coliseum"
+  },
+  "description": {
+    "fr_fr": "Une arène sur les plaines. Entre armé.",
+    "en_us": "An arena on the plains. Go in armed."
+  },
+  "icon": {
+    "item": "minecraft:iron_axe"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:coliseum"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_forts"
+    ]
+  }
+}

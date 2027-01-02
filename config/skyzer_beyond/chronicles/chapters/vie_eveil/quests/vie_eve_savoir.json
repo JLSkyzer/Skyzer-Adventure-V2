@@ -1,0 +1,41 @@
+{
+  "id": "vie_eve_savoir",
+  "title": {
+    "fr_fr": "La poudre du Savoir",
+    "en_us": "Cognizant Dust"
+  },
+  "description": {
+    "fr_fr": "Abattez un **Wither** ou le **Dragon** avec une arme d'essence enchantée de **Savoir Mystique**.",
+    "en_us": "Kill a **Wither** or the **Dragon** with an essence weapon enchanted with **Mystical Enlightenment**."
+  },
+  "icon": {
+    "item": "mysticalagriculture:cognizant_dust"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:cognizant_dust",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_autel"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_compresseur",
+  "title": {
+    "fr_fr": "Le compresseur",
+    "en_us": "Compressor"
+  },
+  "description": {
+    "fr_fr": "Fer et pistons. Sous courant, il presse les lingots en **plaques**.",
+    "en_us": "Iron and pistons. With power it presses ingots into **plates**."
+  },
+  "icon": {
+    "item": "ad_astra:compressor"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:compressor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_generateur"
+    ]
+  }
+}

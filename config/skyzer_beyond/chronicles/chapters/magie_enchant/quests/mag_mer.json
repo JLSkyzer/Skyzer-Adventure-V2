@@ -1,0 +1,41 @@
+{
+  "id": "mag_mer",
+  "title": {
+    "fr_fr": "Bibliothèques marines",
+    "en_us": "Seashelves"
+  },
+  "description": {
+    "fr_fr": "La voie de l'océan, en prismarine : même Eterna que celles de l'Enfer, mais de l'Arcana au lieu du Quanta.",
+    "en_us": "The ocean route, in prismarine: same Eterna as hellshelves, but Arcana instead of Quanta."
+  },
+  "icon": {
+    "item": "apotheosis:seashelf"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:seashelf",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rayons"
+    ]
+  }
+}

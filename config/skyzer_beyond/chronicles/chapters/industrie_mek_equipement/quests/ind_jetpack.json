@@ -1,0 +1,42 @@
+{
+  "id": "ind_jetpack",
+  "title": {
+    "fr_fr": "Le jetpack",
+    "en_us": "Jetpack"
+  },
+  "description": {
+    "fr_fr": "Rempli d'**hydrogène** de l'électrolyseur, il te fait voler.",
+    "en_us": "Filled with **hydrogen** from the separator, it lets you fly."
+  },
+  "icon": {
+    "item": "mekanism:jetpack"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:jetpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_equipement",
+      "ind_cuve_gaz"
+    ]
+  }
+}

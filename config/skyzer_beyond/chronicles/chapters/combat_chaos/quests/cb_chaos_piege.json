@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_piege",
+  "title": {
+    "fr_fr": "Le piège à limiers",
+    "en_us": "Hound Trap"
+  },
+  "description": {
+    "fr_fr": "Crocs du chef, plaque de pression lourde et fer. Pose-le autour de chez toi.",
+    "en_us": "Leader fangs, a heavy pressure plate and iron. Ring your base with it."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:hound_trap"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:hound_trap",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_alpha"
+    ]
+  }
+}

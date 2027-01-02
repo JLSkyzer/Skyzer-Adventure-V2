@@ -1,0 +1,41 @@
+{
+  "id": "mag_poussiere_feu",
+  "title": {
+    "fr_fr": "La poussière de feu",
+    "en_us": "Fiery Dust"
+  },
+  "description": {
+    "fr_fr": "Cherche un obélisque de feu et ses rémanences. Chaque élément a sa poussière ; commence par le feu.",
+    "en_us": "Find a fiery obelisk and its remnants. Each element has its dust; start with fire."
+  },
+  "icon": {
+    "item": "ebwizardry:spectral_dust_fire"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:spectral_dust_fire",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_remanents"
+    ]
+  }
+}

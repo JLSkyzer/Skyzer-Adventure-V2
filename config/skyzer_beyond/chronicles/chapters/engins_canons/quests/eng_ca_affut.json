@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_affut",
+  "title": {
+    "fr_fr": "L'affût",
+    "en_us": "Cannon Mount"
+  },
+  "description": {
+    "fr_fr": "Le canon ne tire qu'assemblé sur un affût : un signal de redstone l'assemble, la rotation le pointe en hauteur et en azimut.",
+    "en_us": "A cannon only fires once assembled on a mount: redstone assembles it, rotation aims it."
+  },
+  "icon": {
+    "item": "createbigcannons:cannon_mount"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cannon_mount",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_foreuse"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_mazure",
+  "title": {
+    "fr_fr": "La haute mazure",
+    "en_us": "Tall Witch Hut"
+  },
+  "description": {
+    "fr_fr": "Une tour de sorcière dans les marais.",
+    "en_us": "A witch tower in the swamps."
+  },
+  "icon": {
+    "item": "minecraft:brewing_stand"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:tall_witch_hut"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_druides"
+    ]
+  }
+}

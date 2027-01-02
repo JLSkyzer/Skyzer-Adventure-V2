@@ -1,0 +1,41 @@
+{
+  "id": "vie_pec_prise",
+  "title": {
+    "fr_fr": "Premières prises",
+    "en_us": "First Catches"
+  },
+  "description": {
+    "fr_fr": "Pêchez dix poissons. La canne remonte aussi parfois des trésors : arcs, livres, selles.",
+    "en_us": "Catch ten fish. The rod sometimes pulls treasure too: bows, books, saddles."
+  },
+  "icon": {
+    "item": "minecraft:cod"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:fish_caught",
+      "value": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_canne"
+    ]
+  }
+}

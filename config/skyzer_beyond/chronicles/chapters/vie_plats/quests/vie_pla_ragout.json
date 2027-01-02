@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_ragout",
+  "title": {
+    "fr_fr": "Le ragoût",
+    "en_us": "Stew"
+  },
+  "description": {
+    "fr_fr": "Viande crue, deux légumes et de la farine à la marmite. Le repas du mineur qui part pour la journée.",
+    "en_us": "Raw meat, two vegetables and flour in the pot. The meal of a miner out for the day."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:stewitem"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:stewitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_soupes"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_cheval",
+  "title": {
+    "fr_fr": "Le cavalier",
+    "en_us": "Rider"
+  },
+  "description": {
+    "fr_fr": "**10 km** à cheval. Idéal pour couvrir les plaines et les savanes.",
+    "en_us": "**10 km** on horseback. Ideal for plains and savannas."
+  },
+  "icon": {
+    "item": "minecraft:golden_horse_armor"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:horse_one_cm",
+      "value": 1000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_selle"
+    ]
+  }
+}

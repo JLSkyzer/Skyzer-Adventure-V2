@@ -1,0 +1,41 @@
+{
+  "id": "mag_coeur_cristal",
+  "title": {
+    "fr_fr": "Le cœur de cristal",
+    "en_us": "Crystal Heart"
+  },
+  "description": {
+    "fr_fr": "Des cœurs de vie en plus. Cherche-le dans les bastions et les cités de l'End.",
+    "en_us": "Extra hearts. Look in bastions and End cities."
+  },
+  "icon": {
+    "item": "artifacts:crystal_heart"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:crystal_heart",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_mimic"
+    ]
+  }
+}

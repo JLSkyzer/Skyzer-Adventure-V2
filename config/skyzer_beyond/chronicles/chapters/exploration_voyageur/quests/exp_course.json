@@ -1,0 +1,41 @@
+{
+  "id": "exp_course",
+  "title": {
+    "fr_fr": "Au pas de course",
+    "en_us": "On the Run"
+  },
+  "description": {
+    "fr_fr": "Sprinte sur **5 km**. Courir coûte plus de faim : garde des vivres.",
+    "en_us": "Sprint **5 km**. Running costs more hunger: keep supplies."
+  },
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:sprint_one_cm",
+      "value": 500000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_marche1"
+    ]
+  }
+}

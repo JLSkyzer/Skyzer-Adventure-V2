@@ -1,0 +1,46 @@
+{
+  "id": "exp_ossature",
+  "title": {
+    "fr_fr": "Cadre et turbine",
+    "en_us": "Frame and Fan"
+  },
+  "description": {
+    "fr_fr": "Acier et barres : les organes du moteur.",
+    "en_us": "Steel and rods: the guts of the engine."
+  },
+  "icon": {
+    "item": "ad_astra:engine_frame"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:engine_frame",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:fan",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_chantier"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "exp_epopee",
+  "title": {
+    "fr_fr": "Les épopées",
+    "en_us": "Sagas"
+  },
+  "description": {
+    "fr_fr": "Des donjons à la chaîne, du petit au géant, selon le climat.",
+    "en_us": "Dungeons in a chain, small to giant, by climate."
+  },
+  "icon": {
+    "item": "minecraft:golden_sword"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "df_carriere",
+  "title": {
+    "fr_fr": "La carrière",
+    "en_us": "The Quarry"
+  },
+  "description": {
+    "fr_fr": "Casse cinq cents blocs de pierre. C'est l'échauffement.",
+    "en_us": "Break five hundred stone blocks. Just a warm-up."
+  },
+  "icon": {
+    "item": "minecraft:stone_pickaxe"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "break",
+      "block": "minecraft:stone",
+      "count": 500
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

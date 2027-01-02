@@ -1,0 +1,52 @@
+{
+  "id": "en_oc_robot",
+  "title": {
+    "fr_fr": "Le robot",
+    "en_us": "Robot"
+  },
+  "description": {
+    "fr_fr": "Un ordinateur qui marche : avec ses modules il casse, pose et range pour toi.",
+    "en_us": "A walking computer: with its modules it breaks, places and stores for you."
+  },
+  "icon": {
+    "item": "oc2r:robot"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:robot",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "oc2r:block_operations_module",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "oc2r:inventory_operations_module",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_boitier",
+      "en_oc_cpu"
+    ]
+  }
+}

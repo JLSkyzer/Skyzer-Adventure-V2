@@ -1,0 +1,47 @@
+{
+  "id": "ind_mv",
+  "title": {
+    "fr_fr": "La moyenne tension",
+    "en_us": "Medium Voltage"
+  },
+  "description": {
+    "fr_fr": "Des câbles plus gros pour les machines lourdes.",
+    "en_us": "Bigger cables for heavy machines."
+  },
+  "icon": {
+    "item": "immersiveengineering:wirecoil_electrum"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:wirecoil_electrum",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:connector_mv",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_electrum",
+      "ind_accu"
+    ]
+  }
+}

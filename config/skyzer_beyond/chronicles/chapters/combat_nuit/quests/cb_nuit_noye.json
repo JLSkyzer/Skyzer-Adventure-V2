@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_noye",
+  "title": {
+    "fr_fr": "Les noyés",
+    "en_us": "Drowned"
+  },
+  "description": {
+    "fr_fr": "Rivières et océans. Ils laissent du cuivre, et certains tiennent un trident.",
+    "en_us": "Rivers and oceans. They drop copper, and some wield a trident."
+  },
+  "icon": {
+    "item": "minecraft:copper_ingot"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:drowned",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_araignee"
+    ]
+  }
+}

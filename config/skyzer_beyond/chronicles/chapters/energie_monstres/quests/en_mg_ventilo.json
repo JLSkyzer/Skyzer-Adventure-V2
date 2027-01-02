@@ -1,0 +1,41 @@
+{
+  "id": "en_mg_ventilo",
+  "title": {
+    "fr_fr": "Les ventilateurs",
+    "en_us": "Mob Fans"
+  },
+  "description": {
+    "fr_fr": "Ils poussent les créatures devant eux vers le lieu de mise à mort. Des améliorations l'élargissent.",
+    "en_us": "They push creatures toward the killing floor. Upgrades widen them."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:fan"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:fan",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_ecouvillon"
+    ]
+  }
+}

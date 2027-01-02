@@ -1,0 +1,41 @@
+{
+  "id": "ind_paraffine",
+  "title": {
+    "fr_fr": "La burette",
+    "en_us": "Lubricant Can"
+  },
+  "description": {
+    "fr_fr": "Le lubrifiant accélère le chevalet, le concasseur et d'autres machines lourdes d'un quart.",
+    "en_us": "Lubricant speeds up the pumpjack, crusher and other heavy machines by a quarter."
+  },
+  "icon": {
+    "item": "immersivepetroleum:oil_can"
+  },
+  "x": 10,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:oil_can",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_distillation"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_ver_cerise",
+  "title": {
+    "fr_fr": "La cerise",
+    "en_us": "Cherries"
+  },
+  "description": {
+    "fr_fr": "La cerise couronne le gâteau de fête et la glace. Un plant planté près de la maison évite de repartir la chercher.",
+    "en_us": "Cherries top the holiday cake and ice cream. A sapling by your home saves the trip."
+  },
+  "icon": {
+    "item": "pamhc2trees:cherryitem"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2trees:cherryitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_agrumes"
+    ]
+  }
+}

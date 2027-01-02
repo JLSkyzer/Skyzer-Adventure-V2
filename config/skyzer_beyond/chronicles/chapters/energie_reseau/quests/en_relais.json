@@ -1,0 +1,41 @@
+{
+  "id": "en_relais",
+  "title": {
+    "fr_fr": "Le relais",
+    "en_us": "Relay"
+  },
+  "description": {
+    "fr_fr": "Un signal de redstone coupe le courant, sans perte. Pratique pour arrêter un atelier à distance.",
+    "en_us": "A redstone signal cuts the power, with no loss. Handy to stop a workshop remotely."
+  },
+  "icon": {
+    "item": "electrodynamics:relay"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:relay",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_reseau"
+    ]
+  }
+}

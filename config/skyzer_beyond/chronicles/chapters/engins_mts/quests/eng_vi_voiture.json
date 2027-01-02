@@ -1,0 +1,43 @@
+{
+  "id": "eng_vi_voiture",
+  "title": {
+    "fr_fr": "La monter",
+    "en_us": "Assemble It"
+  },
+  "description": {
+    "fr_fr": "Châssis, moteur, sièges et quatre roues : il est temps de rouler. Les autres packs (CMA, IAV, UNU) ajoutent camions, blindés et avions.",
+    "en_us": "Chassis, engine, seats and four wheels: time to drive. Other packs (CMA, IAV, UNU) add trucks, armour and aircraft."
+  },
+  "icon": {
+    "item": "mts:mtsofficialpack.wheelsmall"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mtsofficialpack.wheelsmall",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_etabli",
+      "eng_vi_moteur",
+      "eng_vi_roues"
+    ]
+  }
+}

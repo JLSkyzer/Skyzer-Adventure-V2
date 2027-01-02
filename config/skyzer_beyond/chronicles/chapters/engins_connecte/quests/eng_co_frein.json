@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_frein",
+  "title": {
+    "fr_fr": "Le frein",
+    "en_us": "Brake"
+  },
+  "description": {
+    "fr_fr": "Sous signal de redstone, il surcharge volontairement le réseau et l'arrête net.",
+    "en_us": "With redstone it deliberately overstresses the network and stops it dead."
+  },
+  "icon": {
+    "item": "create_connected:brake"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:brake",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_atelier"
+    ]
+  }
+}

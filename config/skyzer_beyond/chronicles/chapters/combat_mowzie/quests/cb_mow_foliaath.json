@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_foliaath",
+  "title": {
+    "fr_fr": "Les foliaaths",
+    "en_us": "Foliaaths"
+  },
+  "description": {
+    "fr_fr": "Plantes carnivores des jungles, invisibles dans les feuilles.",
+    "en_us": "Carnivorous jungle plants, hidden among leaves."
+  },
+  "icon": {
+    "item": "mowziesmobs:foliaath_seed"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "mowziesmobs:foliaath",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

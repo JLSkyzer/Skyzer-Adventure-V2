@@ -1,0 +1,46 @@
+{
+  "id": "vie_com_tube",
+  "title": {
+    "fr_fr": "Pièces de terminal",
+    "en_us": "Terminal Parts"
+  },
+  "description": {
+    "fr_fr": "Les terminaux veulent des tubes électroniques, des cristaux de sève (géodes) et des tôles de laiton (chapitres Create).",
+    "en_us": "Terminals need electron tubes (Create), sap crystals (geodes) and brass sheets (see the Create chapters)."
+  },
+  "icon": {
+    "item": "create:electron_tube"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:electron_tube",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:sap_crystal",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_acheter"
+    ]
+  }
+}

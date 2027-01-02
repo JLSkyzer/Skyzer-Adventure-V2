@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_nuit",
+  "title": {
+    "fr_fr": "Vision nocturne",
+    "en_us": "Night Vision"
+  },
+  "description": {
+    "fr_fr": "Le casque complet des commandos donne la vision nocturne, activée depuis le menu de l'armure (touche dédiée).",
+    "en_us": "The full spec ops helmet grants night vision, toggled from the armor menu (dedicated key)."
+  },
+  "icon": {
+    "item": "zrikons_military_armor:spec_ops_full_helmet"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "zrikons_military_armor:spec_ops_full_helmet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_pilote"
+    ]
+  }
+}

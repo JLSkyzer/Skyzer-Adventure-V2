@@ -1,0 +1,41 @@
+{
+  "id": "exp_debris",
+  "title": {
+    "fr_fr": "La netherite",
+    "en_us": "Netherite"
+  },
+  "description": {
+    "fr_fr": "Débris antiques fondus puis alliés à l'or. Elle servira à la combinaison qui brave Vénus.",
+    "en_us": "Smelted ancient debris alloyed with gold. It will feed the suit that braves Venus."
+  },
+  "icon": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_ingot",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bastion"
+    ]
+  }
+}

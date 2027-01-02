@@ -1,0 +1,46 @@
+{
+  "id": "ind_coker",
+  "title": {
+    "fr_fr": "Le coker",
+    "en_us": "Coker"
+  },
+  "description": {
+    "fr_fr": "Bitume et eau : du diesel soufré et du **coke de pétrole**, un excellent combustible pour le haut fourneau et l'acier du four à arc.",
+    "en_us": "Bitumen and water: sulfurized diesel and **petcoke**, a fine fuel for the blast furnace and arc furnace steel."
+  },
+  "icon": {
+    "item": "immersivepetroleum:coker_unit"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersivepetroleum:main/mb_cokerunit"
+    },
+    {
+      "type": "item",
+      "item": "immersivepetroleum:petcoke",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_distillation",
+      "ind_hv"
+    ]
+  }
+}

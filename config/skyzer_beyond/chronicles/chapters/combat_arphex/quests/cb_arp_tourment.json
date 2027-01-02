@@ -1,0 +1,42 @@
+{
+  "id": "cb_arp_tourment",
+  "title": {
+    "fr_fr": "Le Tourmenteur",
+    "en_us": "The Tormentor"
+  },
+  "description": {
+    "fr_fr": "Le dieu final d'ArPhEx. Jette un cristal abyssal dans l'autel et prépare toute ton armure. Il laisse le Cœur de la souffrance.",
+    "en_us": "ArPhEx's final god. Throw an abyssal crystal into the altar and bring your best gear. It drops the Core of Suffering."
+  },
+  "icon": {
+    "item": "arphex:core_of_eternal_suffering"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:core_of_eternal_suffering",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_lame",
+      "cb_arp_geode"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cb_arp_lame",
+  "title": {
+    "fr_fr": "Lame abyssale",
+    "en_us": "Abyssal Blade"
+  },
+  "description": {
+    "fr_fr": "Cristal, manteau, épée de netherite et Fléau des ténèbres (chair mutilée, diamant, cristal de l'End). Esquive et vol de vie.",
+    "en_us": "Crystal, mantle, netherite sword and Bane of Darkness. Dodge and lifesteal."
+  },
+  "icon": {
+    "item": "arphex:abyssal_blade"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:abyssal_blade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_cristal",
+      "cb_arp_manteau"
+    ]
+  }
+}

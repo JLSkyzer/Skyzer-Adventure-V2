@@ -1,0 +1,39 @@
+{
+  "id": "vie_dom_contrat",
+  "title": {
+    "fr_fr": "Contrat d'Équipage",
+    "en_us": "Crew Contract"
+  },
+  "description": {
+    "fr_fr": "Chaque semaine, un Contrat collectif : chacun fait sa part, la récompense tombe dans la Caisse. Cochez après votre premier.",
+    "en_us": "Each week a shared contract: everyone does their part, the reward goes to the treasury. Tick after your first."
+  },
+  "icon": {
+    "item": "skyzer_beyond:tableau_contrats"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_caisse"
+    ]
+  }
+}

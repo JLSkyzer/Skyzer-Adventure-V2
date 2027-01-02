@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_elytres",
+  "title": {
+    "fr_fr": "Les élytres",
+    "en_us": "Elytra"
+  },
+  "description": {
+    "fr_fr": "Dans le navire d'une cité de l'End. La mobilité aérienne change toutes les chasses.",
+    "en_us": "In an End city ship. Aerial mobility changes every hunt."
+  },
+  "icon": {
+    "item": "minecraft:elytra"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:elytra",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_totem"
+    ]
+  }
+}

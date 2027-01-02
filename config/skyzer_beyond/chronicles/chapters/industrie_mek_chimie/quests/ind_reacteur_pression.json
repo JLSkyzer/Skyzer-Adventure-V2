@@ -1,0 +1,42 @@
+{
+  "id": "ind_reacteur_pression",
+  "title": {
+    "fr_fr": "Chambre de réaction",
+    "en_us": "Reaction Chamber"
+  },
+  "description": {
+    "fr_fr": "Un solide, un liquide, un gaz : il en sort autre chose. Soufre, substrat et plastique naissent ici.",
+    "en_us": "A solid, a liquid, a gas: something new comes out. Sulfur, substrate and plastic are born here."
+  },
+  "icon": {
+    "item": "mekanism:pressurized_reaction_chamber"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:pressurized_reaction_chamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_chimie",
+      "ind_enrichissement"
+    ]
+  }
+}

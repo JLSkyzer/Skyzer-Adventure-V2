@@ -1,0 +1,42 @@
+{
+  "id": "ind_installeur",
+  "title": {
+    "fr_fr": "L'installeur de palier",
+    "en_us": "Tier Installer"
+  },
+  "description": {
+    "fr_fr": "Clic droit sur une machine : elle devient une **usine** qui traite plusieurs objets à la fois.",
+    "en_us": "Right-click a machine: it becomes a **factory** that handles several items at once."
+  },
+  "icon": {
+    "item": "mekanism:basic_tier_installer"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_tier_installer",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_circuit",
+      "ind_logistique"
+    ]
+  }
+}

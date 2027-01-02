@@ -1,0 +1,58 @@
+{
+  "id": "ind_induction",
+  "title": {
+    "fr_fr": "La matrice d'induction",
+    "en_us": "Induction Matrix"
+  },
+  "description": {
+    "fr_fr": "La batterie géante : un multibloc de cellules (capacité) et de fournisseurs (débit). Indispensable à côté d'un réacteur.",
+    "en_us": "The giant battery: cells for capacity, providers for throughput. A must beside a reactor."
+  },
+  "icon": {
+    "item": "mekanism:induction_casing"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:induction_casing",
+      "count": 24
+    },
+    {
+      "type": "item",
+      "item": "mekanism:induction_port",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mekanism:basic_induction_cell",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:basic_induction_provider",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cube_elite",
+      "ind_lithium",
+      "ind_nucleaire"
+    ]
+  }
+}

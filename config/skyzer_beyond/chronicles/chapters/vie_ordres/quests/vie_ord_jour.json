@@ -1,0 +1,41 @@
+{
+  "id": "vie_ord_jour",
+  "title": {
+    "fr_fr": "Le rendez-vous",
+    "en_us": "Daily Reward"
+  },
+  "description": {
+    "fr_fr": "La récompense de connexion se prend chaque jour, à l'Autel des récompenses ou depuis le livre. La série monte de jour en jour.",
+    "en_us": "Claim the login reward each day, at the reward altar or from the book. The streak grows."
+  },
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "daily_claimed",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_debut"
+    ]
+  }
+}

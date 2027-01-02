@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_composteur",
+  "title": {
+    "fr_fr": "Le composteur",
+    "en_us": "Composter"
+  },
+  "description": {
+    "fr_fr": "Sept dalles de bois. Les surplus de graines et de récoltes y deviennent de la **poudre d'os**, qui fait pousser d'un coup.",
+    "en_us": "Seven wooden slabs. Spare seeds and crops become **bone meal**, which makes plants grow at once."
+  },
+  "icon": {
+    "item": "minecraft:composter"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:composter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_ble"
+    ]
+  }
+}

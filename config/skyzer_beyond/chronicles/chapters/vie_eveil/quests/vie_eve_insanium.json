@@ -1,0 +1,41 @@
+{
+  "id": "vie_eve_insanium",
+  "title": {
+    "fr_fr": "L'insanium",
+    "en_us": "Insanium"
+  },
+  "description": {
+    "fr_fr": "Un sixième rang : quatre supremium autour du cristal d'infusion.",
+    "en_us": "A sixth tier: four supremium around the infusion crystal."
+  },
+  "icon": {
+    "item": "mysticalagradditions:insanium_essence"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagradditions:insanium_essence",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_eveille"
+    ]
+  }
+}

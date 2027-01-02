@@ -1,0 +1,40 @@
+{
+  "id": "exp_epave",
+  "title": {
+    "fr_fr": "L'épave",
+    "en_us": "Shipwreck"
+  },
+  "description": {
+    "fr_fr": "Les coffres d'épave gardent parfois une **carte au trésor**.",
+    "en_us": "Wreck chests sometimes hold a **treasure map**."
+  },
+  "icon": {
+    "item": "minecraft:oak_chest_boat"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:shipwreck"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mer"
+    ]
+  }
+}

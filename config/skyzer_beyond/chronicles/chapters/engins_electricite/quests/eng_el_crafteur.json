@@ -1,0 +1,46 @@
+{
+  "id": "eng_el_crafteur",
+  "title": {
+    "fr_fr": "L'atelier de précision",
+    "en_us": "Precision Bench"
+  },
+  "description": {
+    "fr_fr": "Les grosses pièces électriques se montent sur une grille de **crafteurs mécaniques**, en laiton. Le bec verseur servira aux pièces avancées.",
+    "en_us": "Big electric parts are built on a grid of **mechanical crafters**, made of brass. The spout will serve the advanced parts."
+  },
+  "icon": {
+    "item": "create:mechanical_crafter"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_crafter",
+      "count": 3
+    },
+    {
+      "type": "item",
+      "item": "create:spout",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_base"
+    ]
+  }
+}

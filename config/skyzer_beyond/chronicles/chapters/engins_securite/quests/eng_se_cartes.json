@@ -1,0 +1,51 @@
+{
+  "id": "eng_se_cartes",
+  "title": {
+    "fr_fr": "Les cartes d'accès",
+    "en_us": "Keycards"
+  },
+  "description": {
+    "fr_fr": "Lecteur et cartes à cinq niveaux : donne le niveau qu'il faut à chaque compagnon d'équipage.",
+    "en_us": "Reader and five card levels: give each crew mate the level they need."
+  },
+  "icon": {
+    "item": "securitycraft:keycard_reader"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:keycard_reader",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:keycard_lv1",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:keycard_holder",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_renforceur"
+    ]
+  }
+}

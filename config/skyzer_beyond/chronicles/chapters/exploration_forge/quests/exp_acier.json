@@ -1,0 +1,41 @@
+{
+  "id": "exp_acier",
+  "title": {
+    "fr_fr": "L'acier",
+    "en_us": "Steel"
+  },
+  "description": {
+    "fr_fr": "Il en faut beaucoup : la coque d'une fusée compte 54 lingots à elle seule, sans les plaques.",
+    "en_us": "You need plenty: a rocket hull alone takes 54 ingots, plates aside."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_steel"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_hautfourneau"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vie_ver_epices",
+  "title": {
+    "fr_fr": "Cannelle et poivre",
+    "en_us": "Cinnamon, Pepper"
+  },
+  "description": {
+    "fr_fr": "Deux arbres à épices. Au **moulin de cuisine** : cannelle moulue et poivre noir, la base des mélanges d'épices.",
+    "en_us": "Two spice trees. Through the **grinder**: ground cinnamon and black pepper, the base of spice mixes."
+  },
+  "icon": {
+    "item": "pamhc2trees:cinnamonitem"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2trees:cinnamonitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2trees:peppercornitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_tropiques"
+    ]
+  }
+}

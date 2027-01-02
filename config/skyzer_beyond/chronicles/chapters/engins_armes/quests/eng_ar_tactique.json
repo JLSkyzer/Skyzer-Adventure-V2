@@ -1,0 +1,41 @@
+{
+  "id": "eng_ar_tactique",
+  "title": {
+    "fr_fr": "La tourelle tactique",
+    "en_us": "Tactical Turret"
+  },
+  "description": {
+    "fr_fr": "Fer, or, lapis et diamants : une sentinelle sérieuse.",
+    "en_us": "Iron, gold, lapis and diamonds: a serious sentry."
+  },
+  "icon": {
+    "item": "tacz_turrets:tactical_turret"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz_turrets:tactical_turret",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_industrielle"
+    ]
+  }
+}

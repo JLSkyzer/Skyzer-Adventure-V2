@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_cristal",
+  "title": {
+    "fr_fr": "Éclats abyssaux",
+    "en_us": "Abyssal Shards"
+  },
+  "description": {
+    "fr_fr": "Les araignées rôdeuses (mini-boss) en laissent ; quatre font un cristal. Le Papillon-araignée, invoqué avec du sable des âmes sur la chair puis le feu, en lâche un entier.",
+    "en_us": "Prowler minibosses drop them; four make a crystal. The Spider Moth (flesh block, soul sand on top, fire) drops a whole one."
+  },
+  "icon": {
+    "item": "arphex:abyssal_shard"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:abyssal_shard",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_chair"
+    ]
+  }
+}

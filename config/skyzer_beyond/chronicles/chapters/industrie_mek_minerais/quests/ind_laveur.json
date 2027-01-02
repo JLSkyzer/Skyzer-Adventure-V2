@@ -1,0 +1,41 @@
+{
+  "id": "ind_laveur",
+  "title": {
+    "fr_fr": "Le laveur",
+    "en_us": "Chemical Washer"
+  },
+  "description": {
+    "fr_fr": "Il rince la boue sale avec de l'eau pour en faire de la boue propre.",
+    "en_us": "It rinses dirty slurry with water into clean slurry."
+  },
+  "icon": {
+    "item": "mekanism:chemical_washer"
+  },
+  "x": 10,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_washer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_dissolution"
+    ]
+  }
+}

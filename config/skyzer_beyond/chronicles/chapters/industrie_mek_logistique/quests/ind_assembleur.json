@@ -1,0 +1,47 @@
+{
+  "id": "ind_assembleur",
+  "title": {
+    "fr_fr": "L'assembleur",
+    "en_us": "Assemblicator"
+  },
+  "description": {
+    "fr_fr": "Il fabrique en boucle à partir d'une **formule** enregistrée.",
+    "en_us": "It crafts on repeat from a stored **formula**."
+  },
+  "icon": {
+    "item": "mekanism:formulaic_assemblicator"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:formulaic_assemblicator",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:crafting_formula",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_logistique",
+      "ind_circuit"
+    ]
+  }
+}

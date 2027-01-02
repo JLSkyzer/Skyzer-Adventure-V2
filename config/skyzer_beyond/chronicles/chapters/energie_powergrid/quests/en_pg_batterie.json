@@ -1,0 +1,41 @@
+{
+  "id": "en_pg_batterie",
+  "title": {
+    "fr_fr": "L'accumulateur",
+    "en_us": "Grid Battery"
+  },
+  "description": {
+    "fr_fr": "Il stocke le courant ; en se vidant, sa tension et sa résistance changent.",
+    "en_us": "It stores power; as it drains, its voltage and resistance shift."
+  },
+  "icon": {
+    "item": "powergrid:battery"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:battery",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_generateur"
+    ]
+  }
+}

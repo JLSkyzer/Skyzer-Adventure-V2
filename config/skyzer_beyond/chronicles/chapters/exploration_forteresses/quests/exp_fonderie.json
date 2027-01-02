@@ -1,0 +1,40 @@
+{
+  "id": "exp_fonderie",
+  "title": {
+    "fr_fr": "La fonderie",
+    "en_us": "Foundry"
+  },
+  "description": {
+    "fr_fr": "Des forges géantes : de quoi se croire chez les anciens.",
+    "en_us": "Giant forges: like stepping into the past."
+  },
+  "icon": {
+    "item": "minecraft:blast_furnace"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:foundry"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_nidmeca"
+    ]
+  }
+}

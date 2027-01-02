@@ -1,0 +1,40 @@
+{
+  "id": "exp_crypte",
+  "title": {
+    "fr_fr": "La crypte",
+    "en_us": "Deep Crypt"
+  },
+  "description": {
+    "fr_fr": "Sous presque tous les biomes : creuse.",
+    "en_us": "Below almost any biome: dig."
+  },
+  "icon": {
+    "item": "minecraft:deepslate_bricks"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:deep_crypt"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_donjons"
+    ]
+  }
+}

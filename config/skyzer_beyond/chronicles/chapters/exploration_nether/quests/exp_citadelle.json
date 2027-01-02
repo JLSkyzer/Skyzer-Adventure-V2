@@ -1,0 +1,40 @@
+{
+  "id": "exp_citadelle",
+  "title": {
+    "fr_fr": "La citadelle noire",
+    "en_us": "Black Citadel"
+  },
+  "description": {
+    "fr_fr": "Une forteresse sombre des mêmes contrées.",
+    "en_us": "A dark fortress of the same lands."
+  },
+  "icon": {
+    "item": "minecraft:polished_blackstone_bricks"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:black_citadel"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_spirale"
+    ]
+  }
+}

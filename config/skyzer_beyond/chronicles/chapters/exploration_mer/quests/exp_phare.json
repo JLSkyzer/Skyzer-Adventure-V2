@@ -1,0 +1,40 @@
+{
+  "id": "exp_phare",
+  "title": {
+    "fr_fr": "Le phare",
+    "en_us": "Lighthouse"
+  },
+  "description": {
+    "fr_fr": "Sur les plages : un repère visible de très loin.",
+    "en_us": "On the beaches: a landmark seen from afar."
+  },
+  "icon": {
+    "item": "minecraft:lantern"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:lighthouse"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mer"
+    ]
+  }
+}

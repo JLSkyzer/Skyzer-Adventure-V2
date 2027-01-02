@@ -1,0 +1,41 @@
+{
+  "id": "mag_autel",
+  "title": {
+    "fr_fr": "L'autel runique",
+    "en_us": "Runic Altar"
+  },
+  "description": {
+    "fr_fr": "Viveroche et perle (ou diamant) de mana. Pose les ingrédients dessus, vise-le avec un diffuseur, puis ajoute une **viveroche** et clique à la baguette.",
+    "en_us": "Livingrock and a mana pearl (or diamond). Put ingredients on it, aim a spreader at it, then add **livingrock** and click with your wand."
+  },
+  "icon": {
+    "item": "botania:runic_altar"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:runic_altar",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_perle"
+    ]
+  }
+}

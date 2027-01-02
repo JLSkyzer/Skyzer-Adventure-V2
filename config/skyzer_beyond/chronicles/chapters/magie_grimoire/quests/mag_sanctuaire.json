@@ -1,0 +1,40 @@
+{
+  "id": "mag_sanctuaire",
+  "title": {
+    "fr_fr": "Les sanctuaires",
+    "en_us": "Shrines"
+  },
+  "description": {
+    "fr_fr": "Entre dans un **sanctuaire** et réveille sa magie. Derrière ses protections dorment anneaux, amulettes et charmes aux pouvoirs uniques.",
+    "en_us": "Enter a **shrine** and awaken its magic. Behind its wards sleep rings, amulets and charms with unique powers."
+  },
+  "icon": {
+    "item": "ebwizardry:ring_condensing"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:visit_shrine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_armure_element"
+    ]
+  }
+}

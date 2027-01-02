@@ -1,0 +1,41 @@
+{
+  "id": "df_diamants",
+  "title": {
+    "fr_fr": "Deux piles bleues",
+    "en_us": "Two Blue Stacks"
+  },
+  "description": {
+    "fr_fr": "Tiens cent vingt-huit diamants à la fois.",
+    "en_us": "Hold a hundred and twenty-eight diamonds at once."
+  },
+  "icon": {
+    "item": "minecraft:diamond"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:diamond",
+      "count": 128
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_carriere"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_scie_cadre",
+  "title": {
+    "fr_fr": "La scie à cadres",
+    "en_us": "Framing Saw"
+  },
+  "description": {
+    "fr_fr": "Un établi qui découpe tes cadres en pentes, panneaux, coins, piliers.",
+    "en_us": "A bench that cuts frames into slopes, panels, corners and pillars."
+  },
+  "icon": {
+    "item": "framedblocks:framing_saw"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "framedblocks:framing_saw",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cube_cadre"
+    ]
+  }
+}

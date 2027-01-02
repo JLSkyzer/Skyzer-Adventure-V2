@@ -1,0 +1,41 @@
+{
+  "id": "co_sac_cuivre",
+  "title": {
+    "fr_fr": "Le sac de cuivre",
+    "en_us": "Copper Backpack"
+  },
+  "description": {
+    "fr_fr": "Le premier renfort.",
+    "en_us": "The first reinforcement."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:copper_backpack"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:copper_backpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac"
+    ]
+  }
+}

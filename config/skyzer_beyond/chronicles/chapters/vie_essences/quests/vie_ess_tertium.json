@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_tertium",
+  "title": {
+    "fr_fr": "Le Tertium",
+    "en_us": "Tertium"
+  },
+  "description": {
+    "fr_fr": "Quatre prudentium et le cristal. Rang 3 : fer, cuivre, redstone, monstres courants.",
+    "en_us": "Four prudentium and the crystal. Tier 3: iron, copper, redstone, common monsters."
+  },
+  "icon": {
+    "item": "mysticalagriculture:tertium_essence"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:tertium_essence",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_prudentium"
+    ]
+  }
+}

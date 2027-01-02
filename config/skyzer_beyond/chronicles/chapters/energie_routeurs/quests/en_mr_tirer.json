@@ -1,0 +1,41 @@
+{
+  "id": "en_mr_tirer",
+  "title": {
+    "fr_fr": "Aspirer",
+    "en_us": "Puller Module"
+  },
+  "description": {
+    "fr_fr": "Avec un piston collant : il prend dans l'inventaire voisin.",
+    "en_us": "With a sticky piston: it takes from the next inventory."
+  },
+  "icon": {
+    "item": "modularrouters:puller_module_1"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:puller_module_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_module"
+    ]
+  }
+}

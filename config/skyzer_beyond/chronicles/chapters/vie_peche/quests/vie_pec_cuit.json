@@ -1,0 +1,46 @@
+{
+  "id": "vie_pec_cuit",
+  "title": {
+    "fr_fr": "Poisson grillé",
+    "en_us": "Grilled Fish"
+  },
+  "description": {
+    "fr_fr": "Au four ou au fumoir. Cru, le poisson sert aussi aux sushis et aux tacos.",
+    "en_us": "In a furnace or smoker. Raw fish also goes into sushi and tacos."
+  },
+  "icon": {
+    "item": "minecraft:cooked_cod"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:cooked_cod",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cooked_salmon",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_prise"
+    ]
+  }
+}

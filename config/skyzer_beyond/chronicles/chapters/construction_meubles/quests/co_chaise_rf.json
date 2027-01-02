@@ -1,0 +1,41 @@
+{
+  "id": "co_chaise_rf",
+  "title": {
+    "fr_fr": "Chaises de salle",
+    "en_us": "Dining Chairs"
+  },
+  "description": {
+    "fr_fr": "Les chaises de Refurbished se fabriquent à l'atelier, dans la catégorie générale.",
+    "en_us": "Refurbished chairs are built at the workbench, under the general category."
+  },
+  "icon": {
+    "item": "refurbished_furniture:oak_chair"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "refurbished_furniture:oak_chair",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_etabli_meubles"
+    ]
+  }
+}

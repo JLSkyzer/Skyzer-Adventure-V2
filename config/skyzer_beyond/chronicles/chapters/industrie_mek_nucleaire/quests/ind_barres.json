@@ -1,0 +1,46 @@
+{
+  "id": "ind_barres",
+  "title": {
+    "fr_fr": "Crayons et barres",
+    "en_us": "Fuel and Control"
+  },
+  "description": {
+    "fr_fr": "Des piles d'**assemblages de combustible** coiffées d'une **barre de contrôle**. Commence à faible débit et surveille la température.",
+    "en_us": "Stacks of **fuel assemblies** topped by a **control rod**. Start with a low burn rate and watch the heat."
+  },
+  "icon": {
+    "item": "mekanismgenerators:fission_fuel_assembly"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:fission_fuel_assembly",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:control_rod_assembly",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_coque_fission"
+    ]
+  }
+}

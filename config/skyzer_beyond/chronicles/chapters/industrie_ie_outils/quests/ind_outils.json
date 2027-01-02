@@ -1,0 +1,39 @@
+{
+  "id": "ind_outils",
+  "title": {
+    "fr_fr": "L'arsenal",
+    "en_us": "The Arsenal"
+  },
+  "description": {
+    "fr_fr": "Des outils lourds et des armes d'ingénieur, tous modifiables à l'établi.",
+    "en_us": "Heavy tools and engineer's weapons, all modifiable at the workbench."
+  },
+  "icon": {
+    "item": "immersiveengineering:drill"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_etabli"
+    ]
+  }
+}

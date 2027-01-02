@@ -1,0 +1,41 @@
+{
+  "id": "mag_diffuseur_gaia",
+  "title": {
+    "fr_fr": "Le diffuseur de Gaïa",
+    "en_us": "Gaia Spreader"
+  },
+  "description": {
+    "fr_fr": "Diffuseur elfique, dragonite et esprit : l'étalon des diffuseurs.",
+    "en_us": "An elven spreader, dragonstone and a spirit: the gold standard of spreaders."
+  },
+  "icon": {
+    "item": "botania:gaia_spreader"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:gaia_spreader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_esprit"
+    ]
+  }
+}

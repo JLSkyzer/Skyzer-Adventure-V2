@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_pomme",
+  "title": {
+    "fr_fr": "Les pommes dorées",
+    "en_us": "Golden Apples"
+  },
+  "description": {
+    "fr_fr": "Une pomme entourée de huit lingots d'or : absorption et régénération. La trousse de secours du chasseur.",
+    "en_us": "An apple ringed with eight gold ingots: absorption and regeneration. The hunter's first aid kit."
+  },
+  "icon": {
+    "item": "minecraft:golden_apple"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_apple",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_bouclier"
+    ]
+  }
+}

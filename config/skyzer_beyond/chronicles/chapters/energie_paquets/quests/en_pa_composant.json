@@ -1,0 +1,35 @@
+{
+  "id": "en_pa_composant",
+  "title": {
+    "fr_fr": "L'emballage",
+    "en_us": "Packaging Component"
+  },
+  "description": {
+    "fr_fr": "Œil de l'Ender, planches et or. **PackagedAuto** met les ingrédients d'une recette en colis pour l'automatiser.",
+    "en_us": "Eye of ender, planks and gold. **PackagedAuto** wraps a recipe's ingredients into packages to automate it."
+  },
+  "icon": {
+    "item": "packagedauto:package_component"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:package_component",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

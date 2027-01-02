@@ -1,0 +1,35 @@
+{
+  "id": "co_ciseau",
+  "title": {
+    "fr_fr": "Le ciseau",
+    "en_us": "The Chisel"
+  },
+  "description": {
+    "fr_fr": "Un lingot de fer et un bâton : le **ciseau** de Rechiseled s'ouvre d'un clic (ou d'une touche) et taille le bloc que tu lui donnes, sans établi. Une option relie les textures des blocs voisins.",
+    "en_us": "An iron ingot and a stick: Rechiseled's **chisel** opens with a click (or a key) and carves the block you give it, no bench needed. An option joins the textures of neighbouring blocks."
+  },
+  "icon": {
+    "item": "rechiseled:chisel"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "rechiseled:chisel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

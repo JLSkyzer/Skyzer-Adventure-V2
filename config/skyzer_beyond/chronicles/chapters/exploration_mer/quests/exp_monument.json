@@ -1,0 +1,40 @@
+{
+  "id": "exp_monument",
+  "title": {
+    "fr_fr": "Le monument marin",
+    "en_us": "Ocean Monument"
+  },
+  "description": {
+    "fr_fr": "Dans les océans profonds, gardé par des gardiens. Potions d'apnée et de vision nocturne recommandées.",
+    "en_us": "In deep oceans, watched by guardians. Bring water breathing and night vision."
+  },
+  "icon": {
+    "item": "minecraft:prismarine"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:monument"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ruineocean"
+    ]
+  }
+}

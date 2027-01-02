@@ -1,0 +1,41 @@
+{
+  "id": "mag_imbuement",
+  "title": {
+    "fr_fr": "Rallumer l'autel",
+    "en_us": "Relight the Altar"
+  },
+  "description": {
+    "fr_fr": "Redonne vie à un autel avec ses quatre réceptacles garnis de poussière. Il infuse l'objet posé en son centre.",
+    "en_us": "Bring an altar back to life with four receptacles filled with dust. It imbues whatever sits at its centre."
+  },
+  "icon": {
+    "item": "ebwizardry:imbuement_altar"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:restore_imbuement_altar"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_receptacle",
+      "mag_poussiere_feu"
+    ]
+  }
+}

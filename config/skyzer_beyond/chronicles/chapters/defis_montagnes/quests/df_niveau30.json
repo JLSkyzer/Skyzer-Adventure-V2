@@ -1,0 +1,40 @@
+{
+  "id": "df_niveau30",
+  "title": {
+    "fr_fr": "Niveau trente",
+    "en_us": "Level Thirty"
+  },
+  "description": {
+    "fr_fr": "Atteins le niveau 30, de quoi payer les meilleurs enchantements.",
+    "en_us": "Reach level 30, enough for the best enchantments."
+  },
+  "icon": {
+    "item": "minecraft:experience_bottle"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "xp_level",
+      "level": 30
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_carriere"
+    ]
+  }
+}

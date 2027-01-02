@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_gel",
+  "title": {
+    "fr_fr": "Zombies gelés",
+    "en_us": "Frozen Zombies"
+  },
+  "description": {
+    "fr_fr": "Plaines et pics enneigés.",
+    "en_us": "Snowy plains and peaks."
+  },
+  "icon": {
+    "item": "minecraft:snow_block"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "zombie_variants:frozen_zombie",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_savane"
+    ]
+  }
+}

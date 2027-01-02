@@ -1,0 +1,42 @@
+{
+  "id": "ind_infuseur_chimique",
+  "title": {
+    "fr_fr": "Infuseur chimique",
+    "en_us": "Chemical Infuser"
+  },
+  "description": {
+    "fr_fr": "Il marie deux gaz. Hydrogène et chlore font le **chlorure d'hydrogène**.",
+    "en_us": "It blends two gases. Hydrogen and chlorine make **hydrogen chloride**."
+  },
+  "icon": {
+    "item": "mekanism:chemical_infuser"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_infuser",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_electrolyse",
+      "ind_circuit"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_shulker",
+  "title": {
+    "fr_fr": "La boîte de shulker",
+    "en_us": "Shulker Box"
+  },
+  "description": {
+    "fr_fr": "Deux coquilles et un coffre : un sac qui garde son contenu. L'outil de tout grand voyageur.",
+    "en_us": "Two shells and a chest: a box that keeps its contents. Every great traveller's tool."
+  },
+  "icon": {
+    "item": "minecraft:shulker_box"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:shulker_box",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_endcite"
+    ]
+  }
+}

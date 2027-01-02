@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_cacao",
+  "title": {
+    "fr_fr": "Le cacao",
+    "en_us": "Cocoa"
+  },
+  "description": {
+    "fr_fr": "Les fèves de cacao s'accrochent aux troncs de bois de jungle. Elles donneront chocolat et poudre de cacao.",
+    "en_us": "Cocoa beans grow on jungle logs. They become chocolate and cocoa powder."
+  },
+  "icon": {
+    "item": "minecraft:cocoa_beans"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:cocoa_beans",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_canne"
+    ]
+  }
+}

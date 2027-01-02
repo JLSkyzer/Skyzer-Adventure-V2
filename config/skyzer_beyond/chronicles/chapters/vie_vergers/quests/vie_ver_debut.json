@@ -1,0 +1,33 @@
+{
+  "id": "vie_ver_debut",
+  "title": {
+    "fr_fr": "Les vergers",
+    "en_us": "Orchards"
+  },
+  "description": {
+    "fr_fr": "Les arbres fruitiers sauvages poussent selon les biomes : forêts, terres humides, jungles. Repérez les fruits dans le feuillage et cueillez-les.",
+    "en_us": "Wild fruit trees grow by biome: forests, wetlands, jungles. Spot the fruit in the leaves and pick it."
+  },
+  "icon": {
+    "item": "minecraft:apple"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

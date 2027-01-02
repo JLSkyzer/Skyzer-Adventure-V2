@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_froid",
+  "title": {
+    "fr_fr": "Casque de givre",
+    "en_us": "Froststalker Helm"
+  },
+  "description": {
+    "fr_fr": "La meute des pics glacés laisse des cornes. Une corne et de la glace compacte.",
+    "en_us": "Ice peak stalker packs drop horns. One horn and packed ice."
+  },
+  "icon": {
+    "item": "alexsmobs:froststalker_helmet"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:froststalker_helmet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

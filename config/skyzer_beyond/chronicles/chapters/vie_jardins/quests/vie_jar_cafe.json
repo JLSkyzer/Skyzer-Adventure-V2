@@ -1,0 +1,41 @@
+{
+  "id": "vie_jar_cafe",
+  "title": {
+    "fr_fr": "Le café chaud",
+    "en_us": "Hot Coffee"
+  },
+  "description": {
+    "fr_fr": "Un grain de café sur le **feu de camp** : un café. Trois cafés et du sucre à la casserole font un expresso.",
+    "en_us": "A coffee bean on a **campfire** gives coffee. Three coffees and sugar in a pot make an espresso."
+  },
+  "icon": {
+    "item": "pamhc2crops:hotcoffeeitem"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:hotcoffeeitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_tropique"
+    ]
+  }
+}

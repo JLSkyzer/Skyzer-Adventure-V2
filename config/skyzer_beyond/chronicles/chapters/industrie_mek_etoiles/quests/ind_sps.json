@@ -1,0 +1,53 @@
+{
+  "id": "ind_sps",
+  "title": {
+    "fr_fr": "Le SPS",
+    "en_us": "Phase Shifter"
+  },
+  "description": {
+    "fr_fr": "Le **Supercritical Phase Shifter** avale du polonium et une énergie folle pour en faire de l'antimatière.",
+    "en_us": "The **Supercritical Phase Shifter** eats polonium and absurd power to make antimatter."
+  },
+  "icon": {
+    "item": "mekanism:sps_casing"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:sps_casing",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "mekanism:sps_port",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mekanism:supercharged_coil",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_polonium",
+      "ind_plutonium",
+      "ind_feuilles"
+    ]
+  }
+}

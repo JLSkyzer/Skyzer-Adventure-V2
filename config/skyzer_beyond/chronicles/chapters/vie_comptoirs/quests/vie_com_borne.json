@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_borne",
+  "title": {
+    "fr_fr": "La Borne du Réseau",
+    "en_us": "Network Terminal"
+  },
+  "description": {
+    "fr_fr": "Votre compte, partout : déposez vos pièces, retirez des coupures, virez à un joueur. Servez-vous d'une **Borne** une fois.",
+    "en_us": "Your account anywhere: deposit coins, withdraw notes, pay a player. Use a **Terminal** once."
+  },
+  "icon": {
+    "item": "skyzer_beyond:borne"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "borne_used",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_debut"
+    ]
+  }
+}

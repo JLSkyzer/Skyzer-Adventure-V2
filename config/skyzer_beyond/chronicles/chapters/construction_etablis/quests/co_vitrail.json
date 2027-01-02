@@ -1,0 +1,41 @@
+{
+  "id": "co_vitrail",
+  "title": {
+    "fr_fr": "Le verre au plomb",
+    "en_us": "Leaded Glass"
+  },
+  "description": {
+    "fr_fr": "Un verre serti de plomb, ouvragé. Vingt-quatre blocs pour les fenêtres d'une maison qui a du caractère.",
+    "en_us": "Ornate glass set in lead. Twenty-four blocks for windows with character."
+  },
+  "icon": {
+    "item": "chipped:ornate_leaded_glass"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:ornate_leaded_glass",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_verrier"
+    ]
+  }
+}

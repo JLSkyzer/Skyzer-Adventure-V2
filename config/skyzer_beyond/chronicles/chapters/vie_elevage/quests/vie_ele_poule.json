@@ -1,0 +1,46 @@
+{
+  "id": "vie_ele_poule",
+  "title": {
+    "fr_fr": "Les poules",
+    "en_us": "Chickens"
+  },
+  "description": {
+    "fr_fr": "Des graines pour les reproduire. Les œufs vont en cuisine, les plumes aux flèches.",
+    "en_us": "Seeds breed them. Eggs for the kitchen, feathers for arrows."
+  },
+  "icon": {
+    "item": "minecraft:egg"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:egg",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:feather",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_enclos"
+    ]
+  }
+}

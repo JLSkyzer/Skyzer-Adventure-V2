@@ -1,0 +1,41 @@
+{
+  "id": "eng_mt_tableau",
+  "title": {
+    "fr_fr": "Le poste central",
+    "en_us": "Railway Dashboard"
+  },
+  "description": {
+    "fr_fr": "Le tableau de bord ferroviaire : tu y dessines les stations et les lignes, puis le dépôt qui lance les rames.",
+    "en_us": "The railway dashboard: draw stations and routes, then the depot that dispatches trains."
+  },
+  "icon": {
+    "item": "mtr:dashboard"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:dashboard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_quai"
+    ]
+  }
+}

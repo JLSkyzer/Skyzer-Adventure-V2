@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_laine",
+  "title": {
+    "fr_fr": "La filature",
+    "en_us": "Wool Order"
+  },
+  "description": {
+    "fr_fr": "**32 laines** blanches pour les tisserands.",
+    "en_us": "**32 white wool** for the weavers."
+  },
+  "icon": {
+    "item": "minecraft:white_wool"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:white_wool",
+      "count": 32,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_oeufs"
+    ]
+  }
+}

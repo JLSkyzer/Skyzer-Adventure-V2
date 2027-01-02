@@ -1,0 +1,33 @@
+{
+  "id": "vie_ord_debut",
+  "title": {
+    "fr_fr": "Les trois Ordres",
+    "en_us": "The Three Orders"
+  },
+  "description": {
+    "fr_fr": "La **Sève**, l'**Engrenage** et les **Étoiles** affichent des Contrats chaque jour et chaque semaine : récolter, livrer, chasser, explorer. Onglet Contrats du livre ou Tableau des Contrats.",
+    "en_us": "**Sap**, **Gear** and **Stars** post daily and weekly contracts: harvest, deliver, hunt, explore. Book tab or Contract Board."
+  },
+  "icon": {
+    "item": "skyzer_beyond:tableau_contrats"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

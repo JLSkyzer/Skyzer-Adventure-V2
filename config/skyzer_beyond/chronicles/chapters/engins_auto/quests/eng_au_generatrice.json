@@ -1,0 +1,41 @@
+{
+  "id": "eng_au_generatrice",
+  "title": {
+    "fr_fr": "Le groupe",
+    "en_us": "Generator"
+  },
+  "description": {
+    "fr_fr": "Au biodiesel, il alimente toute la raffinerie.",
+    "en_us": "On biodiesel it powers the whole refinery."
+  },
+  "icon": {
+    "item": "car:generator"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_carburant"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_parapluie",
+  "title": {
+    "fr_fr": "Le parapluie",
+    "en_us": "Umbrella"
+  },
+  "description": {
+    "fr_fr": "Tenu en main, il ralentit la chute, et sert même de bouclier.",
+    "en_us": "Held in hand, it slows your fall and even works as a shield."
+  },
+  "icon": {
+    "item": "artifacts:umbrella"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:umbrella",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_artefact"
+    ]
+  }
+}

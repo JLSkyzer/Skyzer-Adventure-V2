@@ -1,0 +1,41 @@
+{
+  "id": "co_toit",
+  "title": {
+    "fr_fr": "Le toit en pente",
+    "en_us": "Pitched Roof"
+  },
+  "description": {
+    "fr_fr": "Pose trente-deux tuiles de toit. Les angles se forment seuls quand deux pentes se rencontrent.",
+    "en_us": "Place thirty-two roof pieces. Corners form on their own where two slopes meet."
+  },
+  "icon": {
+    "item": "mcwroofs:oak_planks_roof"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwroofs:oak_planks_roof",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_plans"
+    ]
+  }
+}

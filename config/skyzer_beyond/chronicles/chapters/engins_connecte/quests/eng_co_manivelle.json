@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_manivelle",
+  "title": {
+    "fr_fr": "La roue à manivelle",
+    "en_us": "Crank Wheel"
+  },
+  "description": {
+    "fr_fr": "Un engrenage sur une manivelle : on tourne à la main et l'on change de sens selon le clic.",
+    "en_us": "A cog on a crank: turn it by hand, either way."
+  },
+  "icon": {
+    "item": "create_connected:crank_wheel"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:crank_wheel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_entree"
+    ]
+  }
+}

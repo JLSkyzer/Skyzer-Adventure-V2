@@ -1,0 +1,40 @@
+{
+  "id": "exp_illusion",
+  "title": {
+    "fr_fr": "La tour d'illusion",
+    "en_us": "Illusioner Tower"
+  },
+  "description": {
+    "fr_fr": "Dans les forêts sombres et les taïgas. Ses habitants se dédoublent.",
+    "en_us": "In dark forests and taigas. Its dwellers split in two."
+  },
+  "icon": {
+    "item": "minecraft:bow"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "illagerinvasion:illusioner_tower"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_dedale"
+    ]
+  }
+}

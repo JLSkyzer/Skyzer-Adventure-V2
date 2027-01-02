@@ -1,0 +1,41 @@
+{
+  "id": "en_if_or",
+  "title": {
+    "fr_fr": "Le four d'or",
+    "en_us": "Golden Furnace"
+  },
+  "description": {
+    "fr_fr": "L'or entoure le four de fer. Accroupi + clic avec une **amélioration** évolue un four déjà posé.",
+    "en_us": "Gold wraps the iron furnace. Sneak + click with an **upgrade** evolves a placed furnace."
+  },
+  "icon": {
+    "item": "ironfurnaces:gold_furnace"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:gold_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_fer"
+    ]
+  }
+}

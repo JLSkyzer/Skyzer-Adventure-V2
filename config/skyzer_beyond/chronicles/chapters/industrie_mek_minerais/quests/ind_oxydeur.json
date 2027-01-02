@@ -1,0 +1,41 @@
+{
+  "id": "ind_oxydeur",
+  "title": {
+    "fr_fr": "L'oxydeur",
+    "en_us": "Chemical Oxidizer"
+  },
+  "description": {
+    "fr_fr": "Il transforme une matière solide en gaz : soufre, sel, lithium, uranium.",
+    "en_us": "It turns solids into gas: sulfur, salt, lithium, uranium."
+  },
+  "icon": {
+    "item": "mekanism:chemical_oxidizer"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_oxidizer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_infuseur_chimique"
+    ]
+  }
+}

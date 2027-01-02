@@ -1,0 +1,41 @@
+{
+  "id": "co_porte_cachee",
+  "title": {
+    "fr_fr": "La porte dérobée",
+    "en_us": "Hidden Door"
+  },
+  "description": {
+    "fr_fr": "Habillée comme le mur voisin, elle disparaît.",
+    "en_us": "Dressed like the wall, it disappears."
+  },
+  "icon": {
+    "item": "framedblocks:framed_door"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "framedblocks:framed_door",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_coffre_secret"
+    ]
+  }
+}

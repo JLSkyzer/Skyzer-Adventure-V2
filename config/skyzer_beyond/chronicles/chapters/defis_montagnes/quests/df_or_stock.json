@@ -1,0 +1,41 @@
+{
+  "id": "df_or_stock",
+  "title": {
+    "fr_fr": "La salle du trésor",
+    "en_us": "The Treasury"
+  },
+  "description": {
+    "fr_fr": "Une pile de blocs d'or.",
+    "en_us": "A stack of gold blocks."
+  },
+  "icon": {
+    "item": "minecraft:gold_block"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:gold_block",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_fer_stock"
+    ]
+  }
+}

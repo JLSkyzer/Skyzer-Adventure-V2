@@ -1,0 +1,41 @@
+{
+  "id": "en_pa_deballeur",
+  "title": {
+    "fr_fr": "Le déballeur",
+    "en_us": "Unpackager"
+  },
+  "description": {
+    "fr_fr": "Quand tous les colis d'une recette sont là, il les ouvre vers la machine. Le mode blocage évite d'engorger.",
+    "en_us": "Once a recipe's packages are all in, it opens them into the machine. Blocking mode avoids jams."
+  },
+  "icon": {
+    "item": "packagedauto:unpackager"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:unpackager",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_emballeur"
+    ]
+  }
+}

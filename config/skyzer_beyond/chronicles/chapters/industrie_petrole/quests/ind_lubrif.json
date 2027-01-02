@@ -1,0 +1,41 @@
+{
+  "id": "ind_lubrif",
+  "title": {
+    "fr_fr": "Graisseur auto",
+    "en_us": "Auto Lubricator"
+  },
+  "description": {
+    "fr_fr": "Il huile tout seul la machine à côté de laquelle on le pose.",
+    "en_us": "It oils the machine it sits next to on its own."
+  },
+  "icon": {
+    "item": "immersivepetroleum:auto_lubricator"
+  },
+  "x": 12,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:auto_lubricator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_paraffine"
+    ]
+  }
+}

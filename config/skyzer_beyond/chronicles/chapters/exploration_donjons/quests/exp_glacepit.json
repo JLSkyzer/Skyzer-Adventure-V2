@@ -1,0 +1,40 @@
+{
+  "id": "exp_glacepit",
+  "title": {
+    "fr_fr": "La fosse de glace",
+    "en_us": "Ice Pit"
+  },
+  "description": {
+    "fr_fr": "Dans les terres enneigées.",
+    "en_us": "In snowy lands."
+  },
+  "icon": {
+    "item": "minecraft:ice"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:ice_pit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_tombe"
+    ]
+  }
+}

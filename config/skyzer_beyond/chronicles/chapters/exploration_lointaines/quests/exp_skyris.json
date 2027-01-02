@@ -1,0 +1,45 @@
+{
+  "id": "exp_skyris",
+  "title": {
+    "fr_fr": "La vallée Skyris",
+    "en_us": "Skyris Vale"
+  },
+  "description": {
+    "fr_fr": "La vallée qui porte le nom des Skyzer. Des **villages Skyris** s'y dressent.",
+    "en_us": "The vale named after the Skyzer. **Skyris villages** stand here."
+  },
+  "icon": {
+    "item": "biomeswevegone:skyris_log"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:skyris_vale"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:skyris_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_zelkova"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "co_plans",
+  "title": {
+    "fr_fr": "Les plans de la maison",
+    "en_us": "House Plans"
+  },
+  "description": {
+    "fr_fr": "Une maison de Skyzer, c'est un toit en pente, de vraies fenêtres et des escaliers qu'on a envie de monter. Les mods de **Macaw** se fabriquent à l'établi ou à la scie à pierre.",
+    "en_us": "A Skyzer house means a pitched roof, real windows and stairs worth climbing. **Macaw's** mods are crafted at the table or the stonecutter."
+  },
+  "icon": {
+    "item": "mcwroofs:oak_planks_roof"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

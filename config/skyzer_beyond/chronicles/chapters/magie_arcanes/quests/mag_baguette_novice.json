@@ -1,0 +1,41 @@
+{
+  "id": "mag_baguette_novice",
+  "title": {
+    "fr_fr": "Ta première baguette",
+    "en_us": "Your First Wand"
+  },
+  "description": {
+    "fr_fr": "Pépite d'or, bâton et cristal. Elle lance les sorts qu'on lui lie et progresse en s'en servant.",
+    "en_us": "Gold nugget, stick and crystal. It casts the spells bound to it and grows as you use it."
+  },
+  "icon": {
+    "item": "ebwizardry:wand_novice"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:wand_novice",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_cristal"
+    ]
+  }
+}

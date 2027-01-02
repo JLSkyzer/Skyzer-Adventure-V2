@@ -1,0 +1,41 @@
+{
+  "id": "co_copie_bloc",
+  "title": {
+    "fr_fr": "Le bloc imitateur",
+    "en_us": "Copycat Block"
+  },
+  "description": {
+    "fr_fr": "**Create: Connected** complète la famille, à commencer par le bloc plein.",
+    "en_us": "**Create: Connected** completes the family, starting with the full block."
+  },
+  "icon": {
+    "item": "create_connected:copycat_block"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "create_connected:copycat_block",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cube_cadre"
+    ]
+  }
+}

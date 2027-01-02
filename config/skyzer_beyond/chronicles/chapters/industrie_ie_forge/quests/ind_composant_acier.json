@@ -1,0 +1,41 @@
+{
+  "id": "ind_composant_acier",
+  "title": {
+    "fr_fr": "Composants d'acier",
+    "en_us": "Steel Components"
+  },
+  "description": {
+    "fr_fr": "Pour les grandes machines.",
+    "en_us": "For the big machines."
+  },
+  "icon": {
+    "item": "immersiveengineering:component_steel"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:component_steel",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_acier_ie"
+    ]
+  }
+}

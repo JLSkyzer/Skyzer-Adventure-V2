@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_esprit",
+  "title": {
+    "fr_fr": "Esprits éthérés",
+    "en_us": "Ethereal Spirits"
+  },
+  "description": {
+    "fr_fr": "Esprits tourmentés et vortex les laissent. Ils activent les amulettes et les lampes.",
+    "en_us": "Restless spirits and vortexes drop them. They power charms and lamps."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:ethereal_spirit"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:ethereal_spirit",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_bucheron"
+    ]
+  }
+}

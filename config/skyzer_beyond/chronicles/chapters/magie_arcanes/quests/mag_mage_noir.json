@@ -1,0 +1,41 @@
+{
+  "id": "mag_mage_noir",
+  "title": {
+    "fr_fr": "Magiciens maléfiques",
+    "en_us": "Evil Wizards"
+  },
+  "description": {
+    "fr_fr": "Certains sorciers ont mal tourné. Abats-en trois : leurs sorts sont vifs, garde tes distances ou ton bouclier.",
+    "en_us": "Some wizards went bad. Defeat three: their spells are quick, keep your distance or your shield up."
+  },
+  "icon": {
+    "item": "ebwizardry:wand_apprentice"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "ebwizardry:evil_wizard",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_tour"
+    ]
+  }
+}

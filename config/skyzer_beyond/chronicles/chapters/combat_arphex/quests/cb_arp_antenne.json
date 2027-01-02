@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_antenne",
+  "title": {
+    "fr_fr": "Boussole rampante",
+    "en_us": "Crawling Compass"
+  },
+  "description": {
+    "fr_fr": "Antenne de papillon traqueur de lune, boussole et netherite. Elle trouve le château enfoui.",
+    "en_us": "A moontracker moth antenna, a compass and netherite. It finds the buried castle."
+  },
+  "icon": {
+    "item": "arphex:crawling_compass"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:crawling_compass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_recluse"
+    ]
+  }
+}

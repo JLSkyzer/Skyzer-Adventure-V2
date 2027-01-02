@@ -1,0 +1,41 @@
+{
+  "id": "ind_fragments",
+  "title": {
+    "fr_fr": "Le retraitement",
+    "en_us": "Reprocessing"
+  },
+  "description": {
+    "fr_fr": "Injecte du chlorure d'hydrogène dans une bille de plutonium : tu récupères des fragments à réutiliser comme combustible.",
+    "en_us": "Inject hydrogen chloride into a plutonium pellet to recover fragments you can reuse as fuel."
+  },
+  "icon": {
+    "item": "mekanism:reprocessed_fissile_fragment"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:reprocessed_fissile_fragment",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_plutonium"
+    ]
+  }
+}

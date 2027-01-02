@@ -1,0 +1,46 @@
+{
+  "id": "co_girouette",
+  "title": {
+    "fr_fr": "Girouette et horloge",
+    "en_us": "Vane and Clock"
+  },
+  "description": {
+    "fr_fr": "La girouette réagit à la météo ; l'horloge donne l'heure à toute la place.",
+    "en_us": "The vane reacts to weather; the clock gives the whole square the time."
+  },
+  "icon": {
+    "item": "supplementaries:wind_vane"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "supplementaries:wind_vane",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "supplementaries:clock_block",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_applique"
+    ]
+  }
+}

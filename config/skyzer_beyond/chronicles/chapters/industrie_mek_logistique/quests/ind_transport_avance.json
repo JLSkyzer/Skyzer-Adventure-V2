@@ -1,0 +1,42 @@
+{
+  "id": "ind_transport_avance",
+  "title": {
+    "fr_fr": "Transport rapide",
+    "en_us": "Faster Transport"
+  },
+  "description": {
+    "fr_fr": "Huit basiques et un alliage : le flux accélère.",
+    "en_us": "Eight basic ones plus an alloy: flow speeds up."
+  },
+  "icon": {
+    "item": "mekanism:advanced_logistical_transporter"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:advanced_logistical_transporter",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_transporteurs",
+      "ind_alliage"
+    ]
+  }
+}

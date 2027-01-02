@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_epine",
+  "title": {
+    "fr_fr": "La bellépine",
+    "en_us": "Bellethorne"
+  },
+  "description": {
+    "fr_fr": "Pétales rouge et cyan. Elle blesse les créatures alentour (jamais les joueurs) : la base d'une ferme à butin.",
+    "en_us": "Red and cyan petals. It hurts nearby creatures (never players): the base of a loot farm."
+  },
+  "icon": {
+    "item": "botania:bellethorn"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:bellethorn",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_flore"
+    ]
+  }
+}

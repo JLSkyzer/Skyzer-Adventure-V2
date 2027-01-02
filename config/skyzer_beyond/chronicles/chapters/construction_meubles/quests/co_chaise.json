@@ -1,0 +1,41 @@
+{
+  "id": "co_chaise",
+  "title": {
+    "fr_fr": "Quatre chaises",
+    "en_us": "Four Chairs"
+  },
+  "description": {
+    "fr_fr": "De quoi recevoir ton équipage.",
+    "en_us": "Enough to seat your crew."
+  },
+  "icon": {
+    "item": "mcwfurnitures:oak_chair"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfurnitures:oak_chair",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_etabli_meubles"
+    ]
+  }
+}

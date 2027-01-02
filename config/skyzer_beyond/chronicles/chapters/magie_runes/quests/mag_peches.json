@@ -1,0 +1,51 @@
+{
+  "id": "mag_peches",
+  "title": {
+    "fr_fr": "Les runes des péchés",
+    "en_us": "Runes of Sins"
+  },
+  "description": {
+    "fr_fr": "Le rang le plus haut : deux diamants de mana, une saison et un élément. Colère (hiver, terre), Gourmandise (hiver, feu), Orgueil (été, feu). Il y en a sept.",
+    "en_us": "The highest tier: two mana diamonds, a season and an element. Wrath (winter, earth), Gluttony (winter, fire), Pride (summer, fire). There are seven."
+  },
+  "icon": {
+    "item": "botania:rune_wrath"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_wrath",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:rune_gluttony",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:rune_pride",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_saisons"
+    ]
+  }
+}

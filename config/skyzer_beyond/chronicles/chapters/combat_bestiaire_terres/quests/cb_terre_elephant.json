@@ -1,0 +1,40 @@
+{
+  "id": "cb_terre_elephant",
+  "title": {
+    "fr_fr": "Monture d'éléphant",
+    "en_us": "Elephant Mount"
+  },
+  "description": {
+    "fr_fr": "La fleur d'acacia apprivoise un éléphant non défensif des savanes. Selle, coffre et tapis.",
+    "en_us": "Acacia blossoms tame a non-tusked savanna elephant. Saddle, chest and carpet."
+  },
+  "icon": {
+    "item": "alexsmobs:acacia_blossom"
+  },
+  "x": 2,
+  "y": 20.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "alexsmobs:alexsmobs/tame_elephant"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

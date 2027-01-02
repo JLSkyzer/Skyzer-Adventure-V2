@@ -1,0 +1,41 @@
+{
+  "id": "en_jetpack",
+  "title": {
+    "fr_fr": "Le jetpack",
+    "en_us": "Jetpack"
+  },
+  "description": {
+    "fr_fr": "Hydrogène à 1 atmosphère dans son réservoir (quatre au plus), quatre modes dont le vol stationnaire. Le reste se découvre à tes risques.",
+    "en_us": "Hydrogen at 1 atmosphere in its tank (four at most), four modes including hover. Beyond that, at your own risk."
+  },
+  "icon": {
+    "item": "electrodynamics:jetpack"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:jetpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere_depart"
+    ]
+  }
+}

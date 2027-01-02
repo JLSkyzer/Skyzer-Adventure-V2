@@ -1,0 +1,41 @@
+{
+  "id": "co_briques_bois",
+  "title": {
+    "fr_fr": "Les briques de bois",
+    "en_us": "Wooden Bricks"
+  },
+  "description": {
+    "fr_fr": "Le même chêne, monté comme de la brique.",
+    "en_us": "The same oak, laid like brickwork."
+  },
+  "icon": {
+    "item": "rechiseled:oak_planks_bricks"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "rechiseled:oak_planks_bricks",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_poutres"
+    ]
+  }
+}

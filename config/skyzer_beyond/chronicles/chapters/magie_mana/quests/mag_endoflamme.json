@@ -1,0 +1,41 @@
+{
+  "id": "mag_endoflamme",
+  "title": {
+    "fr_fr": "L'endoflamme",
+    "en_us": "Endoflame"
+  },
+  "description": {
+    "fr_fr": "Pétales marron, rouge et gris clair. Elle brûle les combustibles jetés près d'elle : charbon, charbon de bois, planches. Ta première source de mana automatisable.",
+    "en_us": "Brown, red and light gray petals. It burns fuel dropped nearby: coal, charcoal, planks. Your first mana source that can be automated."
+  },
+  "icon": {
+    "item": "botania:endoflame"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:endoflame",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_diffuseur"
+    ]
+  }
+}

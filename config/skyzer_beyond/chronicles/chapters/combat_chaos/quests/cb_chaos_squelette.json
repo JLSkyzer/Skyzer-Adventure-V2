@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_squelette",
+  "title": {
+    "fr_fr": "Squelettes décrépits",
+    "en_us": "Decrepit Skeletons"
+  },
+  "description": {
+    "fr_fr": "Ils laissent des crânes brisés, ingrédient de plusieurs bâtons.",
+    "en_us": "They drop shattered skulls, used in several staves."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:shattered_skull"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:decrepit_skeleton",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_debut"
+    ]
+  }
+}

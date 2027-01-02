@@ -1,0 +1,41 @@
+{
+  "id": "vie_res_accel",
+  "title": {
+    "fr_fr": "Les accélérateurs",
+    "en_us": "Accelerators"
+  },
+  "description": {
+    "fr_fr": "Gemme d'inferium, pierres et essences. Empilés **sous** la terre labourée, ils accélèrent la plante au-dessus.",
+    "en_us": "Inferium gemstone, stone and essence. Stacked **under** farmland, they speed the plant above."
+  },
+  "icon": {
+    "item": "mysticalagriculture:inferium_growth_accelerator"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:inferium_growth_accelerator",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_lingots"
+    ]
+  }
+}

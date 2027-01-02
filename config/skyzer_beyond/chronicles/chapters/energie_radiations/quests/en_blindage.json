@@ -1,0 +1,41 @@
+{
+  "id": "en_blindage",
+  "title": {
+    "fr_fr": "Le blindage",
+    "en_us": "Shielding"
+  },
+  "description": {
+    "fr_fr": "Céramique et plomb. Le blindage réduit la dose : monte-le sur **deux blocs de haut**, ton corps compte pour deux.",
+    "en_us": "Ceramic and lead. Shielding lowers the dose: build it **two blocks high**, your body counts twice."
+  },
+  "icon": {
+    "item": "nuclearscience:radiationshieldingbase"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:radiationshieldingbase",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_geiger"
+    ]
+  }
+}

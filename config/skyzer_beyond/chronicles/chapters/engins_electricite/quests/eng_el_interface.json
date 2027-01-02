@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_interface",
+  "title": {
+    "fr_fr": "Courant sur les convois",
+    "en_us": "Moving Power"
+  },
+  "description": {
+    "fr_fr": "Comme l'interface portable des objets, mais pour l'énergie : elle recharge les machines d'un convoi en marche.",
+    "en_us": "Like the portable storage interface, but for energy: it charges a moving contraption."
+  },
+  "icon": {
+    "item": "createaddition:portable_energy_interface"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:portable_energy_interface",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_accumulateur"
+    ]
+  }
+}

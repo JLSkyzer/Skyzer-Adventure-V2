@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_desert",
+  "title": {
+    "fr_fr": "Zombies du désert",
+    "en_us": "Desert Zombies"
+  },
+  "description": {
+    "fr_fr": "Dans les déserts.",
+    "en_us": "In deserts."
+  },
+  "icon": {
+    "item": "minecraft:sand"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "zombie_variants:desert_zombie",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_debut"
+    ]
+  }
+}

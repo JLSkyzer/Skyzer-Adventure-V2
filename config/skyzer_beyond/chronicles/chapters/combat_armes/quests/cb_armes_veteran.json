@@ -1,0 +1,42 @@
+{
+  "id": "cb_armes_veteran",
+  "title": {
+    "fr_fr": "Lame éprouvée",
+    "en_us": "Seasoned Blade"
+  },
+  "description": {
+    "fr_fr": "150 créatures abattues. Les Comptoirs commencent à retenir ton nom : les chapitres de chasse t'attendent.",
+    "en_us": "150 creatures slain. The Trading Posts are learning your name: the hunting chapters await."
+  },
+  "icon": {
+    "item": "minecraft:diamond_sword"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:mob_kills",
+      "value": 150
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_pomme",
+      "cb_armes_fleches"
+    ]
+  }
+}

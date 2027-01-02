@@ -1,0 +1,41 @@
+{
+  "id": "ind_tole",
+  "title": {
+    "fr_fr": "Les tôles de fer",
+    "en_us": "Iron Plates"
+  },
+  "description": {
+    "fr_fr": "Un lingot et le marteau dans la grille donnent une tôle.",
+    "en_us": "An ingot and the hammer in the grid make a plate."
+  },
+  "icon": {
+    "item": "create:iron_sheet"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:iron_sheet",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_marteau"
+    ]
+  }
+}

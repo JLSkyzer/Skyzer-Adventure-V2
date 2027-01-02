@@ -1,0 +1,41 @@
+{
+  "id": "exp_permafrost",
+  "title": {
+    "fr_fr": "La viande gelée",
+    "en_us": "Frozen Meat"
+  },
+  "description": {
+    "fr_fr": "Dans le **permafrost** des terres froides. Analyse-la pour l'ADN du Cénozoïque : mammouths et autres géants.",
+    "en_us": "Found in cold **permafrost**. Analyse it for Cenozoic DNA: mammoths and other giants."
+  },
+  "icon": {
+    "item": "fossil:frozen_meat"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:frozen_meat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_goudron"
+    ]
+  }
+}

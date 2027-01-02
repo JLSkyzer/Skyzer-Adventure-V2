@@ -1,0 +1,46 @@
+{
+  "id": "vie_jar_vent",
+  "title": {
+    "fr_fr": "Jardin venteux",
+    "en_us": "Windy Garden"
+  },
+  "description": {
+    "fr_fr": "Dans les **plaines** et les **savanes**. Maïs, oignon, laitue, fraise, poivron, cacahuète, colza, orge. Le maïs mène aux tortillas.",
+    "en_us": "In **plains** and **savannas**. Corn, onion, lettuce, strawberry, bell pepper, peanut, canola, barley. Corn leads to tortillas."
+  },
+  "icon": {
+    "item": "pamhc2crops:cornitem"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:cornitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:onionitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_debut"
+    ]
+  }
+}

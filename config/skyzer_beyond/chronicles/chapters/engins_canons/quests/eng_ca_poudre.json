@@ -1,0 +1,46 @@
+{
+  "id": "eng_ca_poudre",
+  "title": {
+    "fr_fr": "La poudre",
+    "en_us": "Powder Charges"
+  },
+  "description": {
+    "fr_fr": "La poudre à canon tassée à la presse devient une gargousse. Ne la noie pas : humide, elle part mal.",
+    "en_us": "Gunpowder pressed tight becomes a charge. Keep it dry: damp powder fails."
+  },
+  "icon": {
+    "item": "createbigcannons:packed_gunpowder"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:packed_gunpowder",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:powder_charge",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_atelier"
+    ]
+  }
+}

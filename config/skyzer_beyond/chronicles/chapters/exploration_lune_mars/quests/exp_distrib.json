@@ -1,0 +1,41 @@
+{
+  "id": "exp_distrib",
+  "title": {
+    "fr_fr": "Bulle d'air",
+    "en_us": "Oxygen Dome"
+  },
+  "description": {
+    "fr_fr": "Le **distributeur d'oxygène** rend respirable une pièce bien étanche : ta base hors de la Terre.",
+    "en_us": "The **oxygen distributor** makes a sealed room breathable: your base off Earth."
+  },
+  "icon": {
+    "item": "ad_astra:oxygen_distributor"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:oxygen_distributor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_plaquedesh"
+    ]
+  }
+}

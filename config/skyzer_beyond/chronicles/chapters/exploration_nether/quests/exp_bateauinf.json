@@ -1,0 +1,40 @@
+{
+  "id": "exp_bateauinf",
+  "title": {
+    "fr_fr": "La barque infernale",
+    "en_us": "Hell Boat"
+  },
+  "description": {
+    "fr_fr": "Une épave échouée dans le Nether. Elle transporte une **statue d'Anu** : garde-la en mémoire.",
+    "en_us": "A wreck stranded in the Nether. It carries an **Anu statue**: remember it."
+  },
+  "icon": {
+    "item": "minecraft:crimson_planks"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "fossil:hell_boat"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_portail"
+    ]
+  }
+}

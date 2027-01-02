@@ -1,0 +1,46 @@
+{
+  "id": "vie_jar_froid",
+  "title": {
+    "fr_fr": "Jardin givré",
+    "en_us": "Frosty Garden"
+  },
+  "description": {
+    "fr_fr": "Dans les forêts de **conifères**. Chou, petits pois, avoine, coton, brocoli, épinard, framboise. Les pois garnissent riz frit et tourtes.",
+    "en_us": "In **coniferous** forests. Cabbage, peas, oats, cotton, broccoli, spinach, raspberry. Peas fill fried rice and pies."
+  },
+  "icon": {
+    "item": "pamhc2crops:cabbageitem"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:cabbageitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:peasitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_debut"
+    ]
+  }
+}

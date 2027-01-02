@@ -1,0 +1,40 @@
+{
+  "id": "exp_otherside",
+  "title": {
+    "fr_fr": "L'Otherside",
+    "en_us": "The Otherside"
+  },
+  "description": {
+    "fr_fr": "Un monde de sculk sous la roche-mère. Rien n'y est amical.",
+    "en_us": "A sculk world below bedrock. Nothing there is friendly."
+  },
+  "icon": {
+    "item": "deeperdarker:sculk_stone"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "deeperdarker:otherside"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_coeur"
+    ]
+  }
+}

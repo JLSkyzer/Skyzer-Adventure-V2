@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_zweihander",
+  "title": {
+    "fr_fr": "La zweihänder",
+    "en_us": "Zweihander"
+  },
+  "description": {
+    "fr_fr": "L'immense épée à deux mains : coups lents, dégâts énormes.",
+    "en_us": "The huge two-handed sword: slow swings, enormous damage."
+  },
+  "icon": {
+    "item": "megasarms:steel_zweihander"
+  },
+  "x": 14,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:steel_zweihander",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_diamant_m"
+    ]
+  }
+}

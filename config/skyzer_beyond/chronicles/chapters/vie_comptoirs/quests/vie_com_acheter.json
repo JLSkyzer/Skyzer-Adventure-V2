@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_acheter",
+  "title": {
+    "fr_fr": "Acheter au Comptoir",
+    "en_us": "Buy at the Counter"
+  },
+  "description": {
+    "fr_fr": "Matériaux, agriculture, magie, tech, espace : le Comptoir vend ce qu'il vous manque. Certains articles exigent une réputation auprès d'un Ordre.",
+    "en_us": "Materials, farming, magic, tech, space: the Counter sells what you lack. Some items require reputation with an Order."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "shop_bought",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_vendre"
+    ]
+  }
+}

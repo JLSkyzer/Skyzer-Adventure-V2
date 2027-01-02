@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_ignathos_a",
+  "title": {
+    "fr_fr": "Plastron d'Ignathos",
+    "en_us": "Ignathos Plate"
+  },
+  "description": {
+    "fr_fr": "Peau, plumes et serres à la fonderie.",
+    "en_us": "Hide, feathers and talons at the foundry."
+  },
+  "icon": {
+    "item": "monsterexpansion:ignathos_chestplate"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:ignathos_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_ignathos"
+    ]
+  }
+}

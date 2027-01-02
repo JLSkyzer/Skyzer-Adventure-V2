@@ -1,0 +1,46 @@
+{
+  "id": "eng_di_fermenteur",
+  "title": {
+    "fr_fr": "La fermentation",
+    "en_us": "Fermenting"
+  },
+  "description": {
+    "fr_fr": "Un couvercle sur un bassin, ou le grand fermenteur : ils transforment liquides et végétaux avec le temps.",
+    "en_us": "A lid on a basin, or the bulk fermenter: they turn liquids and plants over time."
+  },
+  "icon": {
+    "item": "createdieselgenerators:basin_lid"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:basin_lid",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createdieselgenerators:bulk_fermenter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_atelier"
+    ]
+  }
+}

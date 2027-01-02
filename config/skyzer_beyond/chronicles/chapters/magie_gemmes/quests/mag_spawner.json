@@ -1,0 +1,40 @@
+{
+  "id": "mag_spawner",
+  "title": {
+    "fr_fr": "Dompter un spawner",
+    "en_us": "Tame a Spawner"
+  },
+  "description": {
+    "fr_fr": "Les générateurs se modifient avec des objets : une montre raccourcit le délai, de la laine les rend muets. L'enchantement Toucher de soie permet de les ramasser.",
+    "en_us": "Spawners are tuned with items: a clock shortens the delay, wool silences them. Silk Touch picks them up."
+  },
+  "icon": {
+    "item": "minecraft:spawner"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "apotheosis:spawner/modifier"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_boss"
+    ]
+  }
+}

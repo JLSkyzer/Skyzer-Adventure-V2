@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_naga",
+  "title": {
+    "fr_fr": "Les nagas",
+    "en_us": "Nagas"
+  },
+  "description": {
+    "fr_fr": "Serpents volants des côtes montagneuses, la nuit.",
+    "en_us": "Flying serpents of mountain coasts, at night."
+  },
+  "icon": {
+    "item": "mowziesmobs:naga_fang"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "mowziesmobs:naga",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

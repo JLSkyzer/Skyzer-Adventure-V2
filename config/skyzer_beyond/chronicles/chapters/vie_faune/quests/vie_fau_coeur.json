@@ -1,0 +1,43 @@
+{
+  "id": "vie_fau_coeur",
+  "title": {
+    "fr_fr": "Le cœur d'éveil",
+    "en_us": "Awakening Core"
+  },
+  "description": {
+    "fr_fr": "Chitine, poussière astrale, **résidu de la Rupture** (sur les spectres), redstone et cristal.",
+    "en_us": "Chitin, astral dust, **rupture residue** (from wraiths), redstone and crystal."
+  },
+  "icon": {
+    "item": "skyzer_beyond:awakening_core"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:awakening_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_scarabee",
+      "vie_fau_phalene",
+      "vie_fau_cristal"
+    ]
+  }
+}

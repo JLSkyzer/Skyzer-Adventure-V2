@@ -1,0 +1,40 @@
+{
+  "id": "mag_pupitre",
+  "title": {
+    "fr_fr": "L'encyclopédie",
+    "en_us": "Arcane Encyclopedia"
+  },
+  "description": {
+    "fr_fr": "Bois doré, grand cristal et livre : le pupitre recense tes sorts et aide à retrouver les livres.",
+    "en_us": "Gilded wood, a grand crystal and a book: the lectern lists your spells and helps locate books."
+  },
+  "icon": {
+    "item": "ebwizardry:oak_lectern"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:craft_lectern"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_grand_cristal"
+    ]
+  }
+}

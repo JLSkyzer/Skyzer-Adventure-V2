@@ -1,0 +1,42 @@
+{
+  "id": "ind_lithium",
+  "title": {
+    "fr_fr": "Le lithium",
+    "en_us": "Lithium"
+  },
+  "description": {
+    "fr_fr": "Fais évaporer la saumure à son tour : elle donne du lithium, que le condensateur passe à l'état gazeux avant la cristallisation.",
+    "en_us": "Evaporate brine again to get lithium, which the condensentrator turns to gas before crystallising."
+  },
+  "icon": {
+    "item": "mekanism:dust_lithium"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:dust_lithium",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_vannes",
+      "ind_condensateur"
+    ]
+  }
+}

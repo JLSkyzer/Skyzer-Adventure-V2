@@ -1,0 +1,41 @@
+{
+  "id": "co_verre_sans_bord",
+  "title": {
+    "fr_fr": "La vitre invisible",
+    "en_us": "Borderless Glass"
+  },
+  "description": {
+    "fr_fr": "Aucun cadre du tout : la paroi disparaît, le paysage reste.",
+    "en_us": "No frame at all: the wall vanishes, the view stays."
+  },
+  "icon": {
+    "item": "connectedglass:borderless_glass"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "connectedglass:borderless_glass",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_verre_clair"
+    ]
+  }
+}

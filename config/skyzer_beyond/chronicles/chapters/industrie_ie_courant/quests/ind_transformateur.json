@@ -1,0 +1,41 @@
+{
+  "id": "ind_transformateur",
+  "title": {
+    "fr_fr": "Le transformateur",
+    "en_us": "Transformer"
+  },
+  "description": {
+    "fr_fr": "Il relie deux tensions : LV d'un côté, MV de l'autre.",
+    "en_us": "It joins two voltages: LV on one side, MV on the other."
+  },
+  "icon": {
+    "item": "immersiveengineering:transformer"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:transformer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_mv"
+    ]
+  }
+}

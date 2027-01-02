@@ -1,0 +1,41 @@
+{
+  "id": "en_circuit2",
+  "title": {
+    "fr_fr": "Circuit avancé",
+    "en_us": "Advanced Circuit"
+  },
+  "description": {
+    "fr_fr": "Deux circuits de base, un diamant et du quartz. La clé des machines d'alliage et de chimie.",
+    "en_us": "Two basic circuits, a diamond and quartz. The key to alloying and chemistry machines."
+  },
+  "icon": {
+    "item": "electrodynamics:circuitadvanced"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:circuitadvanced",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_entree",
+  "title": {
+    "fr_fr": "Auto-alimentation",
+    "en_us": "Auto Input/Output"
+  },
+  "description": {
+    "fr_fr": "L'injecteur aspire les objets des coffres voisins, l'éjecteur y range le résultat. Accroupi + clic droit pour ajouter une direction.",
+    "en_us": "The injector pulls from nearby chests, the ejector pushes results back. Sneak + right-click to add a direction."
+  },
+  "icon": {
+    "item": "voltaic:upgradeiteminput"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "voltaic:upgradeiteminput",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "voltaic:upgradeitemoutput",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atelier"
+    ]
+  }
+}

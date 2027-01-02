@@ -1,0 +1,40 @@
+{
+  "id": "vie_eve_lingot",
+  "title": {
+    "fr_fr": "Lingots et gemmes",
+    "en_us": "Ingots and Gems"
+  },
+  "description": {
+    "fr_fr": "Lingot de prospérité ou gemme de prospérité, plus deux essences de supremium. La matière de l'équipement final.",
+    "en_us": "A prosperity ingot or gemstone plus two supremium essences. The stuff of end-game gear."
+  },
+  "icon": {
+    "item": "mysticalagriculture:supremium_ingot"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:supremium_ingot",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:supremium_gemstone",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

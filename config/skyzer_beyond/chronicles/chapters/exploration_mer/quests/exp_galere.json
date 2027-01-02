@@ -1,0 +1,40 @@
+{
+  "id": "exp_galere",
+  "title": {
+    "fr_fr": "La galère",
+    "en_us": "Illager Galley"
+  },
+  "description": {
+    "fr_fr": "Un bâtiment de pillards en haute mer.",
+    "en_us": "A raider vessel on the high sea."
+  },
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:illager_galley"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mer"
+    ]
+  }
+}

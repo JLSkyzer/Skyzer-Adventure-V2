@@ -1,0 +1,41 @@
+{
+  "id": "mag_caisse",
+  "title": {
+    "fr_fr": "La caisse percée",
+    "en_us": "Open Crate"
+  },
+  "description": {
+    "fr_fr": "En vifbois : les objets qu'on y fait entrer tombent par dessous. Avec un entonnoir, elle nourrit tes fleurs toute seule.",
+    "en_us": "Made of livingwood: items sent inside drop out below. With a hopper, it feeds your flowers on its own."
+  },
+  "icon": {
+    "item": "botania:open_crate"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:open_crate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_boisvivant"
+    ]
+  }
+}

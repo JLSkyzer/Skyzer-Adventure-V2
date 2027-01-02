@@ -1,0 +1,46 @@
+{
+  "id": "eng_au_atelier",
+  "title": {
+    "fr_fr": "Le pont d'atelier",
+    "en_us": "Workshop Floor"
+  },
+  "description": {
+    "fr_fr": "Un bloc central et huit pièces autour, en carré de 3 × 3. C'est là qu'on assemble et répare les voitures.",
+    "en_us": "One centre block ringed by eight parts in a 3x3. Cars are built and repaired here."
+  },
+  "icon": {
+    "item": "car:car_workshop"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:car_workshop",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:car_workshop_outter",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_kit"
+    ]
+  }
+}

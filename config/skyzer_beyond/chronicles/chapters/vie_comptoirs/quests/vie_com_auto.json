@@ -1,0 +1,46 @@
+{
+  "id": "vie_com_auto",
+  "title": {
+    "fr_fr": "Commerce autonome",
+    "en_us": "Self-Running Trade"
+  },
+  "description": {
+    "fr_fr": "Un mécanisme de précision, un tube et un bloc de redstone en plus. Alimentés en énergie, ils achètent et expédient sans vous.",
+    "en_us": "Add a precision mechanism, a tube and a redstone block. Powered, they buy and ship without you."
+  },
+  "icon": {
+    "item": "skyzer_beyond:auto_order_terminal"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:auto_order_terminal",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:auto_shipping_terminal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_messager"
+    ]
+  }
+}

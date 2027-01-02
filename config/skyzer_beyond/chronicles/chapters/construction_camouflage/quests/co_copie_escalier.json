@@ -1,0 +1,41 @@
+{
+  "id": "co_copie_escalier",
+  "title": {
+    "fr_fr": "L'escalier imitateur",
+    "en_us": "Copycat Stairs"
+  },
+  "description": {
+    "fr_fr": "Des escaliers dans les matières qui n'en ont pas.",
+    "en_us": "Stairs in materials that have none."
+  },
+  "icon": {
+    "item": "create_connected:copycat_stairs"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "create_connected:copycat_stairs",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_copie_bloc"
+    ]
+  }
+}

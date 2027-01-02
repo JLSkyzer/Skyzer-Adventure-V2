@@ -1,0 +1,41 @@
+{
+  "id": "mag_fin",
+  "title": {
+    "fr_fr": "Bibliothèques de l'End",
+    "en_us": "Endshelves"
+  },
+  "description": {
+    "fr_fr": "Pierre de l'End, souffle infusé, bibliothèque et perle : le niveau 90. Au-delà, il faut une tête de dragon.",
+    "en_us": "End stone, infused breath, bookshelf and pearl: level 90. Beyond that, you need a dragon head."
+  },
+  "icon": {
+    "item": "apotheosis:endshelf"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:endshelf",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_souffle"
+    ]
+  }
+}

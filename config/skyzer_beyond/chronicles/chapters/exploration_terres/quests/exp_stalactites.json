@@ -1,0 +1,45 @@
+{
+  "id": "exp_stalactites",
+  "title": {
+    "fr_fr": "Les concrétions",
+    "en_us": "Dripstone Caves"
+  },
+  "description": {
+    "fr_fr": "Stalactites et cuivre abondant. Sous un chaudron, la goutte de lave fait une source infinie.",
+    "en_us": "Stalactites and plenty of copper. Dripping lava into a cauldron gives endless lava."
+  },
+  "icon": {
+    "item": "minecraft:pointed_dripstone"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:dripstone_caves"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:pointed_dripstone",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cavesluxe"
+    ]
+  }
+}

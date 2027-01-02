@@ -1,0 +1,46 @@
+{
+  "id": "en_mr_vitesse",
+  "title": {
+    "fr_fr": "Plus vite, plus gros",
+    "en_us": "Speed and Stack"
+  },
+  "description": {
+    "fr_fr": "La vitesse raccourcit le cycle, l'empilement traite davantage d'objets à la fois.",
+    "en_us": "Speed shortens the cycle, stack moves more items at once."
+  },
+  "icon": {
+    "item": "modularrouters:speed_upgrade"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:speed_upgrade",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "modularrouters:stack_upgrade",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_routeur"
+    ]
+  }
+}

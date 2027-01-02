@@ -1,0 +1,33 @@
+{
+  "id": "vie_jar_debut",
+  "title": {
+    "fr_fr": "Les jardins sauvages",
+    "en_us": "Wild Gardens"
+  },
+  "description": {
+    "fr_fr": "Des touffes appelées **jardins** poussent dans le monde. Cassez-en une : elle donne une des plantes de son climat. Six climats, six jardins.",
+    "en_us": "Clumps called **gardens** grow in the world. Break one: it gives a plant of its climate. Six climates, six gardens."
+  },
+  "icon": {
+    "item": "pamhc2crops:shadedgarden"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

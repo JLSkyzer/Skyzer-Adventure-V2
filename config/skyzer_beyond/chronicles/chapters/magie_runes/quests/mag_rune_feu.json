@@ -1,0 +1,41 @@
+{
+  "id": "mag_rune_feu",
+  "title": {
+    "fr_fr": "Rune du feu",
+    "en_us": "Rune of Fire"
+  },
+  "description": {
+    "fr_fr": "Poudre de mana, manacier, brique du Nether, poudre à canon et verrue du Nether.",
+    "en_us": "Mana powder, manasteel, nether brick, gunpowder and nether wart."
+  },
+  "icon": {
+    "item": "botania:rune_fire"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_fire",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_autel"
+    ]
+  }
+}

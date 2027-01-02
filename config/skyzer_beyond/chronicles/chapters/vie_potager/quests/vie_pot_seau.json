@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_seau",
+  "title": {
+    "fr_fr": "L'eau du champ",
+    "en_us": "Field Water"
+  },
+  "description": {
+    "fr_fr": "Un seau (trois lingots de fer) puisé à la rivière. Une seule source irrigue un carré de neuf sur neuf, et l'eau servira aussi en cuisine.",
+    "en_us": "A bucket (three iron ingots) filled at a river. One source waters a nine by nine square, and water is used in cooking too."
+  },
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:water_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_debut"
+    ]
+  }
+}

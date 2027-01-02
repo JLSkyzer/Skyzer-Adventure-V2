@@ -1,0 +1,46 @@
+{
+  "id": "en_cy_recolteur",
+  "title": {
+    "fr_fr": "Récolter et reboiser",
+    "en_us": "Harvester and Forester"
+  },
+  "description": {
+    "fr_fr": "Le moissonneur récolte en douceur, le forestier change des pousses en bois. Nourris-les en FE.",
+    "en_us": "The harvester reaps gently, the forester turns saplings into wood. Feed them FE."
+  },
+  "icon": {
+    "item": "cyclic:harvester"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:harvester",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "cyclic:forester",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_ambre"
+    ]
+  }
+}

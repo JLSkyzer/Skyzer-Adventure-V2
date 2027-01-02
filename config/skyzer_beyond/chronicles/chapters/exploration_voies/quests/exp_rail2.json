@@ -1,0 +1,41 @@
+{
+  "id": "exp_rail2",
+  "title": {
+    "fr_fr": "La ligne",
+    "en_us": "The Line"
+  },
+  "description": {
+    "fr_fr": "Roule **2 km** en wagonnet. Des rails de propulsion alimentés évitent de pousser.",
+    "en_us": "Ride **2 km** in a minecart. Powered rails spare you the pushing."
+  },
+  "icon": {
+    "item": "minecraft:powered_rail"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:minecart_one_cm",
+      "value": 200000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_wagonnet"
+    ]
+  }
+}

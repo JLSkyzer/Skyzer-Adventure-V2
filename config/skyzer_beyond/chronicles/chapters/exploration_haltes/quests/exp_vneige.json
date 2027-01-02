@@ -1,0 +1,40 @@
+{
+  "id": "exp_vneige",
+  "title": {
+    "fr_fr": "Village des neiges",
+    "en_us": "Snowy Village"
+  },
+  "description": {
+    "fr_fr": "Le dernier des cinq grands villages.",
+    "en_us": "The last of the five great villages."
+  },
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:village_snowy"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_vtaiga"
+    ]
+  }
+}

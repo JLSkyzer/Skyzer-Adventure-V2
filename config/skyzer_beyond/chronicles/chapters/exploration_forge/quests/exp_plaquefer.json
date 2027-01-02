@@ -1,0 +1,41 @@
+{
+  "id": "exp_plaquefer",
+  "title": {
+    "fr_fr": "Plaques de fer",
+    "en_us": "Iron Plates"
+  },
+  "description": {
+    "fr_fr": "Elles entrent dans le haut-fourneau, la clé et l'établi de la NASA.",
+    "en_us": "They go into the blast furnace, the wrench and the NASA bench."
+  },
+  "icon": {
+    "item": "create:iron_sheet"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:iron_sheet",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_compresseur"
+    ]
+  }
+}

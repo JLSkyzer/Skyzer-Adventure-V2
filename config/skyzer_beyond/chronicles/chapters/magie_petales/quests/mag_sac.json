@@ -1,0 +1,41 @@
+{
+  "id": "mag_sac",
+  "title": {
+    "fr_fr": "Le sac à fleurs",
+    "en_us": "Flower Pouch"
+  },
+  "description": {
+    "fr_fr": "De la laine et des pétales. Il range une pile de chaque couleur et ramasse tout seul les fleurs, tant que tu ne le tiens pas dans ta main principale.",
+    "en_us": "Wool and petals. It holds a stack of every colour and picks flowers up by itself, as long as it is not in your main hand."
+  },
+  "icon": {
+    "item": "botania:flower_bag"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:flower_bag",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_fleurs"
+    ]
+  }
+}

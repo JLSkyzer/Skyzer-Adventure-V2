@@ -1,0 +1,51 @@
+{
+  "id": "eng_mt_info",
+  "title": {
+    "fr_fr": "Les voyageurs",
+    "en_us": "Passenger Info"
+  },
+  "description": {
+    "fr_fr": "Panneaux d'arrivée, projecteurs et horloge de quai.",
+    "en_us": "Arrival boards, projectors and a platform clock."
+  },
+  "icon": {
+    "item": "mtr:pids_1"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:pids_1",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mtr:arrival_projector_1_small",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mtr:clock",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_tableau"
+    ]
+  }
+}

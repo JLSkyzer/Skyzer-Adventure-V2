@@ -1,0 +1,41 @@
+{
+  "id": "en_carriere",
+  "title": {
+    "fr_fr": "La carrière",
+    "en_us": "Quarry"
+  },
+  "description": {
+    "fr_fr": "À gauche ou à droite du relais, tournée comme lui. Mets-lui une **tête de forage** ; en préparant le périmètre, elle détruit sans rien lâcher.",
+    "en_us": "Left or right of the relay, facing the same way. Give it a **drill head**; clearing the ring destroys blocks with no drops."
+  },
+  "icon": {
+    "item": "electrodynamics:quarry"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:quarry",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_relais_sism"
+    ]
+  }
+}

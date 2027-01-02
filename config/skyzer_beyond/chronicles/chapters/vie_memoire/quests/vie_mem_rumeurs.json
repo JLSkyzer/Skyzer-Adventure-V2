@@ -1,0 +1,39 @@
+{
+  "id": "vie_mem_rumeurs",
+  "title": {
+    "fr_fr": "Les rumeurs",
+    "en_us": "Rumours"
+  },
+  "description": {
+    "fr_fr": "Le **Tableau des rumeurs** de la taverne en propose chaque jour. Contre quelques Éclats, il donne le cap d'une Ruine inconnue. Cochez après l'avoir lu.",
+    "en_us": "The tavern **rumour board** offers some each day. For a few Éclats it gives the bearing of an unknown ruin. Tick once read."
+  },
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_debut"
+    ]
+  }
+}

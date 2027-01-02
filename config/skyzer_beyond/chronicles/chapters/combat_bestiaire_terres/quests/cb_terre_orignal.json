@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_orignal",
+  "title": {
+    "fr_fr": "Les bois d'élan",
+    "en_us": "Moose Headgear"
+  },
+  "description": {
+    "fr_fr": "L'élan des toundras perd un de ses bois de temps à autre. Deux bois, fer et fil.",
+    "en_us": "Tundra moose shed antlers now and then. Two antlers, iron and string."
+  },
+  "icon": {
+    "item": "alexsmobs:moose_headgear"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:moose_headgear",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

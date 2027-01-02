@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_bucheron",
+  "title": {
+    "fr_fr": "Bûcherons morts",
+    "en_us": "Dead Lumberjacks"
+  },
+  "description": {
+    "fr_fr": "Ils laissent du bois et parfois leur hache à fendre.",
+    "en_us": "They drop wood and sometimes their splitting axe."
+  },
+  "icon": {
+    "item": "minecraft:oak_log"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:zombie_lumberjack",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_porte"
+    ]
+  }
+}

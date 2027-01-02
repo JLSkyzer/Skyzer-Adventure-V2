@@ -1,0 +1,39 @@
+{
+  "id": "vie_dom_caisse",
+  "title": {
+    "fr_fr": "La Caisse",
+    "en_us": "The Treasury"
+  },
+  "description": {
+    "fr_fr": "La **Caisse** commune paie les terres et le changement de Contrat d'Équipage. Le Capitaine fixe les droits de chaque rang.",
+    "en_us": "The shared **treasury** pays for land and contract changes. The captain sets each rank's rights."
+  },
+  "icon": {
+    "item": "skyzer_beyond:coin_50"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_equipage"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_aureole",
+  "title": {
+    "fr_fr": "Le halo artisanal",
+    "en_us": "Assembly Halo"
+  },
+  "description": {
+    "fr_fr": "Établi, manacier et perle : un établi qui te suit et garde tes dernières recettes.",
+    "en_us": "Crafting table, manasteel and a pearl: a table that follows you and remembers your recipes."
+  },
+  "icon": {
+    "item": "botania:crafting_halo"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:crafting_halo",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_boite"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_jungle",
+  "title": {
+    "fr_fr": "Zombies de jungle",
+    "en_us": "Jungle Zombies"
+  },
+  "description": {
+    "fr_fr": "Dans les jungles.",
+    "en_us": "In jungles."
+  },
+  "icon": {
+    "item": "minecraft:jungle_log"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "zombie_variants:jungle_zombie",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_debut"
+    ]
+  }
+}

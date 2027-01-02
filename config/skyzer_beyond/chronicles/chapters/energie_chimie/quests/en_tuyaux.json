@@ -1,0 +1,46 @@
+{
+  "id": "en_tuyaux",
+  "title": {
+    "fr_fr": "Les tuyaux",
+    "en_us": "Pipes"
+  },
+  "description": {
+    "fr_fr": "Cuivre ou acier. Sans débouché ils ne transportent rien, et une machine n'accepte que les fluides qu'elle sait traiter.",
+    "en_us": "Copper or steel. With nowhere to go they move nothing, and a machine only accepts fluids it can process."
+  },
+  "icon": {
+    "item": "electrodynamics:pipecopper"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:pipecopper",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "electrodynamics:pipesteel",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_labo"
+    ]
+  }
+}

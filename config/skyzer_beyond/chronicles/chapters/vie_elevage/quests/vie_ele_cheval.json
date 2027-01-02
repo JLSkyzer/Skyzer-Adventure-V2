@@ -1,0 +1,47 @@
+{
+  "id": "vie_ele_cheval",
+  "title": {
+    "fr_fr": "Laisses et foin",
+    "en_us": "Leads and Hay"
+  },
+  "description": {
+    "fr_fr": "La laisse (fil et boule de slime) ramène les bêtes ; la botte de foin (neuf blés) soigne les chevaux apprivoisés.",
+    "en_us": "Leads (string and slimeball) bring animals home; hay bales heal tamed horses."
+  },
+  "icon": {
+    "item": "minecraft:lead"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:lead",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "minecraft:hay_block",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_mouton",
+      "vie_ele_vache"
+    ]
+  }
+}

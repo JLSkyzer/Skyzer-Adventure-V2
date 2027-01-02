@@ -1,0 +1,40 @@
+{
+  "id": "mag_grimoire_abime",
+  "title": {
+    "fr_fr": "Le grimoire abîmé",
+    "en_us": "Ruined Spell Book"
+  },
+  "description": {
+    "fr_fr": "Les livres abîmés se restaurent sur l'autel avec de la poussière spectrale. Il en sort parfois un sort rare.",
+    "en_us": "Ruined books are restored on the altar with spectral dust. Sometimes a rare spell comes out."
+  },
+  "icon": {
+    "item": "ebwizardry:ruined_spell_book"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:restore_ruined_book"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_imbuement"
+    ]
+  }
+}

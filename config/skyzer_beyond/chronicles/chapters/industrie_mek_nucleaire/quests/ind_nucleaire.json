@@ -1,0 +1,39 @@
+{
+  "id": "ind_nucleaire",
+  "title": {
+    "fr_fr": "Le feu des Étoiles",
+    "en_us": "Fire of the Stars"
+  },
+  "description": {
+    "fr_fr": "La **fission** puis la **fusion** : une énergie colossale et une radiation qui ne pardonne pas. Combinaison d'abord.",
+    "en_us": "**Fission** then **fusion**: colossal power and unforgiving radiation. Suit up first."
+  },
+  "icon": {
+    "item": "mekanism:pellet_plutonium"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_circuit_ultime"
+    ]
+  }
+}

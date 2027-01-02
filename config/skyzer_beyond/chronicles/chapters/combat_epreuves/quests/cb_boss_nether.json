@@ -1,0 +1,40 @@
+{
+  "id": "cb_boss_nether",
+  "title": {
+    "fr_fr": "Le Nether",
+    "en_us": "The Nether"
+  },
+  "description": {
+    "fr_fr": "Dix blocs d'obsidienne et un briquet. Porte au moins une pièce d'or pour calmer les piglins.",
+    "en_us": "Ten obsidian and a flint and steel. Wear one gold piece to calm piglins."
+  },
+  "icon": {
+    "item": "minecraft:obsidian"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "minecraft:the_nether"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_debut"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "en_pg_jauges",
+  "title": {
+    "fr_fr": "Les cadrans",
+    "en_us": "Gauges"
+  },
+  "description": {
+    "fr_fr": "Tension en **parallèle**, intensité en **série**. Branchés à l'envers, ils grillent.",
+    "en_us": "Voltage gauge in **parallel**, current gauge in **series**. Wired wrong, they burn."
+  },
+  "icon": {
+    "item": "powergrid:voltage_gauge"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:voltage_gauge",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "powergrid:current_gauge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_carter",
+      "en_pg_bobine"
+    ]
+  }
+}

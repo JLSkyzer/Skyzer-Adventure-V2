@@ -1,0 +1,46 @@
+{
+  "id": "eng_ar_laiton",
+  "title": {
+    "fr_fr": "La tourelle de laiton",
+    "en_us": "Brass Turret"
+  },
+  "description": {
+    "fr_fr": "Create et armes réunis : laiton, carters et mécanismes de précision.",
+    "en_us": "Create meets guns: brass, casings and precision mechanisms."
+  },
+  "icon": {
+    "item": "create:precision_mechanism"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:precision_mechanism",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "tacz_turrets:brass_turret",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_deployeur"
+    ]
+  }
+}

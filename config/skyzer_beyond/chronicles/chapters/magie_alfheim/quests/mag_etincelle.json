@@ -1,0 +1,42 @@
+{
+  "id": "mag_etincelle",
+  "title": {
+    "fr_fr": "Les étincelles",
+    "en_us": "Sparks"
+  },
+  "description": {
+    "fr_fr": "Poudre de blaze, pépite d'or et pétale. Posées sur un bassin et un autre bloc, elles transfèrent le mana à toute vitesse.",
+    "en_us": "Blaze powder, gold nugget and a petal. Placed on a pool and another block, they move mana at great speed."
+  },
+  "icon": {
+    "item": "botania:spark"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:spark",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_autel",
+      "mag_diamant"
+    ]
+  }
+}

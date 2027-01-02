@@ -1,0 +1,41 @@
+{
+  "id": "ind_moulin",
+  "title": {
+    "fr_fr": "Le moulin",
+    "en_us": "Windmill"
+  },
+  "description": {
+    "fr_fr": "Dégage l'espace devant lui ; la pluie et l'orage le font tourner plus vite.",
+    "en_us": "Keep the front clear; rain and storms spin it faster."
+  },
+  "icon": {
+    "item": "immersiveengineering:windmill"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:windmill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_dynamo"
+    ]
+  }
+}

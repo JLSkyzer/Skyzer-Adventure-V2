@@ -1,0 +1,47 @@
+{
+  "id": "ind_bloc_evap",
+  "title": {
+    "fr_fr": "L'évaporation",
+    "en_us": "Evaporation Plant"
+  },
+  "description": {
+    "fr_fr": "Une tour à ciel ouvert, chauffée par le soleil, avec un contrôleur et des vannes. L'eau y devient **saumure**.",
+    "en_us": "An open-topped tower warmed by the sun, with a controller and valves. Water becomes **brine** inside."
+  },
+  "icon": {
+    "item": "mekanism:thermal_evaporation_block"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:thermal_evaporation_block",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "mekanism:thermal_evaporation_controller",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_chimie",
+      "ind_circuit_avance"
+    ]
+  }
+}

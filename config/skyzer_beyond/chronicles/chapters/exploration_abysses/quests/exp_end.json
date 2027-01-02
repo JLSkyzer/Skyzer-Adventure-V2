@@ -1,0 +1,40 @@
+{
+  "id": "exp_end",
+  "title": {
+    "fr_fr": "L'End",
+    "en_us": "The End"
+  },
+  "description": {
+    "fr_fr": "Douze yeux dans le cadre, et l'on tombe de l'autre côté. Le dragon t'attend.",
+    "en_us": "Twelve eyes in the frame and you fall through. The dragon waits."
+  },
+  "icon": {
+    "item": "minecraft:end_stone"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:story/enter_the_end"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_stronghold"
+    ]
+  }
+}

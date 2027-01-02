@@ -1,0 +1,41 @@
+{
+  "id": "ind_armure_obsi",
+  "title": {
+    "fr_fr": "Plastron d'obsidienne",
+    "en_us": "Obsidian Chestplate"
+  },
+  "description": {
+    "fr_fr": "La gamme d'obsidienne raffinée dépasse la netherite en protection. Fais tout l'ensemble.",
+    "en_us": "The refined obsidian set outclasses netherite in protection. Make the whole set."
+  },
+  "icon": {
+    "item": "mekanismtools:refined_obsidian_chestplate"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismtools:refined_obsidian_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_obsidienne"
+    ]
+  }
+}

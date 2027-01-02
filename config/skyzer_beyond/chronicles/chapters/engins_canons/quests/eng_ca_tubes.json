@@ -1,0 +1,47 @@
+{
+  "id": "eng_ca_tubes",
+  "title": {
+    "fr_fr": "Chambre et fût",
+    "en_us": "Chamber and Barrel"
+  },
+  "description": {
+    "fr_fr": "Coule-les, fore-les, puis aligne : fond, chambre, fûts. Plus le canon est long, plus le tir porte.",
+    "en_us": "Cast, bore, then line up: end, chamber, barrels. The longer the gun, the farther it shoots."
+  },
+  "icon": {
+    "item": "createbigcannons:cast_iron_cannon_chamber"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cast_iron_cannon_chamber",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:cast_iron_cannon_barrel",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_coulee",
+      "eng_ca_foreuse"
+    ]
+  }
+}

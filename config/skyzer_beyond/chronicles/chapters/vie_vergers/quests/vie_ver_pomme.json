@@ -1,0 +1,41 @@
+{
+  "id": "vie_ver_pomme",
+  "title": {
+    "fr_fr": "La pomme",
+    "en_us": "Apples"
+  },
+  "description": {
+    "fr_fr": "Des pommiers de forêt ou des feuilles de chêne. Huit pommes et une pousse quelconque donnent un plant de pommier.",
+    "en_us": "From forest apple trees or oak leaves. Eight apples and any sapling give an apple sapling."
+  },
+  "icon": {
+    "item": "minecraft:apple"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:apple",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_debut"
+    ]
+  }
+}

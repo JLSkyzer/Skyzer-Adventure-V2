@@ -1,0 +1,33 @@
+{
+  "id": "cb_ill_debut",
+  "title": {
+    "fr_fr": "Les renégats",
+    "en_us": "The Renegades"
+  },
+  "description": {
+    "fr_fr": "Les illageois pillent les Comptoirs. Illager Invasion leur a donné de nouveaux métiers, du bourreau à l'invocateur.",
+    "en_us": "Illagers raid the Trading Posts. Illager Invasion gives them new trades, from brute to invoker."
+  },
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

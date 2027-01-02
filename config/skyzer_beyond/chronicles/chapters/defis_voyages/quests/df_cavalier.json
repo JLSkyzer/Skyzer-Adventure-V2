@@ -1,0 +1,41 @@
+{
+  "id": "df_cavalier",
+  "title": {
+    "fr_fr": "Le cavalier",
+    "en_us": "The Rider"
+  },
+  "description": {
+    "fr_fr": "Vingt kilomètres à cheval.",
+    "en_us": "Twenty kilometres on horseback."
+  },
+  "icon": {
+    "item": "minecraft:saddle"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:horse_one_cm",
+      "value": 2000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_depart"
+    ]
+  }
+}

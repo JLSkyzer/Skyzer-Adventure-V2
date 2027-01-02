@@ -1,0 +1,33 @@
+{
+  "id": "cb_mer_debut",
+  "title": {
+    "fr_fr": "Mers et au-delà",
+    "en_us": "Seas and Beyond"
+  },
+  "description": {
+    "fr_fr": "Les eaux, le Nether et l'End abritent des bêtes qui rendent d'étranges services à qui les chasse.",
+    "en_us": "Seas, Nether and End hide beasts that reward the daring."
+  },
+  "icon": {
+    "item": "alexsmobs:shark_tooth"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

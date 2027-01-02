@@ -1,0 +1,41 @@
+{
+  "id": "ind_raffinerie",
+  "title": {
+    "fr_fr": "La raffinerie",
+    "en_us": "Refinery"
+  },
+  "description": {
+    "fr_fr": "Huile et éthanol, avec du salpêtre en catalyseur : le **biodiesel**.",
+    "en_us": "Plant oil and ethanol, saltpeter as catalyst: **biodiesel**."
+  },
+  "icon": {
+    "item": "immersiveengineering:radiator"
+  },
+  "x": 10,
+  "y": 15.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_refinery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_fermenteur",
+      "ind_ingenierie_lourde"
+    ]
+  }
+}

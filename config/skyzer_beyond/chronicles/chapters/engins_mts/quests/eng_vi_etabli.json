@@ -1,0 +1,41 @@
+{
+  "id": "eng_vi_etabli",
+  "title": {
+    "fr_fr": "L'établi véhicule",
+    "en_us": "Vehicle Bench"
+  },
+  "description": {
+    "fr_fr": "Il fabrique les châssis de tous les packs. La liste des matériaux s'affiche dans l'établi.",
+    "en_us": "It builds the chassis of every pack. Materials are listed in the bench."
+  },
+  "icon": {
+    "item": "mts:mts.vehiclebench"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.vehiclebench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_outils"
+    ]
+  }
+}

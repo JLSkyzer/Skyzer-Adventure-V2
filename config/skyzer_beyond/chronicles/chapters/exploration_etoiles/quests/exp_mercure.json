@@ -1,0 +1,40 @@
+{
+  "id": "exp_mercure",
+  "title": {
+    "fr_fr": "Mercure",
+    "en_us": "Mercury"
+  },
+  "description": {
+    "fr_fr": "Au plus près du soleil : les panneaux y donnent le maximum.",
+    "en_us": "Closest to the sun: solar panels peak here."
+  },
+  "icon": {
+    "item": "ad_astra:mercury_stone"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "ad_astra:mercury"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_fusee3"
+    ]
+  }
+}

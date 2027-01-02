@@ -1,0 +1,40 @@
+{
+  "id": "exp_dedale",
+  "title": {
+    "fr_fr": "Le labyrinthe",
+    "en_us": "Labyrinth"
+  },
+  "description": {
+    "fr_fr": "Un dédale d'illageois : note ta route avec des torches.",
+    "en_us": "An illager maze: mark your way with torches."
+  },
+  "icon": {
+    "item": "minecraft:torch"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "illagerinvasion:labyrinth"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epopee"
+    ]
+  }
+}

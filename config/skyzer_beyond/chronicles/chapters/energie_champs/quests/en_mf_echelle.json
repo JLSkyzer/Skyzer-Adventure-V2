@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_echelle",
+  "title": {
+    "fr_fr": "Agrandir",
+    "en_us": "Scale Modules"
+  },
+  "description": {
+    "fr_fr": "Chaque module agrandit le champ d'un bloc. Le coût en Fortron grimpe avec la taille, affiché en bas.",
+    "en_us": "Each module grows the field by one block. Fortron cost rises with size, shown below."
+  },
+  "icon": {
+    "item": "mffs:scale_module"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:scale_module",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_projecteur"
+    ]
+  }
+}

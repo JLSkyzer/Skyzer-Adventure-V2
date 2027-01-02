@@ -1,0 +1,41 @@
+{
+  "id": "en_vm_mineur",
+  "title": {
+    "fr_fr": "Mineur du vide",
+    "en_us": "Void Miner"
+  },
+  "description": {
+    "fr_fr": "Autour d'un mineur numérique Mekanism : il tire des ressources du néant tant qu'on l'alimente.",
+    "en_us": "Built around a Mekanism digital miner: it draws resources from the void while powered."
+  },
+  "icon": {
+    "item": "compactvoidminers:void_miner"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "compactvoidminers:void_miner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_vm_filtre"
+    ]
+  }
+}

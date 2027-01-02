@@ -1,0 +1,41 @@
+{
+  "id": "mag_enclume",
+  "title": {
+    "fr_fr": "L'enclume",
+    "en_us": "Anvil"
+  },
+  "description": {
+    "fr_fr": "Combine objets et livres. Avec Apotheosis, une toile d'araignée y retire tous les enchantements d'un objet.",
+    "en_us": "Combine items and books. With Apotheosis, a cobweb there strips every enchantment from an item."
+  },
+  "icon": {
+    "item": "minecraft:anvil"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:anvil",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_enchanter"
+    ]
+  }
+}

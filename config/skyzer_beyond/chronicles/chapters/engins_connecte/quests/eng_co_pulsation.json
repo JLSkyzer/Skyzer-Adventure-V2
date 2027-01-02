@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_pulsation",
+  "title": {
+    "fr_fr": "Le métronome",
+    "en_us": "Pulse Generator"
+  },
+  "description": {
+    "fr_fr": "Il émet des signaux selon une liste d'instructions : le chef d'orchestre d'une chaîne automatique.",
+    "en_us": "It emits signals from a timed list: the conductor of an automated line."
+  },
+  "icon": {
+    "item": "create_connected:sequenced_pulse_generator"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:sequenced_pulse_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_puce"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_shiraz",
+  "title": {
+    "fr_fr": "Palais de Shiraz",
+    "en_us": "Shiraz Palace"
+  },
+  "description": {
+    "fr_fr": "Un palais du désert, l'une des plus belles découvertes.",
+    "en_us": "A desert palace, one of the finest finds."
+  },
+  "icon": {
+    "item": "minecraft:gold_block"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:shiraz_palace"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_brulees"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "eng_mt_station",
+  "title": {
+    "fr_fr": "La gare complète",
+    "en_us": "Grand Station"
+  },
+  "description": {
+    "fr_fr": "Avec le **Joban Client** : borne de réduction, comme dans les vraies gares. Ta station vaut une capitale.",
+    "en_us": "With the **Joban Client**: a fare saver, as in real stations. A station worthy of a capital."
+  },
+  "icon": {
+    "item": "jsblock:fare_saver"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "jsblock:fare_saver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_billet",
+      "eng_mt_info"
+    ]
+  }
+}

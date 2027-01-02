@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_dague",
+  "title": {
+    "fr_fr": "Dague de croc",
+    "en_us": "Fang Dagger"
+  },
+  "description": {
+    "fr_fr": "Croc, fer et bâton : empoisonne, dégâts doublés dans le dos. Le croc sert aussi aux fléchettes.",
+    "en_us": "Fang, iron and stick: poisons, double damage from behind. Fangs also make darts."
+  },
+  "icon": {
+    "item": "mowziesmobs:naga_fang_dagger"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:naga_fang_dagger",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_naga"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_hautfourneau",
+  "title": {
+    "fr_fr": "Haut-fourneau",
+    "en_us": "Blast Furnace"
+  },
+  "description": {
+    "fr_fr": "Plaques de fer, haut-fourneau et redstone. En mode **alliage**, il fait de l'acier avec du fer et du charbon.",
+    "en_us": "Iron plates, a blast furnace and redstone. In **alloying** mode it makes steel from iron and coal."
+  },
+  "icon": {
+    "item": "ad_astra:etrionic_blast_furnace"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:etrionic_blast_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_plaquefer"
+    ]
+  }
+}

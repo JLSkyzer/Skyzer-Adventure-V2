@@ -1,0 +1,41 @@
+{
+  "id": "ind_vannes",
+  "title": {
+    "fr_fr": "Les vannes d'évaporation",
+    "en_us": "Evaporation Valves"
+  },
+  "description": {
+    "fr_fr": "Une pour faire entrer l'eau, une pour sortir la saumure.",
+    "en_us": "One to bring water in, one to draw brine out."
+  },
+  "icon": {
+    "item": "mekanism:thermal_evaporation_valve"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:thermal_evaporation_valve",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_bloc_evap"
+    ]
+  }
+}

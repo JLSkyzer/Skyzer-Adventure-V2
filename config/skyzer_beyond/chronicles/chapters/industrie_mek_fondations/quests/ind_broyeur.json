@@ -1,0 +1,41 @@
+{
+  "id": "ind_broyeur",
+  "title": {
+    "fr_fr": "Le broyeur",
+    "en_us": "Crusher"
+  },
+  "description": {
+    "fr_fr": "Il réduit lingots et végétaux en poudre. Avec des feuilles ou des plantes, il donne le **biocarburant**, précieux pour l'énergie et le plastique.",
+    "en_us": "It grinds ingots and plants to dust. Leaves and crops give **bio fuel**, precious for power and plastic."
+  },
+  "icon": {
+    "item": "mekanism:crusher"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:crusher",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carter"
+    ]
+  }
+}

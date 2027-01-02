@@ -1,0 +1,41 @@
+{
+  "id": "df_marche",
+  "title": {
+    "fr_fr": "Cinq kilomètres",
+    "en_us": "Five Kilometres"
+  },
+  "description": {
+    "fr_fr": "Marche cinq kilomètres.",
+    "en_us": "Walk five kilometres."
+  },
+  "icon": {
+    "item": "minecraft:leather_boots"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "value": 500000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_depart"
+    ]
+  }
+}

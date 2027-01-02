@@ -1,0 +1,33 @@
+{
+  "id": "co_details",
+  "title": {
+    "fr_fr": "L'âme d'un lieu",
+    "en_us": "A Place's Soul"
+  },
+  "description": {
+    "fr_fr": "Les murs sont montés. Reste le plus long : les bocaux, les drapeaux, la lumière, ce qui raconte qui habite ici.",
+    "en_us": "The walls are up. The longest part remains: jars, flags, light, whatever tells who lives here."
+  },
+  "icon": {
+    "item": "supplementaries:item_shelf"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

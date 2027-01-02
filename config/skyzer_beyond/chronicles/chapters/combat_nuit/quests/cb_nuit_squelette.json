@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_squelette",
+  "title": {
+    "fr_fr": "Les squelettes",
+    "en_us": "Skeletons"
+  },
+  "description": {
+    "fr_fr": "Avance derrière ton bouclier ou utilise le décor. Os pour la poudre d'os, flèches gratuites.",
+    "en_us": "Advance behind your shield or use cover. Bones for bone meal, free arrows."
+  },
+  "icon": {
+    "item": "minecraft:bone"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:skeleton",
+      "count": 15
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_debut"
+    ]
+  }
+}

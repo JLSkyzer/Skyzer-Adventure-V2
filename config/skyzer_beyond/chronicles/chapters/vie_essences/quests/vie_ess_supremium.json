@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_supremium",
+  "title": {
+    "fr_fr": "Le Supremium",
+    "en_us": "Supremium"
+  },
+  "description": {
+    "fr_fr": "Quatre imperium et le cristal. Rang 5 : diamant, émeraude, netherite.",
+    "en_us": "Four imperium and the crystal. Tier 5: diamond, emerald, netherite."
+  },
+  "icon": {
+    "item": "mysticalagriculture:supremium_essence"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:supremium_essence",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_imperium"
+    ]
+  }
+}

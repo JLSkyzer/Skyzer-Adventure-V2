@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_metal",
+  "title": {
+    "fr_fr": "Métal sombre brut",
+    "en_us": "Dark Fragments"
+  },
+  "description": {
+    "fr_fr": "Zombies à la porte, brutes et squelettes batteurs en laissent. Neuf fragments font un tas.",
+    "en_us": "Door zombies, brutes and thrashers drop them. Nine make a pile."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:pieceofdarkmetal"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:pieceofdarkmetal",
+      "count": 18
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_porte"
+    ]
+  }
+}

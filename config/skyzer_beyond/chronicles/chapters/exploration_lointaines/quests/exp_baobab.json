@@ -1,0 +1,45 @@
+{
+  "id": "exp_baobab",
+  "title": {
+    "fr_fr": "Les baobabs",
+    "en_us": "Baobab Savanna"
+  },
+  "description": {
+    "fr_fr": "Des troncs énormes : un seul arbre remplit ton sac.",
+    "en_us": "Huge trunks: one tree fills your bag."
+  },
+  "icon": {
+    "item": "biomeswevegone:baobab_log"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:baobab_savanna"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:baobab_log",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bwg"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_briseuse",
+  "title": {
+    "fr_fr": "Destructeur Terra",
+    "en_us": "Terra Shatterer"
+  },
+  "description": {
+    "fr_fr": "Terracier, brindille et tablette. Nourrie de mana, elle monte en rang et creuse des zones entières.",
+    "en_us": "Terrasteel, a twig and a tablet. Fed with mana, it ranks up and digs whole areas."
+  },
+  "icon": {
+    "item": "botania:terra_pick"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:terra_pick",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_terrasteel"
+    ]
+  }
+}

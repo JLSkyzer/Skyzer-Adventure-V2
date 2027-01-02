@@ -1,0 +1,40 @@
+{
+  "id": "exp_tourpygro",
+  "title": {
+    "fr_fr": "La tour pygro",
+    "en_us": "Pygro Tower"
+  },
+  "description": {
+    "fr_fr": "Leur place forte.",
+    "en_us": "Their stronghold."
+  },
+  "icon": {
+    "item": "ad_astra:polished_venus_stone"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ad_astra:pygro_tower"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_pygro"
+    ]
+  }
+}

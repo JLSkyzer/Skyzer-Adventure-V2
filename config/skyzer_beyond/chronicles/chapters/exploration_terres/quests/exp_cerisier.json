@@ -1,0 +1,45 @@
+{
+  "id": "exp_cerisier",
+  "title": {
+    "fr_fr": "Les cerisiers",
+    "en_us": "Cherry Grove"
+  },
+  "description": {
+    "fr_fr": "Sur les hauteurs, des arbres roses. Un bois de choix pour bâtir.",
+    "en_us": "Pink trees on high ground. A fine building wood."
+  },
+  "icon": {
+    "item": "minecraft:cherry_sapling"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:cherry_grove"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cherry_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_foret"
+    ]
+  }
+}

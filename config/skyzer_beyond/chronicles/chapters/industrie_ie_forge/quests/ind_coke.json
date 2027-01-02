@@ -1,0 +1,41 @@
+{
+  "id": "ind_coke",
+  "title": {
+    "fr_fr": "Le coke",
+    "en_us": "Coal Coke"
+  },
+  "description": {
+    "fr_fr": "Du charbon cuit sans air. Le combustible des hauts fourneaux.",
+    "en_us": "Coal baked without air. The fuel of blast furnaces."
+  },
+  "icon": {
+    "item": "immersiveengineering:coal_coke"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:coal_coke",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_four_coke"
+    ]
+  }
+}

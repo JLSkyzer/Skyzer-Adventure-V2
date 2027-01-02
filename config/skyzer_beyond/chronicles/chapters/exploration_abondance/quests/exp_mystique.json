@@ -1,0 +1,45 @@
+{
+  "id": "exp_mystique",
+  "title": {
+    "fr_fr": "Le bosquet mystique",
+    "en_us": "Mystic Grove"
+  },
+  "description": {
+    "fr_fr": "Des arbres au bois **magique**, bleuté. La Sève y affleure, disent les anciens.",
+    "en_us": "Trees of bluish **magic wood**. The Sap surfaces here, elders say."
+  },
+  "icon": {
+    "item": "biomesoplenty:magic_log"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:mystic_grove"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:magic_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_acajou"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_geiger",
+  "title": {
+    "fr_fr": "Le compteur Geiger",
+    "en_us": "Geiger Counter"
+  },
+  "description": {
+    "fr_fr": "Il crépite quand tu es exposé et affiche la dose. Maintiens Ctrl sur un objet pour voir s'il est radioactif.",
+    "en_us": "It clicks when you are exposed and shows the dose. Hold Ctrl over an item to see if it is radioactive."
+  },
+  "icon": {
+    "item": "nuclearscience:geigercounter"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:geigercounter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atome"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_carotte",
+  "title": {
+    "fr_fr": "La carotte dorée",
+    "en_us": "Golden Carrot"
+  },
+  "description": {
+    "fr_fr": "La **vision nocturne**, à emporter dans les mines et sous l'eau.",
+    "en_us": "**Night vision**, to take into mines and underwater."
+  },
+  "icon": {
+    "item": "minecraft:golden_carrot"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:golden_carrot",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brassage"
+    ]
+  }
+}

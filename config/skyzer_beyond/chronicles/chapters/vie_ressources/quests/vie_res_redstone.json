@@ -1,0 +1,46 @@
+{
+  "id": "vie_res_redstone",
+  "title": {
+    "fr_fr": "Redstone et or",
+    "en_us": "Redstone and Gold"
+  },
+  "description": {
+    "fr_fr": "La redstone demande du tertium, l'or de l'**imperium**. De quoi nourrir vos machines.",
+    "en_us": "Redstone needs tertium, gold needs **imperium**. Fodder for your machines."
+  },
+  "icon": {
+    "item": "mysticalagriculture:redstone_seeds"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:redstone_seeds",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:gold_seeds",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_fer"
+    ]
+  }
+}

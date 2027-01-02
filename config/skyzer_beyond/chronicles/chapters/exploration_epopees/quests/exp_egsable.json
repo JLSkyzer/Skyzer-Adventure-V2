@@ -1,0 +1,40 @@
+{
+  "id": "exp_egsable",
+  "title": {
+    "fr_fr": "Géant des sables",
+    "en_us": "Sand Giant"
+  },
+  "description": {
+    "fr_fr": "Le grand donjon ensablé.",
+    "en_us": "The great buried dungeon."
+  },
+  "icon": {
+    "item": "minecraft:red_sandstone"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:large_sand_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_esable"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_soleil",
+  "title": {
+    "fr_fr": "Le Visage solaire",
+    "en_us": "Sol Visage"
+  },
+  "description": {
+    "fr_fr": "Umvuthi, l'oiseau solaire de son bosquet, le laisse. Indestructible, il appelle des alliés masqués. Contre sept blocs d'or, il offre plutôt sa bénédiction.",
+    "en_us": "Umvuthi, the sunbird of its grove, drops it. Unbreakable, it calls masked allies. For seven gold blocks it offers a blessing instead."
+  },
+  "icon": {
+    "item": "mowziesmobs:sol_visage"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:sol_visage",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_masque"
+    ]
+  }
+}

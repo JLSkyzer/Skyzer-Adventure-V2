@@ -1,0 +1,40 @@
+{
+  "id": "exp_vdesert",
+  "title": {
+    "fr_fr": "Village du désert",
+    "en_us": "Desert Village"
+  },
+  "description": {
+    "fr_fr": "Maisons de grès au milieu du sable. Bois rare, mais les coffres aident.",
+    "en_us": "Sandstone houses amid the sand. Little wood, but chests help."
+  },
+  "icon": {
+    "item": "minecraft:cut_sandstone"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:village_desert"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_halte"
+    ]
+  }
+}

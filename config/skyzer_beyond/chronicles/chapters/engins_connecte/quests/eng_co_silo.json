@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_silo",
+  "title": {
+    "fr_fr": "Le silo",
+    "en_us": "Item Silo"
+  },
+  "description": {
+    "fr_fr": "La réserve de Create, mais **verticale**.",
+    "en_us": "Create's item vault, but **vertical**."
+  },
+  "icon": {
+    "item": "create_connected:item_silo"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:item_silo",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_atelier"
+    ]
+  }
+}

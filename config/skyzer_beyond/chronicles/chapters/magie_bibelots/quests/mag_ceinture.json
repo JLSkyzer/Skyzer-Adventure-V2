@@ -1,0 +1,41 @@
+{
+  "id": "mag_ceinture",
+  "title": {
+    "fr_fr": "Ceinture du voyageur",
+    "en_us": "Sojourner's Sash"
+  },
+  "description": {
+    "fr_fr": "Runes de l'air et de la terre, cuir et manacier : tu marches plus vite et montes les blocs sans sauter.",
+    "en_us": "Runes of air and earth, leather and manasteel: you walk faster and step up blocks without jumping."
+  },
+  "icon": {
+    "item": "botania:travel_belt"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:travel_belt",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sceptre_ciel"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cb_ill_tour",
+  "title": {
+    "fr_fr": "La tour d'illusion",
+    "en_us": "Illusioner Tower"
+  },
+  "description": {
+    "fr_fr": "La tour des illusionnistes, qui se dédoublent et aveuglent.",
+    "en_us": "Tower of illusioners, who clone themselves and blind you."
+  },
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "illagerinvasion:illusioner_tower"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_debut"
+    ]
+  }
+}

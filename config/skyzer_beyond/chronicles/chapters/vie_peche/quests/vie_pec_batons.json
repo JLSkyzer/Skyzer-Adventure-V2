@@ -1,0 +1,46 @@
+{
+  "id": "vie_pec_batons",
+  "title": {
+    "fr_fr": "Bâtonnets de poisson",
+    "en_us": "Fish Sticks"
+  },
+  "description": {
+    "fr_fr": "Poisson au moulin, puis au moule avec de la farine. Demande les ustensiles du chapitre **La cuisine**.",
+    "en_us": "Fish through the grinder, then into the bakeware with flour. Needs the **Kitchen** tools."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:groundfishitem"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:groundfishitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:fishsticksitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_prise"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "vie_mem_debut",
+  "title": {
+    "fr_fr": "La mémoire perdue",
+    "en_us": "Lost Memory"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer ont disparu en une nuit. Leurs **Ruines** et leurs pages racontent la Rupture. Le Tableau des rumeurs, à la taverne, indique où chercher.",
+    "en_us": "The Skyzer vanished overnight. Their **ruins** and pages tell of the Rupture. The tavern rumour board says where to look."
+  },
+  "icon": {
+    "item": "skyzer_beyond:skyzer_stone"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

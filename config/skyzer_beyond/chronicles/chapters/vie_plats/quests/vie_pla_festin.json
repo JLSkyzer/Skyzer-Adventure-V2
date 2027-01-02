@@ -1,0 +1,53 @@
+{
+  "id": "vie_pla_festin",
+  "title": {
+    "fr_fr": "Le grand festin",
+    "en_us": "The Grand Feast"
+  },
+  "description": {
+    "fr_fr": "**Lasagnes**, **tourte** au bœuf et **pizza suprême**, huit de chaque. Pâtes, fromage, tomate, ail, poivron, pepperoni : toute la maison y travaille. Un festin digne d'un Comptoir.",
+    "en_us": "**Lasagna**, **cottage pie** and **supreme pizza**, eight each. Pasta, cheese, tomato, garlic, pepper, pepperoni: the whole household helps. A feast fit for a Counter."
+  },
+  "icon": {
+    "item": "pamhc2foodextended:lasagnaitem"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:lasagnaitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:cottagepieitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:supremepizzaitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_deluxe",
+      "vie_pla_diner",
+      "vie_pla_gateaux"
+    ]
+  }
+}

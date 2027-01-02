@@ -1,0 +1,41 @@
+{
+  "id": "mag_infuse",
+  "title": {
+    "fr_fr": "L'infusion",
+    "en_us": "Infusion Enchanting"
+  },
+  "description": {
+    "fr_fr": "La table sait aussi **fabriquer** : pose une bibliothèque de l'Enfer dans l'emplacement, avec 22,5 d'Eterna et 30 de Quanta, et prends la troisième case.",
+    "en_us": "The table can also **craft**: place a hellshelf in the slot with 22.5 Eterna and 30 Quanta, then take the third option."
+  },
+  "icon": {
+    "item": "apotheosis:infused_hellshelf"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:infused_hellshelf",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_nether"
+    ]
+  }
+}

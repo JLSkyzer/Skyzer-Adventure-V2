@@ -1,0 +1,41 @@
+{
+  "id": "ind_cisaille",
+  "title": {
+    "fr_fr": "La pince coupante",
+    "en_us": "Wire Cutters"
+  },
+  "description": {
+    "fr_fr": "Elle tire des fils à partir de tôles : la base de l'électricité.",
+    "en_us": "It draws wire from plates: the start of electricity."
+  },
+  "icon": {
+    "item": "immersiveengineering:wirecutter"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:wirecutter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_marteau"
+    ]
+  }
+}

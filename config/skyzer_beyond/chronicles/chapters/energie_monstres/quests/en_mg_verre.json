@@ -1,0 +1,46 @@
+{
+  "id": "en_mg_verre",
+  "title": {
+    "fr_fr": "Garder l'enclos",
+    "en_us": "Keeping Them In"
+  },
+  "description": {
+    "fr_fr": "Le verre teinté bloque la lumière et résiste au wither ; l'inhibiteur empêche les téléportations à 8 blocs.",
+    "en_us": "Tinted glass blocks light and resists the wither; the inhibitor stops teleporting within 8 blocks."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:tinted_glass"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:tinted_glass",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:ender_inhibitor_on",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_ecouvillon"
+    ]
+  }
+}

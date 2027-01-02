@@ -1,0 +1,40 @@
+{
+  "id": "exp_monastere",
+  "title": {
+    "fr_fr": "Le monastère",
+    "en_us": "Monastery"
+  },
+  "description": {
+    "fr_fr": "Des moines disparus ont laissé leurs salles.",
+    "en_us": "Vanished monks left their halls."
+  },
+  "icon": {
+    "item": "minecraft:bookshelf"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:monastery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ancientemple"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_moteur_complexe",
+  "title": {
+    "fr_fr": "Le groupe moteur",
+    "en_us": "Motor Complex"
+  },
+  "description": {
+    "fr_fr": "De l'autre côté de la carrière, port vert contre port vert : il règle la vitesse et accepte les améliorations de vitesse.",
+    "en_us": "On the other side of the quarry, green port to green port: it sets the speed and takes speed upgrades."
+  },
+  "icon": {
+    "item": "electrodynamics:motorcomplex"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:motorcomplex",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere"
+    ]
+  }
+}

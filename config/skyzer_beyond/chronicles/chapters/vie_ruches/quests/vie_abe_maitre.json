@@ -1,0 +1,43 @@
+{
+  "id": "vie_abe_maitre",
+  "title": {
+    "fr_fr": "Le grand rucher",
+    "en_us": "The Great Apiary"
+  },
+  "description": {
+    "fr_fr": "Livrez seize blocs de rayons : plusieurs ruches qui tournent ensemble, au milieu de vos champs.",
+    "en_us": "Deliver sixteen honeycomb blocks: several hives working together among your fields."
+  },
+  "icon": {
+    "item": "minecraft:honeycomb_block"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:honeycomb_block",
+      "count": 16,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_bloc",
+      "vie_abe_tarte"
+    ]
+  }
+}

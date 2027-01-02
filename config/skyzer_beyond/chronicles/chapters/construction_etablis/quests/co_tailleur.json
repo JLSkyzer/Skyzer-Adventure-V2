@@ -1,0 +1,41 @@
+{
+  "id": "co_tailleur",
+  "title": {
+    "fr_fr": "L'établi du charpentier",
+    "en_us": "Carpenter's Workbench"
+  },
+  "description": {
+    "fr_fr": "Planches, bûches, portes, trappes, échelles, tonneaux, bibliothèques : tout le bois passe par lui.",
+    "en_us": "Planks, logs, doors, trapdoors, ladders, barrels, bookshelves: all wood goes through it."
+  },
+  "icon": {
+    "item": "chipped:carpenters_table"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:carpenters_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chantier"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_magma",
+  "title": {
+    "fr_fr": "La crème de magma",
+    "en_us": "Magma Cream"
+  },
+  "description": {
+    "fr_fr": "Poudre de blaze et boule de slime : la **résistance au feu**, ta meilleure amie au Nether.",
+    "en_us": "Blaze powder and a slimeball: **fire resistance**, your best friend in the Nether."
+  },
+  "icon": {
+    "item": "minecraft:magma_cream"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:magma_cream",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brassage"
+    ]
+  }
+}

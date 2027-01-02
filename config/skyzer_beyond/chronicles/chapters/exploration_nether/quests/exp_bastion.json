@@ -1,0 +1,40 @@
+{
+  "id": "exp_bastion",
+  "title": {
+    "fr_fr": "Le bastion",
+    "en_us": "Bastion Remnant"
+  },
+  "description": {
+    "fr_fr": "Le fief des piglins : porte une pièce d'or, ou cours.",
+    "en_us": "Piglin turf: wear a gold piece, or run."
+  },
+  "icon": {
+    "item": "minecraft:gilded_blackstone"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:bastion_remnant"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_forteresse"
+    ]
+  }
+}

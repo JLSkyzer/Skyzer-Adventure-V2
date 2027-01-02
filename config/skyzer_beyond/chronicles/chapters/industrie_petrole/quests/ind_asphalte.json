@@ -1,0 +1,41 @@
+{
+  "id": "ind_asphalte",
+  "title": {
+    "fr_fr": "L'asphalte",
+    "en_us": "Asphalt"
+  },
+  "description": {
+    "fr_fr": "Bitume, gravier, sable et eau : une route où tu marches 20 % plus vite.",
+    "en_us": "Bitumen, gravel, sand and water: a road you walk 20% faster on."
+  },
+  "icon": {
+    "item": "immersivepetroleum:asphalt"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:asphalt",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_bitume"
+    ]
+  }
+}

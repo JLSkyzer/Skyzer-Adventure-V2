@@ -1,0 +1,40 @@
+{
+  "id": "exp_mineur",
+  "title": {
+    "fr_fr": "Maison du mineur",
+    "en_us": "Miner's House"
+  },
+  "description": {
+    "fr_fr": "Dans les badlands, près des filons d'or.",
+    "en_us": "In badlands, near gold seams."
+  },
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:miners_house"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_labyrinthe"
+    ]
+  }
+}

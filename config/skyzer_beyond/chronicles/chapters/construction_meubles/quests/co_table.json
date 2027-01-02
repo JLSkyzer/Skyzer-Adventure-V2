@@ -1,0 +1,41 @@
+{
+  "id": "co_table",
+  "title": {
+    "fr_fr": "La grande table",
+    "en_us": "Long Table"
+  },
+  "description": {
+    "fr_fr": "Les tables voisines se raccordent en une seule.",
+    "en_us": "Neighbouring tables join into one."
+  },
+  "icon": {
+    "item": "mcwfurnitures:oak_table"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfurnitures:oak_table",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chaise"
+    ]
+  }
+}

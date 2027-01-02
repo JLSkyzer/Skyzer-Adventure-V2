@@ -1,0 +1,39 @@
+{
+  "id": "ind_logistique",
+  "title": {
+    "fr_fr": "La logistique",
+    "en_us": "Logistics"
+  },
+  "description": {
+    "fr_fr": "Une usine qui tourne seule : transporter, trier, stocker, accélérer.",
+    "en_us": "A factory that runs itself: move, sort, store, speed up."
+  },
+  "icon": {
+    "item": "mekanism:basic_logistical_transporter"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carter"
+    ]
+  }
+}

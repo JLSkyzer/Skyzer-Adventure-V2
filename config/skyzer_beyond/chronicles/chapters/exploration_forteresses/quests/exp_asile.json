@@ -1,0 +1,40 @@
+{
+  "id": "exp_asile",
+  "title": {
+    "fr_fr": "Asile des pestiférés",
+    "en_us": "Plague Asylum"
+  },
+  "description": {
+    "fr_fr": "L'endroit le plus sinistre des bois. Emporte du lait.",
+    "en_us": "The grimmest place in the woods. Bring milk."
+  },
+  "icon": {
+    "item": "minecraft:milk_bucket"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:plague_asylum"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_keepkayra"
+    ]
+  }
+}

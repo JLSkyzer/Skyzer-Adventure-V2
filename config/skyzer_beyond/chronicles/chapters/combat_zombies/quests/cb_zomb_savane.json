@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_savane",
+  "title": {
+    "fr_fr": "Zombies des savanes",
+    "en_us": "Savanna Zombies"
+  },
+  "description": {
+    "fr_fr": "Sous les acacias.",
+    "en_us": "Under the acacias."
+  },
+  "icon": {
+    "item": "minecraft:acacia_log"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "zombie_variants:savanna_zombie",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_desert"
+    ]
+  }
+}

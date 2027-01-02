@@ -1,0 +1,41 @@
+{
+  "id": "co_truelle",
+  "title": {
+    "fr_fr": "La truelle",
+    "en_us": "Trowel"
+  },
+  "description": {
+    "fr_fr": "Elle pose au hasard un bloc de ta barre d'action : des murs patinés sans effort.",
+    "en_us": "It places a random block from your hotbar: weathered walls made easy."
+  },
+  "icon": {
+    "item": "quark:trowel"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "quark:trowel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_baguette"
+    ]
+  }
+}

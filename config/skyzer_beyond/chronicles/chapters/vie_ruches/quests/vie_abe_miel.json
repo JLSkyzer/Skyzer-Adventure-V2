@@ -1,0 +1,41 @@
+{
+  "id": "vie_abe_miel",
+  "title": {
+    "fr_fr": "Le miel",
+    "en_us": "Honey"
+  },
+  "description": {
+    "fr_fr": "Une fiole vide sur une ruche pleine. Le miel soigne le poison, se change en sucre et entre dans les plats.",
+    "en_us": "An empty bottle on a full hive. Honey cures poison, turns into sugar and goes into dishes."
+  },
+  "icon": {
+    "item": "minecraft:honey_bottle"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:honey_bottle",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_ruche"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_terre",
+  "title": {
+    "fr_fr": "La terre enrichie",
+    "en_us": "Essence Farmland"
+  },
+  "description": {
+    "fr_fr": "Une essence sur une terre labourée (en main ou à l'établi). Les cultures mystiques y donnent parfois une **seconde graine**.",
+    "en_us": "Use an essence on farmland, by hand or by crafting. Mystical crops there sometimes drop a **second seed**."
+  },
+  "icon": {
+    "item": "mysticalagriculture:inferium_farmland"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:inferium_farmland",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_graine"
+    ]
+  }
+}

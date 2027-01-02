@@ -1,0 +1,41 @@
+{
+  "id": "exp_cable",
+  "title": {
+    "fr_fr": "La redstone",
+    "en_us": "Redstone"
+  },
+  "description": {
+    "fr_fr": "Machines et condensateurs en mangent : fais tes réserves avant la suite.",
+    "en_us": "Machines and capacitors eat it: stock up before going on."
+  },
+  "icon": {
+    "item": "minecraft:redstone"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:redstone",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_compresseur"
+    ]
+  }
+}

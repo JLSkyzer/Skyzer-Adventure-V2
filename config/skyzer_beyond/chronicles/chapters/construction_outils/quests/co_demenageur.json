@@ -1,0 +1,41 @@
+{
+  "id": "co_demenageur",
+  "title": {
+    "fr_fr": "Le déménageur",
+    "en_us": "Cut-Paste Gadget"
+  },
+  "description": {
+    "fr_fr": "Il découpe une structure et la reconstruit ailleurs.",
+    "en_us": "It cuts a structure and rebuilds it elsewhere."
+  },
+  "icon": {
+    "item": "buildinggadgets2:gadget_cut_paste"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "buildinggadgets2:gadget_cut_paste",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_baguette"
+    ]
+  }
+}

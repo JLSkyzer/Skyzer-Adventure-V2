@@ -1,0 +1,41 @@
+{
+  "id": "co_pentes",
+  "title": {
+    "fr_fr": "Les pentes",
+    "en_us": "Slopes"
+  },
+  "description": {
+    "fr_fr": "Vingt-quatre pentes habillées : des toits dans n'importe quelle matière.",
+    "en_us": "Twenty-four dressed slopes: roofs in any material."
+  },
+  "icon": {
+    "item": "framedblocks:framed_slope"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "framedblocks:framed_slope",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_scie_cadre"
+    ]
+  }
+}

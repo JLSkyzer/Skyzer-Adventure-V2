@@ -1,0 +1,55 @@
+{
+  "id": "eng_ca_atelier",
+  "title": {
+    "fr_fr": "La forge des canons",
+    "en_us": "Cannon Foundry"
+  },
+  "description": {
+    "fr_fr": "**Big Cannons** : des canons qu'on fond, qu'on fore et qu'on charge bloc par bloc. Il te faut la presse, la scie, le mixeur, le bassin et le brûleur à Blaze.",
+    "en_us": "**Big Cannons**: cannons you cast, bore and load block by block. You need the press, saw, mixer, basin and blaze burner."
+  },
+  "icon": {
+    "item": "create:mechanical_press"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_press",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_saw",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_mixer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:basin",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:blaze_burner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

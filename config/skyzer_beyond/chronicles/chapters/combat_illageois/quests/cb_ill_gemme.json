@@ -1,0 +1,42 @@
+{
+  "id": "cb_ill_gemme",
+  "title": {
+    "fr_fr": "Gemme sacrée",
+    "en_us": "Hallowed Gem"
+  },
+  "description": {
+    "fr_fr": "Quatre éclats d'améthyste, un diamant et les deux poussières.",
+    "en_us": "Four amethyst shards, a diamond and both dusts."
+  },
+  "icon": {
+    "item": "illagerinvasion:hallowed_gem"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "illagerinvasion:hallowed_gem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_illusion",
+      "cb_ill_sorcier"
+    ]
+  }
+}

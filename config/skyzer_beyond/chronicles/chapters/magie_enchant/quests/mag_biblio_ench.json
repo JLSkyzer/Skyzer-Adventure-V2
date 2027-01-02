@@ -1,0 +1,41 @@
+{
+  "id": "mag_biblio_ench",
+  "title": {
+    "fr_fr": "La grande bibliothèque",
+    "en_us": "Enchantment Library"
+  },
+  "description": {
+    "fr_fr": "Coffres de l'Ender, bibliothèques infusées et table. Elle absorbe tes livres en points et te rend le niveau voulu.",
+    "en_us": "Ender chests, infused shelves and a table. It absorbs books as points and gives back the level you want."
+  },
+  "icon": {
+    "item": "apotheosis:library"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:library",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_infuse"
+    ]
+  }
+}

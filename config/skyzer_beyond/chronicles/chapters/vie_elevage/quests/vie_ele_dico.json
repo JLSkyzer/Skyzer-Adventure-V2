@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_dico",
+  "title": {
+    "fr_fr": "Le dictionnaire",
+    "en_us": "Animal Dictionary"
+  },
+  "description": {
+    "fr_fr": "Un livre, une teinture verte et une trouvaille animale. Il décrit la faune d'**Alex's Mobs** : où la trouver, ce qu'elle mange, ce qu'elle donne.",
+    "en_us": "A book, green dye and an animal find. It describes **Alex's Mobs** fauna: where to find it, what it eats, what it gives."
+  },
+  "icon": {
+    "item": "alexsmobs:animal_dictionary"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:animal_dictionary",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_cheval"
+    ]
+  }
+}

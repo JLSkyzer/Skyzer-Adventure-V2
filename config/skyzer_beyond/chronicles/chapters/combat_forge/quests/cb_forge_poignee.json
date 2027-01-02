@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_poignee",
+  "title": {
+    "fr_fr": "Les poignées",
+    "en_us": "Handles"
+  },
+  "description": {
+    "fr_fr": "Deux bâtons et du cuir. Beaucoup d'armes en demandent, et le cuir se teint.",
+    "en_us": "Two sticks and leather. Many weapons need them, and the leather can be dyed."
+  },
+  "icon": {
+    "item": "megasarms:handle"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:handle",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_etabli"
+    ]
+  }
+}

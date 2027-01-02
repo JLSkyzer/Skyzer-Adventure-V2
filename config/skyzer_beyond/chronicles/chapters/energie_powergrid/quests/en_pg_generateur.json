@@ -1,0 +1,57 @@
+{
+  "id": "en_pg_generateur",
+  "title": {
+    "fr_fr": "Le générateur",
+    "en_us": "Generator"
+  },
+  "description": {
+    "fr_fr": "Rotor, collecteur et embrayage au centre, bobines sur des arbres autour : la rotation de Create devient courant. Il faut un courant d'excitation pour démarrer.",
+    "en_us": "Rotor, commutator and clutch in the middle, coils on shafts around: Create rotation becomes power. It needs excitation current to start."
+  },
+  "icon": {
+    "item": "powergrid:generator_clutch"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:generator_clutch",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "powergrid:generator_housing",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "powergrid:generator_induction_rotor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "powergrid:generator_commutator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_bobine",
+      "en_pg_assemblage"
+    ]
+  }
+}

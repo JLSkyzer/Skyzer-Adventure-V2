@@ -1,0 +1,41 @@
+{
+  "id": "co_evier_bois",
+  "title": {
+    "fr_fr": "L'évier de campagne",
+    "en_us": "Country Sink"
+  },
+  "description": {
+    "fr_fr": "Termine le plan de travail.",
+    "en_us": "Finish the counter."
+  },
+  "icon": {
+    "item": "mcwfurnitures:oak_kitchen_sink"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfurnitures:oak_kitchen_sink",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cuisine_bois"
+    ]
+  }
+}

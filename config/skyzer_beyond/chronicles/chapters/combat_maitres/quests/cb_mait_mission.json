@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_mission",
+  "title": {
+    "fr_fr": "Le missionnaire",
+    "en_us": "Missioner"
+  },
+  "description": {
+    "fr_fr": "150 points de vie, après une dizaine de jours. Il laisse des amulettes de force, de vitesse ou d'invisibilité.",
+    "en_us": "150 health, after about ten days. Drops charms of power, speed or stealth."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:charmof_power"
+  },
+  "x": 6,
+  "y": 22.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:missioner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_voleur"
+    ]
+  }
+}

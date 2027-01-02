@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_vendre",
+  "title": {
+    "fr_fr": "Vendre au Comptoir",
+    "en_us": "Sell at the Counter"
+  },
+  "description": {
+    "fr_fr": "Avec /shop ou au Comptoir, vendez vos surplus de récoltes. Plus un article se vend, plus son **cours de rachat baisse**, puis il remonte : variez.",
+    "en_us": "With /shop or at the Counter, sell spare crops. The more an item sells, the more its **buyback price drops**, then recovers: diversify."
+  },
+  "icon": {
+    "item": "skyzer_beyond:coin_10"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "shop_sold",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_debut"
+    ]
+  }
+}

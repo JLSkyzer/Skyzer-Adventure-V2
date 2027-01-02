@@ -1,0 +1,40 @@
+{
+  "id": "exp_druides",
+  "title": {
+    "fr_fr": "Cercle druidique",
+    "en_us": "Druid Circle"
+  },
+  "description": {
+    "fr_fr": "Pierres levées dans les prairies et les vergers.",
+    "en_us": "Standing stones in meadows and orchards."
+  },
+  "icon": {
+    "item": "minecraft:mossy_cobblestone"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:druid_circle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ruinebat"
+    ]
+  }
+}

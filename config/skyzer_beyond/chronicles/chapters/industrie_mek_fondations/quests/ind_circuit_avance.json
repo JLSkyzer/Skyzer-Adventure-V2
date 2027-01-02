@@ -1,0 +1,42 @@
+{
+  "id": "ind_circuit_avance",
+  "title": {
+    "fr_fr": "Le circuit avancé",
+    "en_us": "Advanced Circuit"
+  },
+  "description": {
+    "fr_fr": "Un circuit basique et deux alliages infusés.",
+    "en_us": "A basic circuit and two infused alloys."
+  },
+  "icon": {
+    "item": "mekanism:advanced_control_circuit"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:advanced_control_circuit",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_circuit",
+      "ind_alliage"
+    ]
+  }
+}

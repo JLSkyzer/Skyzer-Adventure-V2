@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_croco",
+  "title": {
+    "fr_fr": "Le crocodile",
+    "en_us": "Crocodile"
+  },
+  "description": {
+    "fr_fr": "Rivières et marais. Bloque son bond pour l'étourdir.",
+    "en_us": "Rivers and swamps. Block its lunge to stun it."
+  },
+  "icon": {
+    "item": "alexsmobs:crocodile_scute"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:crocodile_scute",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

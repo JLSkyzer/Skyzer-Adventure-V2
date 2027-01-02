@@ -1,0 +1,41 @@
+{
+  "id": "en_bidon",
+  "title": {
+    "fr_fr": "La cartouche",
+    "en_us": "Reinforced Canister"
+  },
+  "description": {
+    "fr_fr": "Le seau de fer ne tient pas les acides. Cette cartouche (verre d'aluminium et inox) oui.",
+    "en_us": "An iron bucket cannot hold acids. This canister (aluminium glass and stainless) can."
+  },
+  "icon": {
+    "item": "electrodynamics:canisterreinforced"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:canisterreinforced",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_labo"
+    ]
+  }
+}

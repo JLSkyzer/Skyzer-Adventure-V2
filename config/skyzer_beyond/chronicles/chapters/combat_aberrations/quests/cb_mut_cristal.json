@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_cristal",
+  "title": {
+    "fr_fr": "Cristal ancien",
+    "en_us": "Ancient Crystal"
+  },
+  "description": {
+    "fr_fr": "Quatre fragments, quatre améthystes, poudre de Blaze.",
+    "en_us": "Four fragments, four amethysts, blaze powder."
+  },
+  "icon": {
+    "item": "monsterplus:ancient_crystal"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterplus:ancient_crystal",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_eclat"
+    ]
+  }
+}

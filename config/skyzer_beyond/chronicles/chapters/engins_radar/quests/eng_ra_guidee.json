@@ -1,0 +1,41 @@
+{
+  "id": "eng_ra_guidee",
+  "title": {
+    "fr_fr": "La fusée guidée",
+    "en_us": "Guided Fuze"
+  },
+  "description": {
+    "fr_fr": "Un récepteur radar dans l'obus, pour les tirs qui ne ratent pas.",
+    "en_us": "A radar receiver in the shell, for shots that find their mark."
+  },
+  "icon": {
+    "item": "create_radar:guided_fuze"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_radar:guided_fuze",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_radar"
+    ]
+  }
+}

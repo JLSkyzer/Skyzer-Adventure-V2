@@ -1,0 +1,41 @@
+{
+  "id": "co_bocal_deco",
+  "title": {
+    "fr_fr": "Les bocaux",
+    "en_us": "Jars"
+  },
+  "description": {
+    "fr_fr": "Un bocal garde bouteilles, seaux, biscuits, et même de petites créatures.",
+    "en_us": "A jar holds bottles, buckets, cookies and even tiny creatures."
+  },
+  "icon": {
+    "item": "supplementaries:jar"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "supplementaries:jar",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "en_lithium",
+  "title": {
+    "fr_fr": "Le stockage lithium",
+    "en_us": "Lithium Storage"
+  },
+  "description": {
+    "fr_fr": "Des batteries au lithium (chimie avancée) dans un coffret d'inox et de fils d'or. La réserve d'une base sérieuse.",
+    "en_us": "Lithium batteries (advanced chemistry) in a stainless casing with gold wire. The reserve of a serious base."
+  },
+  "icon": {
+    "item": "electrodynamics:lithiumbatterybox"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:lithiumbatterybox",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_chargeur",
+      "en_solaire"
+    ]
+  }
+}

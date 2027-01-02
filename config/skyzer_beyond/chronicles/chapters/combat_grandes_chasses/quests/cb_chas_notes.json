@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_notes",
+  "title": {
+    "fr_fr": "Carnet de chasse",
+    "en_us": "Hunter's Notes"
+  },
+  "description": {
+    "fr_fr": "Livre, épée, masse et lance de bois : le carnet décrit habitats, points faibles et missions.",
+    "en_us": "Book, sword, mace and spear: the notes list habitats, weak spots and assignments."
+  },
+  "icon": {
+    "item": "monsterexpansion:guidebook"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:guidebook",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_fonderie"
+    ]
+  }
+}

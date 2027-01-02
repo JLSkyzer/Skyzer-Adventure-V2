@@ -1,0 +1,46 @@
+{
+  "id": "co_inter",
+  "title": {
+    "fr_fr": "Le plafonnier",
+    "en_us": "Ceiling Light"
+  },
+  "description": {
+    "fr_fr": "Relie interrupteur et plafonniers au réseau avec la clé : la lumière d'un geste.",
+    "en_us": "Wire a switch and ceiling lights with the wrench: light at a flick."
+  },
+  "icon": {
+    "item": "refurbished_furniture:light_lightswitch"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:light_lightswitch",
+      "count": 1
+    },
+    {
+      "type": "place",
+      "block": "refurbished_furniture:light_ceiling_light",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_generateur"
+    ]
+  }
+}

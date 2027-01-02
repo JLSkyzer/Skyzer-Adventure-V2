@@ -1,0 +1,39 @@
+{
+  "id": "vie_com_courrier",
+  "title": {
+    "fr_fr": "Le Relais postal",
+    "en_us": "Post Relay"
+  },
+  "description": {
+    "fr_fr": "/mail ou le bloc Relais : messages, objets en trop et demandes livrées vous y attendent. Vous pouvez aussi **demander un objet** qu'un autre joueur vous fournira. Cochez après l'avoir ouvert.",
+    "en_us": "/mail or the Relay block: messages, overflow items and deliveries wait there. You can also **request an item** for others to supply. Tick once opened."
+  },
+  "icon": {
+    "item": "minecraft:paper"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_debut"
+    ]
+  }
+}

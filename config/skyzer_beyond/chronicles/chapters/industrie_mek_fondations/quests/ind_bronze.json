@@ -1,0 +1,41 @@
+{
+  "id": "ind_bronze",
+  "title": {
+    "fr_fr": "Le bronze",
+    "en_us": "Bronze"
+  },
+  "description": {
+    "fr_fr": "Du cuivre infusé d'étain. L'étain se fond comme l'osmium ; le bronze sert à des modules et à de l'équipement.",
+    "en_us": "Copper infused with tin. Tin smelts like osmium; bronze feeds modules and gear."
+  },
+  "icon": {
+    "item": "mekanism:ingot_bronze"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ingot_bronze",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_alliage"
+    ]
+  }
+}

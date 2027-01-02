@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_ignathos",
+  "title": {
+    "fr_fr": "L'Ignathos",
+    "en_us": "Ignathos"
+  },
+  "description": {
+    "fr_fr": "Forêts et collines venteuses : sa tanière est une structure. Feu et serres.",
+    "en_us": "Forests and windswept hills: its nest is a structure. Fire and talons."
+  },
+  "icon": {
+    "item": "monsterexpansion:ignathos_beak"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterexpansion:ignathos",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_fonderie"
+    ]
+  }
+}

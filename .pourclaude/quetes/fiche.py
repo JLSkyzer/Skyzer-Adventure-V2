@@ -16,7 +16,7 @@ def chapter(id, order, icon, title, text, quests, grid, prefix, group='technolog
     return {'id': id, 'order': order, 'icon': icon, 'group': group, 'title': title, 'text': text, 'quests': quests}
 
 
-def quest(id, after, tier, goals, title, text, icon=None, gifts=(), any=False):
+def quest(id, after, tier, goals, title, text, icon=None, gifts=(), any=False, sets_act=0):
     """tier : p petite, n notable, g palier, f fin de chaîne, r répétable (24 h).
     icon est obligatoire quand le premier objectif ne porte pas sur un objet."""
     if isinstance(goals, str):
@@ -28,4 +28,5 @@ def quest(id, after, tier, goals, title, text, icon=None, gifts=(), any=False):
             raise SystemExit(f'{id} : icon obligatoire')
         icon = goals[0][1]
     return {'id': id, 'after': after.split() if isinstance(after, str) else after, 'tier': tier, 'goals': goals,
-            'title': title, 'text': text, 'icon': icon, 'gifts': list(gifts), 'any': any}
+            'title': title, 'text': text, 'icon': icon, 'gifts': list(gifts), 'any': any,
+            'sets_act': sets_act}

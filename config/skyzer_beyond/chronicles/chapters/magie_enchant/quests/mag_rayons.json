@@ -1,0 +1,41 @@
+{
+  "id": "mag_rayons",
+  "title": {
+    "fr_fr": "Quinze bibliothèques",
+    "en_us": "Fifteen Bookshelves"
+  },
+  "description": {
+    "fr_fr": "Quinze bibliothèques autour de la table, à un bloc de distance, ouvrent le niveau 30.",
+    "en_us": "Fifteen bookshelves around the table, one block away, open level 30."
+  },
+  "icon": {
+    "item": "minecraft:bookshelf"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:bookshelf",
+      "count": 15
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_table"
+    ]
+  }
+}

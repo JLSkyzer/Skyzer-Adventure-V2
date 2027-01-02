@@ -1,0 +1,35 @@
+{
+  "id": "en_mf_acier",
+  "title": {
+    "fr_fr": "L'acier de champ",
+    "en_us": "Field Steel"
+  },
+  "description": {
+    "fr_fr": "Un lingot de fer et quatre charbons donnent un composé d'acier, à cuire. Les champs de force commencent là.",
+    "en_us": "An iron ingot and four coal make steel compound, then smelt it. Force fields start here."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_steel"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

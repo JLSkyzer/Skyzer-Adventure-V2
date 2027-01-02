@@ -1,0 +1,40 @@
+{
+  "id": "exp_pygro",
+  "title": {
+    "fr_fr": "Village pygro",
+    "en_us": "Pygro Village"
+  },
+  "description": {
+    "fr_fr": "Des piglins de l'espace. Méfie-toi.",
+    "en_us": "Space piglins. Be wary."
+  },
+  "icon": {
+    "item": "ad_astra:venus_cobblestone"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ad_astra:pygro_village"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_venus"
+    ]
+  }
+}

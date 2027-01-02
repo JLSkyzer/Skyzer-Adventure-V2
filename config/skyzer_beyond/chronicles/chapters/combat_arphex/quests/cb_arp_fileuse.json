@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_fileuse",
+  "title": {
+    "fr_fr": "Lance-soie",
+    "en_us": "Silk Slinger"
+  },
+  "description": {
+    "fr_fr": "Les araignées ravisseuses des forêts sombres laissent une filière géante. Un grappin !",
+    "en_us": "Snatcher spiders of dark forests drop giant spinnerets. A grappling hook!"
+  },
+  "icon": {
+    "item": "arphex:silk_slinger"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:silk_slinger",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_recluse"
+    ]
+  }
+}

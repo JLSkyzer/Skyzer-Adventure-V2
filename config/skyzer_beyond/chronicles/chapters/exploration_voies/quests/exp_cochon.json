@@ -1,0 +1,41 @@
+{
+  "id": "exp_cochon",
+  "title": {
+    "fr_fr": "Sur le dos du porc",
+    "en_us": "Pig Express"
+  },
+  "description": {
+    "fr_fr": "Une selle et une carotte au bout d'une canne : **1 km** à dos de cochon. Lent, mais mémorable.",
+    "en_us": "A saddle and a carrot on a stick: **1 km** on a pig. Slow but memorable."
+  },
+  "icon": {
+    "item": "minecraft:carrot_on_a_stick"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:pig_one_cm",
+      "value": 100000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cheval"
+    ]
+  }
+}

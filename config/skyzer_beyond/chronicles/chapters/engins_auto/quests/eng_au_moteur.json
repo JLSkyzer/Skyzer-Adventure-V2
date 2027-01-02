@@ -1,0 +1,46 @@
+{
+  "id": "eng_au_moteur",
+  "title": {
+    "fr_fr": "Le moteur",
+    "en_us": "Engine"
+  },
+  "description": {
+    "fr_fr": "Pistons, silex et blocs de fer : un trois-cylindres. Deux d'entre eux donnent un six-cylindres.",
+    "en_us": "Pistons, flint and iron blocks: a three-cylinder. Two make a six."
+  },
+  "icon": {
+    "item": "car:engine_piston"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:engine_piston",
+      "count": 3
+    },
+    {
+      "type": "item",
+      "item": "car:engine_3_cylinder",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_entree"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_tunnelier",
+  "title": {
+    "fr_fr": "Le tunnelier",
+    "en_us": "Tectonic Tunneler"
+  },
+  "description": {
+    "fr_fr": "La reine termite, mini-boss de donjon, le laisse : une pioche qui ouvre des passages de 2 x 1. Accroupi, elle mine un seul bloc.",
+    "en_us": "The termite queen, a dungeon miniboss, drops it: a pickaxe that bores 2x1 passages. Sneak to mine one block."
+  },
+  "icon": {
+    "item": "arphex:tectonic_tunneler"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:tectonic_tunneler",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cristalab"
+    ]
+  }
+}

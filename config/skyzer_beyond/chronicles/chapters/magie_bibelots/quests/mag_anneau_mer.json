@@ -1,0 +1,41 @@
+{
+  "id": "mag_anneau_mer",
+  "title": {
+    "fr_fr": "Anneau aquatique",
+    "en_us": "Ring of Chordata"
+  },
+  "description": {
+    "fr_fr": "Cœur de la mer, morue, poisson-globe et rune de l'eau : l'eau devient ton élément.",
+    "en_us": "Heart of the sea, cod, pufferfish and a rune of water: water becomes your element."
+  },
+  "icon": {
+    "item": "botania:water_ring"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:water_ring",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sceptre_eau"
+    ]
+  }
+}

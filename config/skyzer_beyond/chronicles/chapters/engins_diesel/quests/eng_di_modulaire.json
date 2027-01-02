@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_modulaire",
+  "title": {
+    "fr_fr": "Le moteur modulaire",
+    "en_us": "Modular Engine"
+  },
+  "description": {
+    "fr_fr": "Des blocs qu'on enchaîne sur un même axe : la puissance s'additionne avec leur nombre.",
+    "en_us": "Blocks chained on one axis: stress capacity adds up with each one."
+  },
+  "icon": {
+    "item": "createdieselgenerators:large_diesel_engine"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:large_diesel_engine",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_moteur"
+    ]
+  }
+}

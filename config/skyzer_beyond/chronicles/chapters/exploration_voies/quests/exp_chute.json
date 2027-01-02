@@ -1,0 +1,41 @@
+{
+  "id": "exp_chute",
+  "title": {
+    "fr_fr": "Le saut de la foi",
+    "en_us": "Leap of Faith"
+  },
+  "description": {
+    "fr_fr": "**1 km** de chute cumulée. Atterris dans l'eau : un seau plein vaut toutes les armures.",
+    "en_us": "**1 km** of total falling. Land in water: a full bucket beats any armour."
+  },
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:fall_one_cm",
+      "value": 100000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_grimpe"
+    ]
+  }
+}

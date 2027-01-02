@@ -1,0 +1,41 @@
+{
+  "id": "co_citrouille",
+  "title": {
+    "fr_fr": "La nuit des masques",
+    "en_us": "Night of Masks"
+  },
+  "description": {
+    "fr_fr": "**Macaw's Holidays** : citrouilles, toiles et chauves-souris pour la saison sombre.",
+    "en_us": "**Macaw's Holidays**: pumpkins, cobwebs and bats for the dark season."
+  },
+  "icon": {
+    "item": "mcwholidays:carved_evil_pumpkin"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwholidays:carved_evil_pumpkin",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_abords"
+    ]
+  }
+}

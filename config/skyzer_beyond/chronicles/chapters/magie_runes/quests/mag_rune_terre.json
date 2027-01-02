@@ -1,0 +1,41 @@
+{
+  "id": "mag_rune_terre",
+  "title": {
+    "fr_fr": "Rune de la terre",
+    "en_us": "Rune of Earth"
+  },
+  "description": {
+    "fr_fr": "Poudre de mana, manacier, pierre, bloc de charbon et un champignon.",
+    "en_us": "Mana powder, manasteel, stone, a block of coal and a mushroom."
+  },
+  "icon": {
+    "item": "botania:rune_earth"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_earth",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_autel"
+    ]
+  }
+}

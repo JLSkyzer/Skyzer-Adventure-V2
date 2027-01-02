@@ -1,0 +1,41 @@
+{
+  "id": "eng_ra_munitions",
+  "title": {
+    "fr_fr": "Les douilles",
+    "en_us": "Cartridges"
+  },
+  "description": {
+    "fr_fr": "Une feuille découpée à la scie, pressée six fois, puis remplie de poudre au déployeur : une chaîne de munitions à monter.",
+    "en_us": "A sheet cut on the saw, pressed six times, then filled with powder by a deployer: an ammo line to build."
+  },
+  "icon": {
+    "item": "createbigcannons:filled_autocannon_cartridge"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:filled_autocannon_cartridge",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_fonte"
+    ]
+  }
+}

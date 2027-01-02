@@ -1,0 +1,46 @@
+{
+  "id": "vie_eve_crux",
+  "title": {
+    "fr_fr": "Les socles",
+    "en_us": "Cruxes"
+  },
+  "description": {
+    "fr_fr": "Insanium, trophées et bloc de diamant. Une culture de rang 6 ne pousse qu'avec son **socle** sous la terre labourée : étoiles du Nether et œufs de dragon deviennent des récoltes, sans seconde graine.",
+    "en_us": "Insanium, trophies and a diamond block. A tier 6 crop only grows with its **crux** under the farmland: Nether stars and dragon eggs then become harvests, without a second seed."
+  },
+  "icon": {
+    "item": "mysticalagradditions:nether_star_crux"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagradditions:nether_star_crux",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagradditions:dragon_egg_crux",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_boss"
+    ]
+  }
+}

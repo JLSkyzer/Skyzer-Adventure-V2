@@ -1,0 +1,46 @@
+{
+  "id": "vie_jar_salade",
+  "title": {
+    "fr_fr": "Laitues et fraises",
+    "en_us": "Lettuce, Strawberries"
+  },
+  "description": {
+    "fr_fr": "La laitue garnit burgers et tacos, la fraise donne jus, confiture et tarte. Une récolte en graines à l'établi relance le champ.",
+    "en_us": "Lettuce fills burgers and tacos; strawberries make juice, jam and pie. Turn one crop into seeds to replant."
+  },
+  "icon": {
+    "item": "pamhc2crops:lettuceitem"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:lettuceitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:strawberryitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_vent"
+    ]
+  }
+}

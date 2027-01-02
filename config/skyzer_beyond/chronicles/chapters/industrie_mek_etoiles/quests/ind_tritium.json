@@ -1,0 +1,40 @@
+{
+  "id": "ind_tritium",
+  "title": {
+    "fr_fr": "Le tritium",
+    "en_us": "Tritium"
+  },
+  "description": {
+    "fr_fr": "Envoie du lithium gazeux dans l'activateur à neutrons solaires : il en sort du tritium.",
+    "en_us": "Feed lithium gas into the solar neutron activator: tritium comes out."
+  },
+  "icon": {
+    "item": "mekanism:solar_neutron_activator"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_activateur",
+      "ind_lithium"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_ramasse",
+  "title": {
+    "fr_fr": "L’entunia",
+    "en_us": "Hopperhock"
+  },
+  "description": {
+    "fr_fr": "Rune de l'air. Elle ramasse les objets alentour et les range dans le coffre voisin ; un cadre sur le coffre filtre ce qu'il accepte.",
+    "en_us": "A rune of air. It picks up nearby items into an adjacent chest; an item frame on the chest filters what it takes."
+  },
+  "icon": {
+    "item": "botania:hopperhock"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:hopperhock",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_racine"
+    ]
+  }
+}

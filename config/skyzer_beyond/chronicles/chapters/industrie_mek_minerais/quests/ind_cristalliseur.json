@@ -1,0 +1,46 @@
+{
+  "id": "ind_cristalliseur",
+  "title": {
+    "fr_fr": "Le cristalliseur",
+    "en_us": "Crystallizer"
+  },
+  "description": {
+    "fr_fr": "La boue propre devient des **cristaux**, qui repartent vers l'injection. Seize cristaux prouvent que la chaîne x5 tourne de bout en bout.",
+    "en_us": "Clean slurry becomes **crystals**, which go back to injection. Sixteen crystals prove the whole x5 chain runs."
+  },
+  "icon": {
+    "item": "mekanism:chemical_crystallizer"
+  },
+  "x": 12,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_crystallizer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:crystal_iron",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_laveur"
+    ]
+  }
+}

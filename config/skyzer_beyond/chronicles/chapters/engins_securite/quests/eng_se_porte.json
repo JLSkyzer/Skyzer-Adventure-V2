@@ -1,0 +1,46 @@
+{
+  "id": "eng_se_porte",
+  "title": {
+    "fr_fr": "La porte blindée",
+    "en_us": "Armoured Door"
+  },
+  "description": {
+    "fr_fr": "Porte renforcée, puis porte à digicode : la première barrière.",
+    "en_us": "A reinforced door, then a keypad door."
+  },
+  "icon": {
+    "item": "securitycraft:door_indestructible_iron_item"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:door_indestructible_iron_item",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:keypad_door_item",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_digicode"
+    ]
+  }
+}

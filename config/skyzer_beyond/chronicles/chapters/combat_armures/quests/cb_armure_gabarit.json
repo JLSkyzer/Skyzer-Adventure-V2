@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_gabarit",
+  "title": {
+    "fr_fr": "Le gabarit",
+    "en_us": "The Template"
+  },
+  "description": {
+    "fr_fr": "Dans les coffres des bastions. Duplique-le avec sept diamants et de la roche du Nether avant de l'utiliser.",
+    "en_us": "Found in bastion chests. Duplicate it with seven diamonds and netherrack before using it."
+  },
+  "icon": {
+    "item": "minecraft:netherite_upgrade_smithing_template"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_upgrade_smithing_template",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_torse"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_yellowcake",
+  "title": {
+    "fr_fr": "Le yellow cake",
+    "en_us": "Yellow Cake"
+  },
+  "description": {
+    "fr_fr": "Enrichis les lingots. Puis **oxyde**, mêle à l'acide fluorhydrique et **centrifuge** : tu obtiens le combustible fissile.",
+    "en_us": "Enrich the ingots. Then **oxidise**, blend with hydrofluoric acid and **centrifuge** into fissile fuel."
+  },
+  "icon": {
+    "item": "mekanism:yellow_cake_uranium"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:yellow_cake_uranium",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_uranium"
+    ]
+  }
+}

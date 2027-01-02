@@ -1,0 +1,41 @@
+{
+  "id": "mag_gourmarylis",
+  "title": {
+    "fr_fr": "La gourmarylis",
+    "en_us": "Gourmaryllis"
+  },
+  "description": {
+    "fr_fr": "Rune du feu et de l'été. Elle digère la **nourriture** jetée près d'elle, un plat à la fois : ne la gave pas. Plus le plat nourrit, plus il rapporte.",
+    "en_us": "Runes of fire and summer. It digests **food** dropped nearby, one dish at a time: do not overfeed it. The more filling the dish, the more mana."
+  },
+  "icon": {
+    "item": "botania:gourmaryllis"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:gourmaryllis",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_saisons"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_cy_fondeur",
+  "title": {
+    "fr_fr": "Le fondeur",
+    "en_us": "Melter"
+  },
+  "description": {
+    "fr_fr": "Il fait fondre certains objets en fluide, à donner au solidifieur.",
+    "en_us": "It melts some items into fluid, to feed the solidifier."
+  },
+  "icon": {
+    "item": "cyclic:melter"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:melter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_generateur"
+    ]
+  }
+}

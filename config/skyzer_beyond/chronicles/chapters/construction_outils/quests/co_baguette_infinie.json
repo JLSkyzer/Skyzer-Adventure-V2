@@ -1,0 +1,41 @@
+{
+  "id": "co_baguette_infinie",
+  "title": {
+    "fr_fr": "L’infinie",
+    "en_us": "Infinity Wand"
+  },
+  "description": {
+    "fr_fr": "Elle ne s'use jamais.",
+    "en_us": "It never wears out."
+  },
+  "icon": {
+    "item": "constructionwand:infinity_wand"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "constructionwand:infinity_wand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_noyau_ange"
+    ]
+  }
+}

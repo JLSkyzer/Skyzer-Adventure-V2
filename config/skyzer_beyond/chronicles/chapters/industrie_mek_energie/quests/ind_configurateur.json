@@ -1,0 +1,41 @@
+{
+  "id": "ind_configurateur",
+  "title": {
+    "fr_fr": "Le configurateur",
+    "en_us": "Configurator"
+  },
+  "description": {
+    "fr_fr": "L'outil clé de Mekanism : il règle les faces des machines et des tuyaux.",
+    "en_us": "Mekanism's key tool: it sets the faces of machines and pipes."
+  },
+  "icon": {
+    "item": "mekanism:configurator"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:configurator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_tablette"
+    ]
+  }
+}

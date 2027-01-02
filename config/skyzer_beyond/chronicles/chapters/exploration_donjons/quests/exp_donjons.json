@@ -1,0 +1,33 @@
+{
+  "id": "exp_donjons",
+  "title": {
+    "fr_fr": "Les vieux donjons",
+    "en_us": "Old Dungeons"
+  },
+  "description": {
+    "fr_fr": "Des ruines éparpillées sur tout le continent. Épée, torches, nourriture : entre préparé.",
+    "en_us": "Ruins scattered across the continent. Sword, torches, food: go in ready."
+  },
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

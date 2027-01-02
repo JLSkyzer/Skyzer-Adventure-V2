@@ -1,0 +1,43 @@
+{
+  "id": "ind_gaz",
+  "title": {
+    "fr_fr": "Générateur à gaz",
+    "en_us": "Gas Generator"
+  },
+  "description": {
+    "fr_fr": "Il brûle l'**hydrogène** de l'électrolyseur, et surtout l'**éthylène**, bien plus puissant.",
+    "en_us": "It burns the separator's **hydrogen**, and above all **ethene**, far stronger."
+  },
+  "icon": {
+    "item": "mekanismgenerators:gas_burning_generator"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:gas_burning_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_solaire",
+      "ind_gen_bio",
+      "ind_electrolyse"
+    ]
+  }
+}

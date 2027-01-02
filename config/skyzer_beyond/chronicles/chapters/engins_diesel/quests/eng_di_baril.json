@@ -1,0 +1,46 @@
+{
+  "id": "eng_di_baril",
+  "title": {
+    "fr_fr": "Stocker le pétrole",
+    "en_us": "Barrels"
+  },
+  "description": {
+    "fr_fr": "Le baril se pose couché ou debout ; le bidon garde son contenu quand on le ramasse.",
+    "en_us": "Barrels sit upright or flat; the canister keeps its contents when picked up."
+  },
+  "icon": {
+    "item": "createdieselgenerators:oil_barrel"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:oil_barrel",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "createdieselgenerators:canister",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_brut"
+    ]
+  }
+}

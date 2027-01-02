@@ -1,0 +1,41 @@
+{
+  "id": "mag_profonde",
+  "title": {
+    "fr_fr": "Bibliothèque profonde",
+    "en_us": "Deepshelf"
+  },
+  "description": {
+    "fr_fr": "Fais une bibliothèque profonde dormante (ardoise des abîmes et livres), puis infuse-la : 30 d'Eterna, 40 de Quanta, 40 d'Arcana. Niveau 70 en vue.",
+    "en_us": "Craft a dormant deepshelf (deepslate and books), then infuse it: 30 Eterna, 40 Quanta, 40 Arcana. Level 70 in sight."
+  },
+  "icon": {
+    "item": "apotheosis:deepshelf"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:deepshelf",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_infuse"
+    ]
+  }
+}

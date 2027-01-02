@@ -1,0 +1,41 @@
+{
+  "id": "mag_receptacle",
+  "title": {
+    "fr_fr": "Les réceptacles",
+    "en_us": "Receptacles"
+  },
+  "description": {
+    "fr_fr": "Or et pot de fleurs. Quatre réceptacles chargés de poussière entourent l'autel.",
+    "en_us": "Gold and a flower pot. Four receptacles filled with dust surround the altar."
+  },
+  "icon": {
+    "item": "ebwizardry:receptacle"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:receptacle",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibliotheque"
+    ]
+  }
+}

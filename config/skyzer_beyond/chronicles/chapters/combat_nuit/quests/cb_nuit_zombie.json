@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_zombie",
+  "title": {
+    "fr_fr": "Les zombies",
+    "en_us": "Zombies"
+  },
+  "description": {
+    "fr_fr": "Le tout-venant de la nuit. Leur chair nourrit les loups, et les villageois clercs l'achètent.",
+    "en_us": "The night's rank and file. Their flesh feeds wolves, and cleric villagers buy it."
+  },
+  "icon": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:zombie",
+      "count": 15
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_debut"
+    ]
+  }
+}

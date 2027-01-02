@@ -1,0 +1,41 @@
+{
+  "id": "co_fenetre",
+  "title": {
+    "fr_fr": "Les fenêtres",
+    "en_us": "Windows"
+  },
+  "description": {
+    "fr_fr": "Huit vraies fenêtres à croisillons.",
+    "en_us": "Eight real mullioned windows."
+  },
+  "icon": {
+    "item": "mcwwindows:oak_window"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwwindows:oak_window",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_plans"
+    ]
+  }
+}

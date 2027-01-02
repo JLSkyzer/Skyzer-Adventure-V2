@@ -1,0 +1,47 @@
+{
+  "id": "eng_fr_quais",
+  "title": {
+    "fr_fr": "Les quais",
+    "en_us": "Docks"
+  },
+  "description": {
+    "fr_fr": "Aligne le quai du remorqueur et ceux des péniches : des entonnoirs chargent et déchargent sans toi.",
+    "en_us": "Line up tug and barge docks: hoppers load and unload without you."
+  },
+  "icon": {
+    "item": "littlelogistics:tug_dock"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:tug_dock",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:barge_dock",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_peniche",
+      "eng_fr_route"
+    ]
+  }
+}

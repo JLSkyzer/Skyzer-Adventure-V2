@@ -1,0 +1,40 @@
+{
+  "id": "exp_templeabime",
+  "title": {
+    "fr_fr": "Temple des abysses",
+    "en_us": "Abyss Temple"
+  },
+  "description": {
+    "fr_fr": "Dans les Deeplands. Il renferme un **transmetteur sculk**, un coffre à distance.",
+    "en_us": "In the Deeplands. It holds a **sculk transmitter**, a remote chest."
+  },
+  "icon": {
+    "item": "deeperdarker:sculk_stone_bricks"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "deeperdarker:ancient_temple"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_otherside"
+    ]
+  }
+}

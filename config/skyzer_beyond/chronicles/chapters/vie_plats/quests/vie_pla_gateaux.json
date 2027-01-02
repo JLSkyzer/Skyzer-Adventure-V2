@@ -1,0 +1,46 @@
+{
+  "id": "vie_pla_gateaux",
+  "title": {
+    "fr_fr": "Les gâteaux",
+    "en_us": "Cakes"
+  },
+  "description": {
+    "fr_fr": "Sucre, pâte à frire, et chocolat ou fromage, dans le moule.",
+    "en_us": "Sugar, batter, and chocolate or cheese, in the bakeware."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:chocolatecakeitem"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:chocolatecakeitem",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:cheesecakeitem",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_tarte"
+    ]
+  }
+}

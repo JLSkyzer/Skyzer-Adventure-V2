@@ -1,0 +1,47 @@
+{
+  "id": "eng_au_station",
+  "title": {
+    "fr_fr": "La station-service",
+    "en_us": "Fuel Station"
+  },
+  "description": {
+    "fr_fr": "Gare la voiture devant et fais le plein. Accroupi avec le jerrican, tu emportes une réserve. Tu peux même fixer un prix.",
+    "en_us": "Park in front and fill up. Sneak-click with a canister to carry spare fuel. You can even set a price."
+  },
+  "icon": {
+    "item": "car:gas_station"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:gas_station",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:canister",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_carburant",
+      "eng_au_voiture"
+    ]
+  }
+}

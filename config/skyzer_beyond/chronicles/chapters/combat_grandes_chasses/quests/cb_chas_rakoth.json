@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_rakoth",
+  "title": {
+    "fr_fr": "Le Rakoth",
+    "en_us": "Rakoth"
+  },
+  "description": {
+    "fr_fr": "Déserts et badlands, cuirassé comme un bastion.",
+    "en_us": "Deserts and badlands, armoured like a fortress."
+  },
+  "icon": {
+    "item": "monsterexpansion:rakoth_horn"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterexpansion:rakoth",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_ignathos"
+    ]
+  }
+}

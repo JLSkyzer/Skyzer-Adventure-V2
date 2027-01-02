@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_paix",
+  "title": {
+    "fr_fr": "La solégnolïa",
+    "en_us": "Solegnolia"
+  },
+  "description": {
+    "fr_fr": "Elle bloque l'anneau d'aimantation dans son rayon, sans coûter de mana : tes machines gardent leurs objets.",
+    "en_us": "It blocks the magnet ring within its range at no mana cost: your machines keep their items."
+  },
+  "icon": {
+    "item": "botania:solegnolia"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:solegnolia",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_fleur_ramasse"
+    ]
+  }
+}

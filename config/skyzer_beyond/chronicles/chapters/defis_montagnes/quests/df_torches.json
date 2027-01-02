@@ -1,0 +1,41 @@
+{
+  "id": "df_torches",
+  "title": {
+    "fr_fr": "Mille lumières",
+    "en_us": "A Thousand Lights"
+  },
+  "description": {
+    "fr_fr": "Pose mille torches. La nuit ne sait plus où aller.",
+    "en_us": "Place a thousand torches. Night has nowhere left to go."
+  },
+  "icon": {
+    "item": "minecraft:torch"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "minecraft:torch",
+      "count": 1000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_carriere"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_marais",
+  "title": {
+    "fr_fr": "Zombies des marais",
+    "en_us": "Swamp Zombies"
+  },
+  "description": {
+    "fr_fr": "Dans les marais. Monster Plus y ajoute aussi son Monstre des marais.",
+    "en_us": "In swamps. Monster Plus adds its own Swamp Monster there."
+  },
+  "icon": {
+    "item": "minecraft:lily_pad"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "zombie_variants:swamp_zombie",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_jungle"
+    ]
+  }
+}

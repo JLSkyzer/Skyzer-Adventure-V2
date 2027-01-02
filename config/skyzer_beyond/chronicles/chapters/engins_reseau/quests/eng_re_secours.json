@@ -1,0 +1,46 @@
+{
+  "id": "eng_re_secours",
+  "title": {
+    "fr_fr": "Sécurité",
+    "en_us": "Safety Gear"
+  },
+  "description": {
+    "fr_fr": "L'arrêt d'urgence coupe tout, l'inverseur de source bascule sur la réserve.",
+    "en_us": "The emergency stop cuts all, the transfer switch falls back to reserve."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:emergency_stop"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:emergency_stop",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:transfer_switch",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_disjoncteur"
+    ]
+  }
+}

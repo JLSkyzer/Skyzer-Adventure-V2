@@ -1,0 +1,41 @@
+{
+  "id": "vie_mem_collection",
+  "title": {
+    "fr_fr": "Dix pages",
+    "en_us": "Ten Pages"
+  },
+  "description": {
+    "fr_fr": "Trois doublons s'échangent contre une page manquante. Une collection complète paie en Éclats, en titre ou cosmétique et en **Plan**.",
+    "en_us": "Three duplicates trade for a missing page. A full collection pays Éclats, a title or cosmetic and a **blueprint**."
+  },
+  "icon": {
+    "item": "minecraft:bookshelf"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "codex_read",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_lire"
+    ]
+  }
+}

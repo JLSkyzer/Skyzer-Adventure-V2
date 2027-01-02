@@ -1,0 +1,41 @@
+{
+  "id": "ind_electrodes",
+  "title": {
+    "fr_fr": "Les électrodes",
+    "en_us": "Electrodes"
+  },
+  "description": {
+    "fr_fr": "Cuis la poudre en lingot, puis façonne-le : à la presse (moule à tige) ou, en mieux, à l'établi avec un plan.",
+    "en_us": "Smelt the dust into an ingot, then shape it: rod mould in the press, or better at the workbench with a blueprint."
+  },
+  "icon": {
+    "item": "immersiveengineering:graphite_electrode"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:graphite_electrode",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_electrode"
+    ]
+  }
+}

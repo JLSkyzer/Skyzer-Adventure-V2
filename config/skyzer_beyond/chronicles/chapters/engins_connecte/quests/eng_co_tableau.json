@@ -1,0 +1,46 @@
+{
+  "id": "eng_co_tableau",
+  "title": {
+    "fr_fr": "Les tableaux de bord",
+    "en_us": "Dashboards"
+  },
+  "description": {
+    "fr_fr": "Mini-écrans de quatre lignes, écrits à l'aide d'un presse-papiers ou d'une source d'affichage.",
+    "en_us": "Four-line mini screens, written with a clipboard or a display source."
+  },
+  "icon": {
+    "item": "create:display_board"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:display_board",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "create_connected:dashboard",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_puce"
+    ]
+  }
+}

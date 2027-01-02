@@ -1,0 +1,46 @@
+{
+  "id": "eng_se_mines",
+  "title": {
+    "fr_fr": "Le champ de mines",
+    "en_us": "Minefield"
+  },
+  "description": {
+    "fr_fr": "Les mines explosent au moindre pas ; la pince coupante les désamorce. Les fausses pierres et faux minerais piègent les voleurs.",
+    "en_us": "Mines blow at a step; wire cutters defuse them. Fake stone and ore mines catch thieves."
+  },
+  "icon": {
+    "item": "securitycraft:mine"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:mine",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:wire_cutters",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_entree"
+    ]
+  }
+}

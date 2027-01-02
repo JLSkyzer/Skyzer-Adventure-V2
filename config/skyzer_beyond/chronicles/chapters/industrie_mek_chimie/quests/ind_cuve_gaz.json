@@ -1,0 +1,41 @@
+{
+  "id": "ind_cuve_gaz",
+  "title": {
+    "fr_fr": "La cuve chimique",
+    "en_us": "Chemical Tank"
+  },
+  "description": {
+    "fr_fr": "Elle stocke gaz, boues et pigments.",
+    "en_us": "It stores gases, slurries and pigments."
+  },
+  "icon": {
+    "item": "mekanism:basic_chemical_tank"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_chemical_tank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_chimie"
+    ]
+  }
+}

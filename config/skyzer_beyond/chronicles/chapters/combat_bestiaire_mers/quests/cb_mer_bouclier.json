@@ -1,0 +1,42 @@
+{
+  "id": "cb_mer_bouclier",
+  "title": {
+    "fr_fr": "Bouclier des abysses",
+    "en_us": "Shield of the Deep"
+  },
+  "description": {
+    "fr_fr": "Dents dentelées de requin-lézard, prismarine et cœur de la mer.",
+    "en_us": "Frilled shark serrated teeth, prismarine and a heart of the sea."
+  },
+  "icon": {
+    "item": "alexsmobs:shield_of_the_deep"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:shield_of_the_deep",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_requin",
+      "cb_mer_grappin"
+    ]
+  }
+}

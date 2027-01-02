@@ -1,0 +1,41 @@
+{
+  "id": "df_artificier",
+  "title": {
+    "fr_fr": "L'artificier",
+    "en_us": "The Demolisher"
+  },
+  "description": {
+    "fr_fr": "Cinq cents TNT posées. Éloigne-toi de chez toi.",
+    "en_us": "Five hundred TNT placed. Do it far from home."
+  },
+  "icon": {
+    "item": "minecraft:tnt"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "minecraft:tnt",
+      "count": 500
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_torches"
+    ]
+  }
+}

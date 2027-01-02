@@ -1,0 +1,44 @@
+{
+  "id": "ind_cuve_silo",
+  "title": {
+    "fr_fr": "Silos et citernes",
+    "en_us": "Silos and Tanks"
+  },
+  "description": {
+    "fr_fr": "Le silo garde 41 472 objets d'un type, la citerne 512 seaux de fluide.",
+    "en_us": "The silo holds 41,472 of one item, the tank 512 buckets of fluid."
+  },
+  "icon": {
+    "item": "immersiveengineering:sheetmetal_iron"
+  },
+  "x": 2,
+  "y": 20.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_silo"
+    },
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_tank"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie"
+    ]
+  }
+}

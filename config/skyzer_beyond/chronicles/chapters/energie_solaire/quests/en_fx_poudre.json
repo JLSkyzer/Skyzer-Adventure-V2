@@ -1,0 +1,41 @@
+{
+  "id": "en_fx_poudre",
+  "title": {
+    "fr_fr": "La poudre de flux",
+    "en_us": "Flux Dust"
+  },
+  "description": {
+    "fr_fr": "Pose de l'**obsidienne** deux blocs au-dessus de la **bedrock**, jette de la redstone entre les deux et frappe l'obsidienne d'un clic gauche : la redstone devient flux.",
+    "en_us": "Put **obsidian** two blocks above **bedrock**, throw redstone in between and left-click the obsidian: redstone becomes flux."
+  },
+  "icon": {
+    "item": "fluxnetworks:flux_dust"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_dust",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sf_1"
+    ]
+  }
+}

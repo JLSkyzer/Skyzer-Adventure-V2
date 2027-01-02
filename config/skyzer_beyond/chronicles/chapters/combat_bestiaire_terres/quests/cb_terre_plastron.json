@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_plastron",
+  "title": {
+    "fr_fr": "Plastron de croco",
+    "en_us": "Croc Chestplate"
+  },
+  "description": {
+    "fr_fr": "Huit écailles : tu nages plus vite.",
+    "en_us": "Eight scutes: swim faster."
+  },
+  "icon": {
+    "item": "alexsmobs:crocodile_chestplate"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:crocodile_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_croco"
+    ]
+  }
+}

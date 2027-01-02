@@ -1,0 +1,41 @@
+{
+  "id": "en_scanner",
+  "title": {
+    "fr_fr": "Le scanner",
+    "en_us": "Seismic Scanner"
+  },
+  "description": {
+    "fr_fr": "Glisse un bloc dedans, puis accroupi + clic droit : il le cherche à 16 blocs autour de toi.",
+    "en_us": "Put a block in it, then sneak + right-click: it looks for it within 16 blocks."
+  },
+  "icon": {
+    "item": "electrodynamics:seismicscanner"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:seismicscanner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere_depart"
+    ]
+  }
+}

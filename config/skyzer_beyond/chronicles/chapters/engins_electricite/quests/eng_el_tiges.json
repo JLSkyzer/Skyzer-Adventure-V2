@@ -1,0 +1,46 @@
+{
+  "id": "eng_el_tiges",
+  "title": {
+    "fr_fr": "Les tiges",
+    "en_us": "Rods"
+  },
+  "description": {
+    "fr_fr": "Passe des lingots de fer et de cuivre au laminoir. Les tiges entrent dans les moteurs, les connecteurs et l'accumulateur.",
+    "en_us": "Run iron and copper ingots through the mill. Rods go into motors, connectors and the accumulator."
+  },
+  "icon": {
+    "item": "immersiveengineering:stick_iron"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:stick_iron",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "createaddition:copper_rod",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_laminoir"
+    ]
+  }
+}

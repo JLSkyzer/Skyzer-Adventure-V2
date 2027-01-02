@@ -1,0 +1,41 @@
+{
+  "id": "ind_nucleosynth",
+  "title": {
+    "fr_fr": "Le nucléosynthétiseur",
+    "en_us": "Nucleosynthesizer"
+  },
+  "description": {
+    "fr_fr": "Avec de l'antimatière, il transmute : charbon en diamant, crâne en crâne de wither.",
+    "en_us": "With antimatter it transmutes: coal to diamond, a skull into a wither skull."
+  },
+  "icon": {
+    "item": "mekanism:antiprotonic_nucleosynthesizer"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:antiprotonic_nucleosynthesizer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_antimatiere"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_fau_scarabee",
+  "title": {
+    "fr_fr": "La chitine de laiton",
+    "en_us": "Brass Chitin"
+  },
+  "description": {
+    "fr_fr": "Les **scarabées de laiton** des plaines, savanes et badlands muent et laissent leur carapace.",
+    "en_us": "**Brass beetles** of plains, savannas and badlands moult and leave their shell behind."
+  },
+  "icon": {
+    "item": "skyzer_beyond:brass_chitin"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:brass_chitin",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_debut"
+    ]
+  }
+}

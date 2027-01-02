@@ -1,0 +1,41 @@
+{
+  "id": "eng_ar_laser",
+  "title": {
+    "fr_fr": "Le désignateur",
+    "en_us": "Laser Designator"
+  },
+  "description": {
+    "fr_fr": "Clic droit sur une tourelle pour la lier ; maintiens le clic gauche pour diriger le feu.",
+    "en_us": "Right-click a turret to link it; hold left click to direct fire."
+  },
+  "icon": {
+    "item": "tacz_turrets:laser_designator"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz_turrets:laser_designator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_tourelle"
+    ]
+  }
+}

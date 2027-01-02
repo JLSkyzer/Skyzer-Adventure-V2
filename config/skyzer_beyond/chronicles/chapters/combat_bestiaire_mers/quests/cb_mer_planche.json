@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_planche",
+  "title": {
+    "fr_fr": "Surf de lave",
+    "en_us": "Lava Board"
+  },
+  "description": {
+    "fr_fr": "Straddlite et netherite : surfe sur la lave.",
+    "en_us": "Straddlite and netherite: surf on lava."
+  },
+  "icon": {
+    "item": "alexsmobs:straddleboard"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:straddleboard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_straddle"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cb_mut_debut",
+  "title": {
+    "fr_fr": "Les aberrations",
+    "en_us": "Aberrations"
+  },
+  "description": {
+    "fr_fr": "Des mutants rares se glissent parmi les monstres ordinaires, et Monster Plus ajoute les siens. Le butin des mutants est unique.",
+    "en_us": "Rare mutants hide among ordinary monsters, and Monster Plus adds its own. Mutant loot is unique."
+  },
+  "icon": {
+    "item": "mutantmonsters:hulk_hammer"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

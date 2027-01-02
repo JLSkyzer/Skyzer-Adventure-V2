@@ -1,0 +1,40 @@
+{
+  "id": "exp_emoyen",
+  "title": {
+    "fr_fr": "Donjon moyen",
+    "en_us": "Medium Dungeon"
+  },
+  "description": {
+    "fr_fr": "La même famille, plus grande.",
+    "en_us": "Same family, larger."
+  },
+  "icon": {
+    "item": "minecraft:stone_bricks"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:medium_plains_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epetit"
+    ]
+  }
+}

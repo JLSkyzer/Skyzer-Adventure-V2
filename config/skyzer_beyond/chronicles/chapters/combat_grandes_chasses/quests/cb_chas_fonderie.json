@@ -1,0 +1,35 @@
+{
+  "id": "cb_chas_fonderie",
+  "title": {
+    "fr_fr": "La fonderie",
+    "en_us": "The Foundry"
+  },
+  "description": {
+    "fr_fr": "Planches, bûches et fer. Monster Expansion y façonne tout l'équipement tiré des cinq grands monstres.",
+    "en_us": "Planks, logs and iron. Monster Expansion crafts all hunting gear here."
+  },
+  "icon": {
+    "item": "monsterexpansion:foundry"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:foundry",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

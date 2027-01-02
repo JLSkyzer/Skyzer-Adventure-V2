@@ -1,0 +1,41 @@
+{
+  "id": "vie_dom_domaine",
+  "title": {
+    "fr_fr": "Fonder un Domaine",
+    "en_us": "Found a Domain"
+  },
+  "description": {
+    "fr_fr": "Posez la Balise : **9 chunks** sont à vous, gratuitement. Personne d'autre n'y touche sans votre accord.",
+    "en_us": "Place the beacon: **9 chunks** are yours for free. Nobody else touches them without permission."
+  },
+  "icon": {
+    "item": "skyzer_beyond:domain_beacon"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "domain_created",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_balise_craft"
+    ]
+  }
+}

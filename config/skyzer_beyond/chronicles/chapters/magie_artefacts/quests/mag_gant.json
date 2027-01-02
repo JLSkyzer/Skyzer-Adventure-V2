@@ -1,0 +1,41 @@
+{
+  "id": "mag_gant",
+  "title": {
+    "fr_fr": "Le gant de puissance",
+    "en_us": "Power Glove"
+  },
+  "description": {
+    "fr_fr": "Tes coups font plus mal.",
+    "en_us": "Your hits hurt more."
+  },
+  "icon": {
+    "item": "artifacts:power_glove"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:power_glove",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_mimic"
+    ]
+  }
+}

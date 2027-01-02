@@ -1,0 +1,40 @@
+{
+  "id": "exp_stronghold",
+  "title": {
+    "fr_fr": "La forteresse enfouie",
+    "en_us": "Stronghold"
+  },
+  "description": {
+    "fr_fr": "Elle garde le portail de l'End.",
+    "en_us": "It guards the End portal."
+  },
+  "icon": {
+    "item": "minecraft:end_portal_frame"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:stronghold"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_oeil"
+    ]
+  }
+}

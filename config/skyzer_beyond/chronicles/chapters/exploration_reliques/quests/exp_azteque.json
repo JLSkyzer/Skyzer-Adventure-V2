@@ -1,0 +1,34 @@
+{
+  "id": "exp_azteque",
+  "title": {
+    "fr_fr": "Temple aztèque",
+    "en_us": "Aztec Temple"
+  },
+  "description": {
+    "fr_fr": "Dans les jungles : fragments de reliques et tablettes.",
+    "en_us": "In jungles: relic scraps and tablets."
+  },
+  "icon": {
+    "item": "minecraft:mossy_cobblestone"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "fossil:aztec_temple"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

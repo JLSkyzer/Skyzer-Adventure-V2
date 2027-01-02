@@ -1,0 +1,41 @@
+{
+  "id": "ind_tablette",
+  "title": {
+    "fr_fr": "La tablette d'énergie",
+    "en_us": "Energy Tablet"
+  },
+  "description": {
+    "fr_fr": "Or, redstone et alliage infusé. La pile qui entre dans les cubes, les panneaux et les outils.",
+    "en_us": "Gold, redstone and infused alloy. The cell used in cubes, panels and tools."
+  },
+  "icon": {
+    "item": "mekanism:energy_tablet"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:energy_tablet",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_energie"
+    ]
+  }
+}

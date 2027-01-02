@@ -1,0 +1,41 @@
+{
+  "id": "ind_poudres",
+  "title": {
+    "fr_fr": "Les poudres",
+    "en_us": "Dusts"
+  },
+  "description": {
+    "fr_fr": "Passe du minerai dans l'enrichissement, puis les poudres au four : tu as déjà doublé le rendement.",
+    "en_us": "Run ore through the enrichment chamber, then smelt the dust: yield doubled already."
+  },
+  "icon": {
+    "item": "mekanism:dust_osmium"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:dust_osmium",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_minerais"
+    ]
+  }
+}

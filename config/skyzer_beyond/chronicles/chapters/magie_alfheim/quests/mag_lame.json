@@ -1,0 +1,41 @@
+{
+  "id": "mag_lame",
+  "title": {
+    "fr_fr": "La lame Terra",
+    "en_us": "Terra Blade"
+  },
+  "description": {
+    "fr_fr": "Terracier et brindille. À pleine charge, elle projette une vague de mana à distance.",
+    "en_us": "Terrasteel and a twig. Fully charged, it throws a wave of mana from afar."
+  },
+  "icon": {
+    "item": "botania:terra_sword"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:terra_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_terrasteel"
+    ]
+  }
+}

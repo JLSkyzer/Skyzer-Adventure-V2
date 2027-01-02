@@ -1,0 +1,41 @@
+{
+  "id": "df_course",
+  "title": {
+    "fr_fr": "À toutes jambes",
+    "en_us": "At Full Tilt"
+  },
+  "description": {
+    "fr_fr": "Dix kilomètres au pas de course. Garde de quoi manger.",
+    "en_us": "Ten kilometres sprinting. Keep food handy."
+  },
+  "icon": {
+    "item": "minecraft:sugar"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:sprint_one_cm",
+      "value": 1000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_depart"
+    ]
+  }
+}

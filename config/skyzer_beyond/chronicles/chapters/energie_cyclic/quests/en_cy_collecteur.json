@@ -1,0 +1,46 @@
+{
+  "id": "en_cy_collecteur",
+  "title": {
+    "fr_fr": "Ramasser et jeter",
+    "en_us": "Collector and Trash"
+  },
+  "description": {
+    "fr_fr": "Le collecteur ramasse les objets autour de lui ; la poubelle détruit ce qu'on y pousse.",
+    "en_us": "The collector picks up nearby items; the trash destroys what is piped in."
+  },
+  "icon": {
+    "item": "cyclic:collector"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:collector",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "cyclic:trash",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_tuyaux"
+    ]
+  }
+}

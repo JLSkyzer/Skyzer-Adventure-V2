@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_gantelet",
+  "title": {
+    "fr_fr": "Gantelet de terre",
+    "en_us": "Earthrend Gauntlet"
+  },
+  "description": {
+    "fr_fr": "Réussis l'épreuve du Sculpteur en temps limité. Lève des rochers, creuse des tunnels.",
+    "en_us": "Pass the Sculptor's timed test. Lift boulders, dig tunnels."
+  },
+  "icon": {
+    "item": "mowziesmobs:earthrend_gauntlet"
+  },
+  "x": 6,
+  "y": 17.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:earthrend_gauntlet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_bluff"
+    ]
+  }
+}

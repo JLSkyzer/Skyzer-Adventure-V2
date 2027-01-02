@@ -1,0 +1,33 @@
+{
+  "id": "exp_bwg",
+  "title": {
+    "fr_fr": "Terres lointaines",
+    "en_us": "Distant Lands"
+  },
+  "description": {
+    "fr_fr": "« Oh The Biomes We've Gone » garde les paysages les plus étranges. Chacun offre un bois qu'on ne trouve nulle part ailleurs.",
+    "en_us": "\"Oh The Biomes We've Gone\" holds the strangest landscapes. Each offers a wood found nowhere else."
+  },
+  "icon": {
+    "item": "biomeswevegone:sakura_log"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

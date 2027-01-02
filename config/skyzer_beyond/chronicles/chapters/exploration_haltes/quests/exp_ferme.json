@@ -1,0 +1,40 @@
+{
+  "id": "exp_ferme",
+  "title": {
+    "fr_fr": "La métairie",
+    "en_us": "Farmstead"
+  },
+  "description": {
+    "fr_fr": "Fermes isolées des mêmes plaines : de quoi lancer tes cultures.",
+    "en_us": "Lonely farms on the same plains: a start for your crops."
+  },
+  "icon": {
+    "item": "minecraft:hay_block"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "explorify:farmstead"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_taverne"
+    ]
+  }
+}

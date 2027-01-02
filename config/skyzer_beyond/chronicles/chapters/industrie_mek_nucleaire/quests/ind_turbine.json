@@ -1,0 +1,51 @@
+{
+  "id": "ind_turbine",
+  "title": {
+    "fr_fr": "La turbine",
+    "en_us": "Industrial Turbine"
+  },
+  "description": {
+    "fr_fr": "La vapeur du réacteur y fait tourner des pales : c'est là que l'électricité sort.",
+    "en_us": "Reactor steam spins blades here: this is where the power comes out."
+  },
+  "icon": {
+    "item": "mekanismgenerators:turbine_casing"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:turbine_casing",
+      "count": 24
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:turbine_rotor",
+      "count": 3
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:turbine_blade",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_barres"
+    ]
+  }
+}

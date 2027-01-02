@@ -1,0 +1,40 @@
+{
+  "id": "cb_terre_aigle",
+  "title": {
+    "fr_fr": "Fauconnerie",
+    "en_us": "Falconry"
+  },
+  "description": {
+    "fr_fr": "Apprivoise un pygargue à l'huile de poisson ; le gant de fauconnerie le lance sur tes proies.",
+    "en_us": "Tame a bald eagle with fish oil; the falconry glove sends it after prey."
+  },
+  "icon": {
+    "item": "alexsmobs:falconry_glove"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "alexsmobs:alexsmobs/tame_bald_eagle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

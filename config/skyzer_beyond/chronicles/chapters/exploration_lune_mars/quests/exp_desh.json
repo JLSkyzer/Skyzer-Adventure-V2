@@ -1,0 +1,41 @@
+{
+  "id": "exp_desh",
+  "title": {
+    "fr_fr": "Le desh",
+    "en_us": "Desh"
+  },
+  "description": {
+    "fr_fr": "Le métal de la Lune. Fonds le minerai ; il faut 54 lingots pour la coque suivante, plus des plaques.",
+    "en_us": "The Moon's metal. Smelt the ore; the next hull takes 54 ingots plus plates."
+  },
+  "icon": {
+    "item": "ad_astra:desh_ingot"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:desh_ingot",
+      "count": 54
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_lune"
+    ]
+  }
+}

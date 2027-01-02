@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_emeu",
+  "title": {
+    "fr_fr": "Jambières d'émeu",
+    "en_us": "Emu Leggings"
+  },
+  "description": {
+    "fr_fr": "Plumes d'émeu et cuir de kangourou : de quoi esquiver les projectiles.",
+    "en_us": "Emu feathers and kangaroo hide: for dodging projectiles."
+  },
+  "icon": {
+    "item": "alexsmobs:emu_leggings"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:emu_leggings",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_kangourou"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_maitre",
+  "title": {
+    "fr_fr": "L'archimage",
+    "en_us": "Arcane Master"
+  },
+  "description": {
+    "fr_fr": "La baguette de **maître** : les plus grands sorts s'ouvrent à toi. Les Étoiles elles-mêmes prennent note.",
+    "en_us": "The **master** wand: the greatest spells open to you. The Stars themselves take note."
+  },
+  "icon": {
+    "item": "ebwizardry:wand_master"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:master"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_avance",
+      "mag_amelioration"
+    ]
+  }
+}

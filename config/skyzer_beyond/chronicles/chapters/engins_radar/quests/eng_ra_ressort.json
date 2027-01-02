@@ -1,0 +1,41 @@
+{
+  "id": "eng_ra_ressort",
+  "title": {
+    "fr_fr": "Le ressort de recul",
+    "en_us": "Recoil Spring"
+  },
+  "description": {
+    "fr_fr": "Il fait reculer le canon au tir. La clé change la bouche et ajoute des poignées pour viser toi-même.",
+    "en_us": "It makes the barrel recoil. A wrench changes the muzzle and adds handles for manual aiming."
+  },
+  "icon": {
+    "item": "createbigcannons:cast_iron_autocannon_recoil_spring"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cast_iron_autocannon_recoil_spring",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_fonte"
+    ]
+  }
+}

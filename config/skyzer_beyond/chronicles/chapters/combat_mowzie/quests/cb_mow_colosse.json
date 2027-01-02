@@ -1,0 +1,46 @@
+{
+  "id": "cb_mow_colosse",
+  "title": {
+    "fr_fr": "Le Wroughtnaut",
+    "en_us": "The Wroughtnaut"
+  },
+  "description": {
+    "fr_fr": "Invulnérable de face : frappe son dos quand sa hache est coincée. Hache et casque incassables.",
+    "en_us": "Invulnerable from the front: strike its back while the axe is stuck. Unbreakable axe and helm."
+  },
+  "icon": {
+    "item": "mowziesmobs:wrought_axe"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "mowziesmobs:ferrous_wroughtnaut",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mowziesmobs:wrought_axe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_chambre"
+    ]
+  }
+}

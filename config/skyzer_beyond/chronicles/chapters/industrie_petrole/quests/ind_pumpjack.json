@@ -1,0 +1,40 @@
+{
+  "id": "ind_pumpjack",
+  "title": {
+    "fr_fr": "Le chevalet",
+    "en_us": "Pumpjack"
+  },
+  "description": {
+    "fr_fr": "Posé sur la tête de puits, il tire le brut lentement mais sûrement.",
+    "en_us": "Set on the wellhead, it lifts crude slowly but surely."
+  },
+  "icon": {
+    "item": "immersivepetroleum:pumpjack"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersivepetroleum:main/mb_pumpjack"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_derrick"
+    ]
+  }
+}

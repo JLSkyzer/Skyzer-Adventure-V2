@@ -1,0 +1,41 @@
+{
+  "id": "exp_etabli",
+  "title": {
+    "fr_fr": "Établi de la NASA",
+    "en_us": "NASA Workbench"
+  },
+  "description": {
+    "fr_fr": "Blocs et plaques d'acier, barres de fer. **Les fusées ne s'assemblent qu'ici.**",
+    "en_us": "Steel blocks and plates, iron rods. **Rockets are only built here.**"
+  },
+  "icon": {
+    "item": "ad_astra:nasa_workbench"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:nasa_workbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_chantier"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ind_radiateur",
+  "title": {
+    "fr_fr": "Le chauffe-four",
+    "en_us": "External Heater"
+  },
+  "description": {
+    "fr_fr": "Collé à un four vanilla, il le chauffe avec l'énergie et le fait cuire plus vite.",
+    "en_us": "Against a vanilla furnace it heats it with power and speeds it up."
+  },
+  "icon": {
+    "item": "immersiveengineering:furnace_heater"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:furnace_heater",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_accu",
+      "ind_acier_ie"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_ecorche",
+  "title": {
+    "fr_fr": "Les écorchés",
+    "en_us": "The Flayed"
+  },
+  "description": {
+    "fr_fr": "Fragiles mais laids.",
+    "en_us": "Fragile but ugly."
+  },
+  "icon": {
+    "item": "minecraft:bone"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:flayed_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_rampant"
+    ]
+  }
+}

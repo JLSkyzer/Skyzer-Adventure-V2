@@ -1,0 +1,41 @@
+{
+  "id": "exp_fusee3",
+  "title": {
+    "fr_fr": "Troisième fusée",
+    "en_us": "Tier 3 Rocket"
+  },
+  "description": {
+    "fr_fr": "Coque d'ostrum. Elle atteint **Vénus** et **Mercure**.",
+    "en_us": "Ostrum hull. It reaches **Venus** and **Mercury**."
+  },
+  "icon": {
+    "item": "ad_astra:tier_3_rocket"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:tier_3_rocket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_combinether"
+    ]
+  }
+}

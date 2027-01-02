@@ -1,0 +1,41 @@
+{
+  "id": "co_runes",
+  "title": {
+    "fr_fr": "Les runes de pierre",
+    "en_us": "Runic Stone"
+  },
+  "description": {
+    "fr_fr": "Des runes taillées dans la roche, comme sur les ruines qui parsèment le monde. Fais-en un autel ou un seuil.",
+    "en_us": "Runes cut into rock, like on the ruins scattered over the world. Make an altar or a threshold."
+  },
+  "icon": {
+    "item": "chipped:runic_carved_stone"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:runic_carved_stone",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_pierre_bordee"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_verrier",
+  "title": {
+    "fr_fr": "La table du verrier",
+    "en_us": "Glassblower's Bench"
+  },
+  "description": {
+    "fr_fr": "Verre et vitres, teintés ou non : treillis, plombs et rosaces.",
+    "en_us": "Glass and panes, stained or not: lattices, lead and rose patterns."
+  },
+  "icon": {
+    "item": "chipped:glassblower"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:glassblower",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chantier"
+    ]
+  }
+}

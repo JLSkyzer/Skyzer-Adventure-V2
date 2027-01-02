@@ -1,0 +1,51 @@
+{
+  "id": "eng_mt_quai",
+  "title": {
+    "fr_fr": "Quais et garages",
+    "en_us": "Platforms and Sidings"
+  },
+  "description": {
+    "fr_fr": "La voie de **quai** est l'arrêt, la voie de **garage** loge le train, le rebroussement le fait repartir.",
+    "en_us": "**Platform** rails are stops, **siding** rails park trains, turn-back rails reverse them."
+  },
+  "icon": {
+    "item": "mtr:rail_connector_platform"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:rail_connector_platform",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mtr:rail_connector_siding",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mtr:rail_connector_turn_back",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_connecteur"
+    ]
+  }
+}

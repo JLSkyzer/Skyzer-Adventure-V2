@@ -1,0 +1,41 @@
+{
+  "id": "co_cle_supp",
+  "title": {
+    "fr_fr": "La clé à molette",
+    "en_us": "Wrench"
+  },
+  "description": {
+    "fr_fr": "Elle fait pivoter les blocs mal orientés.",
+    "en_us": "It rotates misplaced blocks."
+  },
+  "icon": {
+    "item": "supplementaries:wrench"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "supplementaries:wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_abaque"
+    ]
+  }
+}

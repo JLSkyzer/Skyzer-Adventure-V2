@@ -1,0 +1,45 @@
+{
+  "id": "exp_sequoias",
+  "title": {
+    "fr_fr": "Les séquoias",
+    "en_us": "Redwoods"
+  },
+  "description": {
+    "fr_fr": "Des géants qui donnent des piles de bois à chaque abattage.",
+    "en_us": "Giants that give stacks of wood per tree."
+  },
+  "icon": {
+    "item": "biomesoplenty:redwood_log"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:redwood_forest"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:redwood_log",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_erables"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_oc_flash",
+  "title": {
+    "fr_fr": "Flash et tournevis",
+    "en_us": "Flash and Scrench"
+  },
+  "description": {
+    "fr_fr": "La mémoire flash neuve porte déjà le micrologiciel et un noyau **Linux**. Le tournevis ouvre l'inventaire des appareils et les démonte.",
+    "en_us": "New flash memory already carries the firmware and a **Linux** kernel. The scrench opens device inventories and dismantles them."
+  },
+  "icon": {
+    "item": "oc2r:flash_memory"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:flash_memory",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "oc2r:wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_carte"
+    ]
+  }
+}

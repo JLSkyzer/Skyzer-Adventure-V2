@@ -1,0 +1,41 @@
+{
+  "id": "en_refroid",
+  "title": {
+    "fr_fr": "Le réservoir",
+    "en_us": "Coolant Reservoir"
+  },
+  "description": {
+    "fr_fr": "Sur le dessus de la carrière, toujours rempli d'eau : plus elle va vite, plus elle en boit.",
+    "en_us": "On top of the quarry, always full of water: the faster it runs, the more it drinks."
+  },
+  "icon": {
+    "item": "electrodynamics:coolantresavoir"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:coolantresavoir",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_air_ender",
+  "title": {
+    "fr_fr": "L’air du néant",
+    "en_us": "Ender Air"
+  },
+  "description": {
+    "fr_fr": "Dans l'**End**, clic droit dans le vide avec des bouteilles en verre. Cet air entre dans toute la magie de l'espace.",
+    "en_us": "In the **End**, right-click the air with glass bottles. This air goes into all spatial magic."
+  },
+  "icon": {
+    "item": "botania:ender_air_bottle"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:ender_air_bottle",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_dragonite"
+    ]
+  }
+}

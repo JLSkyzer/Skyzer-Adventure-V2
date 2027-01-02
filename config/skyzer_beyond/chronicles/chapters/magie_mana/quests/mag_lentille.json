@@ -1,0 +1,41 @@
+{
+  "id": "mag_lentille",
+  "title": {
+    "fr_fr": "Les lentilles",
+    "en_us": "Mana Lenses"
+  },
+  "description": {
+    "fr_fr": "Manacier et verre. Montée sur un diffuseur, une lentille change la salve ; les suivantes la rendent rapide, explosive, collante...",
+    "en_us": "Manasteel and glass. On a spreader, a lens changes the burst; later ones make it fast, explosive, sticky and more."
+  },
+  "icon": {
+    "item": "botania:lens_normal"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:lens_normal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_manaacier"
+    ]
+  }
+}

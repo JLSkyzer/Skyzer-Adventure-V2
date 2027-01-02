@@ -1,0 +1,42 @@
+{
+  "id": "en_antimatiere",
+  "title": {
+    "fr_fr": "L'antimatière",
+    "en_us": "Antimatter"
+  },
+  "description": {
+    "fr_fr": "Collision à plus de la moitié de la vitesse de la lumière : la chance d'antimatière grandit avec la vitesse.",
+    "en_us": "Collide above half light speed: the chance of antimatter grows with speed."
+  },
+  "icon": {
+    "item": "nuclearscience:cellantimattersmall"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:cellantimattersmall",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cellule_em",
+      "en_injecteur"
+    ]
+  }
+}

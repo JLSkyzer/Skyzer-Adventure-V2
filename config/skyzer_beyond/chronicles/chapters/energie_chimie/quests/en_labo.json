@@ -1,0 +1,39 @@
+{
+  "id": "en_labo",
+  "title": {
+    "fr_fr": "Le laboratoire",
+    "en_us": "The Laboratory"
+  },
+  "description": {
+    "fr_fr": "Fluides et gaz ouvrent l'éthanol, l'acide sulfurique et le plastique. Les gaz corrosifs détruisent les tuyaux en métal : garde un œil sur les pressions.",
+    "en_us": "Fluids and gases unlock ethanol, sulfuric acid and plastic. Corrosive gases eat metal pipes: watch your pressures."
+  },
+  "icon": {
+    "item": "electrodynamics:canisterreinforced"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_alliage"
+    ]
+  }
+}

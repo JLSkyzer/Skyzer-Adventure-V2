@@ -1,0 +1,40 @@
+{
+  "id": "mag_troc",
+  "title": {
+    "fr_fr": "Marchander la magie",
+    "en_us": "Magic Dealing"
+  },
+  "description": {
+    "fr_fr": "Achète quelque chose à un sorcier. Ne le frappe pas : il s'en souvient.",
+    "en_us": "Buy something from a wizard. Do not hit them: they remember."
+  },
+  "icon": {
+    "item": "ebwizardry:spell_book"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:wizard_trade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_tour"
+    ]
+  }
+}

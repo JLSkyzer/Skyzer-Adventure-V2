@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_asphalte",
+  "title": {
+    "fr_fr": "L'asphalte",
+    "en_us": "Asphalt"
+  },
+  "description": {
+    "fr_fr": "Gravier, sable et pétrole chauffés au mixeur : de vraies routes pour tes véhicules.",
+    "en_us": "Gravel, sand and crude heated in the mixer: real roads for your vehicles."
+  },
+  "icon": {
+    "item": "createdieselgenerators:asphalt_block"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:asphalt_block",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_brut"
+    ]
+  }
+}

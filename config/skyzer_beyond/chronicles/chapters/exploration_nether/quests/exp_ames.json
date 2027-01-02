@@ -1,0 +1,45 @@
+{
+  "id": "exp_ames",
+  "title": {
+    "fr_fr": "Vallée des âmes",
+    "en_us": "Soul Sand Valley"
+  },
+  "description": {
+    "fr_fr": "Sable des âmes, squelettes et fossiles.",
+    "en_us": "Soul sand, skeletons and fossils."
+  },
+  "icon": {
+    "item": "minecraft:soul_sand"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:soul_sand_valley"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:soul_sand",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_biscornu"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "eng_vi_pieces",
+  "title": {
+    "fr_fr": "Tôles et vis",
+    "en_us": "Sheets and Screws"
+  },
+  "description": {
+    "fr_fr": "Les matières premières des véhicules du pack officiel ; s'ajoutent tubes, ressorts et fils.",
+    "en_us": "Raw parts for the official pack vehicles, along with tubes, springs and wire."
+  },
+  "icon": {
+    "item": "mts:mtsofficialpack.plating"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mtsofficialpack.plating",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "mts:mtsofficialpack.screws",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_outils"
+    ]
+  }
+}

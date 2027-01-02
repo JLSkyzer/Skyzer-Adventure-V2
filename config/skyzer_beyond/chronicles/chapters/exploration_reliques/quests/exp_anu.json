@@ -1,0 +1,41 @@
+{
+  "id": "exp_anu",
+  "title": {
+    "fr_fr": "Ni dieux ni maîtres",
+    "en_us": "No Gods, No Masters"
+  },
+  "description": {
+    "fr_fr": "Abats Anu. Sa clé ouvre le coffre antique et ses secrets du temps.",
+    "en_us": "Slay Anu. His key opens the ancient chest and its secrets of time."
+  },
+  "icon": {
+    "item": "fossil:ancient_key"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "fossil:anu_boss",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_antre"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ind_fusion_allumage",
+  "title": {
+    "fr_fr": "L'allumage",
+    "en_us": "Ignition"
+  },
+  "description": {
+    "fr_fr": "Deutérium (eau lourde) et tritium forment le combustible. Remplis un **hohlraum**, place-le, puis frappe la matrice avec des **lasers** chargés.",
+    "en_us": "Deuterium (heavy water) and tritium make the fuel. Fill a **hohlraum**, insert it, then hit the focus matrix with charged **lasers**."
+  },
+  "icon": {
+    "item": "mekanismgenerators:hohlraum"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:hohlraum",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:laser",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:laser_focus_matrix",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cadre_fusion",
+      "ind_deuterium",
+      "ind_tritium"
+    ]
+  }
+}

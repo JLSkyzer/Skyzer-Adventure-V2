@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_cuivre_m",
+  "title": {
+    "fr_fr": "Marteau de cuivre",
+    "en_us": "Copper Hammer"
+  },
+  "description": {
+    "fr_fr": "Avec lui, la forge travaille l'or.",
+    "en_us": "With it, the forge works gold."
+  },
+  "icon": {
+    "item": "megasarms:copper_smithing_hammer"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:copper_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_forge"
+    ]
+  }
+}

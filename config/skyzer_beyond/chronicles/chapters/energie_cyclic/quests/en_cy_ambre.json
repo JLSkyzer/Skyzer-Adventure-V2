@@ -1,0 +1,42 @@
+{
+  "id": "en_cy_ambre",
+  "title": {
+    "fr_fr": "La gemme d'ambre",
+    "en_us": "Amber Gem"
+  },
+  "description": {
+    "fr_fr": "Boule de feu, redstone et bloc de magma au solidifieur. La porte des machines avancées et des charmes.",
+    "en_us": "A fire charge, redstone and magma block in the solidifier. The gate to advanced machines and charms."
+  },
+  "icon": {
+    "item": "cyclic:gem_amber"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:gem_amber",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_solidifieur",
+      "en_cy_fondeur"
+    ]
+  }
+}

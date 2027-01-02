@@ -1,0 +1,41 @@
+{
+  "id": "co_lampadaire",
+  "title": {
+    "fr_fr": "Les lampadaires",
+    "en_us": "Street Lamps"
+  },
+  "description": {
+    "fr_fr": "Six lampadaires le long de l'allée : les monstres aiment moins la rue éclairée.",
+    "en_us": "Six lamps along the way: monsters like a lit street far less."
+  },
+  "icon": {
+    "item": "mcwlights:classic_street_lamp"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwlights:classic_street_lamp",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_abords"
+    ]
+  }
+}

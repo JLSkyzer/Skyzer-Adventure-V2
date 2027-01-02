@@ -1,0 +1,45 @@
+{
+  "id": "exp_glace",
+  "title": {
+    "fr_fr": "Les pics de glace",
+    "en_us": "Ice Spikes"
+  },
+  "description": {
+    "fr_fr": "La glace compactée se ramasse avec Toucher de soie. Elle nourrira un jour le carburant cryogénique.",
+    "en_us": "Packed ice needs Silk Touch. One day it will feed cryogenic fuel."
+  },
+  "icon": {
+    "item": "minecraft:packed_ice"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:ice_spikes"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:packed_ice",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_neige"
+    ]
+  }
+}

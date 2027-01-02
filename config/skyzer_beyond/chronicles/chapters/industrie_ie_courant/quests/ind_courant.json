@@ -1,0 +1,40 @@
+{
+  "id": "ind_courant",
+  "title": {
+    "fr_fr": "Le courant",
+    "en_us": "Electricity"
+  },
+  "description": {
+    "fr_fr": "Produire, câbler, transformer, stocker : trois tensions, **LV**, **MV**, **HV**, à ne pas mélanger.",
+    "en_us": "Generate, wire, transform, store: three voltages, **LV**, **MV**, **HV**, never mix them."
+  },
+  "icon": {
+    "item": "immersiveengineering:wirecoil_copper"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_bois_traite",
+      "ind_cisaille"
+    ]
+  }
+}

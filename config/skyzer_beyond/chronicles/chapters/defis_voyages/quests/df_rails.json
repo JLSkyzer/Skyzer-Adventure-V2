@@ -1,0 +1,41 @@
+{
+  "id": "df_rails",
+  "title": {
+    "fr_fr": "Le cheminot",
+    "en_us": "The Railwayman"
+  },
+  "description": {
+    "fr_fr": "Dix kilomètres en wagonnet.",
+    "en_us": "Ten kilometres by minecart."
+  },
+  "icon": {
+    "item": "minecraft:minecart"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:minecart_one_cm",
+      "value": 1000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_cavalier"
+    ]
+  }
+}

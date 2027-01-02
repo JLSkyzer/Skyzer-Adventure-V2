@@ -1,0 +1,45 @@
+{
+  "id": "exp_mort",
+  "title": {
+    "fr_fr": "La forêt morte",
+    "en_us": "Dead Forest"
+  },
+  "description": {
+    "fr_fr": "Troncs gris et silence. Le manoir des Evocateurs aime ces parages.",
+    "en_us": "Grey trunks and silence. Woodland mansions like these parts."
+  },
+  "icon": {
+    "item": "biomesoplenty:dead_log"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:dead_forest"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:dead_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bop"
+    ]
+  }
+}

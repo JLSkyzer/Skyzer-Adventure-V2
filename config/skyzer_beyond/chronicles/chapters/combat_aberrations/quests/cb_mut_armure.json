@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_armure",
+  "title": {
+    "fr_fr": "Bottes mutantes",
+    "en_us": "Mutant Boots"
+  },
+  "description": {
+    "fr_fr": "Deux membres. La panoplie complète demande aussi côtes, épaulières et bassin.",
+    "en_us": "Two limbs. The full set also needs ribs, pads and pelvis."
+  },
+  "icon": {
+    "item": "mutantmonsters:mutant_skeleton_boots"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:mutant_skeleton_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_squelette"
+    ]
+  }
+}

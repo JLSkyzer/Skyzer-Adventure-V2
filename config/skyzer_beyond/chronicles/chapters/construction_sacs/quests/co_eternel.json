@@ -1,0 +1,41 @@
+{
+  "id": "co_eternel",
+  "title": {
+    "fr_fr": "L'indestructible",
+    "en_us": "Everlasting"
+  },
+  "description": {
+    "fr_fr": "Le sac ne peut plus être détruit.",
+    "en_us": "The backpack can no longer be destroyed."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:everlasting_upgrade"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:everlasting_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_couchage"
+    ]
+  }
+}

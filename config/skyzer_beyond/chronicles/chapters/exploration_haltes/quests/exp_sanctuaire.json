@@ -1,0 +1,40 @@
+{
+  "id": "exp_sanctuaire",
+  "title": {
+    "fr_fr": "Autel du désert",
+    "en_us": "Desert Shrine"
+  },
+  "description": {
+    "fr_fr": "Un petit sanctuaire ensablé, assez fréquent.",
+    "en_us": "A small buried shrine, fairly common."
+  },
+  "icon": {
+    "item": "minecraft:chiseled_sandstone"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "explorify:desert_shrine"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_camp"
+    ]
+  }
+}

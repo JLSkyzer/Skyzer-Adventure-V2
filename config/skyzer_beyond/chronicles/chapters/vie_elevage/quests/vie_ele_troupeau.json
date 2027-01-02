@@ -1,0 +1,42 @@
+{
+  "id": "vie_ele_troupeau",
+  "title": {
+    "fr_fr": "Cent naissances",
+    "en_us": "A Hundred Births"
+  },
+  "description": {
+    "fr_fr": "Cent petits nés de vos soins. Votre ferme nourrit désormais une cité entière.",
+    "en_us": "A hundred young born under your care. Your farm could feed a city."
+  },
+  "icon": {
+    "item": "minecraft:golden_carrot"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:animals_bred",
+      "value": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_porc",
+      "vie_ele_poule"
+    ]
+  }
+}

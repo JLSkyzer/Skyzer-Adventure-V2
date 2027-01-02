@@ -1,0 +1,41 @@
+{
+  "id": "en_cy_broyeur",
+  "title": {
+    "fr_fr": "Broyeur Cyclic",
+    "en_us": "Cyclic Crusher"
+  },
+  "description": {
+    "fr_fr": "Il réduit les matériaux et démonte des composants contre du FE.",
+    "en_us": "It grinds materials and breaks down components for FE."
+  },
+  "icon": {
+    "item": "cyclic:crusher"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:crusher",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_generateur"
+    ]
+  }
+}

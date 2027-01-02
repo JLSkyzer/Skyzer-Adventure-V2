@@ -1,0 +1,41 @@
+{
+  "id": "ind_compresseur",
+  "title": {
+    "fr_fr": "Le compresseur",
+    "en_us": "Osmium Compressor"
+  },
+  "description": {
+    "fr_fr": "Il presse de l'osmium dans certaines poudres pour faire des lingots : c'est la voie de l'**obsidienne raffinée**.",
+    "en_us": "It presses osmium into some dusts to make ingots: the road to **refined obsidian**."
+  },
+  "icon": {
+    "item": "mekanism:osmium_compressor"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:osmium_compressor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_enrichissement"
+    ]
+  }
+}

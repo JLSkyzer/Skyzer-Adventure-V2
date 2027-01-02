@@ -1,0 +1,41 @@
+{
+  "id": "co_metier",
+  "title": {
+    "fr_fr": "La table du berger",
+    "en_us": "Shepherd's Workbench"
+  },
+  "description": {
+    "fr_fr": "Laines et tapis de toutes les couleurs, en mailles, rayures ou pavés.",
+    "en_us": "Wool and carpets in every colour, knitted, striped or tiled."
+  },
+  "icon": {
+    "item": "chipped:loom_table"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:loom_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chantier"
+    ]
+  }
+}

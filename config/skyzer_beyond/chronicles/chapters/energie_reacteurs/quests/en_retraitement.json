@@ -1,0 +1,41 @@
+{
+  "id": "en_retraitement",
+  "title": {
+    "fr_fr": "Le retraitement",
+    "en_us": "Fuel Reprocessor"
+  },
+  "description": {
+    "fr_fr": "Les barreaux usés deviennent poussière fissile, puis plutonium et polonium. Rien ne se perd.",
+    "en_us": "Spent rods become fissile dust, then plutonium and polonium. Nothing is lost."
+  },
+  "icon": {
+    "item": "nuclearscience:fuelreprocessor"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:fuelreprocessor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_combustible"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_epetit",
+  "title": {
+    "fr_fr": "Petit donjon",
+    "en_us": "Small Dungeon"
+  },
+  "description": {
+    "fr_fr": "Dans les plaines, très fréquent.",
+    "en_us": "On plains, very common."
+  },
+  "icon": {
+    "item": "minecraft:cobblestone"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:small_plains_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epopee"
+    ]
+  }
+}

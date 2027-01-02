@@ -1,0 +1,40 @@
+{
+  "id": "exp_crawl",
+  "title": {
+    "fr_fr": "Le donjon sans fin",
+    "en_us": "Dungeon Crawl"
+  },
+  "description": {
+    "fr_fr": "Des étages de salles et de générateurs sous terre. Plus tu descends, plus c'est dur.",
+    "en_us": "Floors of rooms and spawners underground. Deeper is harder."
+  },
+  "icon": {
+    "item": "minecraft:spawner"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeoncrawl:dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epopee"
+    ]
+  }
+}

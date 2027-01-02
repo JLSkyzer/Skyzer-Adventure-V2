@@ -1,0 +1,41 @@
+{
+  "id": "en_cy_obsidienne",
+  "title": {
+    "fr_fr": "La gemme d'obsidienne",
+    "en_us": "Obsidian Gem"
+  },
+  "description": {
+    "fr_fr": "Ambre, émeraude (ou obsidienne et rose de wither) au solidifieur. Elle ouvre les machines de prestige.",
+    "en_us": "Amber with emerald (or obsidian and a wither rose) in the solidifier. It unlocks the prestige machines."
+  },
+  "icon": {
+    "item": "cyclic:gem_obsidian"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:gem_obsidian",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_ambre"
+    ]
+  }
+}

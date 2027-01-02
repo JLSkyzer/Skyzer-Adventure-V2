@@ -1,0 +1,51 @@
+{
+  "id": "eng_el_lave",
+  "title": {
+    "fr_fr": "Le tube à lave",
+    "en_us": "Lava Tube"
+  },
+  "description": {
+    "fr_fr": "La **reggarfonite** se mine dans l'ardoise des abîmes. Il te faut aussi du quartz rose rempli de lave au **bec verseur**, poli au papier de verre, puis monté sur une tôle de reggarfonite : le tube à lave.",
+    "en_us": "Mine **reggarfonite** in deepslate. Then fill rose quartz with lava at the **spout**, sand it and mount it on a reggarfonite sheet: the lava tube."
+  },
+  "icon": {
+    "item": "create_better_motors:raw_reggarfonite"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_better_motors:raw_reggarfonite",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "create:spout",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_better_motors:lava_tube",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_moteur"
+    ]
+  }
+}

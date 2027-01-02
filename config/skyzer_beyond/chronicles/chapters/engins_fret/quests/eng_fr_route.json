@@ -1,0 +1,46 @@
+{
+  "id": "eng_fr_route",
+  "title": {
+    "fr_fr": "La route",
+    "en_us": "Tug Route"
+  },
+  "description": {
+    "fr_fr": "Clic droit aux points de passage, puis range l'objet dans le remorqueur : il suit les nœuds dans l'ordre.",
+    "en_us": "Right-click waypoints, then slot it into the tug: it follows nodes in order."
+  },
+  "icon": {
+    "item": "littlelogistics:transmitter_component"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:transmitter_component",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:tug_route",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_remorqueur"
+    ]
+  }
+}

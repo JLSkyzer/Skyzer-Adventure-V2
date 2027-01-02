@@ -1,0 +1,33 @@
+{
+  "id": "df_depart",
+  "title": {
+    "fr_fr": "Le premier pas",
+    "en_us": "The First Step"
+  },
+  "description": {
+    "fr_fr": "Les messagers des Comptoirs comptaient leurs lieues. Ces défis se mesurent tout seuls : il suffit de vivre, et d'aller loin.",
+    "en_us": "The messengers of the Trading Posts counted their leagues. These challenges measure themselves: just live, and go far."
+  },
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_acier_ie",
+  "title": {
+    "fr_fr": "L'acier de forge",
+    "en_us": "Forged Steel"
+  },
+  "description": {
+    "fr_fr": "La scorie bouche le fourneau : retire-la. L'acier sert aux gros multiblocs.",
+    "en_us": "Slag clogs the furnace: clear it. Steel builds the big multiblocks."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_steel"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_haut_fourneau"
+    ]
+  }
+}

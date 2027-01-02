@@ -1,0 +1,41 @@
+{
+  "id": "co_ardoise",
+  "title": {
+    "fr_fr": "Les briques d'ardoise",
+    "en_us": "Slate Bricks"
+  },
+  "description": {
+    "fr_fr": "**Blocks You Need** ajoute roches et appareillages. L'ardoise s'obtient en cuisant du schiste au haut fourneau.",
+    "en_us": "**Blocks You Need** adds rocks and bonds. Slate comes from blasting shale."
+  },
+  "icon": {
+    "item": "blocksyouneed_luna:slate_bricks"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "blocksyouneed_luna:slate_bricks",
+      "count": 48
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

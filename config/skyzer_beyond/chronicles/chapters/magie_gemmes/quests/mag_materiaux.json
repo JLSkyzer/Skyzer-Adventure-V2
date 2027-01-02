@@ -1,0 +1,41 @@
+{
+  "id": "mag_materiaux",
+  "title": {
+    "fr_fr": "Les matériaux",
+    "en_us": "Rarity Materials"
+  },
+  "description": {
+    "fr_fr": "Chaque rareté récupérée rend le sien. Ils payent la recréation, la taille des gemmes et les sceaux.",
+    "en_us": "Each salvaged rarity yields its own. They pay for reforging, gem cutting and sigils."
+  },
+  "icon": {
+    "item": "apotheosis:common_material"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:common_material",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_recycleur"
+    ]
+  }
+}

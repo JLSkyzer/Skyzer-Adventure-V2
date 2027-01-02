@@ -1,0 +1,46 @@
+{
+  "id": "eng_fr_peniche",
+  "title": {
+    "fr_fr": "Les péniches",
+    "en_us": "Barges"
+  },
+  "description": {
+    "fr_fr": "La péniche-coffre et la péniche-tonneau portent tes cargaisons.",
+    "en_us": "Chest and barrel barges carry your cargo."
+  },
+  "icon": {
+    "item": "littlelogistics:barge"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:barge",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:barrel_barge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_remorqueur"
+    ]
+  }
+}

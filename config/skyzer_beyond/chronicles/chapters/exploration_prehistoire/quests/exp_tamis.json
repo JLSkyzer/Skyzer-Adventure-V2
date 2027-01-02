@@ -1,0 +1,41 @@
+{
+  "id": "exp_tamis",
+  "title": {
+    "fr_fr": "Le tamis",
+    "en_us": "Sifter"
+  },
+  "description": {
+    "fr_fr": "Il trie la terre et le sable et en tire de petits trésors.",
+    "en_us": "It sifts dirt and sand for small treasures."
+  },
+  "icon": {
+    "item": "fossil:sifter"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:sifter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_fossile"
+    ]
+  }
+}

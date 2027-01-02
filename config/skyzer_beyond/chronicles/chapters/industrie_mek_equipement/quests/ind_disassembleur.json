@@ -1,0 +1,42 @@
+{
+  "id": "ind_disassembleur",
+  "title": {
+    "fr_fr": "Désassembleur atomique",
+    "en_us": "Atomic Disassembler"
+  },
+  "description": {
+    "fr_fr": "Un outil à énergie polyvalent qui creuse vite et frappe fort.",
+    "en_us": "A powered multi-tool that digs fast and hits hard."
+  },
+  "icon": {
+    "item": "mekanism:atomic_disassembler"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:atomic_disassembler",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_obsidienne",
+      "ind_tablette"
+    ]
+  }
+}

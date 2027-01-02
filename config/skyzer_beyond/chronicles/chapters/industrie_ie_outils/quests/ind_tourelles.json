@@ -1,0 +1,46 @@
+{
+  "id": "ind_tourelles",
+  "title": {
+    "fr_fr": "Les tourelles",
+    "en_us": "Turrets"
+  },
+  "description": {
+    "fr_fr": "Des sentinelles à liste blanche ou noire, alimentées et activées par redstone.",
+    "en_us": "Sentries with a black or white list, powered and enabled by redstone."
+  },
+  "icon": {
+    "item": "immersiveengineering:turret_gun"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:turret_gun",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:turret_chem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_railgun"
+    ]
+  }
+}

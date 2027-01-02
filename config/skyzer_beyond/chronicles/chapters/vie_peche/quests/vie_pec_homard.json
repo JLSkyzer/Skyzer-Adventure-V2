@@ -1,0 +1,41 @@
+{
+  "id": "vie_pec_homard",
+  "title": {
+    "fr_fr": "La queue de homard",
+    "en_us": "Lobster Tail"
+  },
+  "description": {
+    "fr_fr": "Les homards marchent sous l'eau près des **plages**. Abattus, ils laissent parfois leur queue, à cuire.",
+    "en_us": "Lobsters crawl underwater near **beaches**. Slain, they sometimes drop a tail to cook."
+  },
+  "icon": {
+    "item": "alexsmobs:cooked_lobster_tail"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:cooked_lobster_tail",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_canne"
+    ]
+  }
+}

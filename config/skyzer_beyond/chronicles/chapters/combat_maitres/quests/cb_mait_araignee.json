@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_araignee",
+  "title": {
+    "fr_fr": "La mère araignée",
+    "en_us": "Mother Spider"
+  },
+  "description": {
+    "fr_fr": "90 points de vie, la nuit. Elle laisse des mandibules.",
+    "en_us": "90 health, at night. She drops mandibles."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:spider_mandible"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:mother_spider",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_debut"
+    ]
+  }
+}

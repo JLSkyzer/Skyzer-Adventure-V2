@@ -1,0 +1,42 @@
+{
+  "id": "en_bouilloire",
+  "title": {
+    "fr_fr": "La chaudière atomique",
+    "en_us": "Nuclear Boiler"
+  },
+  "description": {
+    "fr_fr": "Yellowcake et acide fluorhydrique donnent l'**hexafluorure d'uranium**, un gaz. L'acide vient du mélangeur chimique, à partir de fluorine.",
+    "en_us": "Yellowcake and hydrofluoric acid give **uranium hexafluoride** gas. The acid comes from the chemical mixer and fluorite."
+  },
+  "icon": {
+    "item": "nuclearscience:nuclearboiler"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:nuclearboiler",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_yellowcake",
+      "en_cellules"
+    ]
+  }
+}

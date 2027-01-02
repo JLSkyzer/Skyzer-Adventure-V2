@@ -1,0 +1,41 @@
+{
+  "id": "vie_dom_balise_craft",
+  "title": {
+    "fr_fr": "La Balise",
+    "en_us": "Domain Beacon"
+  },
+  "description": {
+    "fr_fr": "Éclat d'améthyste, lingots de cuivre, bloc de lapis et cobblestone.",
+    "en_us": "Amethyst shard, copper ingots, lapis block and cobblestone."
+  },
+  "icon": {
+    "item": "skyzer_beyond:domain_beacon"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:domain_beacon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_debut"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cb_armes_debut",
+  "title": {
+    "fr_fr": "Prendre les armes",
+    "en_us": "To Arms"
+  },
+  "description": {
+    "fr_fr": "Les Comptoirs engagent des lames avant des ouvriers. Commence par de quoi frapper, parer et tirer : les nuits du pack sont bien plus peuplées que d'habitude.",
+    "en_us": "The Trading Posts hire blades before workers. Start with something to hit, block and shoot: this pack's nights are far more crowded than usual."
+  },
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

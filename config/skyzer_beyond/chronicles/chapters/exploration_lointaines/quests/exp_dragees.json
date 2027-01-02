@@ -1,0 +1,45 @@
+{
+  "id": "exp_dragees",
+  "title": {
+    "fr_fr": "La mer morte",
+    "en_us": "Dead Sea"
+  },
+  "description": {
+    "fr_fr": "Une mer salée aux arches de calcaire.",
+    "en_us": "A salt sea with dripstone arches."
+  },
+  "icon": {
+    "item": "minecraft:pointed_dripstone"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:dead_sea"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:sand",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_arcenciel"
+    ]
+  }
+}

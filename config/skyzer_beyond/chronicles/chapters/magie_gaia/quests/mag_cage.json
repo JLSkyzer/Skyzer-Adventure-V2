@@ -1,0 +1,42 @@
+{
+  "id": "mag_cage",
+  "title": {
+    "fr_fr": "Assembleur de vie",
+    "en_us": "Life Aggregator"
+  },
+  "description": {
+    "fr_fr": "Air du néant, dragonite, élémentium et esprit : il emporte un générateur de monstres entier.",
+    "en_us": "Ender air, dragonstone, elementium and a spirit: it picks up a whole mob spawner."
+  },
+  "icon": {
+    "item": "botania:spawner_mover"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:spawner_mover",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_esprit",
+      "mag_air_ender"
+    ]
+  }
+}

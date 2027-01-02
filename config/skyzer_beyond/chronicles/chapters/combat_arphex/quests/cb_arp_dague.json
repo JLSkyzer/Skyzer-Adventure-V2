@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_dague",
+  "title": {
+    "fr_fr": "Dague dissolvante",
+    "en_us": "Dissolving Dagger"
+  },
+  "description": {
+    "fr_fr": "Dard, croc et netherite : elle inflige la nécrose, qui amplifie tous les dégâts reçus.",
+    "en_us": "Stinger, fang and netherite: necrosis amplifies all damage taken."
+  },
+  "icon": {
+    "item": "arphex:dagger_of_dissolution"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:dagger_of_dissolution",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_scorpion"
+    ]
+  }
+}

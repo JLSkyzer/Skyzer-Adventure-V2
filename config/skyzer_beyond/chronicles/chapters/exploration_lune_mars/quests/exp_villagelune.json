@@ -1,0 +1,40 @@
+{
+  "id": "exp_villagelune",
+  "title": {
+    "fr_fr": "Village lunarien",
+    "en_us": "Lunarian Village"
+  },
+  "description": {
+    "fr_fr": "Les habitants de la Lune ont bâti leurs villages sur la poussière grise.",
+    "en_us": "Moon folk built their villages on the grey dust."
+  },
+  "icon": {
+    "item": "ad_astra:moon_stone_bricks"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ad_astra:lunarian_village"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_lune"
+    ]
+  }
+}

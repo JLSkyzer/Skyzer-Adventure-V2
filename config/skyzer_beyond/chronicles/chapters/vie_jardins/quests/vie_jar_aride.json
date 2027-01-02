@@ -1,0 +1,41 @@
+{
+  "id": "vie_jar_aride",
+  "title": {
+    "fr_fr": "Jardin aride",
+    "en_us": "Arid Garden"
+  },
+  "description": {
+    "fr_fr": "Dans les biomes **secs**. Agave, manioc, pois chiche, lentille, cactus, nopal, baie de lyciet. De quoi nourrir une expédition au désert.",
+    "en_us": "In **dry** biomes. Agave, cassava, chickpea, lentil, cactus fruit, nopales, wolfberry. Food for a desert trek."
+  },
+  "icon": {
+    "item": "pamhc2crops:agaveitem"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:agaveitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_debut"
+    ]
+  }
+}

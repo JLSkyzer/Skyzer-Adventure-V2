@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_geant",
+  "title": {
+    "fr_fr": "Le moteur géant",
+    "en_us": "Huge Engine"
+  },
+  "description": {
+    "fr_fr": "Bâti à partir d'une machine à vapeur : 224 tr/min et 16384 su au diesel. Le cœur d'un complexe industriel.",
+    "en_us": "Built from a steam engine: 224 RPM and 16384 su on diesel. The heart of an industrial complex."
+  },
+  "icon": {
+    "item": "createdieselgenerators:huge_diesel_engine"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:huge_diesel_engine",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_moteur"
+    ]
+  }
+}

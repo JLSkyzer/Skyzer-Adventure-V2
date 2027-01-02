@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_messager",
+  "title": {
+    "fr_fr": "Le Messager",
+    "en_us": "The Messenger"
+  },
+  "description": {
+    "fr_fr": "Passez commande : un petit automate volant l'apporte, comme au temps des Skyzer. Recevez votre première livraison.",
+    "en_us": "Place an order: a small flying automaton brings it, as in Skyzer times. Receive your first delivery."
+  },
+  "icon": {
+    "item": "skyzer_beyond:terminal_commande"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "messenger_received",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_terminal"
+    ]
+  }
+}

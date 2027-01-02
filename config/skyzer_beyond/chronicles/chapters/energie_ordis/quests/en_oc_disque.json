@@ -1,0 +1,41 @@
+{
+  "id": "en_oc_disque",
+  "title": {
+    "fr_fr": "Le disque dur",
+    "en_us": "Hard Drive"
+  },
+  "description": {
+    "fr_fr": "Fer et émeraudes. Passe ensuite le disque à l'établi avec le tournevis : il reçoit le système **Linux**, sans lequel le démarrage échoue.",
+    "en_us": "Iron and emeralds. Then craft the drive with the scrench: it gets the **Linux** system, without which booting fails."
+  },
+  "icon": {
+    "item": "oc2r:hard_drive_small"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:hard_drive_small",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_flash"
+    ]
+  }
+}

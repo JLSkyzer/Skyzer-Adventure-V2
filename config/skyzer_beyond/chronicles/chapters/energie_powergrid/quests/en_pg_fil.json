@@ -1,0 +1,46 @@
+{
+  "id": "en_pg_fil",
+  "title": {
+    "fr_fr": "Fils et poteaux",
+    "en_us": "Wires and Poles"
+  },
+  "description": {
+    "fr_fr": "La scie découpe une tôle de cuivre en fil. Les connecteurs portent les lignes. Le courant ne passe que si le circuit fait **une boucle**.",
+    "en_us": "A saw cuts copper sheet into wire. Connectors carry lines. Current only flows through a **closed loop**."
+  },
+  "icon": {
+    "item": "immersiveengineering:wire_copper"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:wire_copper",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "powergrid:wire_connector",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_toles"
+    ]
+  }
+}

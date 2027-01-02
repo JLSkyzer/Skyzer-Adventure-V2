@@ -1,0 +1,41 @@
+{
+  "id": "en_cuve",
+  "title": {
+    "fr_fr": "Les cuves",
+    "en_us": "Steel Tanks"
+  },
+  "description": {
+    "fr_fr": "Entrée par le haut, sortie par le bas. Empilées, la cuve du haut se déverse dans celle du dessous. Les tuyaux ne gardent rien en eux.",
+    "en_us": "In at the top, out at the bottom. Stacked, the upper tank drains into the lower. Pipes hold nothing."
+  },
+  "icon": {
+    "item": "electrodynamics:tanksteel"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:tanksteel",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_trefileuse"
+    ]
+  }
+}

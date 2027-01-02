@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_farine",
+  "title": {
+    "fr_fr": "Farine et pâte",
+    "en_us": "Flour and Dough"
+  },
+  "description": {
+    "fr_fr": "Blé (ou patate, graines de tournesol) au moulin : farine. Farine, eau et sel au saladier : **deux pâtes**. La pâte fait tartes, croissants, pizzas et tourtes.",
+    "en_us": "Wheat (or potato, sunflower seeds) in the grinder: flour. Flour, water and salt in the bowl: **two dough**. Dough makes pies, croissants and pizza."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:flouritem"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:flouritem",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:doughitem",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_moulin"
+    ]
+  }
+}

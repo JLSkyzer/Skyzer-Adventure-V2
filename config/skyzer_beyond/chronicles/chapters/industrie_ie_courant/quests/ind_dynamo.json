@@ -1,0 +1,42 @@
+{
+  "id": "ind_dynamo",
+  "title": {
+    "fr_fr": "La dynamo",
+    "en_us": "Kinetic Dynamo"
+  },
+  "description": {
+    "fr_fr": "Elle transforme la rotation en courant. Place-la derrière une roue ou un moulin.",
+    "en_us": "It turns rotation into power. Put it behind a wheel or windmill."
+  },
+  "icon": {
+    "item": "immersiveengineering:dynamo"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:dynamo",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_bobine_bloc",
+      "ind_composant_fer"
+    ]
+  }
+}

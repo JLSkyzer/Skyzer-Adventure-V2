@@ -1,0 +1,41 @@
+{
+  "id": "exp_waystone",
+  "title": {
+    "fr_fr": "Mes propres stèles",
+    "en_us": "My Own Waystones"
+  },
+  "description": {
+    "fr_fr": "Pierre de voyage, obsidienne et briques de pierre. Pose-en **deux** : le voyage entre stèles est gratuit ; changer de dimension coûte 3 niveaux.",
+    "en_us": "Warp stone, obsidian and stone bricks. Place **two**: travel between them is free; changing dimension costs 3 levels."
+  },
+  "icon": {
+    "item": "waystones:waystone"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "waystones:waystone",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_pierre"
+    ]
+  }
+}

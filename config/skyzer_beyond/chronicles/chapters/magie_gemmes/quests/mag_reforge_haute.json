@@ -1,0 +1,42 @@
+{
+  "id": "mag_reforge_haute",
+  "title": {
+    "fr_fr": "La recréation",
+    "en_us": "Reforging Table"
+  },
+  "description": {
+    "fr_fr": "Netherite, Sables arcaniques, briques du Nether et table simple : les raretés les plus hautes deviennent accessibles.",
+    "en_us": "Netherite, Arcane Sands, nether bricks and the simple table: the highest rarities open up."
+  },
+  "icon": {
+    "item": "apotheosis:reforging_table"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:reforging_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_reforge",
+      "mag_sceau_reforge"
+    ]
+  }
+}

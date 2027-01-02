@@ -1,0 +1,41 @@
+{
+  "id": "en_elite",
+  "title": {
+    "fr_fr": "Circuit d'élite",
+    "en_us": "Elite Circuit"
+  },
+  "description": {
+    "fr_fr": "Des circuits avancés, six lingots d'or et un bloc de lapis. Le seuil des grandes machines.",
+    "en_us": "Advanced circuits, six gold ingots and a lapis block. The threshold of the great machines."
+  },
+  "icon": {
+    "item": "electrodynamics:circuitelite"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:circuitelite",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit2"
+    ]
+  }
+}

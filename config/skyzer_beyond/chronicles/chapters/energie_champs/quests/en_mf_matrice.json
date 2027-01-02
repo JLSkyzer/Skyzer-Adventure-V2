@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_matrice",
+  "title": {
+    "fr_fr": "La matrice",
+    "en_us": "Focus Matrix"
+  },
+  "description": {
+    "fr_fr": "Acier, redstone et un diamant. Elle compose les machines, les modes et les modules.",
+    "en_us": "Steel, redstone and a diamond. It makes up the machines, modes and modules."
+  },
+  "icon": {
+    "item": "mffs:focus_matrix"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:focus_matrix",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_acier"
+    ]
+  }
+}

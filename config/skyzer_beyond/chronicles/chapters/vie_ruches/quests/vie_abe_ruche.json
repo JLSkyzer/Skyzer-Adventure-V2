@@ -1,0 +1,41 @@
+{
+  "id": "vie_abe_ruche",
+  "title": {
+    "fr_fr": "Vos ruches",
+    "en_us": "Your Hives"
+  },
+  "description": {
+    "fr_fr": "Trois rayons entre six planches. Posez-les près des fleurs et des cultures, les abeilles adultes s'y installent.",
+    "en_us": "Three combs between six planks. Place them near flowers and crops for grown bees to move in."
+  },
+  "icon": {
+    "item": "minecraft:beehive"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:beehive",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_rayon"
+    ]
+  }
+}

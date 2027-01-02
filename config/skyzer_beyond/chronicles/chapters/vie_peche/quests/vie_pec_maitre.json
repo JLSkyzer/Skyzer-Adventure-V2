@@ -1,0 +1,42 @@
+{
+  "id": "vie_pec_maitre",
+  "title": {
+    "fr_fr": "Maître pêcheur",
+    "en_us": "Master Angler"
+  },
+  "description": {
+    "fr_fr": "Cent poissons. Les Comptoirs vous rachètent volontiers le surplus.",
+    "en_us": "A hundred fish. The Counters gladly buy the surplus."
+  },
+  "icon": {
+    "item": "minecraft:tropical_fish"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:fish_caught",
+      "value": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_fishchips",
+      "vie_pec_sushi"
+    ]
+  }
+}

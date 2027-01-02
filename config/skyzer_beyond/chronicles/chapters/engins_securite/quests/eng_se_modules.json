@@ -1,0 +1,52 @@
+{
+  "id": "eng_se_modules",
+  "title": {
+    "fr_fr": "Les modules",
+    "en_us": "Modules"
+  },
+  "description": {
+    "fr_fr": "Liste blanche pour les amis, module intelligent, modificateur universel : chaque bloc se personnalise.",
+    "en_us": "Allowlist for friends, smart module, universal modifier: customise every block."
+  },
+  "icon": {
+    "item": "securitycraft:whitelist_module"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:whitelist_module",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:smart_module",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:universal_block_modifier",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_digicode",
+      "eng_se_cartes"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_cellules",
+  "title": {
+    "fr_fr": "Les cellules vides",
+    "en_us": "Empty Cells"
+  },
+  "description": {
+    "fr_fr": "Verre et étain. Elles recevront l'eau lourde, le tritium et bien pire.",
+    "en_us": "Glass and tin. They will hold heavy water, tritium and far worse."
+  },
+  "icon": {
+    "item": "nuclearscience:cellempty"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:cellempty",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_extracteur"
+    ]
+  }
+}

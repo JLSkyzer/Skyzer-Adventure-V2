@@ -1,0 +1,55 @@
+{
+  "id": "eng_co_entree",
+  "title": {
+    "fr_fr": "Create Connected",
+    "en_us": "Create Connected"
+  },
+  "description": {
+    "fr_fr": "Un carnet de pièces qui manquaient à l'atelier : des boîtes de renvoi plus malignes, des embrayages intelligents, des batteries de rotation. Commence avec un carter d'andésite et l'outillage du laiton.",
+    "en_us": "A set of parts the workshop was missing: smarter gearboxes, clever clutches, rotation batteries. Start with an andesite casing and the brass tools."
+  },
+  "icon": {
+    "item": "create:andesite_casing"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:andesite_casing",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_press",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_mixer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:basin",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:blaze_burner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

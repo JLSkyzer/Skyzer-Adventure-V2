@@ -1,0 +1,52 @@
+{
+  "id": "eng_ra_tourelle",
+  "title": {
+    "fr_fr": "La tourelle autonome",
+    "en_us": "Auto Turret"
+  },
+  "description": {
+    "fr_fr": "Contrôleur d'azimut sous l'affût, contrôleur de site et de feu à côté, tous reliés au réseau : ta base se défend seule.",
+    "en_us": "Yaw controller under the mount, pitch and fire controllers beside it, all linked: your base defends itself."
+  },
+  "icon": {
+    "item": "create_radar:auto_yaw_controller"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_radar:auto_yaw_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:auto_pitch_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:fire_controller",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_reseau",
+      "eng_ra_affut"
+    ]
+  }
+}

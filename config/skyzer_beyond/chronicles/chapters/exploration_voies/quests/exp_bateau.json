@@ -1,0 +1,41 @@
+{
+  "id": "exp_bateau",
+  "title": {
+    "fr_fr": "La barque",
+    "en_us": "Boat"
+  },
+  "description": {
+    "fr_fr": "Cinq planches. Le moyen le plus rapide de traverser un océan en début de partie.",
+    "en_us": "Five planks. The fastest way across an ocean early on."
+  },
+  "icon": {
+    "item": "minecraft:oak_boat"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:oak_boat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_voies"
+    ]
+  }
+}

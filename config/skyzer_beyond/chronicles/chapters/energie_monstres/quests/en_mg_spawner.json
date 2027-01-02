@@ -1,0 +1,41 @@
+{
+  "id": "en_mg_spawner",
+  "title": {
+    "fr_fr": "L'invocateur",
+    "en_us": "Entity Spawner"
+  },
+  "description": {
+    "fr_fr": "Un œuf de créature dans la case du haut et des gelées d'XP comme combustible : il les fait apparaître sur 3x3.",
+    "en_us": "A spawn egg on top and XP jellies as fuel: it spawns them in a 3x3 area."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:entity_spawner"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:entity_spawner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_solidifieur"
+    ]
+  }
+}

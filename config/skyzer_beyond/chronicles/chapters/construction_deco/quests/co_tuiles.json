@@ -1,0 +1,41 @@
+{
+  "id": "co_tuiles",
+  "title": {
+    "fr_fr": "Les bardeaux",
+    "en_us": "Shingles"
+  },
+  "description": {
+    "fr_fr": "La terre cuite de **Quark** devient des bardeaux de couleur.",
+    "en_us": "**Quark** turns terracotta into coloured shingles."
+  },
+  "icon": {
+    "item": "quark:blue_shingles"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "quark:blue_shingles",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

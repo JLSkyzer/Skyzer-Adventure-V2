@@ -1,0 +1,40 @@
+{
+  "id": "exp_celeste",
+  "title": {
+    "fr_fr": "Le défi céleste",
+    "en_us": "Heavenly Challenger"
+  },
+  "description": {
+    "fr_fr": "Un monument dans les airs, au-dessus des savanes et des bois. Le voir est une chose, y monter en est une autre.",
+    "en_us": "A monument in the sky, above savannas and woods. Seeing it is one thing, climbing it another."
+  },
+  "icon": {
+    "item": "minecraft:quartz_block"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:heavenly_challenger"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_asile"
+    ]
+  }
+}

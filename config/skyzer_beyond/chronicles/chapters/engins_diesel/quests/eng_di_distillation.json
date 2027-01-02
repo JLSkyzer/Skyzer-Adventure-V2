@@ -1,0 +1,51 @@
+{
+  "id": "eng_di_distillation",
+  "title": {
+    "fr_fr": "La distillation",
+    "en_us": "Distillation"
+  },
+  "description": {
+    "fr_fr": "Applique le contrôleur sur une cuve Create, chauffe la base au brûleur et pompe le brut par le bas : la tour sépare **diesel** (plus de couple) et **essence** (brûle plus chaud). Surchauffée, elle rend plus.",
+    "en_us": "Apply the controller to a Create tank, heat the base with a burner and pump crude in at the bottom: the tower splits **diesel** (more torque) and **gasoline** (burns hotter). Superheat yields more."
+  },
+  "icon": {
+    "item": "createdieselgenerators:distillation_controller"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:distillation_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createdieselgenerators:diesel_bucket",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createdieselgenerators:gasoline_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_brut"
+    ]
+  }
+}

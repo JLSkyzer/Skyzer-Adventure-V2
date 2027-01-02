@@ -1,0 +1,41 @@
+{
+  "id": "en_fermenteur",
+  "title": {
+    "fr_fr": "La fermentation",
+    "en_us": "Fermentation Plant"
+  },
+  "description": {
+    "fr_fr": "Blé, canne, pommes de terre ou graines dans l'eau : il en sort de l'**éthanol**. Ta ferme devient un puits de carburant.",
+    "en_us": "Wheat, cane, potatoes or seeds in water give **ethanol**. Your farm becomes a fuel well."
+  },
+  "icon": {
+    "item": "electrodynamics:fermentationplant"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:fermentationplant",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_labo"
+    ]
+  }
+}

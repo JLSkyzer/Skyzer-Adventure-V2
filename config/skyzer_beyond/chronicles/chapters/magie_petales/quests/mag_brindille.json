@@ -1,0 +1,41 @@
+{
+  "id": "mag_brindille",
+  "title": {
+    "fr_fr": "Les brindilles",
+    "en_us": "Livingwood Twigs"
+  },
+  "description": {
+    "fr_fr": "Deux bûches de vifbois en diagonale. Le manche de la baguette, des épées et des bâtons.",
+    "en_us": "Two livingwood logs placed diagonally. The handle of wands, swords and rods."
+  },
+  "icon": {
+    "item": "botania:livingwood_twig"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:livingwood_twig",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_boisvivant"
+    ]
+  }
+}

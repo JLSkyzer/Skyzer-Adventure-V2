@@ -1,0 +1,46 @@
+{
+  "id": "cb_chas_lance",
+  "title": {
+    "fr_fr": "Lance et masse",
+    "en_us": "Spear and Mace"
+  },
+  "description": {
+    "fr_fr": "La lance pour l'allonge, la masse pour les coups lourds.",
+    "en_us": "Spear for reach, mace for heavy blows."
+  },
+  "icon": {
+    "item": "monsterexpansion:iron_spear"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:iron_spear",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "monsterexpansion:iron_mace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_fonderie"
+    ]
+  }
+}

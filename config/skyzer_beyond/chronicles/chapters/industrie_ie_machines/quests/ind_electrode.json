@@ -1,0 +1,41 @@
+{
+  "id": "ind_electrode",
+  "title": {
+    "fr_fr": "Le graphite HOP",
+    "en_us": "HOP Graphite"
+  },
+  "description": {
+    "fr_fr": "Poudre de coke compressée dans le presseur : elle devient les électrodes du four à arc.",
+    "en_us": "Coke dust pressed in the squeezer: it becomes arc furnace electrodes."
+  },
+  "icon": {
+    "item": "immersiveengineering:dust_hop_graphite"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:dust_hop_graphite",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie_lourde"
+    ]
+  }
+}

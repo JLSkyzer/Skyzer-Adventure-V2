@@ -1,0 +1,47 @@
+{
+  "id": "eng_se_sentinelle",
+  "title": {
+    "fr_fr": "La sentinelle",
+    "en_us": "Sentry"
+  },
+  "description": {
+    "fr_fr": "Une tourelle aux munitions infinies ; pose un coffre à code dessous pour changer de projectile. La forteresse est close.",
+    "en_us": "A turret with infinite bullets; a locked chest below changes its ammo. The fortress is sealed."
+  },
+  "icon": {
+    "item": "securitycraft:sentry"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:sentry",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:remote_access_sentry",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_renforceur",
+      "eng_se_radar"
+    ]
+  }
+}

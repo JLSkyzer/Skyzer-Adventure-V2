@@ -1,0 +1,41 @@
+{
+  "id": "ind_haut_fourneau",
+  "title": {
+    "fr_fr": "Le haut fourneau",
+    "en_us": "Blast Furnace"
+  },
+  "description": {
+    "fr_fr": "27 briques réfractaires. Fer et coke dedans, **acier** et **scorie** dehors. Il se charge à la main.",
+    "en_us": "27 blast bricks. Iron and coke in, **steel** and **slag** out. Loaded by hand."
+  },
+  "icon": {
+    "item": "immersiveengineering:blastbrick"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:main/mb_blastfurnace"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_brique_fourneau",
+      "ind_coke"
+    ]
+  }
+}

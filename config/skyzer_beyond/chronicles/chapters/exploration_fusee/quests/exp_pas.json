@@ -1,0 +1,41 @@
+{
+  "id": "exp_pas",
+  "title": {
+    "fr_fr": "Le pas de tir",
+    "en_us": "Launch Pad"
+  },
+  "description": {
+    "fr_fr": "La fusée se pose dessus. Une impulsion de redstone peut la lancer.",
+    "en_us": "The rocket stands on it. A redstone pulse can launch it."
+  },
+  "icon": {
+    "item": "ad_astra:launch_pad"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:launch_pad",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_etabli"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "en_cy_generateur",
+  "title": {
+    "fr_fr": "Le brûleur Cyclic",
+    "en_us": "Fuel Generator"
+  },
+  "description": {
+    "fr_fr": "Blocs de charbon et pistons : il brûle n'importe quel combustible de four pour donner du FE.",
+    "en_us": "Coal blocks and pistons: it burns any furnace fuel into FE."
+  },
+  "icon": {
+    "item": "cyclic:generator_fuel"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:generator_fuel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

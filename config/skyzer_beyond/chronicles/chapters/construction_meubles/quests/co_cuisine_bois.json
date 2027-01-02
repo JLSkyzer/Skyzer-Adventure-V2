@@ -1,0 +1,41 @@
+{
+  "id": "co_cuisine_bois",
+  "title": {
+    "fr_fr": "Les placards",
+    "en_us": "Cabinets"
+  },
+  "description": {
+    "fr_fr": "La base d'une cuisine de campagne.",
+    "en_us": "The base of a country kitchen."
+  },
+  "icon": {
+    "item": "mcwfurnitures:oak_kitchen_cabinet"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfurnitures:oak_kitchen_cabinet",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_etabli_meubles"
+    ]
+  }
+}

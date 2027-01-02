@@ -1,0 +1,41 @@
+{
+  "id": "mag_souffle",
+  "title": {
+    "fr_fr": "Le souffle infusé",
+    "en_us": "Infused Breath"
+  },
+  "description": {
+    "fr_fr": "Du souffle de dragon à la table : 40 d'Eterna, 60 d'Arcana, et très peu de Quanta (15 à 25).",
+    "en_us": "Dragon's breath in the table: 40 Eterna, 60 Arcana, and very little Quanta (15 to 25)."
+  },
+  "icon": {
+    "item": "apotheosis:infused_breath"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:infused_breath",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_profonde"
+    ]
+  }
+}

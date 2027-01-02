@@ -1,0 +1,41 @@
+{
+  "id": "co_tiroirs",
+  "title": {
+    "fr_fr": "Les commodes",
+    "en_us": "Drawers"
+  },
+  "description": {
+    "fr_fr": "Des commodes à tiroirs.",
+    "en_us": "Chests of drawers."
+  },
+  "icon": {
+    "item": "refurbished_furniture:oak_drawer"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "refurbished_furniture:oak_drawer",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_etabli_meubles"
+    ]
+  }
+}

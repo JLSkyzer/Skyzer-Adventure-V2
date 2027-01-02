@@ -1,0 +1,42 @@
+{
+  "id": "ind_four_arc",
+  "title": {
+    "fr_fr": "Le four à arc",
+    "en_us": "Arc Furnace"
+  },
+  "description": {
+    "fr_fr": "Le géant de la fonte : très rapide, plusieurs objets à la fois, en haute tension. Vide la scorie et remplace les électrodes usées.",
+    "en_us": "The giant smelter: very fast, several items at once, on high voltage. Empty the slag and replace worn electrodes."
+  },
+  "icon": {
+    "item": "immersiveengineering:graphite_electrode"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_arcfurnace"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie_lourde",
+      "ind_electrodes",
+      "ind_hv"
+    ]
+  }
+}

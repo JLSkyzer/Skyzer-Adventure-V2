@@ -1,0 +1,41 @@
+{
+  "id": "co_tuyauterie",
+  "title": {
+    "fr_fr": "La tuyauterie",
+    "en_us": "Pipework"
+  },
+  "description": {
+    "fr_fr": "De la tuyauterie de cuivre purement décorative, pour un air de machinerie.",
+    "en_us": "Purely decorative copper pipes, for a machine-room air."
+  },
+  "icon": {
+    "item": "blocksyouneed_luna:copper_pipe"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "blocksyouneed_luna:copper_pipe",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ardoise"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_adn",
+  "title": {
+    "fr_fr": "L'ADN",
+    "en_us": "DNA"
+  },
+  "description": {
+    "fr_fr": "Analyse des fossiles et des os jusqu'à obtenir un brin de tricératops (ou collectionne les autres espèces).",
+    "en_us": "Analyse fossils and bones until you get triceratops DNA (or collect other species)."
+  },
+  "icon": {
+    "item": "fossil:triceratops_dna"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:triceratops_dna",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_analyseur"
+    ]
+  }
+}

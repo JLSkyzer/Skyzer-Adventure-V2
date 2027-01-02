@@ -1,0 +1,40 @@
+{
+  "id": "exp_eglace",
+  "title": {
+    "fr_fr": "Donjon de glace",
+    "en_us": "Ice Dungeon"
+  },
+  "description": {
+    "fr_fr": "La variante des terres froides.",
+    "en_us": "The cold-land variant."
+  },
+  "icon": {
+    "item": "minecraft:snow_block"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:small_ice_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epopee"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_stores",
+  "title": {
+    "fr_fr": "Les stores",
+    "en_us": "Blinds"
+  },
+  "description": {
+    "fr_fr": "Des stores à lames pour la chambre et l'atelier.",
+    "en_us": "Slatted blinds for bedroom and workshop."
+  },
+  "icon": {
+    "item": "mcwwindows:oak_blinds"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mcwwindows:oak_blinds",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_volets"
+    ]
+  }
+}

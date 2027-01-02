@@ -1,0 +1,41 @@
+{
+  "id": "df_tunnelier",
+  "title": {
+    "fr_fr": "Le tunnelier",
+    "en_us": "The Tunneller"
+  },
+  "description": {
+    "fr_fr": "Cinq mille blocs de pierre. Une foreuse aide, une pioche enchantée aussi.",
+    "en_us": "Five thousand stone blocks. A drill helps, so does an enchanted pick."
+  },
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "break",
+      "block": "minecraft:stone",
+      "count": 5000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_carriere"
+    ]
+  }
+}

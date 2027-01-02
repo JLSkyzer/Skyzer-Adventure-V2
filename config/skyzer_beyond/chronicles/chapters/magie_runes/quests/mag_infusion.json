@@ -1,0 +1,40 @@
+{
+  "id": "mag_infusion",
+  "title": {
+    "fr_fr": "La première infusion",
+    "en_us": "First Brew"
+  },
+  "description": {
+    "fr_fr": "Pose une fiole dans la brasserie, ajoute les ingrédients d'une recette, laisse le mana faire. Les recettes sont dans la Lexica.",
+    "en_us": "Put a vial in the brewery, add a recipe's ingredients, let the mana work. The recipes are in the Lexica."
+  },
+  "icon": {
+    "item": "botania:vial"
+  },
+  "x": 6,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "botania:main/brew_pickup"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brasserie"
+    ]
+  }
+}

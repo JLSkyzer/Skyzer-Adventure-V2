@@ -1,0 +1,41 @@
+{
+  "id": "exp_conduit",
+  "title": {
+    "fr_fr": "Le conduit",
+    "en_us": "Conduit"
+  },
+  "description": {
+    "fr_fr": "Cœur de la mer et huit coquilles de nautile. Entouré de prismarine, il te laisse respirer et voir sous l'eau.",
+    "en_us": "Heart of the sea plus eight nautilus shells. Framed in prismarine, it lets you breathe and see underwater."
+  },
+  "icon": {
+    "item": "minecraft:conduit"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:conduit",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_tresor"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_ardoise",
+  "title": {
+    "fr_fr": "L'ardoise gemmée",
+    "en_us": "Gem-Fused Slate"
+  },
+  "description": {
+    "fr_fr": "Ardoise des abîmes et poussière de gemme : le support des sceaux.",
+    "en_us": "Deepslate and gem dust: the base of sigils."
+  },
+  "icon": {
+    "item": "apotheosis:gem_fused_slate"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:gem_fused_slate",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_gpoussiere"
+    ]
+  }
+}

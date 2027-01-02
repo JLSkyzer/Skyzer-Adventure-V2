@@ -1,0 +1,41 @@
+{
+  "id": "exp_glaceshard",
+  "title": {
+    "fr_fr": "Les éclats de glace",
+    "en_us": "Ice Shards"
+  },
+  "description": {
+    "fr_fr": "Sur la Lune et Mars : le meilleur aliment du carburant cryogénique.",
+    "en_us": "On Moon and Mars: the best feed for cryo fuel."
+  },
+  "icon": {
+    "item": "ad_astra:ice_shard"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:ice_shard",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_lune"
+    ]
+  }
+}

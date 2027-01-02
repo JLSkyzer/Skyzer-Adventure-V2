@@ -1,0 +1,40 @@
+{
+  "id": "exp_strate1",
+  "title": {
+    "fr_fr": "Première strate",
+    "en_us": "First Layer"
+  },
+  "description": {
+    "fr_fr": "Le donjon de la canopée rampante ouvre la route du dessous.",
+    "en_us": "The canopy dungeon opens the way down."
+  },
+  "icon": {
+    "item": "arphex:crawling_clay"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "arphex:layer_one_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_rampante"
+    ]
+  }
+}

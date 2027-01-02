@@ -1,0 +1,41 @@
+{
+  "id": "mag_perle",
+  "title": {
+    "fr_fr": "Perles de mana",
+    "en_us": "Mana Pearls"
+  },
+  "description": {
+    "fr_fr": "Une **perle de l'Ender** infusée. Il en faut pour la tablette, le catalyseur et le terracier.",
+    "en_us": "An infused **ender pearl**. Needed for the tablet, the catalyst and Terrasteel."
+  },
+  "icon": {
+    "item": "botania:mana_pearl"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_pearl",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bassin"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_bassin",
+  "title": {
+    "fr_fr": "Le bassin de mana",
+    "en_us": "Mana Pool"
+  },
+  "description": {
+    "fr_fr": "En viveroche. Il stocke le mana, alimente les fleurs actives et **infuse** les objets jetés dedans : la porte de tous les matériaux magiques.",
+    "en_us": "Made of livingrock. It stores mana, powers functional flowers and **infuses** items thrown into it: the door to every magical material."
+  },
+  "icon": {
+    "item": "botania:mana_pool"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_pool",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_mana"
+    ]
+  }
+}

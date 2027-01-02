@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_essence",
+  "title": {
+    "fr_fr": "Essence mystique",
+    "en_us": "Essence Order"
+  },
+  "description": {
+    "fr_fr": "**64 essences d'inferium**, pour les alchimistes de la Sève.",
+    "en_us": "**64 inferium essence** for the Sap alchemists."
+  },
+  "icon": {
+    "item": "mysticalagriculture:inferium_essence"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:inferium_essence",
+      "count": 64,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_dix"
+    ]
+  }
+}

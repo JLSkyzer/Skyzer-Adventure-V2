@@ -1,0 +1,46 @@
+{
+  "id": "cb_forge_katana",
+  "title": {
+    "fr_fr": "Katana et hallebarde",
+    "en_us": "Katana and Halberd"
+  },
+  "description": {
+    "fr_fr": "La lame pour la vitesse, l'arme d'hast pour l'allonge. Les armes à chance de saignement épuisent les vivants, pas les morts-vivants.",
+    "en_us": "A blade for speed, a polearm for reach. Bleeding weapons wear down the living, not the undead."
+  },
+  "icon": {
+    "item": "megasarms:iron_katana"
+  },
+  "x": 14,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:iron_katana",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:iron_halberd",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_acier_m"
+    ]
+  }
+}

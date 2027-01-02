@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_betterave",
+  "title": {
+    "fr_fr": "La betterave",
+    "en_us": "Beetroot"
+  },
+  "description": {
+    "fr_fr": "Graines dans les coffres et les villages. En cuisine, elle donne des betteraves au vinaigre et des burgers végétaux.",
+    "en_us": "Seeds from chests and villages. In the kitchen it makes pickled beets and beet burgers."
+  },
+  "icon": {
+    "item": "minecraft:beetroot"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:beetroot",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_legumes"
+    ]
+  }
+}

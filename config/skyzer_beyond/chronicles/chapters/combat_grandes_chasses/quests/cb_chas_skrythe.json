@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_skrythe",
+  "title": {
+    "fr_fr": "Le Skrythe",
+    "en_us": "Skrythe"
+  },
+  "description": {
+    "fr_fr": "La grande wyverne des plaines, forêts et montagnes. Ses cris sonnent comme un orage.",
+    "en_us": "The great wyvern of plains, forests and mountains. Its cries rumble like storms."
+  },
+  "icon": {
+    "item": "monsterexpansion:skrythe_frill"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterexpansion:skrythe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_rhyza"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "eng_vi_carburant",
+  "title": {
+    "fr_fr": "Faire le plein",
+    "en_us": "Refuelling"
+  },
+  "description": {
+    "fr_fr": "Pompe et jerrican. Les moteurs acceptent le diesel, le biodiesel, l'essence et l'éthanol de **Diesel Generators**, ou la lave.",
+    "en_us": "Pump and jerrycan. Engines take **Diesel Generators** diesel, biodiesel, gasoline and ethanol, or lava."
+  },
+  "icon": {
+    "item": "mts:mts.fuelpump"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.fuelpump",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mts:mts.jerrycan",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_moteurbench"
+    ]
+  }
+}

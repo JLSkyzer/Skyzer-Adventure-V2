@@ -1,0 +1,42 @@
+{
+  "id": "ind_railgun",
+  "title": {
+    "fr_fr": "Le canon à rails",
+    "en_us": "Railgun"
+  },
+  "description": {
+    "fr_fr": "Des tiges lancées à très grande vitesse. Il demande un composant avancé et de gros accumulateurs.",
+    "en_us": "Rods launched at great speed. It needs an advanced part and big accumulators."
+  },
+  "icon": {
+    "item": "immersiveengineering:railgun"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:railgun",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_dorsale",
+      "ind_hv"
+    ]
+  }
+}

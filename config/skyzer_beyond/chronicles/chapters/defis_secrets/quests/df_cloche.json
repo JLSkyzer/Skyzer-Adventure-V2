@@ -1,0 +1,41 @@
+{
+  "id": "df_cloche",
+  "title": {
+    "fr_fr": "Pour qui sonne-t-il",
+    "en_us": "For Whom It Tolls"
+  },
+  "description": {
+    "fr_fr": "Le bronze a cent choses à dire, une à la fois.",
+    "en_us": "The bronze has a hundred things to say, one at a time."
+  },
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:bell_ring",
+      "value": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

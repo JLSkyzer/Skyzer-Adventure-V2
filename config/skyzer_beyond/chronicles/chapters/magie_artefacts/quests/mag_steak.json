@@ -1,0 +1,41 @@
+{
+  "id": "mag_steak",
+  "title": {
+    "fr_fr": "Le steak éternel",
+    "en_us": "Eternal Steak"
+  },
+  "description": {
+    "fr_fr": "Cuis le bœuf éternel au four, au fumoir ou au feu de camp. Fini la faim.",
+    "en_us": "Cook the everlasting beef in a furnace, smoker or campfire. Hunger is over."
+  },
+  "icon": {
+    "item": "artifacts:eternal_steak"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:eternal_steak",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_boeuf"
+    ]
+  }
+}

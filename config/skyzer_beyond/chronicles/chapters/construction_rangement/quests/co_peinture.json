@@ -1,0 +1,46 @@
+{
+  "id": "co_peinture",
+  "title": {
+    "fr_fr": "Repeindre",
+    "en_us": "Repaint"
+  },
+  "description": {
+    "fr_fr": "La table de décoration et le pinceau habillent tes rangements.",
+    "en_us": "The decoration table and brush restyle your storages."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:paintbrush"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:paintbrush",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:decoration_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ruban"
+    ]
+  }
+}

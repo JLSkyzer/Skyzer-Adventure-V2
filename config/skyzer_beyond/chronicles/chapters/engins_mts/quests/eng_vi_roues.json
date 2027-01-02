@@ -1,0 +1,46 @@
+{
+  "id": "eng_vi_roues",
+  "title": {
+    "fr_fr": "Roues et sièges",
+    "en_us": "Wheels and Seats"
+  },
+  "description": {
+    "fr_fr": "Les établis des roues et des sièges.",
+    "en_us": "Benches for wheels and seats."
+  },
+  "icon": {
+    "item": "mts:mts.wheelbench"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.wheelbench",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mts:mts.seatbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_pieces"
+    ]
+  }
+}

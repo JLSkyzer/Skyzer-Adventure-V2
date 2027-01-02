@@ -1,0 +1,41 @@
+{
+  "id": "mag_recycleur",
+  "title": {
+    "fr_fr": "La récupération",
+    "en_us": "Salvaging Table"
+  },
+  "description": {
+    "fr_fr": "Table de forgeron, cuivre, lave, pioche, hache et poussière de gemme. Elle démonte les objets à affixes en matériaux de rareté.",
+    "en_us": "Smithing table, copper, lava, pickaxe, axe and gem dust. It breaks affix items into rarity materials."
+  },
+  "icon": {
+    "item": "apotheosis:salvaging_table"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:salvaging_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_gpoussiere"
+    ]
+  }
+}

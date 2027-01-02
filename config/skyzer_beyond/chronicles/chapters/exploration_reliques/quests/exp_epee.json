@@ -1,0 +1,41 @@
+{
+  "id": "exp_epee",
+  "title": {
+    "fr_fr": "L'épée antique",
+    "en_us": "Ancient Sword"
+  },
+  "description": {
+    "fr_fr": "Répare une épée brisée avec les reliques. Anu le dieu n'en sera pas content.",
+    "en_us": "Repair a broken sword with relics. The god Anu will not like it."
+  },
+  "icon": {
+    "item": "fossil:ancient_sword"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:ancient_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_reliques"
+    ]
+  }
+}

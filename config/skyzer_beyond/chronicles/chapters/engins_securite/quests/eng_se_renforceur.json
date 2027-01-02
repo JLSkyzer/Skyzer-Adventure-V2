@@ -1,0 +1,41 @@
+{
+  "id": "eng_se_renforceur",
+  "title": {
+    "fr_fr": "Le renforceur",
+    "en_us": "Block Reinforcer"
+  },
+  "description": {
+    "fr_fr": "Diamant, verre, bloc laser : il change pierre, fer, coffres et plus en versions **renforcées**, cassables par toi seul. Tout le reste en découle.",
+    "en_us": "Diamond, glass, laser block: it turns stone, iron and more into **reinforced** blocks only you can break. All else follows."
+  },
+  "icon": {
+    "item": "securitycraft:universal_block_reinforcer_lvl1"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:universal_block_reinforcer_lvl1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_entree"
+    ]
+  }
+}

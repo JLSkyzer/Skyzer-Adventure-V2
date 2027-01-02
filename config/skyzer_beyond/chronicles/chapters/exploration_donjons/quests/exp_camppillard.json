@@ -1,0 +1,40 @@
+{
+  "id": "exp_camppillard",
+  "title": {
+    "fr_fr": "Camp de pillards",
+    "en_us": "Pillager Camp"
+  },
+  "description": {
+    "fr_fr": "Un camp fortifié. La bannière signale un raid à venir.",
+    "en_us": "A fortified camp. The banner warns of a raid to come."
+  },
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:pillager_camp"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mineur"
+    ]
+  }
+}

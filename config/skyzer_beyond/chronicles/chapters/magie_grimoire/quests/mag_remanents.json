@@ -1,0 +1,41 @@
+{
+  "id": "mag_remanents",
+  "title": {
+    "fr_fr": "Les rémanences",
+    "en_us": "Remnants"
+  },
+  "description": {
+    "fr_fr": "Des **rémanences** élémentaires gardent les **obélisques**. Détruis-en cinq : elles laissent une poussière spectrale de leur élément.",
+    "en_us": "Elemental spirits guard the **obelisks**. Destroy five: they leave spectral dust of their element."
+  },
+  "icon": {
+    "item": "ebwizardry:spectral_dust"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "ebwizardry:remnant",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_apprenti"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_oxygene",
+  "title": {
+    "fr_fr": "Chargeur d'oxygène",
+    "en_us": "Oxygen Loader"
+  },
+  "description": {
+    "fr_fr": "Il tire l'oxygène de l'eau et remplit combinaisons et bouteilles.",
+    "en_us": "It draws oxygen from water to fill suits and tanks."
+  },
+  "icon": {
+    "item": "ad_astra:oxygen_loader"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:oxygen_loader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_reservoir"
+    ]
+  }
+}

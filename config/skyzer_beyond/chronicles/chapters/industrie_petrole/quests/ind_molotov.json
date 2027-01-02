@@ -1,0 +1,41 @@
+{
+  "id": "ind_molotov",
+  "title": {
+    "fr_fr": "Le cocktail",
+    "en_us": "Molotov"
+  },
+  "description": {
+    "fr_fr": "Une bouteille d'essence et un chiffon. Allume avec un briquet en main secondaire.",
+    "en_us": "A bottle of gasoline and a rag. Light it with flint and steel in your off hand."
+  },
+  "icon": {
+    "item": "immersivepetroleum:molotov"
+  },
+  "x": 12,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:molotov",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_hydro"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_sceptre_feu",
+  "title": {
+    "fr_fr": "Le bâton des fontes",
+    "en_us": "Rod of the Molten Core"
+  },
+  "description": {
+    "fr_fr": "Bâton de blaze, rune du feu et brindille : vise un bloc pour le cuire sur place.",
+    "en_us": "Blaze rod, rune of fire and a twig: aim at a block to smelt it in place."
+  },
+  "icon": {
+    "item": "botania:smelt_rod"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:smelt_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibelots"
+    ]
+  }
+}

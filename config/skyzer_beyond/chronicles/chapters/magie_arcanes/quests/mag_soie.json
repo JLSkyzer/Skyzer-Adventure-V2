@@ -1,0 +1,41 @@
+{
+  "id": "mag_soie",
+  "title": {
+    "fr_fr": "La soie magique",
+    "en_us": "Magical Silk"
+  },
+  "description": {
+    "fr_fr": "Ficelle et quatre cristaux. Le tissu des robes de sorcier.",
+    "en_us": "String and four crystals. The cloth of wizard robes."
+  },
+  "icon": {
+    "item": "ebwizardry:magic_silk"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:magic_silk",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_cristal"
+    ]
+  }
+}

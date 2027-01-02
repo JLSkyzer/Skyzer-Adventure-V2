@@ -1,0 +1,41 @@
+{
+  "id": "vie_res_lingots",
+  "title": {
+    "fr_fr": "La moisson de métal",
+    "en_us": "Metal Harvest"
+  },
+  "description": {
+    "fr_fr": "La culture rend de l'**essence de fer** ; huit en anneau à l'établi donnent six lingots.",
+    "en_us": "The crop gives **iron essence**; eight in a ring make six ingots."
+  },
+  "icon": {
+    "item": "mysticalagriculture:iron_essence"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:iron_essence",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_charbon"
+    ]
+  }
+}

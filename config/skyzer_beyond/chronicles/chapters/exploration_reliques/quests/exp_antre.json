@@ -1,0 +1,40 @@
+{
+  "id": "exp_antre",
+  "title": {
+    "fr_fr": "L'antre d'Anu",
+    "en_us": "Anu's Lair"
+  },
+  "description": {
+    "fr_fr": "La statue ouvre un portail vers le tombeau d'un faux dieu. Le sarcophage s'ouvre avec une gemme de scarabée.",
+    "en_us": "The statue opens a portal to a false god's tomb. The sarcophagus opens with a scarab gem."
+  },
+  "icon": {
+    "item": "fossil:ancient_stone_bricks"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "fossil:anu_lair"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_figurine"
+    ]
+  }
+}

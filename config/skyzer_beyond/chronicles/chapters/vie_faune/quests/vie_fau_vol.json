@@ -1,0 +1,39 @@
+{
+  "id": "vie_fau_vol",
+  "title": {
+    "fr_fr": "Premier vol",
+    "en_us": "First Flight"
+  },
+  "description": {
+    "fr_fr": "Rangez votre planeur dans le harnais posé sur lui, emportez-le, ressortez-le en hauteur. Cochez après votre premier vol.",
+    "en_us": "Store your glider in the harness, carry it along and release it up high. Tick after your first flight."
+  },
+  "icon": {
+    "item": "skyzer_beyond:glider_harness"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_planeur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_masque",
+  "title": {
+    "fr_fr": "Masque de fureur",
+    "en_us": "Mask of Fury"
+  },
+  "description": {
+    "fr_fr": "Porté, il donne de la force. D'autres masques donnent vitesse, résistance ou santé.",
+    "en_us": "Worn, it grants strength. Other masks give speed, resistance or health."
+  },
+  "icon": {
+    "item": "mowziesmobs:umvuthana_mask_fury"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:umvuthana_mask_fury",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_savane"
+    ]
+  }
+}

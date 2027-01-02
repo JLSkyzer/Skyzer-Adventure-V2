@@ -1,0 +1,41 @@
+{
+  "id": "co_toit_pierre",
+  "title": {
+    "fr_fr": "Le toit de pierre",
+    "en_us": "Stone Roof"
+  },
+  "description": {
+    "fr_fr": "Passe à la pierre taillée : un toit de donjon.",
+    "en_us": "Move on to stone bricks: a keep's roof."
+  },
+  "icon": {
+    "item": "mcwroofs:stone_bricks_roof"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwroofs:stone_bricks_roof",
+      "count": 48
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_toit"
+    ]
+  }
+}

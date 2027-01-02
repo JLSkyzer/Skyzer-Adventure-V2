@@ -1,0 +1,41 @@
+{
+  "id": "en_plaque",
+  "title": {
+    "fr_fr": "Les plaques d'acier",
+    "en_us": "Steel Plates"
+  },
+  "description": {
+    "fr_fr": "Quatre lingots d'acier donnent une plaque. Presque toutes les machines en réclament.",
+    "en_us": "Four steel ingots make a plate. Almost every machine asks for them."
+  },
+  "icon": {
+    "item": "immersiveengineering:plate_steel"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:plate_steel",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_acier"
+    ]
+  }
+}

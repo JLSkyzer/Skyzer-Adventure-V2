@@ -1,0 +1,42 @@
+{
+  "id": "ind_mineur",
+  "title": {
+    "fr_fr": "Le mineur numérique",
+    "en_us": "Digital Miner"
+  },
+  "description": {
+    "fr_fr": "Une carrière par filtres sur un rayon de 32 blocs, qui extrait sans défigurer le paysage.",
+    "en_us": "A filter-driven quarry within a 32 block radius that mines without scarring the land."
+  },
+  "icon": {
+    "item": "mekanism:digital_miner"
+  },
+  "x": 6,
+  "y": 17.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:digital_miner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_teleporteur_coeur",
+      "ind_trieur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_projecteur",
+  "title": {
+    "fr_fr": "Le projecteur",
+    "en_us": "Projector"
+  },
+  "description": {
+    "fr_fr": "Il projette l'hologramme d'un multibloc à construire : finis les allers-retours au manuel.",
+    "en_us": "It projects a multiblock hologram to build against: no more flipping the manual."
+  },
+  "icon": {
+    "item": "immersivepetroleum:projector"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:projector",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_petrole"
+    ]
+  }
+}

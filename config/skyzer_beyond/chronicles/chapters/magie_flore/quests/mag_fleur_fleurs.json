@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_fleurs",
+  "title": {
+    "fr_fr": "L'amarante de jade",
+    "en_us": "Jaded Amaranthus"
+  },
+  "description": {
+    "fr_fr": "Rune du printemps. Elle fait pousser sans fin des fleurs mystiques : tes pétales sont réglés.",
+    "en_us": "A rune of spring. It grows mystical flowers endlessly: your petal supply is sorted."
+  },
+  "icon": {
+    "item": "botania:jaded_amaranthus"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:jaded_amaranthus",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_racine"
+    ]
+  }
+}

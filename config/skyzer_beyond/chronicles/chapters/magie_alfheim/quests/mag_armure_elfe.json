@@ -1,0 +1,56 @@
+{
+  "id": "mag_armure_elfe",
+  "title": {
+    "fr_fr": "Armure d'élémentium",
+    "en_us": "Elementium Armor"
+  },
+  "description": {
+    "fr_fr": "La tenue elfique : elle appelle des fées pour te défendre. Le Gardien de Gaïa t'attend.",
+    "en_us": "The elven outfit: it calls pixies to defend you. The Gaia Guardian awaits."
+  },
+  "icon": {
+    "item": "botania:elementium_helmet"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:elementium_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:elementium_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:elementium_leggings",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:elementium_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_elementium"
+    ]
+  }
+}

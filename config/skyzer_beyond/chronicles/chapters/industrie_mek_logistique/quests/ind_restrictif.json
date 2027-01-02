@@ -1,0 +1,46 @@
+{
+  "id": "ind_restrictif",
+  "title": {
+    "fr_fr": "Routes et détours",
+    "en_us": "Routes and Detours"
+  },
+  "description": {
+    "fr_fr": "Le restrictif n'est pris qu'en dernier recours ; le détour obéit à la redstone.",
+    "en_us": "The restrictive one is a last resort; the diversion obeys redstone."
+  },
+  "icon": {
+    "item": "mekanism:restrictive_transporter"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:restrictive_transporter",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "mekanism:diversion_transporter",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_transporteurs"
+    ]
+  }
+}

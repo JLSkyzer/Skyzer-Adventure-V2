@@ -1,0 +1,41 @@
+{
+  "id": "ind_polonium_usage",
+  "title": {
+    "fr_fr": "Des billes rares",
+    "en_us": "Rare Pellets"
+  },
+  "description": {
+    "fr_fr": "Le polonium vient des déchets d'un réacteur à fission. La MekaSuit en réclame.",
+    "en_us": "Polonium comes from fission reactor waste. The MekaSuit demands it."
+  },
+  "icon": {
+    "item": "mekanism:pellet_polonium"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:pellet_polonium",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_polonium"
+    ]
+  }
+}

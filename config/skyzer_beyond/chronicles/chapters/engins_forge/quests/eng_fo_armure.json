@@ -1,0 +1,56 @@
+{
+  "id": "eng_fo_armure",
+  "title": {
+    "fr_fr": "L'armure d'acier",
+    "en_us": "Steel Armour"
+  },
+  "description": {
+    "fr_fr": "Casque, plastron, jambières et bottes en lingots d'acier : la parure du soldat des Comptoirs.",
+    "en_us": "Helmet, chestplate, leggings and boots from steel ingots: a soldier's full suit."
+  },
+  "icon": {
+    "item": "megasarms:steel_helmet"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:steel_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:steel_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:steel_leggings",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:steel_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_acier"
+    ]
+  }
+}

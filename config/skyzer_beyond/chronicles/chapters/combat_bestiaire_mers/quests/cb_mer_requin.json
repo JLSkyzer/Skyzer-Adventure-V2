@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_requin",
+  "title": {
+    "fr_fr": "Dents de requin",
+    "en_us": "Shark Teeth"
+  },
+  "description": {
+    "fr_fr": "Les requins-marteaux des eaux chaudes en perdent parfois.",
+    "en_us": "Warm-water hammerheads sometimes lose them."
+  },
+  "icon": {
+    "item": "alexsmobs:shark_tooth"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:shark_tooth",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

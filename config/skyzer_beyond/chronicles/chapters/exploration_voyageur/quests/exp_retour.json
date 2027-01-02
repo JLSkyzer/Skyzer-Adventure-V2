@@ -1,0 +1,41 @@
+{
+  "id": "exp_retour",
+  "title": {
+    "fr_fr": "Les parchemins",
+    "en_us": "Return Scrolls"
+  },
+  "description": {
+    "fr_fr": "Papier, pépites d'or et teinture violette. Un parchemin de retour à usage unique : glisses-en toujours un dans ton sac.",
+    "en_us": "Paper, gold nuggets and purple dye. A single-use return scroll: always keep one in your bag."
+  },
+  "icon": {
+    "item": "waystones:return_scroll"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "waystones:return_scroll",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_pierre"
+    ]
+  }
+}

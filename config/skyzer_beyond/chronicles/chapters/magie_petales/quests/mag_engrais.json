@@ -1,0 +1,41 @@
+{
+  "id": "mag_engrais",
+  "title": {
+    "fr_fr": "L'engrais floral",
+    "en_us": "Floral Fertilizer"
+  },
+  "description": {
+    "fr_fr": "Poudre d'os et quatre teintures. Utilisé sur de l'herbe, il fait pousser des fleurs mystiques : plus besoin de courir le monde.",
+    "en_us": "Bone meal and four dyes. Used on grass, it grows mystical flowers: no more roaming the world."
+  },
+  "icon": {
+    "item": "botania:fertilizer"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:fertilizer",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_petales"
+    ]
+  }
+}

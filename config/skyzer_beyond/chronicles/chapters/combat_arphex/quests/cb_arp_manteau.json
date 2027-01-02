@@ -1,0 +1,42 @@
+{
+  "id": "cb_arp_manteau",
+  "title": {
+    "fr_fr": "Manteau de vitalité",
+    "en_us": "Vitality Mantle"
+  },
+  "description": {
+    "fr_fr": "Pommes dorées, crocs et chair mutilée : immunité au poison et au flétrissement.",
+    "en_us": "Golden apples, fangs and mangled flesh: immunity to poison and withering."
+  },
+  "icon": {
+    "item": "arphex:mantle_of_vitality"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:mantle_of_vitality",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_chair",
+      "cb_arp_croc"
+    ]
+  }
+}

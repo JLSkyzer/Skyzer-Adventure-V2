@@ -1,0 +1,35 @@
+{
+  "id": "en_mg_ecouvillon",
+  "title": {
+    "fr_fr": "La ferme à monstres",
+    "en_us": "The Mob Farm"
+  },
+  "description": {
+    "fr_fr": "Quand les monstres deviennent une ressource. Commence par l'écouvillon (bâton et laine) : il prélève l'ADN d'une créature.",
+    "en_us": "When monsters become a resource. Start with the swab (stick and wool): it collects a creature's DNA."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:mob_swab"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:mob_swab",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

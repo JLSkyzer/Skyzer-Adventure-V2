@@ -1,0 +1,40 @@
+{
+  "id": "exp_spirale",
+  "title": {
+    "fr_fr": "La spirale noire",
+    "en_us": "Black Spiral"
+  },
+  "description": {
+    "fr_fr": "Une tour en vrille dans les terres de Biomes O' Plenty.",
+    "en_us": "A twisting tower in Biomes O' Plenty lands."
+  },
+  "icon": {
+    "item": "minecraft:blackstone"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "explorify:black_spiral"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cristal"
+    ]
+  }
+}

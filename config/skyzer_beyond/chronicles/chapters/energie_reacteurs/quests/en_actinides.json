@@ -1,0 +1,41 @@
+{
+  "id": "en_actinides",
+  "title": {
+    "fr_fr": "Traiter les déchets",
+    "en_us": "Radioactive Processor"
+  },
+  "description": {
+    "fr_fr": "Il prépare l'oxyde de plutonium et la thorianite, combustibles des réacteurs suivants.",
+    "en_us": "It prepares plutonium oxide and thorianite, fuel for the next reactors."
+  },
+  "icon": {
+    "item": "nuclearscience:radioactiveprocessor"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:radioactiveprocessor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_retraitement"
+    ]
+  }
+}

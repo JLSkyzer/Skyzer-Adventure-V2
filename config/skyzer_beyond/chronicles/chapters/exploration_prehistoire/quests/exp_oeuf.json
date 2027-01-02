@@ -1,0 +1,41 @@
+{
+  "id": "exp_oeuf",
+  "title": {
+    "fr_fr": "L'œuf",
+    "en_us": "The Egg"
+  },
+  "description": {
+    "fr_fr": "Pose l'œuf au chaud. Un dinosaure naîtra ; donne-lui à manger.",
+    "en_us": "Set the egg somewhere warm. A dinosaur hatches; feed it."
+  },
+  "icon": {
+    "item": "fossil:egg_item_triceratops"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:egg_item_triceratops",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cuve"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ind_plan",
+  "title": {
+    "fr_fr": "Les plans",
+    "en_us": "Blueprints"
+  },
+  "description": {
+    "fr_fr": "Fer, teinture bleue et papier. Le plan des composants réduit leur coût.",
+    "en_us": "Iron, blue dye and paper. The component blueprint cuts their cost."
+  },
+  "icon": {
+    "item": "immersiveengineering:blueprint"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:blueprint",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_etabli",
+      "ind_tole"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_ruban",
+  "title": {
+    "fr_fr": "Le ruban d'emballage",
+    "en_us": "Packing Tape"
+  },
+  "description": {
+    "fr_fr": "Il permet de déménager un rangement plein sans le vider.",
+    "en_us": "Move a full storage without emptying it."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:packing_tape"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:packing_tape",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tonneau"
+    ]
+  }
+}

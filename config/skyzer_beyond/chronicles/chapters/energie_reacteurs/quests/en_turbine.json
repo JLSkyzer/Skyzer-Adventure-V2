@@ -1,0 +1,41 @@
+{
+  "id": "en_turbine",
+  "title": {
+    "fr_fr": "Les turbines",
+    "en_us": "Steam Turbines"
+  },
+  "description": {
+    "fr_fr": "Elles changent la vapeur en courant ; neuf en 3x3, un coup de clé au centre, font une grande turbine. Leur tension monte avec la chaleur : protège ton réseau.",
+    "en_us": "They turn steam into power; nine in a 3x3, wrenched at the centre, make a large turbine. Voltage rises with heat: protect the grid."
+  },
+  "icon": {
+    "item": "nuclearscience:turbine"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:turbine",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_uranium"
+    ]
+  }
+}

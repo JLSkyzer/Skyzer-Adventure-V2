@@ -1,0 +1,41 @@
+{
+  "id": "co_poutres",
+  "title": {
+    "fr_fr": "Les poutres",
+    "en_us": "Beams"
+  },
+  "description": {
+    "fr_fr": "Taille des planches de chêne en poutres et pose-en trente-deux en plafond.",
+    "en_us": "Carve oak planks into beams and place thirty-two as a ceiling."
+  },
+  "icon": {
+    "item": "rechiseled:oak_planks_beams"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "rechiseled:oak_planks_beams",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ciseau"
+    ]
+  }
+}

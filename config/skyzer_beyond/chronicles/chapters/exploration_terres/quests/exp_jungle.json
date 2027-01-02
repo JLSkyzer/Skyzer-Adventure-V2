@@ -1,0 +1,45 @@
+{
+  "id": "exp_jungle",
+  "title": {
+    "fr_fr": "La jungle",
+    "en_us": "Jungle"
+  },
+  "description": {
+    "fr_fr": "Cacao, melons, temples. Garde un cap : on s'y perd vite.",
+    "en_us": "Cocoa, melons, temples. Keep a bearing: it is easy to get lost."
+  },
+  "icon": {
+    "item": "minecraft:jungle_log"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:jungle"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cocoa_beans",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_terres"
+    ]
+  }
+}

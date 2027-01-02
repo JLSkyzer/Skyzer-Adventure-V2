@@ -1,0 +1,41 @@
+{
+  "id": "mag_reforge",
+  "title": {
+    "fr_fr": "La recréation simple",
+    "en_us": "Simple Reforging"
+  },
+  "description": {
+    "fr_fr": "Fer, table d'enchantement, pierre lisse et poussière. Elle tire de **nouveaux affixes** sur n'importe quel objet, jusqu'à la rareté Rare.",
+    "en_us": "Iron, enchanting table, smooth stone and dust. It rolls **new affixes** on any item, up to Rare."
+  },
+  "icon": {
+    "item": "apotheosis:simple_reforging_table"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:simple_reforging_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_recycleur"
+    ]
+  }
+}

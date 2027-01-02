@@ -1,0 +1,41 @@
+{
+  "id": "ind_solaire_avance",
+  "title": {
+    "fr_fr": "Solaire avancé",
+    "en_us": "Advanced Solar"
+  },
+  "description": {
+    "fr_fr": "Quatre générateurs solaires réunis, pour bien plus de courant.",
+    "en_us": "Four solar generators combined for far more power."
+  },
+  "icon": {
+    "item": "mekanismgenerators:advanced_solar_generator"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:advanced_solar_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_solaire"
+    ]
+  }
+}

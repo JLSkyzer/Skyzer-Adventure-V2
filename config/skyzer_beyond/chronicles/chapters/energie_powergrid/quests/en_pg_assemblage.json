@@ -1,0 +1,51 @@
+{
+  "id": "en_pg_assemblage",
+  "title": {
+    "fr_fr": "La chaîne d'assemblage",
+    "en_us": "Assembly Line"
+  },
+  "description": {
+    "fr_fr": "Les grosses pièces sortent du crafteur mécanique ou d'une chaîne : déployeur et bec verseur doivent être prêts.",
+    "en_us": "Big parts come from mechanical crafters or a line: have the deployer and spout ready."
+  },
+  "icon": {
+    "item": "create:mechanical_crafter"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_crafter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:deployer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:spout",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_carter"
+    ]
+  }
+}

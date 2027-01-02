@@ -1,0 +1,46 @@
+{
+  "id": "eng_se_panneau",
+  "title": {
+    "fr_fr": "Le panneau à code",
+    "en_us": "Key Panel"
+  },
+  "description": {
+    "fr_fr": "Renforce de la pierre, fais-en un bouton, ajoute une plaque de pression lourde : le panneau de touches.",
+    "en_us": "Reinforce stone, make a button, add a heavy pressure plate: the key panel."
+  },
+  "icon": {
+    "item": "securitycraft:reinforced_stone"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:reinforced_stone",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:keypad_item",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_renforceur"
+    ]
+  }
+}

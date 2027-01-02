@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_centrifuge",
+  "title": {
+    "fr_fr": "Embrayage centrifuge",
+    "en_us": "Centrifugal Clutch"
+  },
+  "description": {
+    "fr_fr": "Il ne transmet qu'à partir d'une vitesse réglable. Parfait pour protéger les machines lentes.",
+    "en_us": "It only engages above a set speed. Ideal to protect slow machines."
+  },
+  "icon": {
+    "item": "create_connected:centrifugal_clutch"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:centrifugal_clutch",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_frein"
+    ]
+  }
+}

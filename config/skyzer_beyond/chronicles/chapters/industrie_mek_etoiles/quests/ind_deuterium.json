@@ -1,0 +1,41 @@
+{
+  "id": "ind_deuterium",
+  "title": {
+    "fr_fr": "Le deutérium",
+    "en_us": "Deuterium"
+  },
+  "description": {
+    "fr_fr": "La pompe électrique avec **amélioration de filtre** tire de l'eau lourde ; l'électrolyseur en fait du deutérium.",
+    "en_us": "The electric pump with a **filter upgrade** draws heavy water; the separator turns it into deuterium."
+  },
+  "icon": {
+    "item": "mekanism:upgrade_filter"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_etoiles",
+      "ind_pompe",
+      "ind_electrolyse"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_grandsous",
+  "title": {
+    "fr_fr": "Grand donjon",
+    "en_us": "Large Dungeon"
+  },
+  "description": {
+    "fr_fr": "Des étages de salles souterraines. Prévois plusieurs piles de torches.",
+    "en_us": "Floors of underground rooms. Bring several stacks of torches."
+  },
+  "icon": {
+    "item": "minecraft:chain"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:large_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mortstour"
+    ]
+  }
+}

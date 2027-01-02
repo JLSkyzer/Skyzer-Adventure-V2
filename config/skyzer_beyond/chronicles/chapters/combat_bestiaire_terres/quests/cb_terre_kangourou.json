@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_kangourou",
+  "title": {
+    "fr_fr": "Le kangourou",
+    "en_us": "Kangaroo"
+  },
+  "description": {
+    "fr_fr": "Savanes et badlands. Il boxe : ne le provoque pas pour rien.",
+    "en_us": "Savannas and badlands. It boxes: do not provoke it idly."
+  },
+  "icon": {
+    "item": "alexsmobs:kangaroo_hide"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:kangaroo_hide",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

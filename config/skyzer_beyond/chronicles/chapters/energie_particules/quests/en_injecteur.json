@@ -1,0 +1,41 @@
+{
+  "id": "en_injecteur",
+  "title": {
+    "fr_fr": "L'injecteur",
+    "en_us": "Particle Injector"
+  },
+  "description": {
+    "fr_fr": "Il transforme n'importe quelle matière en particule, à 960 V. Il en faut deux par collision, avec une cellule électromagnétique.",
+    "en_us": "It turns any matter into a particle at 960 V. Two are needed per collision, with an electromagnetic cell."
+  },
+  "icon": {
+    "item": "nuclearscience:particleinjector"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:particleinjector",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_booster"
+    ]
+  }
+}

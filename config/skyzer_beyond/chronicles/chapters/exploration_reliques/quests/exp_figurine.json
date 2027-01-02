@@ -1,0 +1,40 @@
+{
+  "id": "exp_figurine",
+  "title": {
+    "fr_fr": "Les figurines",
+    "en_us": "Figurines"
+  },
+  "description": {
+    "fr_fr": "Les coffres des temples aztèques et de l'académie en cachent. Autour d'une **statue d'Anu** (à bord des barques infernales du Nether) : quatre figurines aux angles, de la redstone sur les quatre côtés.",
+    "en_us": "Aztec temple and academy chests hide them. Around an **Anu statue** (aboard Nether hell boats): four figurines at the corners, redstone on the four sides."
+  },
+  "icon": {
+    "item": "fossil:figurine_zombie_pristine"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "fossil:fossil/figurines"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epee"
+    ]
+  }
+}

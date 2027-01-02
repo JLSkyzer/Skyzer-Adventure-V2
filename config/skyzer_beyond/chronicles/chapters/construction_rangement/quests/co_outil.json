@@ -1,0 +1,41 @@
+{
+  "id": "co_outil",
+  "title": {
+    "fr_fr": "L'outil de rangement",
+    "en_us": "Storage Tool"
+  },
+  "description": {
+    "fr_fr": "Il relie, verrouille et masque les compteurs des rangements.",
+    "en_us": "It links, locks and hides counters on storages."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:storage_tool"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:storage_tool",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tonneau"
+    ]
+  }
+}

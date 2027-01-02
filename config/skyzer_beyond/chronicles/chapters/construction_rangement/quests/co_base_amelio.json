@@ -1,0 +1,41 @@
+{
+  "id": "co_base_amelio",
+  "title": {
+    "fr_fr": "La carte vierge",
+    "en_us": "Upgrade Base"
+  },
+  "description": {
+    "fr_fr": "Le support de toutes les améliorations.",
+    "en_us": "The blank behind every upgrade."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:upgrade_base"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:upgrade_base",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tonneau"
+    ]
+  }
+}

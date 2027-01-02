@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_condensateur",
+  "title": {
+    "fr_fr": "Le condensateur",
+    "en_us": "Fortron Capacitor"
+  },
+  "description": {
+    "fr_fr": "Il stocke le Fortron et le distribue aux machines de même **fréquence** à moins de 15 blocs.",
+    "en_us": "It stores Fortron and feeds machines on the same **frequency** within 15 blocks."
+  },
+  "icon": {
+    "item": "mffs:fortron_capacitor"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:fortron_capacitor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_fortron"
+    ]
+  }
+}

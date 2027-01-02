@@ -1,0 +1,41 @@
+{
+  "id": "mag_soufflet",
+  "title": {
+    "fr_fr": "Le soufflet",
+    "en_us": "Manatide Bellows"
+  },
+  "description": {
+    "fr_fr": "Vifbois, cuir et rune de l'air. Tourné vers un bassin, il accélère le remplissage de tes tablettes.",
+    "en_us": "Livingwood, leather and a rune of air. Facing a pool, it speeds up how fast it fills your tablets."
+  },
+  "icon": {
+    "item": "botania:bellows"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:bellows",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rune_air"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_mem_ruines",
+  "title": {
+    "fr_fr": "Héritier des Skyzer",
+    "en_us": "Skyzer Heir"
+  },
+  "description": {
+    "fr_fr": "Dix Ruines relevées. Le ciel annelé attend la suite.",
+    "en_us": "Ten ruins restored. The ringed sky awaits what comes next."
+  },
+  "icon": {
+    "item": "skyzer_beyond:chiseled_skyzer_stone"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "ruin_restored",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_restaurer"
+    ]
+  }
+}

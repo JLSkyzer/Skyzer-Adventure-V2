@@ -1,0 +1,41 @@
+{
+  "id": "ind_tuyaux",
+  "title": {
+    "fr_fr": "Tuyaux à fluides",
+    "en_us": "Mechanical Pipes"
+  },
+  "description": {
+    "fr_fr": "Acier et seau. Ils transportent les liquides.",
+    "en_us": "Steel and a bucket. They carry fluids."
+  },
+  "icon": {
+    "item": "mekanism:basic_mechanical_pipe"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_mechanical_pipe",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_chimie"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_fleche",
+  "title": {
+    "fr_fr": "Flèches à requin",
+    "en_us": "Shark Arrows"
+  },
+  "description": {
+    "fr_fr": "Dent, bâton et algue : idéales sous l'eau.",
+    "en_us": "Tooth, stick and kelp: ideal underwater."
+  },
+  "icon": {
+    "item": "alexsmobs:shark_tooth_arrow"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:shark_tooth_arrow",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_requin"
+    ]
+  }
+}

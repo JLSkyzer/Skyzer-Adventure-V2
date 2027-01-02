@@ -1,0 +1,46 @@
+{
+  "id": "ind_teleporteur",
+  "title": {
+    "fr_fr": "Le téléporteur",
+    "en_us": "Teleporter"
+  },
+  "description": {
+    "fr_fr": "Un cadre, un téléporteur et de l'énergie : deux bases reliées instantanément.",
+    "en_us": "Frame, teleporter and power: two bases joined instantly."
+  },
+  "icon": {
+    "item": "mekanism:teleporter"
+  },
+  "x": 4,
+  "y": 20.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:teleporter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:teleporter_frame",
+      "count": 9
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_teleporteur_coeur"
+    ]
+  }
+}

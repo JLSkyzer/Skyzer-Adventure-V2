@@ -1,0 +1,33 @@
+{
+  "id": "cb_mait_debut",
+  "title": {
+    "fr_fr": "L'arsenal maudit",
+    "en_us": "Cursed Arsenal"
+  },
+  "description": {
+    "fr_fr": "Des manches d'os et du métal sombre (chapitre précédent) pour les lames ; des maîtres du chaos pour les reliques.",
+    "en_us": "Bone handles and dark metal (previous chapter) make blades; masters of chaos yield relics."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:bone_handle"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_straddle",
+  "title": {
+    "fr_fr": "La straddlite",
+    "en_us": "Straddlite"
+  },
+  "description": {
+    "fr_fr": "Des straddlers des deltas de basalte, agressifs et résistants.",
+    "en_us": "From aggressive straddlers of the basalt deltas."
+  },
+  "icon": {
+    "item": "alexsmobs:straddlite"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:straddlite",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_mosquito"
+    ]
+  }
+}

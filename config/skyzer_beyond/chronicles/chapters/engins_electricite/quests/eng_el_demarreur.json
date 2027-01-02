@@ -1,0 +1,46 @@
+{
+  "id": "eng_el_demarreur",
+  "title": {
+    "fr_fr": "Les moteurs renforcés",
+    "en_us": "Reinforced Motors"
+  },
+  "description": {
+    "fr_fr": "Moteur électrique, tube à lave, laiton et reggarfonite donnent le **Starter** ; avec un bloc de fer et une bobine d'or, le **Basic**. La gamme continue jusqu'aux **Hardened** et au-delà.",
+    "en_us": "Electric motor, lava tube, brass and reggarfonite make the **Starter**; add an iron block and gold spool for the **Basic**. The line goes on to **Hardened** and beyond."
+  },
+  "icon": {
+    "item": "create_better_motors:starter_motor"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_better_motors:starter_motor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_better_motors:basic_motor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_lave"
+    ]
+  }
+}

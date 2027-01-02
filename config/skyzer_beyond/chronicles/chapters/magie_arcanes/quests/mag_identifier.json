@@ -1,0 +1,41 @@
+{
+  "id": "mag_identifier",
+  "title": {
+    "fr_fr": "Identifier sans risque",
+    "en_us": "Identification"
+  },
+  "description": {
+    "fr_fr": "Le parchemin d'identification, trouvé dans les coffres, lit un livre inconnu sans jouer ta vie.",
+    "en_us": "The scroll of identification, found in chests, reads an unknown book without gambling your life."
+  },
+  "icon": {
+    "item": "ebwizardry:identification_scroll"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:identification_scroll",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_decouvrir"
+    ]
+  }
+}

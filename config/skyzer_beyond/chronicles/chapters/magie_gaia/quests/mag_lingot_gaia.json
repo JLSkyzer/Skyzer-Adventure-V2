@@ -1,0 +1,41 @@
+{
+  "id": "mag_lingot_gaia",
+  "title": {
+    "fr_fr": "Le lingot de Gaïa",
+    "en_us": "Gaia Spirit Ingot"
+  },
+  "description": {
+    "fr_fr": "Quatre esprits autour d'un lingot de terracier. Offert à la balise, il invoque un Gardien **renforcé**, au butin bien meilleur.",
+    "en_us": "Four spirits around a Terrasteel ingot. Offered to the beacon, it summons an **empowered** Guardian with far better loot."
+  },
+  "icon": {
+    "item": "botania:gaia_ingot"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:gaia_ingot",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_esprit"
+    ]
+  }
+}

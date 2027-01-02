@@ -1,0 +1,41 @@
+{
+  "id": "en_sf_cellule",
+  "title": {
+    "fr_fr": "La cellule",
+    "en_us": "Photovoltaic Cell"
+  },
+  "description": {
+    "fr_fr": "Verre, lapis et miroirs. Les panneaux supérieurs en demandent de meilleures.",
+    "en_us": "Glass, lapis and mirrors. Higher panels ask for better ones."
+  },
+  "icon": {
+    "item": "solarflux:photovoltaic_cell_1"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "solarflux:photovoltaic_cell_1",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sf_miroir"
+    ]
+  }
+}

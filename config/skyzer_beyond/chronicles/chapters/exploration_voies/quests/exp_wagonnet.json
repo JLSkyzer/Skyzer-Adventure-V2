@@ -1,0 +1,46 @@
+{
+  "id": "exp_wagonnet",
+  "title": {
+    "fr_fr": "Les rails",
+    "en_us": "Rails"
+  },
+  "description": {
+    "fr_fr": "Cinq lingots de fer pour le wagonnet ; fer et bâton pour les rails. La voie des premiers marchands.",
+    "en_us": "Five iron ingots for the cart; iron and a stick for rails. The first merchants' road."
+  },
+  "icon": {
+    "item": "minecraft:minecart"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:minecart",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:rail",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_voies"
+    ]
+  }
+}

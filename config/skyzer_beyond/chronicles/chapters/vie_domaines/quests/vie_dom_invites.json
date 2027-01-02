@@ -1,0 +1,39 @@
+{
+  "id": "vie_dom_invites",
+  "title": {
+    "fr_fr": "Les invités",
+    "en_us": "Guests"
+  },
+  "description": {
+    "fr_fr": "Dans l'onglet Domaine, donnez à un ami le droit de venir chez vous. Cochez une fois fait.",
+    "en_us": "In the Domain tab, give a friend the right to come in. Tick once done."
+  },
+  "icon": {
+    "item": "minecraft:oak_door"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_domaine"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_ultime",
+  "title": {
+    "fr_fr": "Circuit ultime",
+    "en_us": "Ultimate Circuit"
+  },
+  "description": {
+    "fr_fr": "Circuits d'élite, poudre d'obsidienne et plaques. Le sommet de l'électronique Voltaic.",
+    "en_us": "Elite circuits, obsidian dust and plates. The peak of Voltaic electronics."
+  },
+  "icon": {
+    "item": "electrodynamics:circuitultimate"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:circuitultimate",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_inox"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_baguette",
+  "title": {
+    "fr_fr": "La baguette sylvestre",
+    "en_us": "Wand of the Forest"
+  },
+  "description": {
+    "fr_fr": "Des brindilles et deux pétales. En mode **liaison**, accroupi + clic sur un bloc puis sur sa cible les relie. Accroupi + clic dans le vide change de mode.",
+    "en_us": "Twigs and two petals. In **bind** mode, sneak-click a block then its target to link them. Sneak-click in the air to switch modes."
+  },
+  "icon": {
+    "item": "botania:twig_wand"
+  },
+  "x": 14,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:twig_wand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brindille"
+    ]
+  }
+}

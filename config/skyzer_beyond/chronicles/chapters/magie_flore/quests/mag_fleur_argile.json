@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_argile",
+  "title": {
+    "fr_fr": "L’argilonia",
+    "en_us": "Clayconia"
+  },
+  "description": {
+    "fr_fr": "Rune de terre. Elle humidifie le **sable** voisin et en tire des boules d'argile.",
+    "en_us": "A rune of earth. It moistens nearby **sand** into clay balls."
+  },
+  "icon": {
+    "item": "botania:clayconia"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:clayconia",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_flore"
+    ]
+  }
+}

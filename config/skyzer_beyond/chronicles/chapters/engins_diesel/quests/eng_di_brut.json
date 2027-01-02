@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_brut",
+  "title": {
+    "fr_fr": "Le premier baril",
+    "en_us": "First Barrel"
+  },
+  "description": {
+    "fr_fr": "Assemble le balancier, fais-le tourner, puis tire le pétrole avec une **pompe mécanique**. Remplis un seau : l'ère du moteur à explosion commence.",
+    "en_us": "Assemble the beam, spin it, then draw the oil with a **mechanical pump**. Fill a bucket: the age of engines begins."
+  },
+  "icon": {
+    "item": "createdieselgenerators:crude_oil_bucket"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:crude_oil_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_derrick"
+    ]
+  }
+}

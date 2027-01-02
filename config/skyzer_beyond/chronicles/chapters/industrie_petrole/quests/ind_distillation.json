@@ -1,0 +1,40 @@
+{
+  "id": "ind_distillation",
+  "title": {
+    "fr_fr": "La distillation",
+    "en_us": "Distillation Tower"
+  },
+  "description": {
+    "fr_fr": "Le brut se sépare en naphta, kérosène, diesel soufré et lubrifiant, avec du **bitume** en prime.",
+    "en_us": "Crude splits into naphtha, kerosene, sulfurized diesel and lubricant, plus **bitumen**."
+  },
+  "icon": {
+    "item": "immersivepetroleum:distillation_tower"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersivepetroleum:main/mb_distillationtower"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_pumpjack"
+    ]
+  }
+}

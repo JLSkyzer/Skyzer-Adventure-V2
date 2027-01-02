@@ -1,0 +1,41 @@
+{
+  "id": "co_portail_metal",
+  "title": {
+    "fr_fr": "Le grand portail",
+    "en_us": "Grand Gate"
+  },
+  "description": {
+    "fr_fr": "Un portail de fer forgé à l'entrée du domaine.",
+    "en_us": "A wrought iron gate at the entrance of your domain."
+  },
+  "icon": {
+    "item": "mcwfences:majestic_metal_fence_gate"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfences:majestic_metal_fence_gate",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cloture"
+    ]
+  }
+}

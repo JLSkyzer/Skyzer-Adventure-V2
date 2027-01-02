@@ -1,0 +1,42 @@
+{
+  "id": "mag_pylone_gaia",
+  "title": {
+    "fr_fr": "Les pylônes de Gaïa",
+    "en_us": "Gaia Pylons"
+  },
+  "description": {
+    "fr_fr": "Élémentium, poudre féerique et pylône de mana. Quatre autour d'une balise forment l'autel du rituel.",
+    "en_us": "Elementium, pixie dust and a mana pylon. Four around a beacon form the ritual altar."
+  },
+  "icon": {
+    "item": "botania:gaia_pylon"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:gaia_pylon",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_elementium",
+      "mag_poussiere"
+    ]
+  }
+}

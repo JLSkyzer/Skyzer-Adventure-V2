@@ -1,0 +1,41 @@
+{
+  "id": "exp_cristalab",
+  "title": {
+    "fr_fr": "Le cristal abyssal",
+    "en_us": "Abyssal Crystal"
+  },
+  "description": {
+    "fr_fr": "La Phalène le laisse en mourant. Garde-le : il allume le portail des Rampants.",
+    "en_us": "The Moth drops it when it dies. Keep it: it lights the Crawling portal."
+  },
+  "icon": {
+    "item": "arphex:abyssal_crystal"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:abyssal_crystal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_phalene"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ind_etoiles",
+  "title": {
+    "fr_fr": "Après la fission",
+    "en_us": "Beyond Fission"
+  },
+  "description": {
+    "fr_fr": "Les déchets du réacteur sont une ressource : **polonium** et **plutonium** mènent à l'antimatière, et la fusion attend au bout.",
+    "en_us": "Reactor waste is a resource: **polonium** and **plutonium** lead to antimatter, and fusion waits at the end."
+  },
+  "icon": {
+    "item": "mekanism:pellet_polonium"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_dechets"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_pendentif_feu",
+  "title": {
+    "fr_fr": "Pendentif magmatique",
+    "en_us": "Pyroclast Pendant"
+  },
+  "description": {
+    "fr_fr": "Runes du feu et de l'été : tu ne crains plus les flammes.",
+    "en_us": "Runes of fire and summer: you no longer fear flames."
+  },
+  "icon": {
+    "item": "botania:lava_pendant"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:lava_pendant",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sceptre_feu"
+    ]
+  }
+}

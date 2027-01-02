@@ -1,0 +1,41 @@
+{
+  "id": "co_vieux_livres",
+  "title": {
+    "fr_fr": "La vieille librairie",
+    "en_us": "Old Library"
+  },
+  "description": {
+    "fr_fr": "Des bibliothèques d'un autre âge. Fabrique des bibliothèques puis passe-les à l'établi.",
+    "en_us": "Bookshelves from another age. Craft bookshelves, then run them through the bench."
+  },
+  "icon": {
+    "item": "chipped:ancient_oak_bookshelf"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:ancient_oak_bookshelf",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_vannerie"
+    ]
+  }
+}

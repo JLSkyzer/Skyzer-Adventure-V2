@@ -1,0 +1,41 @@
+{
+  "id": "co_tele",
+  "title": {
+    "fr_fr": "La télévision",
+    "en_us": "Television"
+  },
+  "description": {
+    "fr_fr": "Des chaînes pour les soirs de pluie. Branche-la.",
+    "en_us": "Channels for rainy nights. Plug it in."
+  },
+  "icon": {
+    "item": "refurbished_furniture:television"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "refurbished_furniture:television",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_generateur"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "eng_el_fils",
+  "title": {
+    "fr_fr": "Fils et bobines",
+    "en_us": "Wires and Spools"
+  },
+  "description": {
+    "fr_fr": "Cette fois ce sont des **tôles** qu'il faut passer au laminoir. Enroulé sur une bobine (tôle de fer et pépite), le fil sert à **tirer les câbles** et entre dans les moteurs.",
+    "en_us": "This time feed **sheets** into the mill. Wound on a spool (iron sheet and nugget), wire **strings cables** and goes into motors."
+  },
+  "icon": {
+    "item": "immersiveengineering:wire_copper"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:wire_copper",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "createaddition:copper_spool",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_laminoir"
+    ]
+  }
+}

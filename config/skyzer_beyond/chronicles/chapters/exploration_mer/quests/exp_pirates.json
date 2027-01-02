@@ -1,0 +1,40 @@
+{
+  "id": "exp_pirates",
+  "title": {
+    "fr_fr": "Le navire pirate",
+    "en_us": "Pirate Ship"
+  },
+  "description": {
+    "fr_fr": "En pleine mer. L'équipage défend son butin.",
+    "en_us": "On the open sea. The crew defends its loot."
+  },
+  "icon": {
+    "item": "minecraft:black_banner"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:pirate_ship"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_phare"
+    ]
+  }
+}

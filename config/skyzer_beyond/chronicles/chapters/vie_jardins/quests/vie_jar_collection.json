@@ -1,0 +1,58 @@
+{
+  "id": "vie_jar_collection",
+  "title": {
+    "fr_fr": "Le grenier",
+    "en_us": "The Granary"
+  },
+  "description": {
+    "fr_fr": "Trente-deux riz, sojas, maïs et tomates. Quatre climats réunis dans vos champs : la cuisine peut tourner sans repartir en cueillette.",
+    "en_us": "Thirty-two rice, soybeans, corn and tomatoes. Four climates in your fields: the kitchen runs without foraging."
+  },
+  "icon": {
+    "item": "pamhc2crops:riceitem"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:riceitem",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:soybeanitem",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:cornitem",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:tomatoitem",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_colza",
+      "vie_jar_salade",
+      "vie_jar_the"
+    ]
+  }
+}

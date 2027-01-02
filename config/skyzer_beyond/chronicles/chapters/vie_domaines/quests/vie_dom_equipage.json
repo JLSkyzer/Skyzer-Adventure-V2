@@ -1,0 +1,41 @@
+{
+  "id": "vie_dom_equipage",
+  "title": {
+    "fr_fr": "Un Équipage",
+    "en_us": "A Crew"
+  },
+  "description": {
+    "fr_fr": "Onglet Équipage : **fondez** le vôtre (cela coûte des Éclats) ou répondez à une invitation. Huit membres au plus.",
+    "en_us": "Crew tab: **found** one (it costs Éclats) or accept an invitation. Eight members at most."
+  },
+  "icon": {
+    "item": "minecraft:white_banner"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "crew_joined",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_debut"
+    ]
+  }
+}

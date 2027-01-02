@@ -1,0 +1,51 @@
+{
+  "id": "eng_fr_fluide",
+  "title": {
+    "fr_fr": "Les liquides",
+    "en_us": "Fluid Cargo"
+  },
+  "description": {
+    "fr_fr": "La péniche-citerne et son entonnoir à fluides : pétrole et lave voyagent par les canaux.",
+    "en_us": "Tank barge and fluid hopper: oil and lava travel by canal."
+  },
+  "icon": {
+    "item": "littlelogistics:fluid_barge"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:fluid_barge",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:fluid_hopper",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:rapid_hopper",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_quais"
+    ]
+  }
+}

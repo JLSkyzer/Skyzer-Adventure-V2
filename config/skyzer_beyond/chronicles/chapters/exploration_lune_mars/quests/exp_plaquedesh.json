@@ -1,0 +1,41 @@
+{
+  "id": "exp_plaquedesh",
+  "title": {
+    "fr_fr": "Les plaques de desh",
+    "en_us": "Desh Plates"
+  },
+  "description": {
+    "fr_fr": "Au compresseur. Elles servent au moteur, au réservoir et au distributeur d'oxygène.",
+    "en_us": "Pressed in the compressor: engine, tank and oxygen distributor."
+  },
+  "icon": {
+    "item": "ad_astra:desh_plate"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:desh_plate",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_desh"
+    ]
+  }
+}

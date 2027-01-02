@@ -1,0 +1,41 @@
+{
+  "id": "df_abysses",
+  "title": {
+    "fr_fr": "Le ventre du monde",
+    "en_us": "Belly of the World"
+  },
+  "description": {
+    "fr_fr": "Dix mille blocs d'ardoise des abîmes.",
+    "en_us": "Ten thousand blocks of deepslate."
+  },
+  "icon": {
+    "item": "minecraft:deepslate"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "break",
+      "block": "minecraft:deepslate",
+      "count": 10000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_tunnelier"
+    ]
+  }
+}

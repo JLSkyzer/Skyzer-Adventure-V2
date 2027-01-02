@@ -1,0 +1,41 @@
+{
+  "id": "exp_plaqueacier",
+  "title": {
+    "fr_fr": "Les plaques d'acier",
+    "en_us": "Steel Plates"
+  },
+  "description": {
+    "fr_fr": "Compressées à partir de l'acier : la matière de base de tout l'équipement spatial.",
+    "en_us": "Pressed from steel: the base of all space gear."
+  },
+  "icon": {
+    "item": "immersiveengineering:plate_steel"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:plate_steel",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_acier"
+    ]
+  }
+}

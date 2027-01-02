@@ -1,0 +1,41 @@
+{
+  "id": "ind_manuel",
+  "title": {
+    "fr_fr": "Le manuel",
+    "en_us": "Engineer's Manual"
+  },
+  "description": {
+    "fr_fr": "Un livre et un levier. Il montre chaque structure bloc par bloc : garde-le sur toi.",
+    "en_us": "A book and a lever. It shows every structure block by block: keep it with you."
+  },
+  "icon": {
+    "item": "immersiveengineering:manual"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:manual",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_marteau"
+    ]
+  }
+}

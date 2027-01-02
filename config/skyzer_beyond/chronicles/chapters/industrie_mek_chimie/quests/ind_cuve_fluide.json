@@ -1,0 +1,41 @@
+{
+  "id": "ind_cuve_fluide",
+  "title": {
+    "fr_fr": "La cuve à fluide",
+    "en_us": "Fluid Tank"
+  },
+  "description": {
+    "fr_fr": "Une réserve portable qui sert aussi de seau.",
+    "en_us": "A portable store that doubles as a bucket."
+  },
+  "icon": {
+    "item": "mekanism:basic_fluid_tank"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_fluid_tank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_tuyaux"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_diamant_m",
+  "title": {
+    "fr_fr": "Marteau de diamant",
+    "en_us": "Diamond Hammer"
+  },
+  "description": {
+    "fr_fr": "Nécessaire pour forger les armes d'acier.",
+    "en_us": "Required to forge steel weapons."
+  },
+  "icon": {
+    "item": "megasarms:diamond_smithing_hammer"
+  },
+  "x": 12,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:diamond_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_nether"
+    ]
+  }
+}

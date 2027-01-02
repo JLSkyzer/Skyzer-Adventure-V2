@@ -1,0 +1,40 @@
+{
+  "id": "exp_hollandais",
+  "title": {
+    "fr_fr": "Le Hollandais volant",
+    "en_us": "Flying Dutchman"
+  },
+  "description": {
+    "fr_fr": "Le vaisseau fantôme, très rare. On dit qu'il se mérite.",
+    "en_us": "The ghost ship, very rare. It has to be earned."
+  },
+  "icon": {
+    "item": "minecraft:soul_lantern"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:flying_dutchman"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_pirates"
+    ]
+  }
+}

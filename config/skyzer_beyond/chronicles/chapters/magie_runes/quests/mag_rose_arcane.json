@@ -1,0 +1,41 @@
+{
+  "id": "mag_rose_arcane",
+  "title": {
+    "fr_fr": "La rose arcanique",
+    "en_us": "Rosa Arcana"
+  },
+  "description": {
+    "fr_fr": "Pétales rose, violet et vert clair, rune de mana. Elle change en mana l'**expérience** : orbes, objets enchantés, ou la tienne.",
+    "en_us": "Pink, purple and lime petals, a rune of mana. It turns **experience** into mana: orbs, enchanted items, or yours."
+  },
+  "icon": {
+    "item": "botania:rosa_arcana"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rosa_arcana",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rune_mana"
+    ]
+  }
+}

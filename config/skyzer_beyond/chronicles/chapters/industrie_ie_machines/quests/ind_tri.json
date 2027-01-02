@@ -1,0 +1,47 @@
+{
+  "id": "ind_tri",
+  "title": {
+    "fr_fr": "Tri et dosage",
+    "en_us": "Sorting and Batching"
+  },
+  "description": {
+    "fr_fr": "Le trieur répartit selon des filtres, le doseur libère des lots précis.",
+    "en_us": "The router sorts by filter, the batcher releases exact stacks."
+  },
+  "icon": {
+    "item": "immersiveengineering:sorter"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:sorter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:item_batcher",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_convoyeurs",
+      "ind_composant_elec"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_bain",
+  "title": {
+    "fr_fr": "La baignoire",
+    "en_us": "Bathtub"
+  },
+  "description": {
+    "fr_fr": "La salle de bain commence. La baignoire donne de l'eau.",
+    "en_us": "The bathroom begins. The bath holds water."
+  },
+  "icon": {
+    "item": "refurbished_furniture:white_bath"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "refurbished_furniture:white_bath",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_etabli_meubles"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_fx_coeur",
+  "title": {
+    "fr_fr": "Les noyaux de flux",
+    "en_us": "Flux Core"
+  },
+  "description": {
+    "fr_fr": "Poudre, obsidienne et œil de l'Ender. Le cœur de tout le réseau sans fil.",
+    "en_us": "Dust, obsidian and an eye of ender. The heart of the wireless network."
+  },
+  "icon": {
+    "item": "fluxnetworks:flux_core"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_core",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fx_poudre"
+    ]
+  }
+}

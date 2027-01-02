@@ -1,0 +1,46 @@
+{
+  "id": "en_fx_prise",
+  "title": {
+    "fr_fr": "Prise et point",
+    "en_us": "Plug and Point"
+  },
+  "description": {
+    "fr_fr": "La **prise** avale le courant de son voisin ; le **point** le rend ailleurs. Même réseau, créé dans leur interface : plus un seul câble.",
+    "en_us": "The **plug** takes power from its neighbour; the **point** gives it back elsewhere. Same network, set in their GUI: no cables."
+  },
+  "icon": {
+    "item": "fluxnetworks:flux_plug"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_plug",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_point",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fx_coeur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_bruleur",
+  "title": {
+    "fr_fr": "Le brûleur à fuel",
+    "en_us": "Liquid Burner"
+  },
+  "description": {
+    "fr_fr": "Une source de chaleur pour le bassin, nourrie au liquide inflammable : plus de Blaze à gaver.",
+    "en_us": "A basin heat source fed with flammable liquid: no more feeding Blazes."
+  },
+  "icon": {
+    "item": "createdieselgenerators:burner"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:burner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_distillation"
+    ]
+  }
+}

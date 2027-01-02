@@ -1,0 +1,46 @@
+{
+  "id": "vie_pot_courges",
+  "title": {
+    "fr_fr": "Citrouilles, melons",
+    "en_us": "Pumpkins, Melons"
+  },
+  "description": {
+    "fr_fr": "Les graines poussent en tige et posent le fruit sur le bloc voisin : laissez une case libre à côté. Soupes, tartes et jus vous attendent.",
+    "en_us": "The stem drops its fruit on a neighbouring block: leave one free. Soups, pies and juices await."
+  },
+  "icon": {
+    "item": "minecraft:pumpkin"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:pumpkin",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "minecraft:melon_slice",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_seau"
+    ]
+  }
+}

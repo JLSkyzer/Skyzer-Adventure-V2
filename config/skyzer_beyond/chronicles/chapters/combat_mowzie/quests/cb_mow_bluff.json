@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_bluff",
+  "title": {
+    "fr_fr": "Le bâton de Bluff",
+    "en_us": "Bluff Rod"
+  },
+  "description": {
+    "fr_fr": "Les Bluffs le laissent. Donne-le au Sculpteur pour commencer son épreuve.",
+    "en_us": "Bluffs drop it. Give it to the Sculptor to begin his test."
+  },
+  "icon": {
+    "item": "mowziesmobs:bluff_rod"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:bluff_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_monastere"
+    ]
+  }
+}

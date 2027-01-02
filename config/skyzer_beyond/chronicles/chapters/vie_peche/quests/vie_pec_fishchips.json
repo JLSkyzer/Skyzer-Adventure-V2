@@ -1,0 +1,41 @@
+{
+  "id": "vie_pec_fishchips",
+  "title": {
+    "fr_fr": "Poisson-frites",
+    "en_us": "Fish and Chips"
+  },
+  "description": {
+    "fr_fr": "Poisson cru, farine et frites à la marmite.",
+    "en_us": "Raw fish, flour and fries in the pot."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:fishandchipsitem"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:fishandchipsitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_batons"
+    ]
+  }
+}

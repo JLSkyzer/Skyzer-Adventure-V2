@@ -1,0 +1,41 @@
+{
+  "id": "vie_ord_cinquante",
+  "title": {
+    "fr_fr": "Allié du Réseau",
+    "en_us": "Ally of the Network"
+  },
+  "description": {
+    "fr_fr": "Cinquante Contrats : les trois Ordres connaissent votre nom.",
+    "en_us": "Fifty contracts: all three Orders know your name."
+  },
+  "icon": {
+    "item": "minecraft:nether_star"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "contract_done",
+      "count": 50
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_dix"
+    ]
+  }
+}

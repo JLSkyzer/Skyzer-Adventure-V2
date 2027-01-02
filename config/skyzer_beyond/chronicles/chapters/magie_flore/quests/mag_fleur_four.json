@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_four",
+  "title": {
+    "fr_fr": "L'exoflamme",
+    "en_us": "Exoflame"
+  },
+  "description": {
+    "fr_fr": "Runes du feu et de l'été. Les fourneaux proches chauffent sans combustible, et plus vite.",
+    "en_us": "Runes of fire and summer. Nearby furnaces run without fuel, and faster."
+  },
+  "icon": {
+    "item": "botania:exoflame"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:exoflame",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_flore"
+    ]
+  }
+}

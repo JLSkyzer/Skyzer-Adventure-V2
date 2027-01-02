@@ -1,0 +1,41 @@
+{
+  "id": "en_guide",
+  "title": {
+    "fr_fr": "Le manuel",
+    "en_us": "The Guidebook"
+  },
+  "description": {
+    "fr_fr": "Un livre et un lingot de cuivre : le manuel de **Voltaic** explique le courant, les tensions et chaque machine. Garde-le sur toi.",
+    "en_us": "A book and a copper ingot: the **Voltaic** guidebook explains current, voltage and every machine. Keep it close."
+  },
+  "icon": {
+    "item": "voltaic:guidebook"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "voltaic:guidebook",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_acier"
+    ]
+  }
+}

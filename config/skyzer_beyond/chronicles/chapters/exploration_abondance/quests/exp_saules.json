@@ -1,0 +1,45 @@
+{
+  "id": "exp_saules",
+  "title": {
+    "fr_fr": "Le bayou",
+    "en_us": "Bayou"
+  },
+  "description": {
+    "fr_fr": "Marais de **saules**. Les huttes de sorcières y sont chez elles.",
+    "en_us": "A **willow** swamp. Witch huts feel at home here."
+  },
+  "icon": {
+    "item": "biomesoplenty:willow_log"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:bayou"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:willow_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bop"
+    ]
+  }
+}

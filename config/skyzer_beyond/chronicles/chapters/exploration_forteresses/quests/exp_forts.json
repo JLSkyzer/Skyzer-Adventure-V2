@@ -1,0 +1,33 @@
+{
+  "id": "exp_forts",
+  "title": {
+    "fr_fr": "Les forteresses",
+    "en_us": "Great Strongholds"
+  },
+  "description": {
+    "fr_fr": "Dungeons Arise bâtit des lieux immenses et rares, espacés d'environ un kilomètre. La longue-vue est ton amie.",
+    "en_us": "Dungeons Arise builds huge, rare places, spread about a kilometre apart. The spyglass is your friend."
+  },
+  "icon": {
+    "item": "minecraft:spyglass"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

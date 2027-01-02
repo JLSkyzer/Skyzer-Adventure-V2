@@ -1,0 +1,43 @@
+{
+  "id": "en_alliage",
+  "title": {
+    "fr_fr": "La forge à alliages",
+    "en_us": "Energized Alloyer"
+  },
+  "description": {
+    "fr_fr": "Elle unit deux métaux : bronze plus vite, **inox** (chrome et acier), acier au vanadium. Elle laisse parfois du laitier.",
+    "en_us": "It joins two metals: faster bronze, **stainless** (chromium and steel), vanadium steel. It sometimes leaves slag."
+  },
+  "icon": {
+    "item": "electrodynamics:energizedalloyer"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:energizedalloyer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_elite",
+      "en_ceramique",
+      "en_resistance"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_larme",
+  "title": {
+    "fr_fr": "La larme de Ghast",
+    "en_us": "Ghast Tear"
+  },
+  "description": {
+    "fr_fr": "La potion de **régénération**. Il faut la mériter : renvoie ses boules de feu.",
+    "en_us": "The potion of **regeneration**. Earn it: bat the fireballs back."
+  },
+  "icon": {
+    "item": "minecraft:ghast_tear"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:ghast_tear",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brassage"
+    ]
+  }
+}

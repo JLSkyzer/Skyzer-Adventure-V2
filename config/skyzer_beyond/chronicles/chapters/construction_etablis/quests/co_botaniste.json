@@ -1,0 +1,41 @@
+{
+  "id": "co_botaniste",
+  "title": {
+    "fr_fr": "L'établi du botaniste",
+    "en_us": "Botanist's Workbench"
+  },
+  "description": {
+    "fr_fr": "Il retravaille le vivant et le sol : feuilles, champignons, citrouilles, mousse, terre, sable, glace.",
+    "en_us": "It reworks living things and soil: leaves, mushrooms, pumpkins, moss, dirt, sand, ice."
+  },
+  "icon": {
+    "item": "chipped:botanist_workbench"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:botanist_workbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chantier"
+    ]
+  }
+}

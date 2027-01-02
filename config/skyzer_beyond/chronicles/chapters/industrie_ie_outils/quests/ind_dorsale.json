@@ -1,0 +1,42 @@
+{
+  "id": "ind_dorsale",
+  "title": {
+    "fr_fr": "La batterie dorsale",
+    "en_us": "Powerpack"
+  },
+  "description": {
+    "fr_fr": "Elle recharge outils et armure portés.",
+    "en_us": "It charges the tools and armour you carry."
+  },
+  "icon": {
+    "item": "immersiveengineering:powerpack"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:powerpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_skyhook",
+      "ind_accu"
+    ]
+  }
+}

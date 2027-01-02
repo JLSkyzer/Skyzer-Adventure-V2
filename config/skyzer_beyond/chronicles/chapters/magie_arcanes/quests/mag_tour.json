@@ -1,0 +1,40 @@
+{
+  "id": "mag_tour",
+  "title": {
+    "fr_fr": "La tour du sorcier",
+    "en_us": "Wizard Tower"
+  },
+  "description": {
+    "fr_fr": "Des tours se dressent dans le monde. Leur habitant commerce ; leurs coffres cachent des livres et des améliorations.",
+    "en_us": "Towers stand out in the world. Their owner trades; their chests hide books and upgrades."
+  },
+  "icon": {
+    "item": "ebwizardry:wizard_handbook"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ebwizardry:wizard_tower"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_baguette_novice"
+    ]
+  }
+}

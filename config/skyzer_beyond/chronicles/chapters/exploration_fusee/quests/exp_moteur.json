@@ -1,0 +1,41 @@
+{
+  "id": "exp_moteur",
+  "title": {
+    "fr_fr": "Le moteur",
+    "en_us": "Steel Engine"
+  },
+  "description": {
+    "fr_fr": "Cadre, turbine et plaques d'acier.",
+    "en_us": "Frame, fan and steel plates."
+  },
+  "icon": {
+    "item": "ad_astra:steel_engine"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:steel_engine",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ossature"
+    ]
+  }
+}

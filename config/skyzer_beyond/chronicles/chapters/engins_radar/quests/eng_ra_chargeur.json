@@ -1,0 +1,41 @@
+{
+  "id": "eng_ra_chargeur",
+  "title": {
+    "fr_fr": "Le chargeur",
+    "en_us": "Ammo Container"
+  },
+  "description": {
+    "fr_fr": "Il range les cartouches et se clipse sur la culasse. Un bras mécanique peut le remplacer tout seul.",
+    "en_us": "It holds rounds and clips onto the breech. A mechanical arm can swap it for you."
+  },
+  "icon": {
+    "item": "createbigcannons:autocannon_ammo_container"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:autocannon_ammo_container",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_munitions"
+    ]
+  }
+}

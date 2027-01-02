@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_graine",
+  "title": {
+    "fr_fr": "Graines d'inferium",
+    "en_us": "Inferium Seeds"
+  },
+  "description": {
+    "fr_fr": "Huit essences autour d'une graine de blé. Cultivées, elles rendent de l'essence sans plus creuser ni chasser.",
+    "en_us": "Eight essences around wheat seeds. Grown, they give essence without mining or hunting."
+  },
+  "icon": {
+    "item": "mysticalagriculture:inferium_seeds"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:inferium_seeds",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_inferium"
+    ]
+  }
+}

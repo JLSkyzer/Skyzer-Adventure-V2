@@ -1,0 +1,41 @@
+{
+  "id": "df_restaurateur",
+  "title": {
+    "fr_fr": "Ce qui fut debout",
+    "en_us": "What Once Stood"
+  },
+  "description": {
+    "fr_fr": "Cinq Ruines rendues à leur gloire.",
+    "en_us": "Five ruins restored to glory."
+  },
+  "icon": {
+    "item": "minecraft:chiseled_stone_bricks"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "ruin_restored",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_ruines"
+    ]
+  }
+}

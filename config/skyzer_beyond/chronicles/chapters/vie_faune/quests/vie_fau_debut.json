@@ -1,0 +1,33 @@
+{
+  "id": "vie_fau_debut",
+  "title": {
+    "fr_fr": "La faune éveillée",
+    "en_us": "Awakened Fauna"
+  },
+  "description": {
+    "fr_fr": "Des créatures issues de la Rupture vivent à côté du bétail. Certaines se soignent et se cueillent, d'autres s'apprivoisent.",
+    "en_us": "Creatures born of the Rupture live beside the livestock. Some are harvested, others tamed."
+  },
+  "icon": {
+    "item": "skyzer_beyond:seve_moss"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

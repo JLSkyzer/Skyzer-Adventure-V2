@@ -1,0 +1,46 @@
+{
+  "id": "eng_mt_signaux",
+  "title": {
+    "fr_fr": "La signalisation",
+    "en_us": "Signalling"
+  },
+  "description": {
+    "fr_fr": "Les connecteurs de signal découpent la voie en cantons colorés ; les feux les affichent.",
+    "en_us": "Signal connectors split track into coloured blocks; lights display them."
+  },
+  "icon": {
+    "item": "mtr:signal_light_1"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:signal_light_1",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mtr:signal_connector_red",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_connecteur"
+    ]
+  }
+}

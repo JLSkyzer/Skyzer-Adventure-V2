@@ -1,0 +1,40 @@
+{
+  "id": "cb_terre_tigre",
+  "title": {
+    "fr_fr": "Bénédiction du tigre",
+    "en_us": "Tiger's Blessing"
+  },
+  "description": {
+    "fr_fr": "Nourris un tigre de jungle de bambou avec poulet ou porc : il te laisse approcher et te défend.",
+    "en_us": "Feed a bamboo jungle tiger chicken or pork: it lets you near and defends you."
+  },
+  "icon": {
+    "item": "minecraft:porkchop"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "alexsmobs:alexsmobs/tigers_blessing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_gorille"
+    ]
+  }
+}

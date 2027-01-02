@@ -1,0 +1,41 @@
+{
+  "id": "df_pelerin",
+  "title": {
+    "fr_fr": "Le pèlerin",
+    "en_us": "The Pilgrim"
+  },
+  "description": {
+    "fr_fr": "Deux cents kilomètres à pied. Tes bottes ont vu plus de pays que la plupart des cartes.",
+    "en_us": "Two hundred kilometres on foot. Your boots have seen more land than most maps."
+  },
+  "icon": {
+    "item": "minecraft:golden_boots"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "value": 20000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_marathon"
+    ]
+  }
+}

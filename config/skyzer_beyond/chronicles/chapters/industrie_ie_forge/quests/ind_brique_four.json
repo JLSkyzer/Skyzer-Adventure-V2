@@ -1,0 +1,41 @@
+{
+  "id": "ind_brique_four",
+  "title": {
+    "fr_fr": "Les briques à coke",
+    "en_us": "Coke Bricks"
+  },
+  "description": {
+    "fr_fr": "Argile, grès et briques. Il t'en faut 27 pour le four à coke.",
+    "en_us": "Clay, sandstone and bricks. You need 27 for the coke oven."
+  },
+  "icon": {
+    "item": "immersiveengineering:cokebrick"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:cokebrick",
+      "count": 27
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_marteau"
+    ]
+  }
+}

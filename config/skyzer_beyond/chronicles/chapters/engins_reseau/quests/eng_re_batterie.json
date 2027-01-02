@@ -1,0 +1,41 @@
+{
+  "id": "eng_re_batterie",
+  "title": {
+    "fr_fr": "La batterie",
+    "en_us": "Battery"
+  },
+  "description": {
+    "fr_fr": "Elle passe la nuit quand les panneaux dorment.",
+    "en_us": "It carries you through the night while panels sleep."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:low_voltage_battery"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:low_voltage_battery",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_solaire"
+    ]
+  }
+}

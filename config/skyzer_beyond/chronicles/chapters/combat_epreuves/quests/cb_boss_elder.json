@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_elder",
+  "title": {
+    "fr_fr": "Les Anciens Gardiens",
+    "en_us": "Elder Guardians"
+  },
+  "description": {
+    "fr_fr": "Trois par monument. Ils lassent tes bras : bois du lait. Ils laissent des éponges et un gabarit d'armure.",
+    "en_us": "Three per monument. They tire your arms: drink milk. They leave sponges and an armor trim."
+  },
+  "icon": {
+    "item": "minecraft:wet_sponge"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:elder_guardian",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_monument"
+    ]
+  }
+}

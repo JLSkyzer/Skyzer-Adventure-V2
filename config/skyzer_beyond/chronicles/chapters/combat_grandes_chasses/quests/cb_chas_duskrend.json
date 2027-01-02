@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_duskrend",
+  "title": {
+    "fr_fr": "Duskrend",
+    "en_us": "Duskrend"
+  },
+  "description": {
+    "fr_fr": "La lame de la Rhyza : griffes, carapace et noyau lumineux.",
+    "en_us": "The Rhyza blade: claws, carapace and gleam core."
+  },
+  "icon": {
+    "item": "monsterexpansion:duskrend"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:duskrend",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_rhyza"
+    ]
+  }
+}

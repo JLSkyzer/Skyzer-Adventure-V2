@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_multimetre",
+  "title": {
+    "fr_fr": "Le multimètre",
+    "en_us": "Multimeter"
+  },
+  "description": {
+    "fr_fr": "Un compte-tours et un mesureur de contrainte réunis en un seul bloc : la surveillance du réseau à la façon de **Better Motors**.",
+    "en_us": "A speedometer and a stressometer in one block: network monitoring the **Better Motors** way."
+  },
+  "icon": {
+    "item": "create_better_motors:multimeter"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_better_motors:multimeter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_base"
+    ]
+  }
+}

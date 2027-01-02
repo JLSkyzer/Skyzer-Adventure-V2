@@ -1,0 +1,41 @@
+{
+  "id": "vie_fau_cristal",
+  "title": {
+    "fr_fr": "Le cristal de sève",
+    "en_us": "Sap Crystal"
+  },
+  "description": {
+    "fr_fr": "Il pousse dans des **géodes** sous terre. Il entre dans la friandise, le cœur d'éveil et les Terminaux du Réseau.",
+    "en_us": "It grows in underground **geodes**. It goes into the treat, the awakening core and Network terminals."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_crystal"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:sap_crystal",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_debut"
+    ]
+  }
+}

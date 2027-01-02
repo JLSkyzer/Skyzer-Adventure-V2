@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_atelier",
+  "title": {
+    "fr_fr": "Le déployeur",
+    "en_us": "Deployer"
+  },
+  "description": {
+    "fr_fr": "Les pièces avancées passent par l'assemblage séquencé ou le laiton : il te faut un **déployeur**.",
+    "en_us": "Advanced parts go through sequenced assembly or brass: you need a **deployer**."
+  },
+  "icon": {
+    "item": "create:deployer"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:deployer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_entree"
+    ]
+  }
+}

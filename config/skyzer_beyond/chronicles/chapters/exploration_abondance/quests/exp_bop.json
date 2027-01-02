@@ -1,0 +1,33 @@
+{
+  "id": "exp_bop",
+  "title": {
+    "fr_fr": "Terres d'abondance",
+    "en_us": "Lands of Plenty"
+  },
+  "description": {
+    "fr_fr": "Biomes O' Plenty sème des paysages nouveaux. Visite chacun et rapporte son bois : les bâtisseurs des Comptoirs le réclament.",
+    "en_us": "Biomes O' Plenty scatters new landscapes. Visit each and bring back its wood: the Trading Post builders want it."
+  },
+  "icon": {
+    "item": "biomesoplenty:flowering_oak_sapling"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "ind_carottier",
+  "title": {
+    "fr_fr": "Le carottier",
+    "en_us": "Core Sample Drill"
+  },
+  "description": {
+    "fr_fr": "Il prélève un échantillon du sous-sol et révèle les **veines** de minerai.",
+    "en_us": "It takes a core from the ground and reveals ore **veins**."
+  },
+  "icon": {
+    "item": "immersiveengineering:sample_drill"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:sample_drill",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:coresample",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie"
+    ]
+  }
+}

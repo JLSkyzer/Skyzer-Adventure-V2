@@ -1,0 +1,40 @@
+{
+  "id": "ind_equipement",
+  "title": {
+    "fr_fr": "L'équipement",
+    "en_us": "Equipment"
+  },
+  "description": {
+    "fr_fr": "Ce que tu portes sur toi : outils, réservoirs, jetpack et, tout au bout, la MekaSuit.",
+    "en_us": "What you carry: tools, tanks, a jetpack and, at the very end, the MekaSuit."
+  },
+  "icon": {
+    "item": "mekanism:jetpack"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_alliage",
+      "ind_circuit"
+    ]
+  }
+}

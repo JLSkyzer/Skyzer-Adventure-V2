@@ -1,0 +1,41 @@
+{
+  "id": "exp_calorite",
+  "title": {
+    "fr_fr": "La calorite",
+    "en_us": "Calorite"
+  },
+  "description": {
+    "fr_fr": "Le métal de Vénus, dernière marche avant l'interstellaire.",
+    "en_us": "Venus metal, the last step before interstellar."
+  },
+  "icon": {
+    "item": "ad_astra:calorite_ingot"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:calorite_ingot",
+      "count": 54
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_venus"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_pain",
+  "title": {
+    "fr_fr": "La boulangerie",
+    "en_us": "Bakery Order"
+  },
+  "description": {
+    "fr_fr": "**32 pains** pour les voyageurs du Seuil.",
+    "en_us": "**32 bread** for travellers at the Threshold."
+  },
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 32,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_ble"
+    ]
+  }
+}

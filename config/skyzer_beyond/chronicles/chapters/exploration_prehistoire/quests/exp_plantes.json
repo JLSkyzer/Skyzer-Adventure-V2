@@ -1,0 +1,41 @@
+{
+  "id": "exp_plantes",
+  "title": {
+    "fr_fr": "La flore disparue",
+    "en_us": "Lost Flora"
+  },
+  "description": {
+    "fr_fr": "Les fossiles de plantes donnent des graines anciennes, ranimées dans la cuve.",
+    "en_us": "Plant fossils give ancient seeds, revived in the vat."
+  },
+  "icon": {
+    "item": "fossil:fossil_plant"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:fossil_plant",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_analyseur"
+    ]
+  }
+}

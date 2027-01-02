@@ -1,0 +1,41 @@
+{
+  "id": "df_enchanteur",
+  "title": {
+    "fr_fr": "Les mots illisibles",
+    "en_us": "Unreadable Words"
+  },
+  "description": {
+    "fr_fr": "Cent objets confiés à la table aux runes.",
+    "en_us": "A hundred items given to the table of runes."
+  },
+  "icon": {
+    "item": "minecraft:lapis_lazuli"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:enchant_item",
+      "value": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_bouclier"
+    ]
+  }
+}

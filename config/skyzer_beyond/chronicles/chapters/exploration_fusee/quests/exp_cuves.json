@@ -1,0 +1,41 @@
+{
+  "id": "exp_cuves",
+  "title": {
+    "fr_fr": "Les réservoirs",
+    "en_us": "Steel Tanks"
+  },
+  "description": {
+    "fr_fr": "Deux réservoirs d'acier pour le carburant de la fusée.",
+    "en_us": "Two steel tanks for the rocket's fuel."
+  },
+  "icon": {
+    "item": "ad_astra:steel_tank"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:steel_tank",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_reservoir"
+    ]
+  }
+}

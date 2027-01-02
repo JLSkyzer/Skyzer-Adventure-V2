@@ -1,0 +1,41 @@
+{
+  "id": "eng_au_methanol",
+  "title": {
+    "fr_fr": "Le méthanol",
+    "en_us": "Methanol"
+  },
+  "description": {
+    "fr_fr": "Ce haut fourneau cuit les bûches : charbon de bois et **méthanol**.",
+    "en_us": "This furnace cooks logs into charcoal and **methanol**."
+  },
+  "icon": {
+    "item": "car:blastfurnace"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:blastfurnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_generateur"
+    ]
+  }
+}

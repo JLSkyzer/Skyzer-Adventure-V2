@@ -1,0 +1,41 @@
+{
+  "id": "vie_abe_tarte",
+  "title": {
+    "fr_fr": "La tarte au miel",
+    "en_us": "Honey Pie"
+  },
+  "description": {
+    "fr_fr": "Sucre, miel et pâte dans le moule : la récompense de l'apiculteur.",
+    "en_us": "Sugar, honey and dough in the bakeware: the beekeeper's reward."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:honeypieitem"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:honeypieitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_miel"
+    ]
+  }
+}

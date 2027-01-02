@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_interdiction",
+  "title": {
+    "fr_fr": "L'interdiction",
+    "en_us": "Interdiction Matrix"
+  },
+  "description": {
+    "fr_fr": "La zone interdite : avertissements, confiscation, ou pire selon ses modules. Autorise-toi d'abord à l'identifieur.",
+    "en_us": "The forbidden zone: warnings, confiscation or worse, depending on modules. Authorize yourself first."
+  },
+  "icon": {
+    "item": "mffs:interdiction_matrix"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:interdiction_matrix",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_identite"
+    ]
+  }
+}

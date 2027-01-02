@@ -1,0 +1,45 @@
+{
+  "id": "exp_tresor",
+  "title": {
+    "fr_fr": "Le trésor enfoui",
+    "en_us": "Buried Treasure"
+  },
+  "description": {
+    "fr_fr": "Suis la carte d'une épave et creuse sous la croix : le **cœur de la mer** y dort.",
+    "en_us": "Follow a wreck map and dig under the cross: the **heart of the sea** lies there."
+  },
+  "icon": {
+    "item": "minecraft:heart_of_the_sea"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:buried_treasure"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:heart_of_the_sea",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_epave"
+    ]
+  }
+}

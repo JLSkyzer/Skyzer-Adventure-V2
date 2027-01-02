@@ -1,0 +1,42 @@
+{
+  "id": "vie_eve_eveille",
+  "title": {
+    "fr_fr": "Supremium éveillé",
+    "en_us": "Awakened Supremium"
+  },
+  "description": {
+    "fr_fr": "À l'autel d'éveil : bloc de supremium, poudre du Savoir et les quatre éléments. Puis lingot de prospérité et deux essences éveillées. Le sommet des cultures.",
+    "en_us": "Awakening altar: supremium block, cognizant dust and the four elements. Then a prosperity ingot and two awakened essences. The summit of farming."
+  },
+  "icon": {
+    "item": "mysticalagriculture:awakened_supremium_ingot"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:awakened_supremium_ingot",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_savoir",
+      "vie_eve_lingot"
+    ]
+  }
+}

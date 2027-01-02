@@ -1,0 +1,35 @@
+{
+  "id": "co_baguette",
+  "title": {
+    "fr_fr": "La première baguette",
+    "en_us": "First Wand"
+  },
+  "description": {
+    "fr_fr": "Elle prolonge d'un coup la face que tu vises, avec les blocs de ton inventaire. La molette, touche maintenue, change l'orientation, et un geste raté s'annule : l'infobulle donne les touches.",
+    "en_us": "It extends the face you aim at in one go, using blocks from your inventory. Hold the key and scroll to change the restriction, and a mistake can be undone: the tooltip lists the keys."
+  },
+  "icon": {
+    "item": "constructionwand:stone_wand"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "constructionwand:stone_wand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_echangeur",
+  "title": {
+    "fr_fr": "L'échangeur",
+    "en_us": "Heat Exchanger"
+  },
+  "description": {
+    "fr_fr": "Le tuyau à sels porte la chaleur du cœur à l'échangeur, posé dans un bassin 5x5x2. Garde le tuyau court.",
+    "en_us": "The salt pipe carries core heat to the exchanger in a 5x5x2 pool. Keep the pipe short."
+  },
+  "icon": {
+    "item": "nuclearscience:heatexchanger"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:heatexchanger",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:moltensaltpipevanadiumsteelceramic",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sel"
+    ]
+  }
+}

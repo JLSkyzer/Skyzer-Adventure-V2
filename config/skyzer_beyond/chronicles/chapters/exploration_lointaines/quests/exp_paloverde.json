@@ -1,0 +1,45 @@
+{
+  "id": "exp_paloverde",
+  "title": {
+    "fr_fr": "L'arrière-pays",
+    "en_us": "Atacama Outback"
+  },
+  "description": {
+    "fr_fr": "Désert rouge et **palo verde**. Bois rare, soif garantie.",
+    "en_us": "Red desert and **palo verde**. Rare wood, sure thirst."
+  },
+  "icon": {
+    "item": "biomeswevegone:palo_verde_log"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:atacama_outback"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:palo_verde_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_baobab"
+    ]
+  }
+}

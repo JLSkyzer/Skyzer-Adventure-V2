@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_pilote",
+  "title": {
+    "fr_fr": "Casque de pilote",
+    "en_us": "Pilot Helmet"
+  },
+  "description": {
+    "fr_fr": "Zrikon's Military Armor : un casque de netherite, un lingot de fer et du verre teinté à la table de forgeron.",
+    "en_us": "Zrikon's Military Armor: a netherite helmet, an iron ingot and tinted glass at the smithing table."
+  },
+  "icon": {
+    "item": "zrikons_military_armor:pilot_suite_helmet"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "zrikons_military_armor:pilot_suite_helmet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_nether_reste"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_pousse",
+  "title": {
+    "fr_fr": "L'agricarnation",
+    "en_us": "Agricarnation"
+  },
+  "description": {
+    "fr_fr": "Rune du printemps. Elle change le mana en engrais et fait grandir les plantes autour d'elle.",
+    "en_us": "A rune of spring. It turns mana into fertiliser and speeds up nearby plants."
+  },
+  "icon": {
+    "item": "botania:agricarnation"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:agricarnation",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_racine"
+    ]
+  }
+}

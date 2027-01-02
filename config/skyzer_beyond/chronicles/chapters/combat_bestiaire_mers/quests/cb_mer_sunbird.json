@@ -1,0 +1,40 @@
+{
+  "id": "cb_mer_sunbird",
+  "title": {
+    "fr_fr": "L'oiseau de soleil",
+    "en_us": "Sunbird"
+  },
+  "description": {
+    "fr_fr": "Tout en haut des montagnes. Approche-le sans jamais le frapper : sa bénédiction facilite le vol.",
+    "en_us": "High on the peaks. Approach without hitting: its blessing eases flight."
+  },
+  "icon": {
+    "item": "minecraft:glowstone_dust"
+  },
+  "x": 2,
+  "y": 20.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "alexsmobs:alexsmobs/sunbird_blessing"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

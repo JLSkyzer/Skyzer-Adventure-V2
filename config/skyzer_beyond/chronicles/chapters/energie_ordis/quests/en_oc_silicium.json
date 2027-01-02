@@ -1,0 +1,41 @@
+{
+  "id": "en_oc_silicium",
+  "title": {
+    "fr_fr": "Le silicium",
+    "en_us": "Silicon Wafers"
+  },
+  "description": {
+    "fr_fr": "Sable et quartz donnent un mélange à cuire, trois siliciums une galette brute, à cuire encore.",
+    "en_us": "Sand and quartz make a blend to smelt; three silicon make a raw wafer, smelted again."
+  },
+  "icon": {
+    "item": "oc2r:silicon_wafer"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:silicon_wafer",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_transistor"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mag_mana",
+  "title": {
+    "fr_fr": "Le mana",
+    "en_us": "Mana"
+  },
+  "description": {
+    "fr_fr": "La Sève coule sous deux formes : des fleurs la **produisent**, des bassins la **gardent**. Entre les deux, un diffuseur la lance. Monte ton premier circuit.",
+    "en_us": "The Sap flows in two shapes: flowers **produce** it, pools **store** it. Between them, a spreader throws it. Build your first circuit."
+  },
+  "icon": {
+    "item": "botania:mana_spreader"
+  },
+  "x": 0,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_roche",
+      "mag_boisvivant"
+    ]
+  }
+}

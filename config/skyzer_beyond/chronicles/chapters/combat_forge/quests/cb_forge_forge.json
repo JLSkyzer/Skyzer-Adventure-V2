@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_forge",
+  "title": {
+    "fr_fr": "La forge",
+    "en_us": "The Forge"
+  },
+  "description": {
+    "fr_fr": "Fer, bloc de fer, seau d'eau, établi et fourneau. On y forge l'or, le cuivre et le fer, chacun avec le bon marteau.",
+    "en_us": "Iron, an iron block, a water bucket, the workbench and a furnace. Forge gold, copper and iron, each with the right hammer."
+  },
+  "icon": {
+    "item": "megasarms:forge_block"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:forge_block",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_poignee"
+    ]
+  }
+}

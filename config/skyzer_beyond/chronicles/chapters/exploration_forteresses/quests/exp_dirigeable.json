@@ -1,0 +1,40 @@
+{
+  "id": "exp_dirigeable",
+  "title": {
+    "fr_fr": "Le dirigeable",
+    "en_us": "Small Blimp"
+  },
+  "description": {
+    "fr_fr": "Regarde en l'air : il flotte au-dessus des forêts et des plaines.",
+    "en_us": "Look up: it floats above forests and plains."
+  },
+  "icon": {
+    "item": "minecraft:white_wool"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:small_blimp"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_forts"
+    ]
+  }
+}

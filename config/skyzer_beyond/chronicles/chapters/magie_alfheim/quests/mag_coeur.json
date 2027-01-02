@@ -1,0 +1,41 @@
+{
+  "id": "mag_coeur",
+  "title": {
+    "fr_fr": "Le vifbois sigillaire",
+    "en_us": "Elven Gateway Core"
+  },
+  "description": {
+    "fr_fr": "Des pépites de terracier et du vifbois. Le centre de la porte d'Alfheim.",
+    "en_us": "Terrasteel nuggets and livingwood. The heart of the gate to Alfheim."
+  },
+  "icon": {
+    "item": "botania:alfheim_portal"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:alfheim_portal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_terrasteel"
+    ]
+  }
+}

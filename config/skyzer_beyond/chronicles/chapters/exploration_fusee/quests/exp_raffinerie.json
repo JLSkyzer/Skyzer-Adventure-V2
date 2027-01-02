@@ -1,0 +1,41 @@
+{
+  "id": "exp_raffinerie",
+  "title": {
+    "fr_fr": "La raffinerie",
+    "en_us": "Fuel Refinery"
+  },
+  "description": {
+    "fr_fr": "Plaques d'acier, seau et four. Elle change le pétrole en carburant.",
+    "en_us": "Steel plates, a bucket and a furnace. It turns oil into fuel."
+  },
+  "icon": {
+    "item": "ad_astra:fuel_refinery"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:fuel_refinery",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_chantier"
+    ]
+  }
+}

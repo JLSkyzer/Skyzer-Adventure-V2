@@ -1,0 +1,41 @@
+{
+  "id": "en_bobine",
+  "title": {
+    "fr_fr": "La bobine",
+    "en_us": "Coil"
+  },
+  "description": {
+    "fr_fr": "Un lingot de fer entouré de quatre fils de cuivre. Moteurs et transformateurs commencent ici.",
+    "en_us": "An iron ingot wrapped in four copper wires. Motors and transformers start here."
+  },
+  "icon": {
+    "item": "electrodynamics:coil"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:coil",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fil"
+    ]
+  }
+}

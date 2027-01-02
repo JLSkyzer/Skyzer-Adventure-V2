@@ -61,6 +61,22 @@ def data_ids():
     return out['worldgen/structure'], out['advancements']
 
 
+def unified(tags):
+    """objet écarté par Almost Unified -> l'objet que les recettes donnent à sa place."""
+    with open(os.path.join(ROOT, 'config', 'almostunified', 'unify.json'), encoding='utf-8') as f:
+        cfg = json.load(f)
+    known, out = items(), {}
+    for pattern in cfg['tags']:
+        for material in cfg['materials']:
+            members = [i for i in dict.fromkeys(expand(pattern.replace('{material}', material), tags)) if i in known]
+            for mod in cfg['modPriorities']:
+                best = [i for i in members if i.startswith(mod + ':')]
+                if best:
+                    out.update({i: best[0] for i in members if not i.startswith(mod + ':')})
+                    break
+    return out
+
+
 def _read(z, name):
     return json.loads(z.read(name).decode('utf-8-sig'), strict=False)
 

@@ -1,0 +1,41 @@
+{
+  "id": "eng_fr_remorqueur",
+  "title": {
+    "fr_fr": "Le remorqueur",
+    "en_us": "Steam Tug"
+  },
+  "description": {
+    "fr_fr": "Un four, du fer et des pistons. Il brûle n'importe quel combustible de four et tire toutes les péniches.",
+    "en_us": "A furnace, iron and pistons. It burns any furnace fuel and tows every barge."
+  },
+  "icon": {
+    "item": "littlelogistics:tug"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:tug",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_chaine"
+    ]
+  }
+}

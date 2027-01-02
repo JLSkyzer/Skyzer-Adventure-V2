@@ -1,0 +1,33 @@
+{
+  "id": "cb_nuit_debut",
+  "title": {
+    "fr_fr": "La nuit tombe",
+    "en_us": "Nightfall"
+  },
+  "description": {
+    "fr_fr": "Tout ce qui rôde dans le noir laisse quelque chose d'utile derrière lui. Éclaire ta base, puis va te servir.",
+    "en_us": "Everything lurking in the dark leaves something useful behind. Light your base, then go collect."
+  },
+  "icon": {
+    "item": "minecraft:torch"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_cuve",
+  "title": {
+    "fr_fr": "La cuve",
+    "en_us": "Culture Vat"
+  },
+  "description": {
+    "fr_fr": "Elle cultive l'ADN en œufs ou en embryons. Un essai peut échouer : recommence.",
+    "en_us": "It grows DNA into eggs or embryos. It can fail: try again."
+  },
+  "icon": {
+    "item": "fossil:culture_vat"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:culture_vat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_adn"
+    ]
+  }
+}

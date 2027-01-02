@@ -1,0 +1,41 @@
+{
+  "id": "ind_energie_amelio",
+  "title": {
+    "fr_fr": "Amélioration énergie",
+    "en_us": "Energy Upgrade"
+  },
+  "description": {
+    "fr_fr": "Elle compense la soif des améliorations de vitesse.",
+    "en_us": "It offsets the appetite of speed upgrades."
+  },
+  "icon": {
+    "item": "mekanism:upgrade_energy"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:upgrade_energy",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_vitesse"
+    ]
+  }
+}

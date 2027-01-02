@@ -1,0 +1,34 @@
+{
+  "id": "mag_affixe",
+  "title": {
+    "fr_fr": "Les objets à affixes",
+    "en_us": "Affix Items"
+  },
+  "description": {
+    "fr_fr": "Coffres et boss donnent des équipements aux noms étranges : leurs **affixes** sont des bonus, d'autant plus forts que la rareté est haute.",
+    "en_us": "Chests and bosses drop oddly named gear: its **affixes** are bonuses, stronger the rarer the item."
+  },
+  "icon": {
+    "item": "apotheosis:common_material"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "apotheosis:affix/root"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

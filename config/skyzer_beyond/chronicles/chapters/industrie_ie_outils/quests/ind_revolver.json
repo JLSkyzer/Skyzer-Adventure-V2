@@ -1,0 +1,41 @@
+{
+  "id": "ind_revolver",
+  "title": {
+    "fr_fr": "Le revolver",
+    "en_us": "Revolver"
+  },
+  "description": {
+    "fr_fr": "Des cartouches variées, un barillet à charger accroupi. Attention, le tir attire les monstres.",
+    "en_us": "Varied cartridges, a drum loaded while sneaking. Beware, gunfire draws mobs."
+  },
+  "icon": {
+    "item": "immersiveengineering:revolver"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:revolver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_outils"
+    ]
+  }
+}

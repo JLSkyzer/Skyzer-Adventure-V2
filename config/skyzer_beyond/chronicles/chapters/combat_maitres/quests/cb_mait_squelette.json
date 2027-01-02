@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_squelette",
+  "title": {
+    "fr_fr": "L'appeleur d'os",
+    "en_us": "Bonescaller"
+  },
+  "description": {
+    "fr_fr": "Il lève des squelettes : tue-le d'abord.",
+    "en_us": "It raises skeletons: kill it first."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:orbofthe_summoner"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:bonescaller",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_debut"
+    ]
+  }
+}

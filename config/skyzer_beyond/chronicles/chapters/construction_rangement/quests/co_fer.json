@@ -1,0 +1,41 @@
+{
+  "id": "co_fer",
+  "title": {
+    "fr_fr": "Le coffre de fer",
+    "en_us": "Iron Chest"
+  },
+  "description": {
+    "fr_fr": "Des cases et des emplacements d'amélioration en plus.",
+    "en_us": "More slots and more upgrade slots."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:iron_chest"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:iron_chest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cuivre"
+    ]
+  }
+}

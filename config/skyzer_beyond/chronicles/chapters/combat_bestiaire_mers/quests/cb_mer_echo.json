@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_echo",
+  "title": {
+    "fr_fr": "L'écholocateur",
+    "en_us": "Echolocator"
+  },
+  "description": {
+    "fr_fr": "Ambre gris et dents de cachalot, plus du fer : il sonde les cavernes.",
+    "en_us": "Ambergris, cachalot teeth and iron: it probes caves."
+  },
+  "icon": {
+    "item": "alexsmobs:echolocator"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:echolocator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

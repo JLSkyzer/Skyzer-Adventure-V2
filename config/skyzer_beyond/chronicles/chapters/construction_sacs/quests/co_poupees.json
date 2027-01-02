@@ -1,0 +1,41 @@
+{
+  "id": "co_poupees",
+  "title": {
+    "fr_fr": "Les poupées russes",
+    "en_us": "Inception"
+  },
+  "description": {
+    "fr_fr": "Des sacs dans le sac.",
+    "en_us": "Backpacks inside the backpack."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:inception_upgrade"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:inception_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_reappro"
+    ]
+  }
+}

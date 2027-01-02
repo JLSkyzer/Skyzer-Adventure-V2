@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_enderman",
+  "title": {
+    "fr_fr": "Les endermen",
+    "en_us": "Endermen"
+  },
+  "description": {
+    "fr_fr": "Regarde leurs pieds, pas leurs yeux. Leurs perles ouvrent la route de l'End.",
+    "en_us": "Watch their feet, not their eyes. Their pearls open the road to the End."
+  },
+  "icon": {
+    "item": "minecraft:ender_pearl"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:enderman",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_squelette"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_lingot",
+  "title": {
+    "fr_fr": "Lingots sombres",
+    "en_us": "Dark Ingots"
+  },
+  "description": {
+    "fr_fr": "Au haut fourneau : un tas donne un lingot, un fragment donne une pépite.",
+    "en_us": "In a blast furnace: a pile gives an ingot, a fragment a nugget."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:dark_metal_ingot"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:dark_metal_ingot",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_metal"
+    ]
+  }
+}

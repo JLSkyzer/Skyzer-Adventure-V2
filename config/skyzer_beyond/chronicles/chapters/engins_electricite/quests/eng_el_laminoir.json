@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_laminoir",
+  "title": {
+    "fr_fr": "Le laminoir",
+    "en_us": "Rolling Mill"
+  },
+  "description": {
+    "fr_fr": "Une tôle de fer, un arbre, de l'alliage et un carter d'andésite. Fais-le tourner : il étire les lingots en **tiges** et les plaques en **fils**.",
+    "en_us": "An iron sheet, a shaft, alloy and an andesite casing. Spin it: it draws ingots into **rods** and plates into **wires**."
+  },
+  "icon": {
+    "item": "createaddition:rolling_mill"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:rolling_mill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_base"
+    ]
+  }
+}

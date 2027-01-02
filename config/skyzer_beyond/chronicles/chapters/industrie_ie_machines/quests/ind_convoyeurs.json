@@ -1,0 +1,41 @@
+{
+  "id": "ind_convoyeurs",
+  "title": {
+    "fr_fr": "Les convoyeurs",
+    "en_us": "Conveyor Belts"
+  },
+  "description": {
+    "fr_fr": "Fer, cuir et redstone. Ils portent objets et bestiaux. Le marteau les oriente.",
+    "en_us": "Iron, leather and redstone. They carry items and beasts. The hammer rotates them."
+  },
+  "icon": {
+    "item": "immersiveengineering:conveyor_basic"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:conveyor_basic",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_pieces"
+    ]
+  }
+}

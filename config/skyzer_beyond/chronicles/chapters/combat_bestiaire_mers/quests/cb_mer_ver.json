@@ -1,0 +1,40 @@
+{
+  "id": "cb_mer_ver",
+  "title": {
+    "fr_fr": "Le ver du vide",
+    "en_us": "Void Worm"
+  },
+  "description": {
+    "fr_fr": "Jette l'appât dans le vide de l'End. Le boss d'Alex's Mobs se scinde en plusieurs morceaux.",
+    "en_us": "Toss the bait into the End void. Alex's Mobs boss splits into pieces."
+  },
+  "icon": {
+    "item": "alexsmobs:void_worm_eye"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "alexsmobs:alexsmobs/void_worm_kill"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_ver_appat"
+    ]
+  }
+}

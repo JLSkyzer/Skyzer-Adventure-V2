@@ -1,0 +1,46 @@
+{
+  "id": "eng_ar_vitrine",
+  "title": {
+    "fr_fr": "La vitrine",
+    "en_us": "Display Case"
+  },
+  "description": {
+    "fr_fr": "Expose ta collection.",
+    "en_us": "Show off your collection."
+  },
+  "icon": {
+    "item": "tacz:gun_display_case"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz:gun_display_case",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "tacz:gun_pegboard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_arme"
+    ]
+  }
+}

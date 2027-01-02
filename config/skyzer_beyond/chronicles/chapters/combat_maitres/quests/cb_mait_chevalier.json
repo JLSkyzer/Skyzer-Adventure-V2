@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_chevalier",
+  "title": {
+    "fr_fr": "Amélioration noire",
+    "en_us": "Dark Upgrade"
+  },
+  "description": {
+    "fr_fr": "Les chevaliers du chaos déchus la laissent, rares comme eux. Elle se duplique avec des graines du chaos.",
+    "en_us": "Rare fallen chaos knights drop it. Duplicate it with seeds of chaos."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:dark_upgrade"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:dark_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_debut"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "eng_fr_ligne",
+  "title": {
+    "fr_fr": "La ligne complète",
+    "en_us": "Full Line"
+  },
+  "description": {
+    "fr_fr": "Rails de quai alignés, locomotive en tête : la marchandise circule seule. La clé du chef de train suit tes engins enregistrés.",
+    "en_us": "Docking rails in line, engine first: goods flow alone. The conductor's wrench tracks registered vehicles."
+  },
+  "icon": {
+    "item": "littlelogistics:locomotive_dock_rail"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:locomotive_dock_rail",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:car_dock_rail",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:conductors_wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_aiguillage"
+    ]
+  }
+}

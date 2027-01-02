@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_cor",
+  "title": {
+    "fr_fr": "Cor du cri brisé",
+    "en_us": "Shattercry Horn"
+  },
+  "description": {
+    "fr_fr": "Membrane, bâtons de Blaze, or et corde vocale du Skrythe.",
+    "en_us": "Membrane, blaze rods, gold and the Skrythe's vocal fold."
+  },
+  "icon": {
+    "item": "monsterexpansion:horn_of_the_shattercry"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:horn_of_the_shattercry",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_skrythe"
+    ]
+  }
+}

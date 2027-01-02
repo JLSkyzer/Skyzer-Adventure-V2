@@ -1,0 +1,40 @@
+{
+  "id": "exp_donjonlune",
+  "title": {
+    "fr_fr": "Donjon lunaire",
+    "en_us": "Moon Dungeon"
+  },
+  "description": {
+    "fr_fr": "Sous la poussière grise, des salles anciennes.",
+    "en_us": "Under the grey dust, ancient halls."
+  },
+  "icon": {
+    "item": "ad_astra:polished_moon_stone"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ad_astra:moon_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_villagelune"
+    ]
+  }
+}

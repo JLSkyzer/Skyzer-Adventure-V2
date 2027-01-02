@@ -1,0 +1,46 @@
+{
+  "id": "vie_jar_the",
+  "title": {
+    "fr_fr": "Thé et aromates",
+    "en_us": "Tea and Herbs"
+  },
+  "description": {
+    "fr_fr": "La feuille de thé se chauffe au **feu de camp** pour un thé chaud ; la feuille d'épices relève soupes, sauces et saucisses. Replantez-les.",
+    "en_us": "Tea leaf cooks on a **campfire** into hot tea; spice leaf seasons soups, sauces and sausages. Replant them."
+  },
+  "icon": {
+    "item": "pamhc2crops:tealeafitem"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:tealeafitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:spiceleafitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_ombre"
+    ]
+  }
+}

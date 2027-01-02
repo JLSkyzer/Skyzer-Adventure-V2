@@ -1,0 +1,41 @@
+{
+  "id": "mag_poudre",
+  "title": {
+    "fr_fr": "La poudre de mana",
+    "en_us": "Mana Powder"
+  },
+  "description": {
+    "fr_fr": "Infuse poudre à canon, redstone, glowstone, sucre ou teinture. Elle entre dans les runes élémentaires.",
+    "en_us": "Infuse gunpowder, redstone, glowstone, sugar or dye. It goes into the elemental runes."
+  },
+  "icon": {
+    "item": "botania:mana_powder"
+  },
+  "x": 4,
+  "y": 20.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_powder",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bassin"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ind_obsidienne",
+  "title": {
+    "fr_fr": "Obsidienne raffinée",
+    "en_us": "Refined Obsidian"
+  },
+  "description": {
+    "fr_fr": "Enrichis l'obsidienne en poudre, infuse-la de diamant, puis passe-la au compresseur à osmium.",
+    "en_us": "Enrich obsidian to dust, infuse it with diamond, then run it through the osmium compressor."
+  },
+  "icon": {
+    "item": "mekanism:ingot_refined_obsidian"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ingot_refined_obsidian",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_equipement",
+      "ind_compresseur"
+    ]
+  }
+}

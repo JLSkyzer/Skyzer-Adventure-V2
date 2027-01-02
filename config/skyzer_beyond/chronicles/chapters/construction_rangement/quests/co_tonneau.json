@@ -1,0 +1,40 @@
+{
+  "id": "co_tonneau",
+  "title": {
+    "fr_fr": "Le premier coffre",
+    "en_us": "First Storage"
+  },
+  "description": {
+    "fr_fr": "Les coffres et tonneaux de **Sophisticated Storage** se renforcent par paliers et reçoivent des améliorations. C'est ton futur entrepôt.",
+    "en_us": "**Sophisticated Storage** chests and barrels upgrade in tiers and take upgrades. This is your future warehouse."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:barrel"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:barrel",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:chest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

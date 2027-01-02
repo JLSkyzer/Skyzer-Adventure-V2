@@ -1,0 +1,41 @@
+{
+  "id": "en_pg_pile",
+  "title": {
+    "fr_fr": "La pile patate",
+    "en_us": "Potato Battery"
+  },
+  "description": {
+    "fr_fr": "Une pomme de terre, du zinc et du cuivre : la plus modeste source du monde, parfaite pour comprendre.",
+    "en_us": "A potato, zinc and copper: the humblest source there is, perfect to learn with."
+  },
+  "icon": {
+    "item": "powergrid:potato_battery"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:potato_battery",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_fil"
+    ]
+  }
+}

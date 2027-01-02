@@ -1,0 +1,35 @@
+{
+  "id": "en_sf_miroir",
+  "title": {
+    "fr_fr": "Les miroirs",
+    "en_us": "Mirrors"
+  },
+  "description": {
+    "fr_fr": "Trois verres et un lingot de fer. La base de **Solar Flux**, l'énergie la plus simple du pack.",
+    "en_us": "Three glass and an iron ingot. The base of **Solar Flux**, the simplest power in the pack."
+  },
+  "icon": {
+    "item": "solarflux:mirror"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "solarflux:mirror",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

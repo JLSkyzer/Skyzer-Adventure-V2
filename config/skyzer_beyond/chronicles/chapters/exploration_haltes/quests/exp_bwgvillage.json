@@ -1,0 +1,40 @@
+{
+  "id": "exp_bwgvillage",
+  "title": {
+    "fr_fr": "Village Skyris",
+    "en_us": "Skyris Village"
+  },
+  "description": {
+    "fr_fr": "Dans la vallée Skyris : un village aux couleurs des anciens.",
+    "en_us": "In Skyris Vale: a village in the old colours."
+  },
+  "icon": {
+    "item": "biomeswevegone:skyris_planks"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "biomeswevegone:village/skyris"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_puits"
+    ]
+  }
+}

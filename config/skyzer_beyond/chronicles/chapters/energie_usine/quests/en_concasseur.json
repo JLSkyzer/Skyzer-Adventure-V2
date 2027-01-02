@@ -1,0 +1,41 @@
+{
+  "id": "en_concasseur",
+  "title": {
+    "fr_fr": "Le concasseur",
+    "en_us": "Mineral Crusher"
+  },
+  "description": {
+    "fr_fr": "Il aplatit les lingots en plaques et casse les minerais de titane, de soufre ou de sel. Il lui faut un **circuit avancé**.",
+    "en_us": "It flattens ingots into plates and cracks titanium, sulfur or salt ores. It needs an **advanced circuit**."
+  },
+  "icon": {
+    "item": "electrodynamics:mineralcrusher"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:mineralcrusher",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_broyeur"
+    ]
+  }
+}

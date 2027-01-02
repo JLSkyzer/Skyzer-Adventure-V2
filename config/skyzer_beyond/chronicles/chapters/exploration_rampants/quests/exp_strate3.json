@@ -1,0 +1,40 @@
+{
+  "id": "exp_strate3",
+  "title": {
+    "fr_fr": "Le désert décadent",
+    "en_us": "Decadent Desert"
+  },
+  "description": {
+    "fr_fr": "Le fond des Rampants. Personne n'en parle à voix haute.",
+    "en_us": "The bottom of the Crawling. Nobody speaks of it aloud."
+  },
+  "icon": {
+    "item": "arphex:abyssal_crystal"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "arphex:layer_three_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_strate2"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_desenchant",
+  "title": {
+    "fr_fr": "Désenchanter",
+    "en_us": "Disenchanting Table"
+  },
+  "description": {
+    "fr_fr": "Quartz sculpté, livre, diamant, lapis et obsidienne en blocs. Elle reprend les enchantements d'un objet pour les mettre sur un livre.",
+    "en_us": "Chiseled quartz, book, diamond, lapis and obsidian blocks. It moves an item's enchantments onto a book."
+  },
+  "icon": {
+    "item": "editenchanting:enchantment_edit_table"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "editenchanting:enchantment_edit_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_enclume"
+    ]
+  }
+}

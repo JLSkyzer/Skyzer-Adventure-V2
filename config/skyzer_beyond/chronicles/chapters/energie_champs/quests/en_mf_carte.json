@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_carte",
+  "title": {
+    "fr_fr": "La fréquence",
+    "en_us": "Frequency Card"
+  },
+  "description": {
+    "fr_fr": "Accroupi + clic droit pour tirer une fréquence, puis clic sur chaque machine à lier.",
+    "en_us": "Sneak + right-click to roll a frequency, then click each machine to link."
+  },
+  "icon": {
+    "item": "mffs:frequency_card"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:frequency_card",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_fortron"
+    ]
+  }
+}

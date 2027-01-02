@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_tarte",
+  "title": {
+    "fr_fr": "La tarte aux pommes",
+    "en_us": "Apple Pie"
+  },
+  "description": {
+    "fr_fr": "Sucre, pomme et pâte dans le moule. Fraise, citron ou miel remplacent la pomme pour d'autres tartes.",
+    "en_us": "Sugar, apple and dough in the bakeware. Strawberry, lemon or honey make other pies."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:applepieitem"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:applepieitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_debut"
+    ]
+  }
+}

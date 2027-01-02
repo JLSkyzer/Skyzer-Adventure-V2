@@ -1,0 +1,40 @@
+{
+  "id": "exp_donjonecho",
+  "title": {
+    "fr_fr": "Donjon de sculk",
+    "en_us": "Sculk Dungeon"
+  },
+  "description": {
+    "fr_fr": "Dans les cavernes en fleurs. Prévois soins et lumière.",
+    "en_us": "In blooming caverns. Bring healing and light."
+  },
+  "icon": {
+    "item": "deeperdarker:gloomy_sculk"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "pv:dungeon_deeperdarker_sculk"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_caverne"
+    ]
+  }
+}

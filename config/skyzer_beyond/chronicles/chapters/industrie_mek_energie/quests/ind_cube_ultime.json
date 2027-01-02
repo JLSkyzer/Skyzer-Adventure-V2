@@ -1,0 +1,41 @@
+{
+  "id": "ind_cube_ultime",
+  "title": {
+    "fr_fr": "Le cube ultime",
+    "en_us": "Ultimate Cube"
+  },
+  "description": {
+    "fr_fr": "Alliages **atomiques** et diamants : la plus grande réserve en un seul bloc.",
+    "en_us": "**Atomic** alloys and diamonds: the largest single-block store."
+  },
+  "icon": {
+    "item": "mekanism:ultimate_energy_cube"
+  },
+  "x": 10,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ultimate_energy_cube",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cube_elite"
+    ]
+  }
+}

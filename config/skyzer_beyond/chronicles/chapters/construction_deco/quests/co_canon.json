@@ -1,0 +1,46 @@
+{
+  "id": "co_canon",
+  "title": {
+    "fr_fr": "Le canon",
+    "en_us": "Cannon"
+  },
+  "description": {
+    "fr_fr": "Il peut tirer n'importe quoi. La décoration la plus bruyante du pack.",
+    "en_us": "It can shoot anything. The loudest decoration in the pack."
+  },
+  "icon": {
+    "item": "supplementaries:cannon"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "supplementaries:cannon",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "supplementaries:cannonball",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_fanions"
+    ]
+  }
+}

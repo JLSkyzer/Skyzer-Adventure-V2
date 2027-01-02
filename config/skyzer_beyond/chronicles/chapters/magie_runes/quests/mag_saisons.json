@@ -1,0 +1,59 @@
+{
+  "id": "mag_saisons",
+  "title": {
+    "fr_fr": "Les quatre saisons",
+    "en_us": "The Four Seasons"
+  },
+  "description": {
+    "fr_fr": "Deux runes d'éléments et des offrandes : printemps (eau, feu), été (terre, air), automne (feu, air), hiver (eau, terre).",
+    "en_us": "Two elemental runes plus offerings: spring (water, fire), summer (earth, air), autumn (fire, air), winter (water, earth)."
+  },
+  "icon": {
+    "item": "botania:rune_spring"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_spring",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:rune_summer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:rune_autumn",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "botania:rune_winter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rune_eau",
+      "mag_rune_feu",
+      "mag_rune_terre",
+      "mag_rune_air"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "df_emeraudes",
+  "title": {
+    "fr_fr": "Le trésor marchand",
+    "en_us": "Merchant's Hoard"
+  },
+  "description": {
+    "fr_fr": "Huit piles d'émeraudes. Les villageois te salueront bien bas.",
+    "en_us": "Eight stacks of emeralds. Villagers will bow."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:emerald",
+      "count": 512
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_diamants"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_booster",
+  "title": {
+    "fr_fr": "Les accélérateurs",
+    "en_us": "Boosters"
+  },
+  "description": {
+    "fr_fr": "La particule gagne de la vitesse dans chaque accélérateur dans son sens et en perd dans les virages.",
+    "en_us": "A particle gains speed in each booster facing its way and loses some in corners."
+  },
+  "icon": {
+    "item": "nuclearscience:electromagneticbooster"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:electromagneticbooster",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_electroaimant"
+    ]
+  }
+}

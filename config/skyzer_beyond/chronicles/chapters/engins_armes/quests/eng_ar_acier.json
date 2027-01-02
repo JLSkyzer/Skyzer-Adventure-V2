@@ -1,0 +1,42 @@
+{
+  "id": "eng_ar_acier",
+  "title": {
+    "fr_fr": "La tourelle d'acier",
+    "en_us": "Steel Turret"
+  },
+  "description": {
+    "fr_fr": "Les plaques et composants d'**Immersive Engineering** font le rempart final. Les modes agressif ou économe règlent sa cadence.",
+    "en_us": "**Immersive Engineering** plates and parts make the final rampart. Aggressive or conservative modes set its fire rate."
+  },
+  "icon": {
+    "item": "tacz_turrets:steel_turret"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz_turrets:steel_turret",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_tactique",
+      "eng_ar_laiton"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_amelio",
+  "title": {
+    "fr_fr": "Aller plus vite",
+    "en_us": "Speed Upgrade"
+  },
+  "description": {
+    "fr_fr": "Glisse-la dans une machine : elle va plus vite et consomme davantage. Maintiens Ctrl sur un emplacement pour voir ce qu'il accepte.",
+    "en_us": "Slip it into a machine: faster, and hungrier. Hold Ctrl over a slot to see what it accepts."
+  },
+  "icon": {
+    "item": "voltaic:upgradebasicspeed"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "voltaic:upgradebasicspeed",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atelier"
+    ]
+  }
+}

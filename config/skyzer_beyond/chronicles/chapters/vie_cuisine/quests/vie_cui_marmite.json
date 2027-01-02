@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_marmite",
+  "title": {
+    "fr_fr": "Marmite et poêle",
+    "en_us": "Pot and Skillet"
+  },
+  "description": {
+    "fr_fr": "Cuivre et bâton, dans deux formes différentes. La marmite fait sel, beurre, fromage et soupes ; la poêle, œufs, toasts et burgers.",
+    "en_us": "Copper and a stick in two shapes. The pot makes salt, butter, cheese and soups; the skillet, eggs, toast and burgers."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:potitem"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:potitem",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:skilletitem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_planche"
+    ]
+  }
+}

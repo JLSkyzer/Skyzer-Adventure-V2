@@ -1,0 +1,41 @@
+{
+  "id": "exp_tablette",
+  "title": {
+    "fr_fr": "La tablette",
+    "en_us": "Stone Tablet"
+  },
+  "description": {
+    "fr_fr": "Passe un fragment de relique à l'analyseur ; les coffres des temples en cachent aussi.",
+    "en_us": "Feed a relic scrap to the analyser; temple chests hide some too."
+  },
+  "icon": {
+    "item": "fossil:stone_tablet"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:stone_tablet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_academie"
+    ]
+  }
+}

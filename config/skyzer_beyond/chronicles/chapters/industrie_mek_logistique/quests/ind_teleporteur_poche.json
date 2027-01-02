@@ -1,0 +1,41 @@
+{
+  "id": "ind_teleporteur_poche",
+  "title": {
+    "fr_fr": "Téléport portable",
+    "en_us": "Portable Teleporter"
+  },
+  "description": {
+    "fr_fr": "Rentre à la base depuis n'importe où, tant qu'il est chargé.",
+    "en_us": "Head home from anywhere, as long as it is charged."
+  },
+  "icon": {
+    "item": "mekanism:portable_teleporter"
+  },
+  "x": 4,
+  "y": 22.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:portable_teleporter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_teleporteur_coeur"
+    ]
+  }
+}

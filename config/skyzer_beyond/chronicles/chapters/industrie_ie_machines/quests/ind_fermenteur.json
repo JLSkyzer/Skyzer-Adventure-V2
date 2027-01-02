@@ -1,0 +1,40 @@
+{
+  "id": "ind_fermenteur",
+  "title": {
+    "fr_fr": "Le fermenteur",
+    "en_us": "Fermenter"
+  },
+  "description": {
+    "fr_fr": "Fruits et légumes deviennent de l'**éthanol**.",
+    "en_us": "Fruit and vegetables become **ethanol**."
+  },
+  "icon": {
+    "item": "immersiveengineering:wooden_barrel"
+  },
+  "x": 8,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_fermenter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_presseur"
+    ]
+  }
+}

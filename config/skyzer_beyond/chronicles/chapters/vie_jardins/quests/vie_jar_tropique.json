@@ -1,0 +1,46 @@
+{
+  "id": "vie_jar_tropique",
+  "title": {
+    "fr_fr": "Jardin tropical",
+    "en_us": "Tropical Garden"
+  },
+  "description": {
+    "fr_fr": "En **jungle** et près des océans chauds. Soja, café, ananas, raisin, gingembre, kiwi, sésame. Le soja donne tofu et sauce soja.",
+    "en_us": "In **jungles** and by warm oceans. Soybean, coffee, pineapple, grape, ginger, kiwi, sesame. Soy makes tofu and soy sauce."
+  },
+  "icon": {
+    "item": "pamhc2crops:soybeanitem"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:soybeanitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:coffeebeanitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_debut"
+    ]
+  }
+}

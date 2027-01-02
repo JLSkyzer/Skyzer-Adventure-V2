@@ -1,0 +1,46 @@
+{
+  "id": "vie_res_dague",
+  "title": {
+    "fr_fr": "La dague et le bocal",
+    "en_us": "Dagger and Jar"
+  },
+  "description": {
+    "fr_fr": "Tuez avec la **dague en soulium**, un bocal à âmes sur vous : il se remplit d'âmes de la créature.",
+    "en_us": "Kill with the **soulium dagger** while carrying a soul jar: it fills with that creature's souls."
+  },
+  "icon": {
+    "item": "mysticalagriculture:soulium_dagger"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:soulium_dagger",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:soul_jar",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_chassis"
+    ]
+  }
+}

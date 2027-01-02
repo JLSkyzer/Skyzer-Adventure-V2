@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_ours",
+  "title": {
+    "fr_fr": "Le grizzly",
+    "en_us": "Grizzly Bear"
+  },
+  "description": {
+    "fr_fr": "Dans les forêts. Garde tes distances : neutre de loin, féroce de près.",
+    "en_us": "In forests. Keep away: calm from afar, fierce up close."
+  },
+  "icon": {
+    "item": "alexsmobs:bear_fur"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:bear_fur",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

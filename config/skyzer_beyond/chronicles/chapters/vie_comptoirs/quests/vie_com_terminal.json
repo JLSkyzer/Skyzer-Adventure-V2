@@ -1,0 +1,46 @@
+{
+  "id": "vie_com_terminal",
+  "title": {
+    "fr_fr": "Les terminaux",
+    "en_us": "The Terminals"
+  },
+  "description": {
+    "fr_fr": "Le **Terminal de commande** achète au Comptoir depuis chez vous, le **Terminal d'expédition** y vend. Un port se paie, selon la distance.",
+    "en_us": "The **order terminal** buys from the Counter from home, the **shipping terminal** sells. A fee applies, by distance."
+  },
+  "icon": {
+    "item": "skyzer_beyond:terminal_commande"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:terminal_commande",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "skyzer_beyond:shipping_terminal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_tube"
+    ]
+  }
+}

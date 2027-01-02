@@ -1,0 +1,46 @@
+{
+  "id": "en_oc_ecran",
+  "title": {
+    "fr_fr": "Écran géant",
+    "en_us": "Projector"
+  },
+  "description": {
+    "fr_fr": "Le projecteur affiche l'image sur un mur, le clavier permet d'y taper.",
+    "en_us": "The projector throws the screen on a wall, the keyboard types into it."
+  },
+  "icon": {
+    "item": "oc2r:projector"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:projector",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "oc2r:keyboard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_boitier"
+    ]
+  }
+}

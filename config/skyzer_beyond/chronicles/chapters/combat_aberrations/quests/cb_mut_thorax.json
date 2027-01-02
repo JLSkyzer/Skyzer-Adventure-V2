@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_thorax",
+  "title": {
+    "fr_fr": "Plastron mutant",
+    "en_us": "Mutant Chestplate"
+  },
+  "description": {
+    "fr_fr": "Bras (épaulières et membres) plus cage thoracique (six côtes).",
+    "en_us": "Arms (pads and limbs) plus rib cage (six ribs)."
+  },
+  "icon": {
+    "item": "mutantmonsters:mutant_skeleton_chestplate"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:mutant_skeleton_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_armure"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "cb_chas_armure",
+  "title": {
+    "fr_fr": "Le trophée",
+    "en_us": "The Trophy"
+  },
+  "description": {
+    "fr_fr": "Écailles, membranes, collerette et netherite. La trophée des grands chasseurs.",
+    "en_us": "Plates, membranes, frill and netherite. The great hunter's trophy."
+  },
+  "icon": {
+    "item": "monsterexpansion:skrythe_chestplate"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:skrythe_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "monsterexpansion:skrythe_helmet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_skrythe"
+    ]
+  }
+}

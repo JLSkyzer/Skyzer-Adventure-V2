@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_amour",
+  "title": {
+    "fr_fr": "La pollidisiaque",
+    "en_us": "Pollidisiac"
+  },
+  "description": {
+    "fr_fr": "Runes de luxure et de feu. Elle nourrit les animaux avec les aliments jetés au sol : l'élevage se fait seul.",
+    "en_us": "Runes of lust and fire. It feeds animals with food dropped on the ground: breeding runs itself."
+  },
+  "icon": {
+    "item": "botania:pollidisiac"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:pollidisiac",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_fleur_soin"
+    ]
+  }
+}

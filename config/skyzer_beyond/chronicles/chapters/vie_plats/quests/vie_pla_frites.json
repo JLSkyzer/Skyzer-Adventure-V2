@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_frites",
+  "title": {
+    "fr_fr": "Les frites",
+    "en_us": "Fries"
+  },
+  "description": {
+    "fr_fr": "Patate, huile et sel à la marmite. Elles accompagnent le poisson pané et les menus complets.",
+    "en_us": "Potato, oil and salt in the pot. They go with battered fish and full meals."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:friesitem"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:friesitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_debut"
+    ]
+  }
+}

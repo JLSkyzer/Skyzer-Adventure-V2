@@ -1,0 +1,41 @@
+{
+  "id": "exp_marche1",
+  "title": {
+    "fr_fr": "Premiers pas",
+    "en_us": "First Steps"
+  },
+  "description": {
+    "fr_fr": "Marche **1 km**. Prends de la nourriture et de l'eau : avec Tough As Nails, la soif compte autant que la faim.",
+    "en_us": "Walk **1 km**. Bring food and water: with Tough As Nails, thirst matters as much as hunger."
+  },
+  "icon": {
+    "item": "minecraft:leather_boots"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "value": 100000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_depart"
+    ]
+  }
+}

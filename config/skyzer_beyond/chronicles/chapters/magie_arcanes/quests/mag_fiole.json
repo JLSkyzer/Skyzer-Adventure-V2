@@ -1,0 +1,41 @@
+{
+  "id": "mag_fiole",
+  "title": {
+    "fr_fr": "Les fioles de mana",
+    "en_us": "Mana Flasks"
+  },
+  "description": {
+    "fr_fr": "Une bouteille et des cristaux. En inventaire, elles rendent du mana à la baguette ou à l'armure.",
+    "en_us": "A bottle and crystals. Carried, they restore mana to your wand or armor."
+  },
+  "icon": {
+    "item": "ebwizardry:mana_flask_medium"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:mana_flask_medium",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_baguette_novice"
+    ]
+  }
+}

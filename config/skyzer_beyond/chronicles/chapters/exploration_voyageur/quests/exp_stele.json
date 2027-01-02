@@ -1,0 +1,40 @@
+{
+  "id": "exp_stele",
+  "title": {
+    "fr_fr": "Le premier village",
+    "en_us": "First Village"
+  },
+  "description": {
+    "fr_fr": "Commence par un village de plaine. Beaucoup de villages abritent une **stèle de voyage** (waystone).",
+    "en_us": "Start with a plains village. Many villages hold a **waystone**."
+  },
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:village_plains"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_depart"
+    ]
+  }
+}

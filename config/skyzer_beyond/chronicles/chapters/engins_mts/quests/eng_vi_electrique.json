@@ -1,0 +1,46 @@
+{
+  "id": "eng_vi_electrique",
+  "title": {
+    "fr_fr": "La batterie",
+    "en_us": "Batteries"
+  },
+  "description": {
+    "fr_fr": "Chargeur pour l'électrique, booster pour la panne.",
+    "en_us": "A charger for electrics, a jump pack for flat batteries."
+  },
+  "icon": {
+    "item": "mts:mts.charger"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.charger",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mts:mts.jumperpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_carburant"
+    ]
+  }
+}

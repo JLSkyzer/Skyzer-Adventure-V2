@@ -1,0 +1,41 @@
+{
+  "id": "co_sac_fer",
+  "title": {
+    "fr_fr": "Le sac de fer",
+    "en_us": "Iron Backpack"
+  },
+  "description": {
+    "fr_fr": "Plus de cases, plus d'améliorations.",
+    "en_us": "More slots, more upgrades."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:iron_backpack"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac_cuivre"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_ultime",
+  "title": {
+    "fr_fr": "Soldat accompli",
+    "en_us": "Full Soldier"
+  },
+  "description": {
+    "fr_fr": "Équipé et enchanté : atteins le niveau 30 pour les meilleurs enchantements.",
+    "en_us": "Geared up: reach level 30 for the best enchantments."
+  },
+  "icon": {
+    "item": "minecraft:experience_bottle"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "xp_level",
+      "level": 30
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_nuit",
+      "cb_armure_specops"
+    ]
+  }
+}

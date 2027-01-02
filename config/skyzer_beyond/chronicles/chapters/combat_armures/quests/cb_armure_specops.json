@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_specops",
+  "title": {
+    "fr_fr": "Tenue des commandos",
+    "en_us": "Spec Ops Vest"
+  },
+  "description": {
+    "fr_fr": "Plastron de netherite, lingot de fer et laine verte. Des variantes noire et blanche (hiver) existent.",
+    "en_us": "Netherite chestplate, iron ingot and green wool. Black and white (winter) variants exist."
+  },
+  "icon": {
+    "item": "zrikons_military_armor:spec_ops_full_chestplate"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "zrikons_military_armor:spec_ops_full_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_nether_torse"
+    ]
+  }
+}

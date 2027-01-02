@@ -1,0 +1,40 @@
+{
+  "id": "vie_ele_enclos",
+  "title": {
+    "fr_fr": "L'enclos",
+    "en_us": "The Pen"
+  },
+  "description": {
+    "fr_fr": "Des clôtures et un portillon. Attirez les bêtes avec leur nourriture en main, refermez, puis nourrissez-en deux pour un petit.",
+    "en_us": "Fences and a gate. Lure animals with their food, close up, then feed two for a baby."
+  },
+  "icon": {
+    "item": "minecraft:oak_fence"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:oak_fence",
+      "count": 24
+    },
+    {
+      "type": "item",
+      "item": "minecraft:oak_fence_gate",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ind_station",
+  "title": {
+    "fr_fr": "Station de modif.",
+    "en_us": "Modification Station"
+  },
+  "description": {
+    "fr_fr": "Elle installe les modules sur la MekaSuit et le Meka-Tool.",
+    "en_us": "It installs modules on the MekaSuit and Meka-Tool."
+  },
+  "icon": {
+    "item": "mekanism:modification_station"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:modification_station",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_module_base",
+      "ind_circuit_ultime"
+    ]
+  }
+}

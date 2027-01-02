@@ -1,0 +1,46 @@
+{
+  "id": "exp_reliques",
+  "title": {
+    "fr_fr": "L'établi d'archéologie",
+    "en_us": "Archaeology Bench"
+  },
+  "description": {
+    "fr_fr": "À l'**établi d'archéologie**, les fragments de reliques réparent épées, casques et figurines brisées.",
+    "en_us": "At the **archaeology workbench**, relic scraps repair broken swords, helmets and figurines."
+  },
+  "icon": {
+    "item": "fossil:worktable"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:relic_scrap",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "fossil:worktable",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_azteque"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_pierre",
+  "title": {
+    "fr_fr": "La pierre de voyage",
+    "en_us": "Warp Stone"
+  },
+  "description": {
+    "fr_fr": "Émeraudes, perle de l'Ender et éclat d'améthyste. Elle te ramène à une stèle déjà activée, sans expérience, avec 30 s de recharge.",
+    "en_us": "Emeralds, an ender pearl and an amethyst shard. It warps you to an activated waystone, no experience, 30 s cooldown."
+  },
+  "icon": {
+    "item": "waystones:warp_stone"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "waystones:warp_stone",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_stele"
+    ]
+  }
+}

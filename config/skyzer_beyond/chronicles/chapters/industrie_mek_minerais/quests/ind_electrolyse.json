@@ -1,0 +1,41 @@
+{
+  "id": "ind_electrolyse",
+  "title": {
+    "fr_fr": "L'électrolyseur",
+    "en_us": "Electrolytic Separator"
+  },
+  "description": {
+    "fr_fr": "Il sépare l'eau en **hydrogène** et **oxygène**, la saumure en chlore et sodium. Premier maillon de toute la chimie.",
+    "en_us": "It splits water into **hydrogen** and **oxygen**, brine into chlorine and sodium. First link of all chemistry."
+  },
+  "icon": {
+    "item": "mekanism:electrolytic_separator"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:electrolytic_separator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_minerais"
+    ]
+  }
+}

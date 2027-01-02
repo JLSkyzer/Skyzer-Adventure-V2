@@ -1,0 +1,46 @@
+{
+  "id": "en_mr_filtre",
+  "title": {
+    "fr_fr": "Les filtres",
+    "en_us": "Filters"
+  },
+  "description": {
+    "fr_fr": "Des listes longues, ou par étiquette : glisse-les dans le filtre d'un module.",
+    "en_us": "Long lists, or by tag: drop them into a module's filter."
+  },
+  "icon": {
+    "item": "modularrouters:bulk_item_filter"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:bulk_item_filter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "modularrouters:tag_filter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_routeur"
+    ]
+  }
+}

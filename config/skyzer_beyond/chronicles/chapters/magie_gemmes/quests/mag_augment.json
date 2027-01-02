@@ -1,0 +1,41 @@
+{
+  "id": "mag_augment",
+  "title": {
+    "fr_fr": "La table d'augmentation",
+    "en_us": "Augmenting Table"
+  },
+  "description": {
+    "fr_fr": "Étoile du Nether, Perles divines, table d'enchantement. Elle améliore ou relance **un seul** affixe sans toucher aux autres.",
+    "en_us": "Nether star, Godforged Pearls, enchanting table. It upgrades or rerolls **a single** affix, leaving the rest."
+  },
+  "icon": {
+    "item": "apotheosis:augmenting_table"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:augmenting_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_reforge_haute"
+    ]
+  }
+}

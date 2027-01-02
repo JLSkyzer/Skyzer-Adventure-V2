@@ -1,0 +1,41 @@
+{
+  "id": "co_filtre",
+  "title": {
+    "fr_fr": "Le filtre",
+    "en_us": "Filter"
+  },
+  "description": {
+    "fr_fr": "Il choisit ce qui entre et sort par les tuyaux.",
+    "en_us": "It chooses what pipes may put in or take out."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:filter_upgrade"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:filter_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tonneau"
+    ]
+  }
+}

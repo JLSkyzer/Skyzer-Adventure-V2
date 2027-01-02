@@ -1,0 +1,40 @@
+{
+  "id": "exp_sommets",
+  "title": {
+    "fr_fr": "Les cimes",
+    "en_us": "Jagged Peaks"
+  },
+  "description": {
+    "fr_fr": "Les plus hauts sommets : émeraudes dans la roche et chèvres sur les arêtes.",
+    "en_us": "The highest peaks: emeralds in the rock and goats on the ridges."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:jagged_peaks"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_glace"
+    ]
+  }
+}

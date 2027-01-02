@@ -1,0 +1,41 @@
+{
+  "id": "co_lanterne_papier",
+  "title": {
+    "fr_fr": "Les lampions",
+    "en_us": "Paper Lanterns"
+  },
+  "description": {
+    "fr_fr": "Une lumière douce pour les fêtes.",
+    "en_us": "A soft light for festivals."
+  },
+  "icon": {
+    "item": "quark:paper_lantern"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "quark:paper_lantern",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tuiles"
+    ]
+  }
+}

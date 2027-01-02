@@ -1,0 +1,34 @@
+{
+  "id": "mag_artefact",
+  "title": {
+    "fr_fr": "Premier artefact",
+    "en_us": "First Artifact"
+  },
+  "description": {
+    "fr_fr": "Des objets oubliés des Skyzer : campements enfouis, coffres de structures, créatures qui les portent. Trouves-en un et porte-le.",
+    "en_us": "Forgotten Skyzer relics: buried campsites, structure chests, creatures wearing them. Find one and wear it."
+  },
+  "icon": {
+    "item": "artifacts:superstitious_hat"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "artifacts:amateur_archaeologist"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

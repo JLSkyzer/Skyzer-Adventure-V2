@@ -1,0 +1,40 @@
+{
+  "id": "exp_forteresse",
+  "title": {
+    "fr_fr": "La forteresse",
+    "en_us": "Nether Fortress"
+  },
+  "description": {
+    "fr_fr": "Des ponts de briques rouges où rôdent les Blazes.",
+    "en_us": "Red brick bridges where Blazes lurk."
+  },
+  "icon": {
+    "item": "minecraft:nether_bricks"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:fortress"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_portail"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_ver_plant",
+  "title": {
+    "fr_fr": "Le plant de pommier",
+    "en_us": "Apple Sapling"
+  },
+  "description": {
+    "fr_fr": "Plantez-le comme un arbre ordinaire : ses fruits repoussent dans le feuillage. La même recette, huit fruits et une pousse, vaut pour les autres arbres.",
+    "en_us": "Plant it like any tree: fruit regrows in its leaves. The same recipe, eight fruit and a sapling, works for other trees."
+  },
+  "icon": {
+    "item": "pamhc2trees:apple_sapling"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2trees:apple_sapling",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_pomme"
+    ]
+  }
+}

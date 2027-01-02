@@ -1,0 +1,40 @@
+{
+  "id": "exp_volcanfossil",
+  "title": {
+    "fr_fr": "Le volcan ancien",
+    "en_us": "Ancient Volcano"
+  },
+  "description": {
+    "fr_fr": "Un relief de cendre et de roche volcanique, propre à la préhistoire.",
+    "en_us": "Ash and volcanic rock, a prehistoric landscape."
+  },
+  "icon": {
+    "item": "fossil:volcanic_rock"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "fossil:volcano"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_permafrost"
+    ]
+  }
+}

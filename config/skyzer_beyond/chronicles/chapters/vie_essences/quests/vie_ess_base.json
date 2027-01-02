@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_base",
+  "title": {
+    "fr_fr": "La graine vierge",
+    "en_us": "Seed Base"
+  },
+  "description": {
+    "fr_fr": "Quatre fragments autour d'une graine de blé. Chaque graine de ressource part de cette base.",
+    "en_us": "Four shards around wheat seeds. Every resource seed starts from this base."
+  },
+  "icon": {
+    "item": "mysticalagriculture:prosperity_seed_base"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:prosperity_seed_base",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_prosperite"
+    ]
+  }
+}

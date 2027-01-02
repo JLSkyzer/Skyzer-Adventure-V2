@@ -1,0 +1,33 @@
+{
+  "id": "exp_espace",
+  "title": {
+    "fr_fr": "Vers les étoiles",
+    "en_us": "To the Stars"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer ont quitté le sol. Ad Astra refait leur chemin : courant, acier, puis fusée. Chaque étape ouvre la suivante.",
+    "en_us": "The Skyzer left the ground. Ad Astra retraces it: power, steel, then rocket. Each step opens the next."
+  },
+  "icon": {
+    "item": "ad_astra:wrench"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

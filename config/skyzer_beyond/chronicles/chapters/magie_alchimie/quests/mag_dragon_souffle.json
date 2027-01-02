@@ -1,0 +1,41 @@
+{
+  "id": "mag_dragon_souffle",
+  "title": {
+    "fr_fr": "Le souffle du dragon",
+    "en_us": "Dragon's Breath"
+  },
+  "description": {
+    "fr_fr": "Recueille à la bouteille les nuages du Dragon de l'End.",
+    "en_us": "Bottle the Ender Dragon's lingering clouds."
+  },
+  "icon": {
+    "item": "minecraft:dragon_breath"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:dragon_breath",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_jet"
+    ]
+  }
+}

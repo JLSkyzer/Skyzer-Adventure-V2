@@ -1,0 +1,33 @@
+{
+  "id": "cb_boss_debut",
+  "title": {
+    "fr_fr": "Les grandes épreuves",
+    "en_us": "Great Trials"
+  },
+  "description": {
+    "fr_fr": "Avant les monstres des mods, ceux que les Skyzer eux-mêmes redoutaient : Nether, abysses et End.",
+    "en_us": "Before the modded monsters, the ones even the Skyzer feared: Nether, depths and End."
+  },
+  "icon": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

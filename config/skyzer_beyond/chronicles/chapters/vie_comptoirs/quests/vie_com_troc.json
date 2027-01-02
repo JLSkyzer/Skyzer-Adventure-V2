@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_troc",
+  "title": {
+    "fr_fr": "Troc entre joueurs",
+    "en_us": "Trading"
+  },
+  "description": {
+    "fr_fr": "/trade ouvre un échange sûr avec un autre joueur : chacun valide avant que rien ne bouge.",
+    "en_us": "/trade opens a safe exchange with another player: both confirm before anything moves."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "trade_done",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_debut"
+    ]
+  }
+}

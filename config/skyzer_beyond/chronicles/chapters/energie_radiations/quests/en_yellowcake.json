@@ -1,0 +1,41 @@
+{
+  "id": "en_yellowcake",
+  "title": {
+    "fr_fr": "Le yellowcake",
+    "en_us": "Yellowcake"
+  },
+  "description": {
+    "fr_fr": "Le concentré d'uranium. La suite : le dissoudre dans l'acide fluorhydrique.",
+    "en_us": "Concentrated uranium. Next: dissolve it in hydrofluoric acid."
+  },
+  "icon": {
+    "item": "nuclearscience:yellowcake"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:yellowcake",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_extracteur"
+    ]
+  }
+}

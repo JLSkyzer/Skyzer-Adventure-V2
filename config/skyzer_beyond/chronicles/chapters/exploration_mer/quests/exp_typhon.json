@@ -1,0 +1,40 @@
+{
+  "id": "exp_typhon",
+  "title": {
+    "fr_fr": "Le Typhon",
+    "en_us": "Typhon"
+  },
+  "description": {
+    "fr_fr": "Un autre navire des mers froides et profondes, à ne pas aborder sans préparation.",
+    "en_us": "Another ship of cold and deep seas; do not board unprepared."
+  },
+  "icon": {
+    "item": "minecraft:trident"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:typhon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_galere"
+    ]
+  }
+}

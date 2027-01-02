@@ -1,0 +1,42 @@
+{
+  "id": "ind_purification",
+  "title": {
+    "fr_fr": "La purification",
+    "en_us": "Purification"
+  },
+  "description": {
+    "fr_fr": "Avec de l'**oxygène**, un minerai brut donne deux **mottes**, soit trois depuis un bloc de minerai : le palier x3.",
+    "en_us": "With **oxygen**, ore yields **clumps**, three per ore block: the x3 tier."
+  },
+  "icon": {
+    "item": "mekanism:purification_chamber"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:purification_chamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_electrolyse",
+      "ind_circuit_avance"
+    ]
+  }
+}

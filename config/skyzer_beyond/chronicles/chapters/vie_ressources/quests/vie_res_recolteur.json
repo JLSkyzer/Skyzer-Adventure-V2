@@ -1,0 +1,41 @@
+{
+  "id": "vie_res_recolteur",
+  "title": {
+    "fr_fr": "Le récolteur",
+    "en_us": "Harvester"
+  },
+  "description": {
+    "fr_fr": "Il moissonne et replante seul, à combustible. Votre champ mystique travaille pendant votre absence.",
+    "en_us": "It harvests and replants by itself on fuel. Your mystical field works while you are away."
+  },
+  "icon": {
+    "item": "mysticalagriculture:harvester"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:harvester",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_chassis"
+    ]
+  }
+}

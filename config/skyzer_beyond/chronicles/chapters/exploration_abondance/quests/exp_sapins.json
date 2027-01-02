@@ -1,0 +1,45 @@
+{
+  "id": "exp_sapins",
+  "title": {
+    "fr_fr": "Les sapinières",
+    "en_us": "Fir Forests"
+  },
+  "description": {
+    "fr_fr": "Forêt de conifères : le **sapin** de Biomes O' Plenty.",
+    "en_us": "Coniferous forest: Biomes O' Plenty **fir**."
+  },
+  "icon": {
+    "item": "biomesoplenty:fir_log"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:coniferous_forest"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:fir_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bop"
+    ]
+  }
+}

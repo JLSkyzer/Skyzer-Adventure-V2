@@ -1,0 +1,46 @@
+{
+  "id": "eng_re_outils",
+  "title": {
+    "fr_fr": "L'électricien",
+    "en_us": "Electrician Kit"
+  },
+  "description": {
+    "fr_fr": "Le tournevis règle les appareils, les attaches fixent les câbles proprement.",
+    "en_us": "The screwdriver configures devices, clips fix cables neatly."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:screwdriver"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:screwdriver",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:cable_clip",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_entree"
+    ]
+  }
+}

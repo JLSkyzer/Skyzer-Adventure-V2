@@ -1,0 +1,41 @@
+{
+  "id": "eng_ar_deployeur",
+  "title": {
+    "fr_fr": "Le déployeur",
+    "en_us": "Deployer"
+  },
+  "description": {
+    "fr_fr": "Il réalise les mécanismes de précision exigés par la tourelle de laiton.",
+    "en_us": "It crafts the precision mechanisms the brass turret needs."
+  },
+  "icon": {
+    "item": "create:deployer"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:deployer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_industrielle"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_inferium",
+  "title": {
+    "fr_fr": "L'Inferium",
+    "en_us": "Inferium"
+  },
+  "description": {
+    "fr_fr": "Minerai (hauteurs -32 à 64) et créatures abattues laissent de l'**essence d'inferium**. La monnaie de base des cultures.",
+    "en_us": "Ore (heights -32 to 64) and slain creatures give **inferium essence**. The basic currency of crops."
+  },
+  "icon": {
+    "item": "mysticalagriculture:inferium_essence"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:inferium_essence",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_prosperite"
+    ]
+  }
+}

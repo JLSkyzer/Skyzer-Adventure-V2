@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_faille",
+  "title": {
+    "fr_fr": "Le tailleur de failles",
+    "en_us": "Dimensional Carver"
+  },
+  "description": {
+    "fr_fr": "Mandibules, œil du ver et netherite : un portail de poche.",
+    "en_us": "Worm mandibles, eye and netherite: a pocket portal."
+  },
+  "icon": {
+    "item": "alexsmobs:dimensional_carver"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:dimensional_carver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_ver"
+    ]
+  }
+}

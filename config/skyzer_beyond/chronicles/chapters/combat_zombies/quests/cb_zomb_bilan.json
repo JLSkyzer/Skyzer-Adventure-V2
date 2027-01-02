@@ -1,0 +1,44 @@
+{
+  "id": "cb_zomb_bilan",
+  "title": {
+    "fr_fr": "Fin de la quarantaine",
+    "en_us": "Quarantine Over"
+  },
+  "description": {
+    "fr_fr": "Cent zombies ordinaires de plus. Les Comptoirs brûlent leurs registres de quarantaine.",
+    "en_us": "A hundred ordinary zombies more. The Trading Posts burn their quarantine ledgers."
+  },
+  "icon": {
+    "item": "minecraft:golden_apple"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:zombie",
+      "count": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_gel",
+      "cb_zomb_grotte",
+      "cb_zomb_soldat",
+      "cb_zomb_molosse"
+    ]
+  }
+}

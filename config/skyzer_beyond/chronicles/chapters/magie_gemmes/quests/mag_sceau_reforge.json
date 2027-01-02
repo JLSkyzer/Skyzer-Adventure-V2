@@ -1,0 +1,41 @@
+{
+  "id": "mag_sceau_reforge",
+  "title": {
+    "fr_fr": "Sceaux de renaissance",
+    "en_us": "Sigils of Rebirth"
+  },
+  "description": {
+    "fr_fr": "Le carburant de la table de recréation : ardoise gemmée et poussière.",
+    "en_us": "Fuel for the reforging table: gem-fused slate and dust."
+  },
+  "icon": {
+    "item": "apotheosis:sigil_of_rebirth"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:sigil_of_rebirth",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_ardoise"
+    ]
+  }
+}

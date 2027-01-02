@@ -1,0 +1,41 @@
+{
+  "id": "mag_alchimie",
+  "title": {
+    "fr_fr": "L'alchimie de mana",
+    "en_us": "Mana Alchemy"
+  },
+  "description": {
+    "fr_fr": "Alambic, or, perle de mana et viveroche, posé **sous** un bassin : il transmute (verrues du Nether, cuir, perles...). La Lexica liste chaque échange.",
+    "en_us": "Brewing stand, gold, mana pearl and livingrock, placed **under** a pool: it transmutes (nether wart, leather, pearls...). The Lexica lists every trade."
+  },
+  "icon": {
+    "item": "botania:alchemy_catalyst"
+  },
+  "x": 6,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:alchemy_catalyst",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_perle"
+    ]
+  }
+}

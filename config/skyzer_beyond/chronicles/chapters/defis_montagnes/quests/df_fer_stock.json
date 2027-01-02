@@ -1,0 +1,41 @@
+{
+  "id": "df_fer_stock",
+  "title": {
+    "fr_fr": "La forteresse de fer",
+    "en_us": "Iron Reserve"
+  },
+  "description": {
+    "fr_fr": "Cent vingt-huit blocs de fer : plus de mille lingots.",
+    "en_us": "A hundred and twenty-eight iron blocks: over a thousand ingots."
+  },
+  "icon": {
+    "item": "minecraft:iron_block"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_block",
+      "count": 128
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_carriere"
+    ]
+  }
+}

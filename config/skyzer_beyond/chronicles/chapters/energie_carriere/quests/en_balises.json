@@ -1,0 +1,41 @@
+{
+  "id": "en_balises",
+  "title": {
+    "fr_fr": "Les balises",
+    "en_us": "Seismic Markers"
+  },
+  "description": {
+    "fr_fr": "Une aux quatre coins d'un rectangle (3x3 à 66x66). La redstone à côté affiche le contour.",
+    "en_us": "One at each corner of a ring (3x3 to 66x66). Redstone beside one shows the guide lines."
+  },
+  "icon": {
+    "item": "electrodynamics:seismicmarker"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:seismicmarker",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere_depart"
+    ]
+  }
+}

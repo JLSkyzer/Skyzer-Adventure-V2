@@ -1,0 +1,51 @@
+{
+  "id": "en_cy_tuyaux",
+  "title": {
+    "fr_fr": "Tuyaux et clé",
+    "en_us": "Pipes and Wrench"
+  },
+  "description": {
+    "fr_fr": "Énergie, objets, fluides : un tuyau pour chacun. La clé à câbles fait aspirer une face ; accroupi, elle la bloque.",
+    "en_us": "Energy, items, fluids: a pipe for each. The cable wrench makes a side extract; sneaking blocks it."
+  },
+  "icon": {
+    "item": "cyclic:energy_pipe"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:energy_pipe",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "cyclic:item_pipe",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "cyclic:cable_wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_generateur"
+    ]
+  }
+}

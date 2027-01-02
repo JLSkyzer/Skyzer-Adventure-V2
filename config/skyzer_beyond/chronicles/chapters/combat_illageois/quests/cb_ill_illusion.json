@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_illusion",
+  "title": {
+    "fr_fr": "Poussière illusoire",
+    "en_us": "Illusionary Dust"
+  },
+  "description": {
+    "fr_fr": "Laissée par les illusionnistes.",
+    "en_us": "Dropped by illusioners."
+  },
+  "icon": {
+    "item": "illagerinvasion:illusionary_dust"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "illagerinvasion:illusionary_dust",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_tour"
+    ]
+  }
+}

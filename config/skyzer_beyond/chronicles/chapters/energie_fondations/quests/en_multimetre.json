@@ -1,0 +1,41 @@
+{
+  "id": "en_multimetre",
+  "title": {
+    "fr_fr": "Le multimètre",
+    "en_us": "Multimeter"
+  },
+  "description": {
+    "fr_fr": "Clic droit sur un fil : tension, intensité, résistance, pertes et machine la plus fragile du réseau. Regarde-le avant de brancher.",
+    "en_us": "Right-click a wire: voltage, current, resistance, losses and the weakest machine on the grid. Check before you plug in."
+  },
+  "icon": {
+    "item": "electrodynamics:multimeter"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:multimeter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit"
+    ]
+  }
+}

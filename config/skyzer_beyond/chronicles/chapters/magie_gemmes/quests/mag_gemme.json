@@ -1,0 +1,41 @@
+{
+  "id": "mag_gemme",
+  "title": {
+    "fr_fr": "Les gemmes",
+    "en_us": "Apothic Gems"
+  },
+  "description": {
+    "fr_fr": "Trouvées dans les coffres. Serties dans un objet à emplacement, elles donnent un bonus qui dépend de la pièce.",
+    "en_us": "Found in chests. Socketed into an item with a slot, they grant a bonus that depends on the piece."
+  },
+  "icon": {
+    "item": "apotheosis:gem"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:gem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_affixe"
+    ]
+  }
+}

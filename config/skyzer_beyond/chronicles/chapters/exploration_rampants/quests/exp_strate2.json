@@ -1,0 +1,40 @@
+{
+  "id": "exp_strate2",
+  "title": {
+    "fr_fr": "Deuxième strate",
+    "en_us": "Second Layer"
+  },
+  "description": {
+    "fr_fr": "Le complexe crypté mène à la dernière.",
+    "en_us": "The cryptic complex leads to the last."
+  },
+  "icon": {
+    "item": "arphex:crawling_clay"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "arphex:layer_two_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_strate1"
+    ]
+  }
+}

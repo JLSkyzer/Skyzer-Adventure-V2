@@ -1,0 +1,41 @@
+{
+  "id": "co_toilettes",
+  "title": {
+    "fr_fr": "Le petit coin",
+    "en_us": "The Small Room"
+  },
+  "description": {
+    "fr_fr": "Même les héros en ont besoin.",
+    "en_us": "Even heroes need one."
+  },
+  "icon": {
+    "item": "refurbished_furniture:white_toilet"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "refurbished_furniture:white_toilet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_bain"
+    ]
+  }
+}

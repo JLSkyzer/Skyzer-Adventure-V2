@@ -1,0 +1,41 @@
+{
+  "id": "en_electroaimant",
+  "title": {
+    "fr_fr": "Les électroaimants",
+    "en_us": "Electromagnets"
+  },
+  "description": {
+    "fr_fr": "Plaques, moteur et plaques : ils guident les particules et retiennent le plasma. Il t'en faudra des dizaines.",
+    "en_us": "Plates, a motor and plates: they guide particles and hold plasma. You will need dozens."
+  },
+  "icon": {
+    "item": "nuclearscience:electromagnet"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:electromagnet",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_ultime"
+    ]
+  }
+}

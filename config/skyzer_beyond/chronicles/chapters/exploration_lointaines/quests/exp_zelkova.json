@@ -1,0 +1,45 @@
+{
+  "id": "exp_zelkova",
+  "title": {
+    "fr_fr": "Les zelkovas",
+    "en_us": "Zelkova Forest"
+  },
+  "description": {
+    "fr_fr": "Des ormes rouges et leurs baies bleues.",
+    "en_us": "Red zelkovas and blue berries."
+  },
+  "icon": {
+    "item": "biomeswevegone:zelkova_log"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:zelkova_forest"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:zelkova_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_sakura"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_houe",
+  "title": {
+    "fr_fr": "La houe",
+    "en_us": "The Hoe"
+  },
+  "description": {
+    "fr_fr": "Deux lingots de fer et deux bâtons. Clic droit sur la terre ou l'herbe pour la **labourer** ; une source d'eau à quatre blocs au plus la garde humide.",
+    "en_us": "Two iron ingots and two sticks. Right-click dirt or grass to **till** it; water within four blocks keeps it moist."
+  },
+  "icon": {
+    "item": "minecraft:iron_hoe"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_hoe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_debut"
+    ]
+  }
+}

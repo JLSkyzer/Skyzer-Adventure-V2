@@ -1,0 +1,42 @@
+{
+  "id": "ind_biocarburant",
+  "title": {
+    "fr_fr": "Le biocarburant",
+    "en_us": "Bio Fuel"
+  },
+  "description": {
+    "fr_fr": "Broie feuilles, cultures et plantes. La base du plastique.",
+    "en_us": "Grind leaves, crops and plants. The base of plastic."
+  },
+  "icon": {
+    "item": "mekanism:bio_fuel"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:bio_fuel",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_chimie",
+      "ind_broyeur"
+    ]
+  }
+}

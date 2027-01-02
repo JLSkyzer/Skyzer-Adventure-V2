@@ -1,0 +1,41 @@
+{
+  "id": "co_baguette_fer",
+  "title": {
+    "fr_fr": "La baguette de fer",
+    "en_us": "Iron Wand"
+  },
+  "description": {
+    "fr_fr": "Davantage de blocs par geste.",
+    "en_us": "More blocks per use."
+  },
+  "icon": {
+    "item": "constructionwand:iron_wand"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "constructionwand:iron_wand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_baguette"
+    ]
+  }
+}

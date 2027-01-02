@@ -1,0 +1,41 @@
+{
+  "id": "en_sf_8",
+  "title": {
+    "fr_fr": "Panneau VIII",
+    "en_us": "Solar Panel VIII"
+  },
+  "description": {
+    "fr_fr": "La plus haute marche : émeraude, verre de l'Ender, cellules VI. Le soleil des Skyzer en un bloc.",
+    "en_us": "The top rung: emerald, ender glass, cell VI. The Skyzer sun in one block."
+  },
+  "icon": {
+    "item": "solarflux:sp_8"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "solarflux:sp_8",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sf_5"
+    ]
+  }
+}

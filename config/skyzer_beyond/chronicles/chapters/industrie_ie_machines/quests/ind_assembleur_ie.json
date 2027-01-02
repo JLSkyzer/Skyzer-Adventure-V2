@@ -1,0 +1,42 @@
+{
+  "id": "ind_assembleur_ie",
+  "title": {
+    "fr_fr": "L'unité logique",
+    "en_us": "Logic Unit"
+  },
+  "description": {
+    "fr_fr": "Avec les circuits que tu programmes à la table à circuits, elle pilote la redstone de l'usine.",
+    "en_us": "With the circuits you program at the circuit table, it drives your factory's redstone."
+  },
+  "icon": {
+    "item": "immersiveengineering:logic_unit"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:logic_unit",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie",
+      "ind_composant_elec"
+    ]
+  }
+}

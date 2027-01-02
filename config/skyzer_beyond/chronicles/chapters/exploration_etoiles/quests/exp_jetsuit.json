@@ -1,0 +1,41 @@
+{
+  "id": "exp_jetsuit",
+  "title": {
+    "fr_fr": "La tenue à réacteurs",
+    "en_us": "Jet Suit"
+  },
+  "description": {
+    "fr_fr": "Calorite, condensateur et moteur : la tenue de netherite, propulsée.",
+    "en_us": "Calorite, capacitor and engine: the netherite suit, jet powered."
+  },
+  "icon": {
+    "item": "ad_astra:jet_suit"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:jet_suit",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_calorite"
+    ]
+  }
+}

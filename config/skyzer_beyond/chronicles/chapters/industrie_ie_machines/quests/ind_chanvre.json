@@ -1,0 +1,41 @@
+{
+  "id": "ind_chanvre",
+  "title": {
+    "fr_fr": "Le chanvre",
+    "en_us": "Industrial Hemp"
+  },
+  "description": {
+    "fr_fr": "Ses graines tombent des herbes. La fibre donne ficelle et toile.",
+    "en_us": "Seeds drop from grass. Fiber gives string and fabric."
+  },
+  "icon": {
+    "item": "immersiveengineering:hemp_fiber"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:hemp_fiber",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cloche"
+    ]
+  }
+}

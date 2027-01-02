@@ -1,0 +1,46 @@
+{
+  "id": "co_sonnette",
+  "title": {
+    "fr_fr": "La sonnette",
+    "en_us": "Doorbell"
+  },
+  "description": {
+    "fr_fr": "Une sonnette et un paillasson : on entre poliment, désormais.",
+    "en_us": "A doorbell and a mat: people knock now."
+  },
+  "icon": {
+    "item": "refurbished_furniture:doorbell"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:doorbell",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "refurbished_furniture:door_mat",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_boite_lettres"
+    ]
+  }
+}

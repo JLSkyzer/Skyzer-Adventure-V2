@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_rime",
+  "title": {
+    "fr_fr": "Fléau du givre",
+    "en_us": "Rimescourge"
+  },
+  "description": {
+    "fr_fr": "L'arme de glace : éclats de givre, glande et défenses.",
+    "en_us": "The ice weapon: hoarfrost shards, gland and tusks."
+  },
+  "icon": {
+    "item": "monsterexpansion:rimescourge"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:rimescourge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_leive"
+    ]
+  }
+}

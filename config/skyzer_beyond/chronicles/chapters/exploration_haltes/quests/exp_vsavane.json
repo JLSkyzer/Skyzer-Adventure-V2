@@ -1,0 +1,40 @@
+{
+  "id": "exp_vsavane",
+  "title": {
+    "fr_fr": "Village de savane",
+    "en_us": "Savanna Village"
+  },
+  "description": {
+    "fr_fr": "Acacia et terre cuite. Les plus colorés des villages anciens.",
+    "en_us": "Acacia and terracotta. The most colourful of the old villages."
+  },
+  "icon": {
+    "item": "minecraft:acacia_planks"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:village_savanna"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_vdesert"
+    ]
+  }
+}

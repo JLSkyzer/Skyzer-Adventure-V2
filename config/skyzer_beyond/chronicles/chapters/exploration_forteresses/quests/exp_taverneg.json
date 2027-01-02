@@ -1,0 +1,40 @@
+{
+  "id": "exp_taverneg",
+  "title": {
+    "fr_fr": "La taverne verte",
+    "en_us": "Greenwood Pub"
+  },
+  "description": {
+    "fr_fr": "Une auberge perdue dans les bois. Pas toujours accueillante.",
+    "en_us": "An inn lost in the woods. Not always welcoming."
+  },
+  "icon": {
+    "item": "minecraft:oak_log"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:greenwood_pub"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_forts"
+    ]
+  }
+}

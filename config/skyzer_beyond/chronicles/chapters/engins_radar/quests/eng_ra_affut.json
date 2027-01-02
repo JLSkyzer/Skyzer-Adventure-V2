@@ -1,0 +1,41 @@
+{
+  "id": "eng_ra_affut",
+  "title": {
+    "fr_fr": "L'affût de tourelle",
+    "en_us": "Turret Mount"
+  },
+  "description": {
+    "fr_fr": "Le même affût que les gros canons. Sous lui viendront les contrôleurs automatiques.",
+    "en_us": "The same mount as big cannons. The automatic controllers go beneath it."
+  },
+  "icon": {
+    "item": "createbigcannons:cannon_mount"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cannon_mount",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_atelier"
+    ]
+  }
+}

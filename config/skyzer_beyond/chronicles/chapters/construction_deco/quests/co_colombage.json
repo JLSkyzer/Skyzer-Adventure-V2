@@ -1,0 +1,41 @@
+{
+  "id": "co_colombage",
+  "title": {
+    "fr_fr": "Le colombage",
+    "en_us": "Timber Frame"
+  },
+  "description": {
+    "fr_fr": "Une ossature de bois dans laquelle on insère n'importe quel bloc plein.",
+    "en_us": "A wooden frame you can fill with any full block."
+  },
+  "icon": {
+    "item": "supplementaries:timber_frame"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "supplementaries:timber_frame",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

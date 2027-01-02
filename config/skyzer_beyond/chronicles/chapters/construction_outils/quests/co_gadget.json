@@ -1,0 +1,41 @@
+{
+  "id": "co_gadget",
+  "title": {
+    "fr_fr": "Le gadget bâtisseur",
+    "en_us": "Building Gadget"
+  },
+  "description": {
+    "fr_fr": "Il consomme de l'énergie (FE) : recharge-le dans un chargeur d'un mod technique. **Accroupi + clic droit** choisit le bloc, la touche **G** le mode.",
+    "en_us": "It runs on energy (FE): charge it in a tech mod's charger. **Sneak + right-click** picks the block, **G** picks the mode."
+  },
+  "icon": {
+    "item": "buildinggadgets2:gadget_building"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "buildinggadgets2:gadget_building",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_baguette"
+    ]
+  }
+}

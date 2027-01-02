@@ -1,0 +1,35 @@
+{
+  "id": "vie_pec_canne",
+  "title": {
+    "fr_fr": "La canne à pêche",
+    "en_us": "Fishing Rod"
+  },
+  "description": {
+    "fr_fr": "Trois bâtons et deux fils. Lancez dans l'eau et relevez quand le flotteur plonge. Sous la pluie, ça mord plus vite.",
+    "en_us": "Three sticks and two string. Cast and reel when the bobber dips. Fish bite faster in rain."
+  },
+  "icon": {
+    "item": "minecraft:fishing_rod"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:fishing_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

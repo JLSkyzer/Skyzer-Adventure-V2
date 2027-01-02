@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_ver_appat",
+  "title": {
+    "fr_fr": "Le ver mystérieux",
+    "en_us": "Mysterious Worm"
+  },
+  "description": {
+    "fr_fr": "Une larve de moustique dans la capside d'un enderiophage (End) donne l'appât.",
+    "en_us": "A mosquito larva inside an enderiophage's capsid becomes the bait."
+  },
+  "icon": {
+    "item": "alexsmobs:mysterious_worm"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:mysterious_worm",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_mosquito"
+    ]
+  }
+}

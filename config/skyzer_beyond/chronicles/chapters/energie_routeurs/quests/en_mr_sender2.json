@@ -1,0 +1,41 @@
+{
+  "id": "en_mr_sender2",
+  "title": {
+    "fr_fr": "Sans ligne de vue",
+    "en_us": "Sender Mk2"
+  },
+  "description": {
+    "fr_fr": "Une perle de l'Ender : il atteint un inventaire proche même à travers les murs.",
+    "en_us": "An ender pearl: it reaches a nearby inventory through walls."
+  },
+  "icon": {
+    "item": "modularrouters:sender_module_2"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:sender_module_2",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_envoyer"
+    ]
+  }
+}

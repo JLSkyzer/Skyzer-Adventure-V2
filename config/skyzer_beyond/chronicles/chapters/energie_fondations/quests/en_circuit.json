@@ -1,0 +1,42 @@
+{
+  "id": "en_circuit",
+  "title": {
+    "fr_fr": "Le circuit de base",
+    "en_us": "Basic Circuit"
+  },
+  "description": {
+    "fr_fr": "Plaques d'acier, redstone et fils isolés. Le premier cerveau des machines électriques.",
+    "en_us": "Steel plates, redstone and insulated wire. The first brain of electric machines."
+  },
+  "icon": {
+    "item": "electrodynamics:circuitbasic"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:circuitbasic",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fil",
+      "en_plaque"
+    ]
+  }
+}

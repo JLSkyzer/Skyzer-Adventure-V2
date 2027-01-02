@@ -1,0 +1,39 @@
+{
+  "id": "ind_chimie",
+  "title": {
+    "fr_fr": "La chimie",
+    "en_us": "Chemistry"
+  },
+  "description": {
+    "fr_fr": "Gaz, liquides, saumure et plastique : la partie que les Comptoirs appellent la « Sève noire ».",
+    "en_us": "Gases, liquids, brine and plastic: what the Trading Posts call the 'black sap'."
+  },
+  "icon": {
+    "item": "mekanism:hdpe_sheet"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_electrolyse"
+    ]
+  }
+}

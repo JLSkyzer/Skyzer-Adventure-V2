@@ -1,0 +1,35 @@
+{
+  "id": "exp_phalene",
+  "title": {
+    "fr_fr": "L'Araignée-Phalène",
+    "en_us": "Spider Moth"
+  },
+  "description": {
+    "fr_fr": "Les **Rampants** : une dimension sous le monde, grouillante d'arthropodes. La clé s'arrache à l'Araignée-Phalène. Viens très bien armé.",
+    "en_us": "**The Crawling**: a dimension under the world, crawling with arthropods. Its key is torn from the Spider Moth. Come very well armed."
+  },
+  "icon": {
+    "item": "arphex:abyssal_crystal"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "arphex:spider_moth",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

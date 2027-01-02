@@ -1,0 +1,41 @@
+{
+  "id": "co_panneau_zinc",
+  "title": {
+    "fr_fr": "Le panneau imitateur",
+    "en_us": "Copycat Panel"
+  },
+  "description": {
+    "fr_fr": "Un lingot de zinc à la scie à pierre : les **copycats** de Create imitent le bloc qu'on leur présente.",
+    "en_us": "A zinc ingot at the stonecutter: Create's **copycats** mimic whatever block you show them."
+  },
+  "icon": {
+    "item": "create:copycat_panel"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "create:copycat_panel",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cube_cadre"
+    ]
+  }
+}

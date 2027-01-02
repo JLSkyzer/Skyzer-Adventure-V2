@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_cave",
+  "title": {
+    "fr_fr": "Araignées des mines",
+    "en_us": "Cave Spiders"
+  },
+  "description": {
+    "fr_fr": "Dans les mines abandonnées, autour de leur générateur. Leur morsure empoisonne : prends du lait.",
+    "en_us": "In abandoned mineshafts, around their spawner. Their bite poisons: bring milk."
+  },
+  "icon": {
+    "item": "minecraft:fermented_spider_eye"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:cave_spider",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_slime"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_imprimante",
+  "title": {
+    "fr_fr": "L'imprimante",
+    "en_us": "Printer"
+  },
+  "description": {
+    "fr_fr": "Elle recopie les livres enchantés avec de l'expérience liquide. La bibliothèque des Comptoirs n'a plus de secret.",
+    "en_us": "It copies enchanted books using liquid experience. No more rare books."
+  },
+  "icon": {
+    "item": "create_enchantment_industry:printer"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_enchantment_industry:printer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_livre"
+    ]
+  }
+}

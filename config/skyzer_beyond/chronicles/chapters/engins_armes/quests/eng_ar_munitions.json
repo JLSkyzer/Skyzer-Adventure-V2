@@ -1,0 +1,46 @@
+{
+  "id": "eng_ar_munitions",
+  "title": {
+    "fr_fr": "L'atelier à munitions",
+    "en_us": "Ammo Bench"
+  },
+  "description": {
+    "fr_fr": "Un établi dédié aux cartouches. Cuivre et poudre : vérifie le calibre de ton arme.",
+    "en_us": "A bench for cartridges. Copper and gunpowder: check your gun's calibre."
+  },
+  "icon": {
+    "item": "tacz:workbench_a"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz:workbench_a",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "tacz:ammo",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_caisse"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_balcon",
+  "title": {
+    "fr_fr": "Le balcon",
+    "en_us": "Balcony"
+  },
+  "description": {
+    "fr_fr": "Un balcon de pierre sur la façade.",
+    "en_us": "A stone balcony on the facade."
+  },
+  "icon": {
+    "item": "mcwstairs:stone_brick_balcony"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwstairs:stone_brick_balcony",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_rambarde"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_fromage",
+  "title": {
+    "fr_fr": "La fromagerie",
+    "en_us": "Cheese Order"
+  },
+  "description": {
+    "fr_fr": "**16 fromages** de votre marmite.",
+    "en_us": "**16 cheese** from your pot."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:cheeseitem"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:cheeseitem",
+      "count": 16,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_pain"
+    ]
+  }
+}

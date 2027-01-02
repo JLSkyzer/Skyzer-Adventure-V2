@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_zombie",
+  "title": {
+    "fr_fr": "Le zombie mutant",
+    "en_us": "Mutant Zombie"
+  },
+  "description": {
+    "fr_fr": "Il se relève tant qu'on ne brûle pas son corps. Il laisse le marteau de Hulk, qui secoue le sol.",
+    "en_us": "It rises again unless you burn its body. Drops the Hulk Hammer, which shakes the ground."
+  },
+  "icon": {
+    "item": "mutantmonsters:hulk_hammer"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:hulk_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

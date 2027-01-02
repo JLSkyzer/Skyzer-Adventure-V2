@@ -1,0 +1,46 @@
+{
+  "id": "en_mr_module",
+  "title": {
+    "fr_fr": "Les ébauches",
+    "en_us": "Blanks"
+  },
+  "description": {
+    "fr_fr": "Pépites d'or, papier, redstone ou lapis. La base de tous les modules et améliorations.",
+    "en_us": "Gold nuggets, paper, redstone or lapis. The base of every module and upgrade."
+  },
+  "icon": {
+    "item": "modularrouters:blank_module"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:blank_module",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "modularrouters:blank_upgrade",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_routeur"
+    ]
+  }
+}

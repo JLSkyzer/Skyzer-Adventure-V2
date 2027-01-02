@@ -1,0 +1,40 @@
+{
+  "id": "ind_presseur",
+  "title": {
+    "fr_fr": "Le presseur",
+    "en_us": "Squeezer"
+  },
+  "description": {
+    "fr_fr": "Il presse des graines en **huile végétale**, et la poudre de coke en graphite.",
+    "en_us": "It squeezes seeds into **plant oil**, and coke dust into graphite."
+  },
+  "icon": {
+    "item": "immersiveengineering:wooden_barrel"
+  },
+  "x": 6,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_squeezer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie"
+    ]
+  }
+}

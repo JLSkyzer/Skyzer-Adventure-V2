@@ -1,0 +1,41 @@
+{
+  "id": "co_cle_cadre",
+  "title": {
+    "fr_fr": "La clé à cadres",
+    "en_us": "Framed Wrench"
+  },
+  "description": {
+    "fr_fr": "Elle fait pivoter la texture posée sur un cadre.",
+    "en_us": "It rotates the texture applied to a frame."
+  },
+  "icon": {
+    "item": "framedblocks:framed_wrench"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "framedblocks:framed_wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_marteau"
+    ]
+  }
+}

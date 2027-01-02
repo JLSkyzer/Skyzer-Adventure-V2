@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_pourri",
+  "title": {
+    "fr_fr": "Zombies pourris",
+    "en_us": "Decaying Zombies"
+  },
+  "description": {
+    "fr_fr": "Les plus communs. De leur cadavre sortent parfois des asticots.",
+    "en_us": "The most common. Maggots sometimes crawl out."
+  },
+  "icon": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:decaying_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_debut"
+    ]
+  }
+}

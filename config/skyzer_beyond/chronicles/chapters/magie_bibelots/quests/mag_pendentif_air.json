@@ -1,0 +1,41 @@
+{
+  "id": "mag_pendentif_air",
+  "title": {
+    "fr_fr": "Pendentif nuagique",
+    "en_us": "Cirrus Amulet"
+  },
+  "description": {
+    "fr_fr": "Runes de l'air et de l'automne : un saut supplémentaire en l'air.",
+    "en_us": "Runes of air and autumn: an extra jump in mid-air."
+  },
+  "icon": {
+    "item": "botania:cloud_pendant"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:cloud_pendant",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sceptre_ciel"
+    ]
+  }
+}

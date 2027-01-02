@@ -1,0 +1,40 @@
+{
+  "id": "exp_mars",
+  "title": {
+    "fr_fr": "La planète rouge",
+    "en_us": "Red Planet"
+  },
+  "description": {
+    "fr_fr": "Froid et sans air. La combinaison d'acier suffit encore.",
+    "en_us": "Cold and airless. The steel suit still does."
+  },
+  "icon": {
+    "item": "ad_astra:mars_stone"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "ad_astra:mars"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_fusee2"
+    ]
+  }
+}

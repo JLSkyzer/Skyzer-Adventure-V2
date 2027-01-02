@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_grand",
+  "title": {
+    "fr_fr": "Le grand connecteur",
+    "en_us": "Large Connector"
+  },
+  "description": {
+    "fr_fr": "Tige d'or ou d'électrum, alliage et boule de slime. Il porte 5000 FE/t sur 32 blocs : la ligne principale de ta base.",
+    "en_us": "Gold or electrum rod, alloy and a slimeball. It carries 5000 FE/t over 32 blocks: your base's main line."
+  },
+  "icon": {
+    "item": "createaddition:large_connector"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:large_connector",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_connecteur"
+    ]
+  }
+}

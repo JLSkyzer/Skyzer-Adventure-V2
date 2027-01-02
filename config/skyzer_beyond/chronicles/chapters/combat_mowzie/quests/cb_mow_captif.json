@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_captif",
+  "title": {
+    "fr_fr": "Grottol capturé",
+    "en_us": "Captured Grottol"
+  },
+  "description": {
+    "fr_fr": "Tue-le avec une pioche Toucher de soie pour l'emporter. Au four, il rend un diamant.",
+    "en_us": "Kill it with a Silk Touch pickaxe to carry it. Smelted it gives a diamond."
+  },
+  "icon": {
+    "item": "mowziesmobs:captured_grottol"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:captured_grottol",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_grottol"
+    ]
+  }
+}

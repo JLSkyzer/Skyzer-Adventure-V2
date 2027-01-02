@@ -1,0 +1,41 @@
+{
+  "id": "en_if_obsidienne",
+  "title": {
+    "fr_fr": "Four d'obsidienne",
+    "en_us": "Obsidian Furnace"
+  },
+  "description": {
+    "fr_fr": "Obsidienne et bâtons de Blaze.",
+    "en_us": "Obsidian and blaze rods."
+  },
+  "icon": {
+    "item": "ironfurnaces:obsidian_furnace"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:obsidian_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_diamant"
+    ]
+  }
+}

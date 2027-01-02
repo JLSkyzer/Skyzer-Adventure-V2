@@ -1,0 +1,41 @@
+{
+  "id": "co_grosse_lanterne",
+  "title": {
+    "fr_fr": "Les grosses lanternes",
+    "en_us": "Big Lanterns"
+  },
+  "description": {
+    "fr_fr": "Éclaire une allée avec huit grosses lanternes.",
+    "en_us": "Light an alley with eight big lanterns."
+  },
+  "icon": {
+    "item": "chipped:big_lantern"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:big_lantern",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_bricoleur"
+    ]
+  }
+}

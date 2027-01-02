@@ -1,0 +1,46 @@
+{
+  "id": "ind_tole_metal",
+  "title": {
+    "fr_fr": "Tôles et échafaudages",
+    "en_us": "Sheetmetal"
+  },
+  "description": {
+    "fr_fr": "La peau et l'ossature des multiblocs.",
+    "en_us": "The skin and skeleton of multiblocks."
+  },
+  "icon": {
+    "item": "immersiveengineering:sheetmetal_iron"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:sheetmetal_iron",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:steel_scaffolding_standard",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_pieces"
+    ]
+  }
+}

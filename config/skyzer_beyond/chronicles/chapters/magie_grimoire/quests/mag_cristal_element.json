@@ -1,0 +1,41 @@
+{
+  "id": "mag_cristal_element",
+  "title": {
+    "fr_fr": "Les cristaux de feu",
+    "en_us": "Fiery Crystals"
+  },
+  "description": {
+    "fr_fr": "Un cristal magique au centre, quatre poussières de feu autour. Même principe pour les six autres éléments.",
+    "en_us": "A magic crystal in the middle, four fire dusts around. Same for the six other elements."
+  },
+  "icon": {
+    "item": "ebwizardry:magic_crystal_fire"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:magic_crystal_fire",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_imbuement"
+    ]
+  }
+}

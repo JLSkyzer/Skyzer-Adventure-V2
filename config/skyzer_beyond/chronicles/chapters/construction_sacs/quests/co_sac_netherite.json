@@ -1,0 +1,41 @@
+{
+  "id": "co_sac_netherite",
+  "title": {
+    "fr_fr": "Le sac de netherite",
+    "en_us": "Netherite Backpack"
+  },
+  "description": {
+    "fr_fr": "À la table de forge. Le plus grand sac qui soit.",
+    "en_us": "At the smithing table. The largest bag there is."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:netherite_backpack"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:netherite_backpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac_diamant"
+    ]
+  }
+}

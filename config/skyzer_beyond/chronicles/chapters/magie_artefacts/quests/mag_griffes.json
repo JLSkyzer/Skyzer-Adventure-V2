@@ -1,0 +1,41 @@
+{
+  "id": "mag_griffes",
+  "title": {
+    "fr_fr": "Les griffes fouisseuses",
+    "en_us": "Digging Claws"
+  },
+  "description": {
+    "fr_fr": "Elles accélèrent le minage et relèvent ton niveau de récolte à main nue.",
+    "en_us": "They speed up mining and raise your base mining level."
+  },
+  "icon": {
+    "item": "artifacts:digging_claws"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:digging_claws",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_lunettes_nuit"
+    ]
+  }
+}

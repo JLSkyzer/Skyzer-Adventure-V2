@@ -1,0 +1,45 @@
+{
+  "id": "exp_badlands",
+  "title": {
+    "fr_fr": "Les badlands",
+    "en_us": "Badlands"
+  },
+  "description": {
+    "fr_fr": "Terre cuite colorée et mines à ciel ouvert : l'or y est plus fréquent.",
+    "en_us": "Coloured terracotta and exposed mineshafts: gold is more common."
+  },
+  "icon": {
+    "item": "minecraft:terracotta"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:badlands"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:red_sand",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_desert"
+    ]
+  }
+}

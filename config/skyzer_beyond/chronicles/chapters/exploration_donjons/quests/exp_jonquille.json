@@ -1,0 +1,40 @@
+{
+  "id": "exp_jonquille",
+  "title": {
+    "fr_fr": "Monument jungle",
+    "en_us": "Jungle Monument"
+  },
+  "description": {
+    "fr_fr": "Perdu sous les feuillages tropicaux.",
+    "en_us": "Lost under tropical foliage."
+  },
+  "icon": {
+    "item": "minecraft:mossy_stone_bricks"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:jungle_monument"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_glacepit"
+    ]
+  }
+}

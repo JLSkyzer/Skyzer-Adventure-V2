@@ -1,0 +1,41 @@
+{
+  "id": "exp_carte",
+  "title": {
+    "fr_fr": "La carte",
+    "en_us": "Map"
+  },
+  "description": {
+    "fr_fr": "Du papier autour d'une boussole. Ouvre-la pour la tracer ; une table de cartographie permet de l'agrandir.",
+    "en_us": "Paper around a compass. Open it to fill it; a cartography table zooms it out."
+  },
+  "icon": {
+    "item": "minecraft:map"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:map",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_boussole"
+    ]
+  }
+}

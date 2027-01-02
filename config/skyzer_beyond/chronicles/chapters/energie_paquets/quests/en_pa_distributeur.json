@@ -1,0 +1,46 @@
+{
+  "id": "en_pa_distributeur",
+  "title": {
+    "fr_fr": "Placer précisément",
+    "en_us": "Distributor"
+  },
+  "description": {
+    "fr_fr": "Marque des inventaires puis range les marqueurs dans le distributeur : chaque ingrédient va à sa place.",
+    "en_us": "Mark inventories, put the markers in the distributor: each ingredient goes to its place."
+  },
+  "icon": {
+    "item": "packagedauto:distributor"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:distributor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "packagedauto:distributor_marker",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_deballeur"
+    ]
+  }
+}

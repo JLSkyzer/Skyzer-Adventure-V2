@@ -1,0 +1,41 @@
+{
+  "id": "mag_boeuf",
+  "title": {
+    "fr_fr": "Le bœuf éternel",
+    "en_us": "Everlasting Beef"
+  },
+  "description": {
+    "fr_fr": "Rarement sur une vache. Il se mange sans jamais disparaître.",
+    "en_us": "Rarely dropped by cows. Eat it and it never runs out."
+  },
+  "icon": {
+    "item": "artifacts:everlasting_beef"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:everlasting_beef",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_artefact"
+    ]
+  }
+}

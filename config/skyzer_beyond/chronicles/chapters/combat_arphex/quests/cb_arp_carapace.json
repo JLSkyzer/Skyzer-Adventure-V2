@@ -1,0 +1,46 @@
+{
+  "id": "cb_arp_carapace",
+  "title": {
+    "fr_fr": "Armure de chitine",
+    "en_us": "Chitin Armor"
+  },
+  "description": {
+    "fr_fr": "Chitine et fil. Les jambières immunisent aux toiles ; la panoplie protège le dos.",
+    "en_us": "Chitin and string. Leggings resist webs; the full set protects your back."
+  },
+  "icon": {
+    "item": "arphex:chitin_armour_chestplate"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:chitin_armour_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "arphex:chitin_armour_leggings",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_myriapode"
+    ]
+  }
+}

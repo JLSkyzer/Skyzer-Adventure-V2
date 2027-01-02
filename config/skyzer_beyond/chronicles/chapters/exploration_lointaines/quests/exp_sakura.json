@@ -1,0 +1,45 @@
+{
+  "id": "exp_sakura",
+  "title": {
+    "fr_fr": "Le bosquet sakura",
+    "en_us": "Sakura Grove"
+  },
+  "description": {
+    "fr_fr": "Cerisiers blancs et jaunes.",
+    "en_us": "White and yellow blossom trees."
+  },
+  "icon": {
+    "item": "biomeswevegone:sakura_log"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:sakura_grove"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:sakura_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bwg"
+    ]
+  }
+}

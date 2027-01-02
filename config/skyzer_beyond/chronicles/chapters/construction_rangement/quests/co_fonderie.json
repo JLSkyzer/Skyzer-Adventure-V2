@@ -1,0 +1,41 @@
+{
+  "id": "co_fonderie",
+  "title": {
+    "fr_fr": "Le coffre fondeur",
+    "en_us": "Smelting Upgrade"
+  },
+  "description": {
+    "fr_fr": "Un four dans un onglet du coffre.",
+    "en_us": "A furnace in a chest tab."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:smelting_upgrade"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:smelting_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_filtre"
+    ]
+  }
+}

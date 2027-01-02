@@ -1,0 +1,41 @@
+{
+  "id": "df_survivant",
+  "title": {
+    "fr_fr": "Dix heures sans mourir",
+    "en_us": "Untouched"
+  },
+  "description": {
+    "fr_fr": "Dix heures de jeu sans une seule mort.",
+    "en_us": "Ten hours of play without a single death."
+  },
+  "icon": {
+    "item": "minecraft:golden_apple"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:time_since_death",
+      "value": 720000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_insomnie"
+    ]
+  }
+}

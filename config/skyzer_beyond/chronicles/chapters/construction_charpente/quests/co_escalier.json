@@ -1,0 +1,41 @@
+{
+  "id": "co_escalier",
+  "title": {
+    "fr_fr": "L'escalier de loft",
+    "en_us": "Loft Stairs"
+  },
+  "description": {
+    "fr_fr": "Des marches ouvertes : enfin un étage qui se mérite.",
+    "en_us": "Open steps: an upper floor worth reaching."
+  },
+  "icon": {
+    "item": "mcwstairs:oak_loft_stairs"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwstairs:oak_loft_stairs",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_plans"
+    ]
+  }
+}

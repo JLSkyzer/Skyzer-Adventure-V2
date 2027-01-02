@@ -1,0 +1,46 @@
+{
+  "id": "vie_pla_soupes",
+  "title": {
+    "fr_fr": "Les soupes",
+    "en_us": "Soups"
+  },
+  "description": {
+    "fr_fr": "Un légume et un **bouillon** à la marmite. Patate et citrouille d'abord ; tomate, brocoli et oignon ensuite.",
+    "en_us": "A vegetable and **stock** in the pot. Potato and pumpkin first; tomato, broccoli and onion later."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:potatosoupitem"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:potatosoupitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:pumpkinsoupitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_debut"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ind_skyhook",
+  "title": {
+    "fr_fr": "Le skyhook",
+    "en_us": "Skyhook"
+  },
+  "description": {
+    "fr_fr": "Accroche-toi à un câble et glisse le long de ta base.",
+    "en_us": "Hook a cable and zip across your base."
+  },
+  "icon": {
+    "item": "immersiveengineering:skyhook"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:skyhook",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_outils",
+      "ind_composant_acier"
+    ]
+  }
+}

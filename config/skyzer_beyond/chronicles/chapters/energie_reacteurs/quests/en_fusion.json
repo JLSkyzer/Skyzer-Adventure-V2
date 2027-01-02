@@ -1,0 +1,41 @@
+{
+  "id": "en_fusion",
+  "title": {
+    "fr_fr": "La fusion",
+    "en_us": "Fusion Reactor"
+  },
+  "description": {
+    "fr_fr": "Deutérium et tritium (obtenu en laissant une cellule de deutérium dans le réacteur à fission), un plasma tenu par des électroaimants sous l'eau. Le plus grand courant du pack.",
+    "en_us": "Deuterium and tritium (made by leaving a deuterium cell in the fission core), plasma held by electromagnets under water. The biggest power in the pack."
+  },
+  "icon": {
+    "item": "nuclearscience:fusionreactorcore"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:fusionreactorcore",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sel"
+    ]
+  }
+}

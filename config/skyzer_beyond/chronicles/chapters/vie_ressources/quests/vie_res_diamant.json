@@ -1,0 +1,41 @@
+{
+  "id": "vie_res_diamant",
+  "title": {
+    "fr_fr": "Graine de diamant",
+    "en_us": "Diamond Seeds"
+  },
+  "description": {
+    "fr_fr": "Quatre diamants et quatre essences de **supremium** autour de la graine vierge. Le diamant devient une récolte.",
+    "en_us": "Four diamonds and four **supremium** essences around the seed base. Diamonds become a harvest."
+  },
+  "icon": {
+    "item": "mysticalagriculture:diamond_seeds"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:diamond_seeds",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_redstone"
+    ]
+  }
+}

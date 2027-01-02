@@ -1,0 +1,41 @@
+{
+  "id": "exp_marche25",
+  "title": {
+    "fr_fr": "Le grand marcheur",
+    "en_us": "Long Walker"
+  },
+  "description": {
+    "fr_fr": "**25 km** à pied. Tu dois déjà avoir vu plus de pays que la plupart des colons.",
+    "en_us": "**25 km** on foot. By now you have seen more land than most settlers."
+  },
+  "icon": {
+    "item": "minecraft:iron_boots"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "value": 2500000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_course"
+    ]
+  }
+}

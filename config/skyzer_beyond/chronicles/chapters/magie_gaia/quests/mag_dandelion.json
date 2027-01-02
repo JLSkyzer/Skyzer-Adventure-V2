@@ -1,0 +1,41 @@
+{
+  "id": "mag_dandelion",
+  "title": {
+    "fr_fr": "La dandevie",
+    "en_us": "Dandelifeon"
+  },
+  "description": {
+    "fr_fr": "La fleur la plus rentable : un automate cellulaire sur un carré de 25 blocs, cadencé par redstone. Un vrai casse-tête.",
+    "en_us": "The most efficient flower: a cellular automaton on a 25-block square, clocked by redstone. A true puzzle."
+  },
+  "icon": {
+    "item": "botania:dandelifeon"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:dandelifeon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_esprit"
+    ]
+  }
+}

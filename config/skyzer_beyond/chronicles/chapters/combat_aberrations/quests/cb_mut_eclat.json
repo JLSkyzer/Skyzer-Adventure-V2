@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_eclat",
+  "title": {
+    "fr_fr": "Fragments anciens",
+    "en_us": "Ancient Fragments"
+  },
+  "description": {
+    "fr_fr": "Les cristalliens de la nuit les laissent.",
+    "en_us": "Night-time crystalians drop them."
+  },
+  "icon": {
+    "item": "monsterplus:crystal_shard"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterplus:crystal_shard",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_rune_mana",
+  "title": {
+    "fr_fr": "Rune de mana",
+    "en_us": "Rune of Mana"
+  },
+  "description": {
+    "fr_fr": "Cinq lingots de manacier et une perle de mana. Elle anime les objets qui manient le mana lui-même.",
+    "en_us": "Five manasteel ingots and a mana pearl. It drives items that handle mana itself."
+  },
+  "icon": {
+    "item": "botania:rune_mana"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_mana",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_autel"
+    ]
+  }
+}

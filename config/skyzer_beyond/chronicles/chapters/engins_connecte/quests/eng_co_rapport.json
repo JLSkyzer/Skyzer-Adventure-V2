@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_rapport",
+  "title": {
+    "fr_fr": "La boîte à six faces",
+    "en_us": "6-way Gearbox"
+  },
+  "description": {
+    "fr_fr": "Un arbre sur chacune des six faces ; le haut et le bas tournent à demi-vitesse.",
+    "en_us": "A shaft on all six sides; top and bottom run at half speed."
+  },
+  "icon": {
+    "item": "create_connected:six_way_gearbox"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:six_way_gearbox",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_atelier"
+    ]
+  }
+}

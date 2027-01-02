@@ -1,0 +1,41 @@
+{
+  "id": "eng_au_roues",
+  "title": {
+    "fr_fr": "Les roues",
+    "en_us": "Wheels"
+  },
+  "description": {
+    "fr_fr": "Laine noire et fer ; certaines carrosseries veulent de grandes roues.",
+    "en_us": "Black wool and iron; some bodies want big wheels."
+  },
+  "icon": {
+    "item": "car:wheel"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:wheel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_entree"
+    ]
+  }
+}

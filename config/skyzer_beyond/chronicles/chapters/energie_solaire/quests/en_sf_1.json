@@ -1,0 +1,41 @@
+{
+  "id": "en_sf_1",
+  "title": {
+    "fr_fr": "Panneau I",
+    "en_us": "Solar Panel I"
+  },
+  "description": {
+    "fr_fr": "Miroirs, planches et redstone. Il produit du FE au soleil : colle-le à la machine.",
+    "en_us": "Mirrors, planks and redstone. It makes FE in sunlight: set it against the machine."
+  },
+  "icon": {
+    "item": "solarflux:sp_1"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "solarflux:sp_1",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sf_miroir"
+    ]
+  }
+}

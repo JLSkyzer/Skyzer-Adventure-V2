@@ -1,0 +1,45 @@
+{
+  "id": "exp_karmin",
+  "title": {
+    "fr_fr": "Forêt carmin",
+    "en_us": "Crimson Forest"
+  },
+  "description": {
+    "fr_fr": "Du bois qui ne brûle pas. Gare aux hoglins.",
+    "en_us": "Wood that does not burn. Watch for hoglins."
+  },
+  "icon": {
+    "item": "minecraft:crimson_stem"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:crimson_forest"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:crimson_stem",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_portail"
+    ]
+  }
+}

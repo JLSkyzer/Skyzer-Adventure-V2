@@ -1,0 +1,40 @@
+{
+  "id": "exp_chateau",
+  "title": {
+    "fr_fr": "Le château",
+    "en_us": "The Castle"
+  },
+  "description": {
+    "fr_fr": "Rare forteresse de surface. Le genre d'endroit où les Skyzer gardaient leurs registres.",
+    "en_us": "A rare surface fortress. Where the Skyzer kept their records."
+  },
+  "icon": {
+    "item": "minecraft:stone_bricks"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:castle"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_grandsous"
+    ]
+  }
+}

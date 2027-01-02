@@ -1,0 +1,40 @@
+{
+  "id": "ind_presse",
+  "title": {
+    "fr_fr": "La presse à métal",
+    "en_us": "Metal Press"
+  },
+  "description": {
+    "fr_fr": "Convoyeur, piston et bloc redstone. Un **moule** dans le piston décide : tôle, tige, fil, engrenage.",
+    "en_us": "Conveyors, a piston and redstone block. A **mould** in the piston decides: plate, rod, wire, gear."
+  },
+  "icon": {
+    "item": "immersiveengineering:mold_plate"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_metalpress"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie"
+    ]
+  }
+}

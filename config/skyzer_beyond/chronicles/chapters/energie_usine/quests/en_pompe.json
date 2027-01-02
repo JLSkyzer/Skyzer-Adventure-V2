@@ -1,0 +1,42 @@
+{
+  "id": "en_pompe",
+  "title": {
+    "fr_fr": "La pompe",
+    "en_us": "Electric Pump"
+  },
+  "description": {
+    "fr_fr": "Moteur, piston et plaques : elle tire l'eau pour la chimie et le refroidissement.",
+    "en_us": "A motor, a piston and plates: it draws water for chemistry and cooling."
+  },
+  "icon": {
+    "item": "electrodynamics:electricpump"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:electricpump",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_arc",
+      "en_concasseur"
+    ]
+  }
+}

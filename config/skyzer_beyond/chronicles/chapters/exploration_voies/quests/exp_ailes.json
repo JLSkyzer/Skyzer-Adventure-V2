@@ -1,0 +1,41 @@
+{
+  "id": "exp_ailes",
+  "title": {
+    "fr_fr": "Les ailes",
+    "en_us": "Elytra"
+  },
+  "description": {
+    "fr_fr": "Dans les **navires de l'End**, au large des cités. Il faut d'abord trouver une forteresse et passer le portail.",
+    "en_us": "Found in **End ships** beside end cities. First you need a stronghold and the portal."
+  },
+  "icon": {
+    "item": "minecraft:elytra"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:elytra",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_voies"
+    ]
+  }
+}

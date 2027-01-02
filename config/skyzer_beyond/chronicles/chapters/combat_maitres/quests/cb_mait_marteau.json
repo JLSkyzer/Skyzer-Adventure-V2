@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_marteau",
+  "title": {
+    "fr_fr": "Marteau brise-crâne",
+    "en_us": "Skullbreaker"
+  },
+  "description": {
+    "fr_fr": "Bloc de métal sombre et deux manches : les coups sautés étourdissent.",
+    "en_us": "A dark metal block and two handles: jump attacks stun."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:skullbreaker_hammer"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:skullbreaker_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_epee"
+    ]
+  }
+}

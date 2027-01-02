@@ -1,0 +1,40 @@
+{
+  "id": "exp_tourguet",
+  "title": {
+    "fr_fr": "Tour de sorcière",
+    "en_us": "Witch Tower"
+  },
+  "description": {
+    "fr_fr": "Rare, dans les forêts et les champs.",
+    "en_us": "Rare, in forests and fields."
+  },
+  "icon": {
+    "item": "minecraft:glass_bottle"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:witch_tower"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mazure"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "cb_terre_dico",
+  "title": {
+    "fr_fr": "Le dictionnaire",
+    "en_us": "Animal Dictionary"
+  },
+  "description": {
+    "fr_fr": "Alex's Mobs : livre et colorant vert avec un butin d'animal. Chaque page raconte habitat, dressage et usages.",
+    "en_us": "Alex's Mobs: book and green dye with an animal drop. Each page tells habitat, taming and uses."
+  },
+  "icon": {
+    "item": "alexsmobs:animal_dictionary"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:animal_dictionary",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

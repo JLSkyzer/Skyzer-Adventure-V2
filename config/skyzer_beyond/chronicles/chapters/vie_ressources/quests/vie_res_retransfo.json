@@ -1,0 +1,41 @@
+{
+  "id": "vie_res_retransfo",
+  "title": {
+    "fr_fr": "Le retransformateur",
+    "en_us": "Seed Reprocessor"
+  },
+  "description": {
+    "fr_fr": "Les graines en trop redeviennent de l'essence.",
+    "en_us": "Spare seeds turn back into essence."
+  },
+  "icon": {
+    "item": "mysticalagriculture:seed_reprocessor"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:seed_reprocessor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_chassis"
+    ]
+  }
+}

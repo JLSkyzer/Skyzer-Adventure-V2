@@ -1,0 +1,41 @@
+{
+  "id": "co_alchimiste",
+  "title": {
+    "fr_fr": "La paillasse d'alchimie",
+    "en_us": "Alchemy Bench"
+  },
+  "description": {
+    "fr_fr": "Les blocs précieux (fer, or, diamant, cuivre ciré, améthyste...) et la pierre lumineuse. Il faut une table d'enchantement pour la fabriquer.",
+    "en_us": "Precious blocks (iron, gold, diamond, waxed copper, amethyst...) and glowstone. It takes an enchanting table to craft."
+  },
+  "icon": {
+    "item": "chipped:alchemy_bench"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:alchemy_bench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chantier"
+    ]
+  }
+}

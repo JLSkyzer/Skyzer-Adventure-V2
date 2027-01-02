@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_ble",
+  "title": {
+    "fr_fr": "Le blé",
+    "en_us": "Wheat"
+  },
+  "description": {
+    "fr_fr": "Les graines tombent des hautes herbes. Semé sur terre labourée et éclairée, le blé mûrit en quelques jours : la base du pain et des élevages.",
+    "en_us": "Seeds drop from tall grass. Sown on lit farmland, wheat ripens in a few days: the base of bread and husbandry."
+  },
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_houe"
+    ]
+  }
+}

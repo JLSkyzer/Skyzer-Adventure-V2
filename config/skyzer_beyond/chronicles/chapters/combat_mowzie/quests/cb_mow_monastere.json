@@ -1,0 +1,40 @@
+{
+  "id": "cb_mow_monastere",
+  "title": {
+    "fr_fr": "Le monastère",
+    "en_us": "The Monastery"
+  },
+  "description": {
+    "fr_fr": "Tout en haut des pics : le Sculpteur y habite, gardé par des Bluffs.",
+    "en_us": "High on the peaks: the Sculptor lives there, guarded by Bluffs."
+  },
+  "icon": {
+    "item": "minecraft:stone_bricks"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "mowziesmobs:monastery"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

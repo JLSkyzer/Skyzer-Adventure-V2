@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_ble",
+  "title": {
+    "fr_fr": "Blé du jour",
+    "en_us": "Daily Wheat"
+  },
+  "description": {
+    "fr_fr": "Commande du Comptoir, renouvelée chaque jour : **64 blés**.",
+    "en_us": "A Counter order, renewed daily: **64 wheat**."
+  },
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:wheat",
+      "count": 64,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_debut"
+    ]
+  }
+}

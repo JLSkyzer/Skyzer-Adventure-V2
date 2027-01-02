@@ -1,0 +1,41 @@
+{
+  "id": "en_broyeur",
+  "title": {
+    "fr_fr": "Le broyeur",
+    "en_us": "Mineral Grinder"
+  },
+  "description": {
+    "fr_fr": "Engrenages de cuivre, moteur et circuit : les minerais sortent en **poudre**, plus généreuse à la cuisson.",
+    "en_us": "Copper gears, a motor and a circuit: ores come out as **dust**, more generous once smelted."
+  },
+  "icon": {
+    "item": "electrodynamics:mineralgrinder"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:mineralgrinder",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atelier"
+    ]
+  }
+}

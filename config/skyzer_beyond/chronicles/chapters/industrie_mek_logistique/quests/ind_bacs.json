@@ -1,0 +1,41 @@
+{
+  "id": "ind_bacs",
+  "title": {
+    "fr_fr": "Les bacs",
+    "en_us": "Bins"
+  },
+  "description": {
+    "fr_fr": "Un très grand stock d'un seul objet, idéal pour les poudres.",
+    "en_us": "A large stock of a single item, ideal for dusts."
+  },
+  "icon": {
+    "item": "mekanism:basic_bin"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_bin",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_logistique"
+    ]
+  }
+}

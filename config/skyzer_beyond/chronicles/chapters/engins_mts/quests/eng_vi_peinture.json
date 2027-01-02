@@ -1,0 +1,51 @@
+{
+  "id": "eng_vi_peinture",
+  "title": {
+    "fr_fr": "La finition",
+    "en_us": "Finishing"
+  },
+  "description": {
+    "fr_fr": "Pistolet à peinture, scanner de pièces et établi décoratif.",
+    "en_us": "Paint gun, part scanner and decor bench."
+  },
+  "icon": {
+    "item": "mts:mts.paintgun"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.paintgun",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mts:mts.partscanner",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mts:mts.decorbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_etabli"
+    ]
+  }
+}

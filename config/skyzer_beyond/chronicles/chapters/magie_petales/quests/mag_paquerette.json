@@ -1,0 +1,41 @@
+{
+  "id": "mag_paquerette",
+  "title": {
+    "fr_fr": "Pâquerette pure",
+    "en_us": "Pure Daisy"
+  },
+  "description": {
+    "fr_fr": "Quatre pétales **blancs**. Plantée, elle purifie les bûches et la pierre posées tout autour d'elle : après une petite minute, elles deviennent vivantes.",
+    "en_us": "Four **white** petals. Once planted, it purifies the logs and stone placed around it: after a minute or so, they come alive."
+  },
+  "icon": {
+    "item": "botania:pure_daisy"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:pure_daisy",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_apothicaire"
+    ]
+  }
+}

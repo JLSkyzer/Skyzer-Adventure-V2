@@ -1,0 +1,40 @@
+{
+  "id": "exp_anciens",
+  "title": {
+    "fr_fr": "Temple des Anciens",
+    "en_us": "Elders' Temple"
+  },
+  "description": {
+    "fr_fr": "Un second temple des profondeurs, des mêmes océans.",
+    "en_us": "A second deep temple, in the same oceans."
+  },
+  "icon": {
+    "item": "minecraft:sea_lantern"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:elders_temple"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_monument"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_sourcier",
+  "title": {
+    "fr_fr": "Le bâton des visions",
+    "en_us": "Divining Rod"
+  },
+  "description": {
+    "fr_fr": "Diamants de mana et brindille : il fait apparaître un instant les minerais à travers la roche.",
+    "en_us": "Mana diamonds and a twig: it briefly reveals ores through the rock."
+  },
+  "icon": {
+    "item": "botania:divining_rod"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:divining_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibelots"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ind_solaire",
+  "title": {
+    "fr_fr": "Le solaire",
+    "en_us": "Solar Power"
+  },
+  "description": {
+    "fr_fr": "Trois panneaux et une tablette font un générateur solaire. Gratuit, mais seulement de jour, sous le ciel dégagé.",
+    "en_us": "Three panels and a tablet make a solar generator. Free, but daytime only, under open sky."
+  },
+  "icon": {
+    "item": "mekanismgenerators:solar_panel"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:solar_panel",
+      "count": 3
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:solar_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_tablette",
+      "ind_gen_chaleur"
+    ]
+  }
+}

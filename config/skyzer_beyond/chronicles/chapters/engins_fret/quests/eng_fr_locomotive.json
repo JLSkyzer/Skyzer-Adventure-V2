@@ -1,0 +1,41 @@
+{
+  "id": "eng_fr_locomotive",
+  "title": {
+    "fr_fr": "La locomotive",
+    "en_us": "Steam Locomotive"
+  },
+  "description": {
+    "fr_fr": "Wagon, four et pistons. Elle brûle du combustible, chargé par entonnoirs à côté des rails de quai.",
+    "en_us": "Car, furnace and pistons. It burns fuel, fed by hoppers beside docking rails."
+  },
+  "icon": {
+    "item": "littlelogistics:steam_locomotive"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:steam_locomotive",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_wagons"
+    ]
+  }
+}

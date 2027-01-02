@@ -1,0 +1,41 @@
+{
+  "id": "en_mg_tapis",
+  "title": {
+    "fr_fr": "Le tapis roulant",
+    "en_us": "Entity Conveyor"
+  },
+  "description": {
+    "fr_fr": "Il emmène monstres et objets à l'horizontale. Les monstres peuvent aussi y apparaître.",
+    "en_us": "It carries mobs and items sideways. Mobs can also spawn on it."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:entity_conveyor"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:entity_conveyor",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_ecouvillon"
+    ]
+  }
+}

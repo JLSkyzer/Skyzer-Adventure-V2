@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_deluxe",
+  "title": {
+    "fr_fr": "Le burger complet",
+    "en_us": "Deluxe Cheeseburger"
+  },
+  "description": {
+    "fr_fr": "Bœuf haché, fromage, laitue, oignon, condiment et pain. Il faut un élevage, une crémerie et un potager pour le servir.",
+    "en_us": "Ground beef, cheese, lettuce, onion, condiment and bread. It takes a herd, a dairy and a garden."
+  },
+  "icon": {
+    "item": "pamhc2foodextended:deluxecheeseburgeritem"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:deluxecheeseburgeritem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_burger"
+    ]
+  }
+}

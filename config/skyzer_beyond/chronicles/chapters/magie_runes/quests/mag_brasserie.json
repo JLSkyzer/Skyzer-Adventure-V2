@@ -1,0 +1,41 @@
+{
+  "id": "mag_brasserie",
+  "title": {
+    "fr_fr": "L’alambic botanique",
+    "en_us": "Botanical Brewery"
+  },
+  "description": {
+    "fr_fr": "Alambic, viveroche, manacier et rune de mana. Avec une fiole de verre de mana et un diffuseur, elle prépare des **infusions** à plusieurs gorgées.",
+    "en_us": "Brewing stand, livingrock, manasteel and a rune of mana. With a managlass vial and a spreader, it makes multi-dose **brews**."
+  },
+  "icon": {
+    "item": "botania:brewery"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:brewery",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rune_mana"
+    ]
+  }
+}

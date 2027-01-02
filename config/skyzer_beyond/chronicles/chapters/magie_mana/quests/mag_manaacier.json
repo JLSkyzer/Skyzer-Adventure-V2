@@ -1,0 +1,41 @@
+{
+  "id": "mag_manaacier",
+  "title": {
+    "fr_fr": "Le manacier",
+    "en_us": "Manasteel"
+  },
+  "description": {
+    "fr_fr": "Jette un lingot de **fer** dans le bassin : il en ressort chargé. Le métal de base de Botania, des outils jusqu'aux runes.",
+    "en_us": "Throw an **iron** ingot into the pool: it comes out charged. Botania's base metal, from tools to runes."
+  },
+  "icon": {
+    "item": "botania:manasteel_ingot"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:manasteel_ingot",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bassin"
+    ]
+  }
+}

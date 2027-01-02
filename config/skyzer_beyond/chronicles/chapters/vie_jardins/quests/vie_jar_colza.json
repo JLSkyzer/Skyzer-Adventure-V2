@@ -1,0 +1,41 @@
+{
+  "id": "vie_jar_colza",
+  "title": {
+    "fr_fr": "Le colza",
+    "en_us": "Canola"
+  },
+  "description": {
+    "fr_fr": "Deux colzas passés au **rouleau** donnent quatre doses d'**huile de cuisson** : indispensable aux frites et aux fritures.",
+    "en_us": "Two canola under the **roller** give four **cooking oil**: needed for fries and fried food."
+  },
+  "icon": {
+    "item": "pamhc2crops:canolaitem"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:canolaitem",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_vent"
+    ]
+  }
+}

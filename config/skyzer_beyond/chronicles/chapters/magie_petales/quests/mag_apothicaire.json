@@ -1,0 +1,41 @@
+{
+  "id": "mag_apothicaire",
+  "title": {
+    "fr_fr": "L'apothicaire",
+    "en_us": "Petal Apothecary"
+  },
+  "description": {
+    "fr_fr": "De la pierre taillée et un pétale. Remplis-le d'**eau**, jette les pétales d'une recette, puis une **graine** : la fleur naît. Toutes les plantes de Botania viennent de là.",
+    "en_us": "Cobblestone and a petal. Fill it with **water**, throw in a recipe's petals, then **seeds**: the flower is born. Every Botania plant comes from here."
+  },
+  "icon": {
+    "item": "botania:apothecary_default"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:apothecary_default",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_petales"
+    ]
+  }
+}

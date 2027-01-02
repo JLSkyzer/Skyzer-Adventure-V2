@@ -1,0 +1,45 @@
+{
+  "id": "exp_ombreux",
+  "title": {
+    "fr_fr": "Le bois sinistre",
+    "en_us": "Ominous Woods"
+  },
+  "description": {
+    "fr_fr": "Le bois **ombreux** pousse sous un ciel lugubre : y entrer de nuit est une mauvaise idée.",
+    "en_us": "**Umbran** wood grows under a grim sky: do not enter at night."
+  },
+  "icon": {
+    "item": "biomesoplenty:umbran_log"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:ominous_woods"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:umbran_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mort"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_tome",
+  "title": {
+    "fr_fr": "Démantèlement",
+    "en_us": "Tome of Scrapping"
+  },
+  "description": {
+    "fr_fr": "Le livre de démantèlement, combiné à un objet à l'enclume, il détruit l'objet et rend la moitié de ses enchantements en livre.",
+    "en_us": "Combined with an item on an anvil, it destroys the item and returns half its enchantments as a book."
+  },
+  "icon": {
+    "item": "apotheosis:scrap_tome"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:scrap_tome",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_infuse"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_batterie",
+  "title": {
+    "fr_fr": "La boîte à batteries",
+    "en_us": "Battery Box"
+  },
+  "description": {
+    "fr_fr": "Six batteries (étain, redstone, charbon) dans un coffret d'acier : le courant est stocké pour les pointes et la nuit. Elle accepte aussi le **FE** des autres mods.",
+    "en_us": "Six batteries (tin, redstone, coal) in a steel casing: power is stored for peaks and nights. It also takes other mods' **FE**."
+  },
+  "icon": {
+    "item": "electrodynamics:battery"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:battery",
+      "count": 6
+    },
+    {
+      "type": "item",
+      "item": "electrodynamics:batterybox",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit"
+    ]
+  }
+}

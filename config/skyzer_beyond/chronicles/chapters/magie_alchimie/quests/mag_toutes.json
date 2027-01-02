@@ -1,0 +1,41 @@
+{
+  "id": "mag_toutes",
+  "title": {
+    "fr_fr": "La pharmacie",
+    "en_us": "A Furious Cocktail"
+  },
+  "description": {
+    "fr_fr": "Porte tous les effets de potion du jeu de base **en même temps**. Prépare tout avant, et bois vite.",
+    "en_us": "Have every vanilla potion effect **at once**. Prepare everything first, and drink fast."
+  },
+  "icon": {
+    "item": "minecraft:potion"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:nether/all_potions"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_larme",
+      "mag_magma"
+    ]
+  }
+}

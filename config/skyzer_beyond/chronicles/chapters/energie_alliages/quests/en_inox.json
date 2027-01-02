@@ -1,0 +1,42 @@
+{
+  "id": "en_inox",
+  "title": {
+    "fr_fr": "L'acier inoxydable",
+    "en_us": "Stainless Steel"
+  },
+  "description": {
+    "fr_fr": "Chrome et acier dans la forge à alliages. Le chrome s'obtient au four à oxydation avec du carbonate de calcium.",
+    "en_us": "Chromium and steel in the alloyer. Chromium comes from the oxidation furnace with calcium carbonate."
+  },
+  "icon": {
+    "item": "electrodynamics:ingotstainlesssteel"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:ingotstainlesssteel",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_alliage",
+      "en_oxydation"
+    ]
+  }
+}

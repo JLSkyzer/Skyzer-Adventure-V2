@@ -1,0 +1,41 @@
+{
+  "id": "en_pa_porteur",
+  "title": {
+    "fr_fr": "Porte-recettes",
+    "en_us": "Recipe Holder"
+  },
+  "description": {
+    "fr_fr": "La mémoire des recettes : jusqu'à vingt par porte-recettes.",
+    "en_us": "Recipe memory: up to twenty per holder."
+  },
+  "icon": {
+    "item": "packagedauto:recipe_holder"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:recipe_holder",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_composant"
+    ]
+  }
+}

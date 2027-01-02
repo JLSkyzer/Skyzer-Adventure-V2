@@ -1,0 +1,50 @@
+{
+  "id": "eng_di_atelier",
+  "title": {
+    "fr_fr": "L'or noir",
+    "en_us": "Black Gold"
+  },
+  "description": {
+    "fr_fr": "Sous certains morceaux du monde dort du **pétrole brut**. Pour l'exploiter, prépare l'outillage de Create : presse, mixeur, bassin et brûleur à Blaze.",
+    "en_us": "Under some chunks sleeps **crude oil**. To exploit it, ready the Create tools: press, mixer, basin and blaze burner."
+  },
+  "icon": {
+    "item": "create:mechanical_press"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_press",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_mixer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:basin",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:blaze_burner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

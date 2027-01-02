@@ -1,0 +1,41 @@
+{
+  "id": "en_centrifugeuse",
+  "title": {
+    "fr_fr": "La centrifugeuse",
+    "en_us": "Gas Centrifuge"
+  },
+  "description": {
+    "fr_fr": "Elle sépare le gaz en **U-235** (17,5 %) et **U-238** (82,5 %), avec un peu de déchets fissiles. La chaudière peut s'y déverser directement.",
+    "en_us": "It splits the gas into **U-235** (17.5%) and **U-238** (82.5%), plus some fissile waste. The boiler can feed it directly."
+  },
+  "icon": {
+    "item": "nuclearscience:gascentrifuge"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:gascentrifuge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_bouilloire"
+    ]
+  }
+}

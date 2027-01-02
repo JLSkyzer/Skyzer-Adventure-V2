@@ -1,0 +1,41 @@
+{
+  "id": "eng_re_grande",
+  "title": {
+    "fr_fr": "La grande éolienne",
+    "en_us": "Large Turbine"
+  },
+  "description": {
+    "fr_fr": "Petite, moyenne (avec un arbre de plus), puis grande (avec un bloc de fer). Plus elle est haute et dégagée, plus elle produit ; l'orage l'accélère.",
+    "en_us": "Small, medium (one more shaft), then large (an iron block). The higher and freer it stands, the more it makes; storms speed it up."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:wind_turbine_large"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:wind_turbine_large",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_eolienne"
+    ]
+  }
+}

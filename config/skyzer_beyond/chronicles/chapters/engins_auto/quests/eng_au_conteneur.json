@@ -1,0 +1,46 @@
+{
+  "id": "eng_au_conteneur",
+  "title": {
+    "fr_fr": "Le camion",
+    "en_us": "Truck"
+  },
+  "description": {
+    "fr_fr": "La carrosserie de transport porte un conteneur (coffre) ou une citerne.",
+    "en_us": "The transporter body carries a container or a tank."
+  },
+  "icon": {
+    "item": "car:white_transporter_body"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:white_transporter_body",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:white_container",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_voiture"
+    ]
+  }
+}

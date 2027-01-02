@@ -1,0 +1,41 @@
+{
+  "id": "ind_acier",
+  "title": {
+    "fr_fr": "L'acier",
+    "en_us": "Steel"
+  },
+  "description": {
+    "fr_fr": "Infuse encore du charbon dans le fer enrichi, tu obtiens de la **poudre d'acier** à cuire. Ce lingot est le même que celui d'Immersive Engineering : les deux industries le partagent.",
+    "en_us": "Infuse more carbon into enriched iron to get **steel dust**, then smelt it. It is the very same ingot as Immersive Engineering's: both industries share it."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_steel"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_fer_enrichi"
+    ]
+  }
+}

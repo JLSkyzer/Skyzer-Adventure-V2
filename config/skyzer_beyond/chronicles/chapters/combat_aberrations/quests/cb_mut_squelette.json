@@ -1,0 +1,46 @@
+{
+  "id": "cb_mut_squelette",
+  "title": {
+    "fr_fr": "Les os géants",
+    "en_us": "Giant Bones"
+  },
+  "description": {
+    "fr_fr": "Le squelette mutant éclate en morceaux : côtes, membres, bassin, crâne.",
+    "en_us": "The mutant skeleton shatters into ribs, limbs, pelvis and skull."
+  },
+  "icon": {
+    "item": "mutantmonsters:mutant_skeleton_rib"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:mutant_skeleton_rib",
+      "count": 6
+    },
+    {
+      "type": "item",
+      "item": "mutantmonsters:mutant_skeleton_limb",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

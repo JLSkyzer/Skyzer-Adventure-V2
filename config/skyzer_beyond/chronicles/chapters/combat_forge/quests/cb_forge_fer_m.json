@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_fer_m",
+  "title": {
+    "fr_fr": "Le marteau de fer",
+    "en_us": "Iron Hammer"
+  },
+  "description": {
+    "fr_fr": "Avec lui, la forge travaille le cuivre.",
+    "en_us": "With it, the forge works copper."
+  },
+  "icon": {
+    "item": "megasarms:iron_smithing_hammer"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:iron_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_cuivre_m"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_poudre_acier",
+  "title": {
+    "fr_fr": "La poudre de bois",
+    "en_us": "Charcoal Dust"
+  },
+  "description": {
+    "fr_fr": "Le charbon de bois broyé nourrit l'infuseur et les réactions chimiques : une forêt remplace la mine.",
+    "en_us": "Crushed charcoal feeds the infuser and chemistry: a forest replaces the mine."
+  },
+  "icon": {
+    "item": "mekanism:dust_charcoal"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:dust_charcoal",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_broyeur"
+    ]
+  }
+}

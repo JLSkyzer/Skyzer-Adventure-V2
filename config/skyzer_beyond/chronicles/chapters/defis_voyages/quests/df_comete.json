@@ -1,0 +1,41 @@
+{
+  "id": "df_comete",
+  "title": {
+    "fr_fr": "La comète",
+    "en_us": "The Comet"
+  },
+  "description": {
+    "fr_fr": "Deux cents kilomètres dans le ciel. Les Étoiles te reconnaissent.",
+    "en_us": "Two hundred kilometres in the sky. The Stars know you."
+  },
+  "icon": {
+    "item": "minecraft:firework_rocket"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:aviate_one_cm",
+      "value": 20000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_planeur"
+    ]
+  }
+}

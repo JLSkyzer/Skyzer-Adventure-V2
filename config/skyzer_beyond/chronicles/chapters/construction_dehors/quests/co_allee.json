@@ -1,0 +1,41 @@
+{
+  "id": "co_allee",
+  "title": {
+    "fr_fr": "L'allée de cailloux",
+    "en_us": "Rocky Path"
+  },
+  "description": {
+    "fr_fr": "Un sentier de pierres semées dans l'herbe.",
+    "en_us": "A trail of stones strewn in the grass."
+  },
+  "icon": {
+    "item": "mcwpaths:andesite_strewn_rocky_path"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwpaths:andesite_strewn_rocky_path",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_dalles"
+    ]
+  }
+}

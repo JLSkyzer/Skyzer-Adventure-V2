@@ -1,0 +1,42 @@
+{
+  "id": "cb_chaos_manche",
+  "title": {
+    "fr_fr": "Les manches d'os",
+    "en_us": "Bone Handles"
+  },
+  "description": {
+    "fr_fr": "Tige sombre, pépite et os. Avec eux s'ouvre l'arsenal maudit du chapitre suivant.",
+    "en_us": "Dark rod, nugget and bone. They open the cursed arsenal of the next chapter."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:bone_handle"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:bone_handle",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_lingot",
+      "cb_chaos_vortex"
+    ]
+  }
+}

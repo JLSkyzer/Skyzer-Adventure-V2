@@ -1,0 +1,41 @@
+{
+  "id": "ind_uranium",
+  "title": {
+    "fr_fr": "L'uranium",
+    "en_us": "Uranium"
+  },
+  "description": {
+    "fr_fr": "Le minerai se fond en lingots, inoffensifs sous cette forme.",
+    "en_us": "Smelt the ore into ingots, harmless in this form."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_uranium"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_uranium",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_nucleaire"
+    ]
+  }
+}

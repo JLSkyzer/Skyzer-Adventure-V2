@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_bouclier",
+  "title": {
+    "fr_fr": "Bouclier provocant",
+    "en_us": "Taunt Shield"
+  },
+  "description": {
+    "fr_fr": "Planche et fer : il attire l'attention du monstre, idéal en groupe.",
+    "en_us": "Plank and iron: draws the beast's attention, great in groups."
+  },
+  "icon": {
+    "item": "monsterexpansion:taunt_shield"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:taunt_shield",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_lance"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_bureau",
+  "title": {
+    "fr_fr": "Le bureau",
+    "en_us": "Desk"
+  },
+  "description": {
+    "fr_fr": "Un coin pour tes plans.",
+    "en_us": "A corner for your plans."
+  },
+  "icon": {
+    "item": "mcwfurnitures:oak_desk"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfurnitures:oak_desk",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_etabli_meubles"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_cartes",
+  "title": {
+    "fr_fr": "La carte de réglage",
+    "en_us": "Configuration Card"
+  },
+  "description": {
+    "fr_fr": "Copie les réglages d'une machine et colle-les sur les suivantes.",
+    "en_us": "Copy a machine's settings and paste them onto others."
+  },
+  "icon": {
+    "item": "mekanism:configuration_card"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:configuration_card",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_transporteurs"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "en_atelier",
+  "title": {
+    "fr_fr": "L'usine électrique",
+    "en_us": "The Electric Works"
+  },
+  "description": {
+    "fr_fr": "Avec courant, moteurs et circuits, les machines travaillent à ta place : cuire, broyer, tréfiler. Améliore-les ensuite.",
+    "en_us": "With power, motors and circuits, machines work for you: smelt, grind, draw wire. Then upgrade them."
+  },
+  "icon": {
+    "item": "electrodynamics:electricfurnace"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_moteur",
+      "en_circuit"
+    ]
+  }
+}

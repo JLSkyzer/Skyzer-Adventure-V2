@@ -1,0 +1,40 @@
+{
+  "id": "cb_boss_end",
+  "title": {
+    "fr_fr": "La route de l'End",
+    "en_us": "Road to the End"
+  },
+  "description": {
+    "fr_fr": "Trouve le bastion enfoui avec les yeux de l'Ender, et emporte des flèches et de l'eau.",
+    "en_us": "Find the stronghold with eyes of ender, and bring arrows and water."
+  },
+  "icon": {
+    "item": "minecraft:end_stone"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:stronghold"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_blaze"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ind_minerais",
+  "title": {
+    "fr_fr": "Multiplier le minerai",
+    "en_us": "Ore Multiplying"
+  },
+  "description": {
+    "fr_fr": "Quatre paliers : **x2** (enrichissement), **x3** (purification), **x4** (injection), **x5** (dissolution). Chaque palier s'ajoute devant la chaîne précédente, sans la jeter.",
+    "en_us": "Four tiers: **x2** (enrichment), **x3** (purification), **x4** (injection), **x5** (dissolution). Each tier is added in front of the previous chain."
+  },
+  "icon": {
+    "item": "mekanism:enrichment_chamber"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_enrichissement"
+    ]
+  }
+}

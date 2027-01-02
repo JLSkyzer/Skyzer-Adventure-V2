@@ -1,0 +1,41 @@
+{
+  "id": "co_verre_teinte",
+  "title": {
+    "fr_fr": "La verrière bleue",
+    "en_us": "Blue Skylight"
+  },
+  "description": {
+    "fr_fr": "Teinte ta verrière. Les autres couleurs suivent la même recette.",
+    "en_us": "Tint your skylight. Other colours follow the same recipe."
+  },
+  "icon": {
+    "item": "connectedglass:borderless_glass_blue"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "connectedglass:borderless_glass_blue",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_verre_sans_bord"
+    ]
+  }
+}

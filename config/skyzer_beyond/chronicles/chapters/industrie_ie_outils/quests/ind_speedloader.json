@@ -1,0 +1,41 @@
+{
+  "id": "ind_speedloader",
+  "title": {
+    "fr_fr": "Le chargeur rapide",
+    "en_us": "Speedloader"
+  },
+  "description": {
+    "fr_fr": "Il recharge le revolver en un instant.",
+    "en_us": "It reloads the revolver in a flash."
+  },
+  "icon": {
+    "item": "immersiveengineering:speedloader"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:speedloader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_revolver"
+    ]
+  }
+}

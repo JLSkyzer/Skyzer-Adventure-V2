@@ -1,0 +1,40 @@
+{
+  "id": "exp_cite",
+  "title": {
+    "fr_fr": "La cité antique",
+    "en_us": "Ancient City"
+  },
+  "description": {
+    "fr_fr": "La cité engloutie, et son grand cadre d'ardoise renforcée. Ne creuse rien de bruyant.",
+    "en_us": "The drowned city and its great reinforced deepslate frame. Make no noise."
+  },
+  "icon": {
+    "item": "minecraft:sculk_catalyst"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:ancient_city"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_abime"
+    ]
+  }
+}

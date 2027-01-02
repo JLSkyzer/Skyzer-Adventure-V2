@@ -1,0 +1,35 @@
+{
+  "id": "eng_fo_etabli",
+  "title": {
+    "fr_fr": "L'établi d'armes",
+    "en_us": "Arms Workbench"
+  },
+  "description": {
+    "fr_fr": "**Mega's Arms** : des armes historiques à forger, avec garde, parade et saignement. Des bûches, des silex et un bâton.",
+    "en_us": "**Mega's Arms**: historical weapons with guard, parry and bleed. Logs, flint and a stick."
+  },
+  "icon": {
+    "item": "megasarms:workbench_block"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:workbench_block",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

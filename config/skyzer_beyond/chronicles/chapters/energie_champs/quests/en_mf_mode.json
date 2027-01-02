@@ -1,0 +1,46 @@
+{
+  "id": "en_mf_mode",
+  "title": {
+    "fr_fr": "Les formes",
+    "en_us": "Field Shapes"
+  },
+  "description": {
+    "fr_fr": "Cube ou sphère dans la case centrale. Le **mode sur mesure** va jusqu'à recopier une construction entière.",
+    "en_us": "Cube or sphere in the centre slot. The **custom mode** can even copy a whole build."
+  },
+  "icon": {
+    "item": "mffs:cube_mode"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:cube_mode",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mffs:sphere_mode",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_projecteur"
+    ]
+  }
+}

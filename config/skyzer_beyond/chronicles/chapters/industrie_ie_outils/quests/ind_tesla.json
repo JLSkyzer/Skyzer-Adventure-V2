@@ -1,0 +1,42 @@
+{
+  "id": "ind_tesla",
+  "title": {
+    "fr_fr": "La bobine Tesla",
+    "en_us": "Tesla Coil"
+  },
+  "description": {
+    "fr_fr": "Elle foudroie ce qui s'approche de ta base.",
+    "en_us": "It zaps whatever comes near your base."
+  },
+  "icon": {
+    "item": "immersiveengineering:tesla_coil"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:tesla_coil",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_hv",
+      "ind_skyhook"
+    ]
+  }
+}

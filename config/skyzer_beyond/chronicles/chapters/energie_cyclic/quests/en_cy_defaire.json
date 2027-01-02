@@ -1,0 +1,41 @@
+{
+  "id": "en_cy_defaire",
+  "title": {
+    "fr_fr": "Défaire",
+    "en_us": "Uncrafter"
+  },
+  "description": {
+    "fr_fr": "Il rend les ingrédients de la plupart des recettes. Les erreurs deviennent réparables.",
+    "en_us": "It gives back the ingredients of most recipes. Mistakes become fixable."
+  },
+  "icon": {
+    "item": "cyclic:uncrafter"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:uncrafter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_obsidienne"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cb_ill_avantposte",
+  "title": {
+    "fr_fr": "L'avant-poste",
+    "en_us": "Outpost"
+  },
+  "description": {
+    "fr_fr": "La tour de guet des pillards, avec son butin.",
+    "en_us": "The pillagers' watchtower, with its loot."
+  },
+  "icon": {
+    "item": "minecraft:dark_oak_log"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:pillager_outpost"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_pillard"
+    ]
+  }
+}

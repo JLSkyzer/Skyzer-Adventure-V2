@@ -1,0 +1,41 @@
+{
+  "id": "exp_fleau",
+  "title": {
+    "fr_fr": "Fléau des ténèbres",
+    "en_us": "Bane of Darkness"
+  },
+  "description": {
+    "fr_fr": "Gardé sur toi, il écarte obscurité et terreur et ralentit l'Araignée-Phalène. Prends-le avant de descendre.",
+    "en_us": "Carried with you, it wards off darkness and terror and slows the Spider Moth. Take it before going down."
+  },
+  "icon": {
+    "item": "arphex:bane_of_the_darkness"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:bane_of_the_darkness",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_tunnelier"
+    ]
+  }
+}

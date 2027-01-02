@@ -1,0 +1,46 @@
+{
+  "id": "cb_chaos_carapace",
+  "title": {
+    "fr_fr": "Armure épineuse",
+    "en_us": "Spiny Armor"
+  },
+  "description": {
+    "fr_fr": "Treize carapaces. La première armure que le chaos te donne.",
+    "en_us": "Thirteen shells. Chaos gives you its first armor."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:spiny_shell_armor_helmet"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:spiny_shell_armor_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:spiny_shell_armor_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_crabe"
+    ]
+  }
+}

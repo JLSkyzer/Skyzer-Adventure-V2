@@ -1,0 +1,46 @@
+{
+  "id": "vie_res_chassis",
+  "title": {
+    "fr_fr": "Châssis et soulium",
+    "en_us": "Frame and Soulium"
+  },
+  "description": {
+    "fr_fr": "Le minerai de soulium se trouve dans les veines de **pierre d'âme** du Nether ; fondu en poudre, puis allié à un lingot de prospérité. Le châssis porte toutes les machines.",
+    "en_us": "Soulium ore hides in **soulstone** veins of the Nether; smelt it to dust, then alloy it with a prosperity ingot. The frame carries every machine."
+  },
+  "icon": {
+    "item": "mysticalagriculture:machine_frame"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:machine_frame",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:soulium_ingot",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_faux"
+    ]
+  }
+}

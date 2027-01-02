@@ -1,0 +1,41 @@
+{
+  "id": "mag_index",
+  "title": {
+    "fr_fr": "L'index corporea",
+    "en_us": "Corporea Index"
+  },
+  "description": {
+    "fr_fr": "Demande un objet dans la discussion, près de l'index : le réseau te l'apporte.",
+    "en_us": "Ask for an item in chat next to the index: the network brings it to you."
+  },
+  "icon": {
+    "item": "botania:corporea_index"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:corporea_index",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_corporea"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_diffuseur",
+  "title": {
+    "fr_fr": "Le diffuseur",
+    "en_us": "Mana Spreader"
+  },
+  "description": {
+    "fr_fr": "Du vifbois, un lingot de **cuivre** et un pétale. Les fleurs proches s'y lient d'elles-mêmes ; vise le bassin avec la baguette (accroupi + clic sur le diffuseur puis la cible).",
+    "en_us": "Livingwood, a **copper** ingot and a petal. Nearby flowers bind to it on their own; aim it at the pool with your wand (sneak-click spreader, then target)."
+  },
+  "icon": {
+    "item": "botania:mana_spreader"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_spreader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_mana"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_analyseur",
+  "title": {
+    "fr_fr": "L'analyseur",
+    "en_us": "Analyzer"
+  },
+  "description": {
+    "fr_fr": "Fer, redstone et un fossile. Il lit les fossiles et en tire de l'**ADN**, des graines ou des tablettes.",
+    "en_us": "Iron, redstone and a fossil. It reads fossils into **DNA**, seeds or tablets."
+  },
+  "icon": {
+    "item": "fossil:analyzer"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:analyzer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_fossile"
+    ]
+  }
+}

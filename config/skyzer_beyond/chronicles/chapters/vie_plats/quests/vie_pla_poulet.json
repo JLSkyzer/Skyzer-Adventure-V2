@@ -1,0 +1,46 @@
+{
+  "id": "vie_pla_poulet",
+  "title": {
+    "fr_fr": "Poulet et purée",
+    "en_us": "Chicken and Mash"
+  },
+  "description": {
+    "fr_fr": "Poulet cru, farine et huile à la marmite ; la purée veut une patate cuite, du beurre et du sel au saladier.",
+    "en_us": "Raw chicken, flour and oil in the pot; mash needs a baked potato, butter and salt in the bowl."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:friedchickenitem"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:friedchickenitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:mashedpotatoesitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_frites"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_voliere",
+  "title": {
+    "fr_fr": "La volière",
+    "en_us": "The Aviary"
+  },
+  "description": {
+    "fr_fr": "Une structure immense, sur les terres de l'End.",
+    "en_us": "A huge structure on the End lands."
+  },
+  "icon": {
+    "item": "minecraft:end_rod"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:aviary"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_end"
+    ]
+  }
+}

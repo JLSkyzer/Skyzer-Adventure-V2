@@ -1,0 +1,42 @@
+{
+  "id": "mag_tiare",
+  "title": {
+    "fr_fr": "La tiare des Flügel",
+    "en_us": "Flügel Tiara"
+  },
+  "description": {
+    "fr_fr": "Air du néant, plume, élémentium et esprits de Gaïa : le **vol**, tant qu'il reste du mana et que la jauge n'est pas vide.",
+    "en_us": "Ender air, feather, elementium and Gaia spirits: **flight**, while you have mana and the flight bar holds."
+  },
+  "icon": {
+    "item": "botania:flight_tiara"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:flight_tiara",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_esprit",
+      "mag_air_ender"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_apprenti",
+  "title": {
+    "fr_fr": "L'apprenti sorcier",
+    "en_us": "Wizard's Apprentice"
+  },
+  "description": {
+    "fr_fr": "Sers-toi beaucoup de ta baguette, puis applique un **tome des arcanes** (trouvé dans les coffres) : elle passe au rang d'apprenti.",
+    "en_us": "Use your wand a lot, then apply a **tome of arcana** (found in chests): it reaches apprentice rank."
+  },
+  "icon": {
+    "item": "ebwizardry:arcane_tome_apprentice"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:apprentice"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_baguette_novice",
+      "mag_tour"
+    ]
+  }
+}

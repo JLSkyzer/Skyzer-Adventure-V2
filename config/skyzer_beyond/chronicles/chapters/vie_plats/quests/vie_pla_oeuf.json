@@ -1,0 +1,46 @@
+{
+  "id": "vie_pla_oeuf",
+  "title": {
+    "fr_fr": "Petit déjeuner",
+    "en_us": "Breakfast"
+  },
+  "description": {
+    "fr_fr": "Poêle : un œuf ; pain et beurre pour deux **toasts**. Le toast sert ensuite de base aux confitures et au pain à l'ail.",
+    "en_us": "Skillet: an egg; bread and butter for two **toasts**. Toast then carries jam and garlic bread."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:friedeggitem"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:friedeggitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:toastitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_debut"
+    ]
+  }
+}

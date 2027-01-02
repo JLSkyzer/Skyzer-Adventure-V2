@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_fortron",
+  "title": {
+    "fr_fr": "Le dériveur",
+    "en_us": "Coercion Deriver"
+  },
+  "description": {
+    "fr_fr": "Il change le FE en **Fortron** sur signal de redstone. Du lapis ou du quartz dans sa case le rend bien plus fécond.",
+    "en_us": "It turns FE into **Fortron** when redstone powered. Lapis or quartz in its slot boosts it greatly."
+  },
+  "icon": {
+    "item": "mffs:coercion_deriver"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:coercion_deriver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_matrice"
+    ]
+  }
+}

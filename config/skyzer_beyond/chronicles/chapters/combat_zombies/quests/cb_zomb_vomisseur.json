@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_vomisseur",
+  "title": {
+    "fr_fr": "Les vomisseurs",
+    "en_us": "Pukers"
+  },
+  "description": {
+    "fr_fr": "Ils laissent des boules visqueuses : garde tes distances.",
+    "en_us": "They leave slimeballs: keep your distance."
+  },
+  "icon": {
+    "item": "minecraft:slime_ball"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:puker_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_ecorche"
+    ]
+  }
+}

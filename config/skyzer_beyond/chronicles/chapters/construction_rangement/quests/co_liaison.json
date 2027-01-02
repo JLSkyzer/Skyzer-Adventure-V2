@@ -1,0 +1,41 @@
+{
+  "id": "co_liaison",
+  "title": {
+    "fr_fr": "La liaison à distance",
+    "en_us": "Storage Link"
+  },
+  "description": {
+    "fr_fr": "Il rattache au contrôleur un groupe séparé.",
+    "en_us": "It attaches a separate group to the controller."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:storage_link"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:storage_link",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_controleur"
+    ]
+  }
+}

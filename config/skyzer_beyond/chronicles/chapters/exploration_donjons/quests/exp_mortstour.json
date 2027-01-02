@@ -1,0 +1,40 @@
+{
+  "id": "exp_mortstour",
+  "title": {
+    "fr_fr": "Tour des morts",
+    "en_us": "Undead Tower"
+  },
+  "description": {
+    "fr_fr": "Une tour de morts-vivants, possible presque partout.",
+    "en_us": "A tower of the undead, possible almost anywhere."
+  },
+  "icon": {
+    "item": "minecraft:skeleton_skull"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:tower_of_the_undead"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_crypte"
+    ]
+  }
+}

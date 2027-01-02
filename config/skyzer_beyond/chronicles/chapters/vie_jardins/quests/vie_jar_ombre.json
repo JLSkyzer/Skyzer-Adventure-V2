@@ -1,0 +1,46 @@
+{
+  "id": "vie_jar_ombre",
+  "title": {
+    "fr_fr": "Jardin ombragé",
+    "en_us": "Shaded Garden"
+  },
+  "description": {
+    "fr_fr": "Dans les **forêts**. Tomate, ail, haricot, radis, poireau, patate douce, feuilles de thé et d'épices. La tomate ouvre sauces et pizzas.",
+    "en_us": "In **forests**. Tomato, garlic, bean, radish, leek, sweet potato, tea and spice leaves. Tomato opens sauces and pizzas."
+  },
+  "icon": {
+    "item": "pamhc2crops:tomatoitem"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:tomatoitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2crops:garlicitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_carburant",
+  "title": {
+    "fr_fr": "Le carburant",
+    "en_us": "Rocket Fuel"
+  },
+  "description": {
+    "fr_fr": "La raffinerie alimentée distille le pétrole. Une fusée en réclame plusieurs seaux.",
+    "en_us": "The powered refinery distils oil. A rocket needs several buckets."
+  },
+  "icon": {
+    "item": "ad_astra:fuel_bucket"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:fuel_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_petrole"
+    ]
+  }
+}

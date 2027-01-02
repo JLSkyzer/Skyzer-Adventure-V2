@@ -1,0 +1,41 @@
+{
+  "id": "en_assembleur",
+  "title": {
+    "fr_fr": "L'assembleur atomique",
+    "en_us": "Atomic Assembler"
+  },
+  "description": {
+    "fr_fr": "Entouré de cellules de matière noire, il **copie** un objet en cinq minutes, à 480 V. Coupe le courant et tout est perdu.",
+    "en_us": "Surrounded by dark matter cells it **copies** an item in five minutes at 480 V. Lose power and it is all gone."
+  },
+  "icon": {
+    "item": "nuclearscience:atomicassembler"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:atomicassembler",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_matiere_noire"
+    ]
+  }
+}

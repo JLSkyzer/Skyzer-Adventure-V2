@@ -1,0 +1,46 @@
+{
+  "id": "eng_au_generateur",
+  "title": {
+    "fr_fr": "La dynamo",
+    "en_us": "Dynamo"
+  },
+  "description": {
+    "fr_fr": "Manivelle posée sur la dynamo : de l'énergie à la main pour lancer les premières machines.",
+    "en_us": "Crank on top of the dynamo: hand power to start the first machines."
+  },
+  "icon": {
+    "item": "car:crank"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:crank",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:dynamo",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_moteur"
+    ]
+  }
+}

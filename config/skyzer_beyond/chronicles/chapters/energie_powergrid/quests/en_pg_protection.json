@@ -1,0 +1,46 @@
+{
+  "id": "en_pg_protection",
+  "title": {
+    "fr_fr": "Couper et protéger",
+    "en_us": "Switch and Fuse"
+  },
+  "description": {
+    "fr_fr": "L'interrupteur ouvre la boucle ; le fusible grille avant tes appareils quand l'intensité dépasse.",
+    "en_us": "The switch opens the loop; the fuse burns before your gear when current runs high."
+  },
+  "icon": {
+    "item": "powergrid:lv_switch"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:lv_switch",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "powergrid:fuse_holder",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_jauges"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "exp_ruineocean",
+  "title": {
+    "fr_fr": "Ruines chaudes",
+    "en_us": "Warm Ruins"
+  },
+  "description": {
+    "fr_fr": "Dans les mers tièdes, des maisons englouties à fouiller.",
+    "en_us": "In warm seas, sunken houses to search."
+  },
+  "icon": {
+    "item": "minecraft:prismarine_shard"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:ocean_ruin_warm"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mer"
+    ]
+  }
+}

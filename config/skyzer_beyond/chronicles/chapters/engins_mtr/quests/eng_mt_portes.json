@@ -1,0 +1,46 @@
+{
+  "id": "eng_mt_portes",
+  "title": {
+    "fr_fr": "Les portes palières",
+    "en_us": "Platform Doors"
+  },
+  "description": {
+    "fr_fr": "Elles s'ouvrent avec le train à quai.",
+    "en_us": "They open with the train at the platform."
+  },
+  "icon": {
+    "item": "mtr:psd_door"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:psd_door",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mtr:psd_glass",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_quai"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_controleur",
+  "title": {
+    "fr_fr": "Le contrôleur",
+    "en_us": "Storage Controller"
+  },
+  "description": {
+    "fr_fr": "Posé au contact de tes coffres, il range et dessert tout le groupe d'un seul point.",
+    "en_us": "Touching your chests, it deposits into and serves the whole group from one point."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:controller"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:controller",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_outil"
+    ]
+  }
+}

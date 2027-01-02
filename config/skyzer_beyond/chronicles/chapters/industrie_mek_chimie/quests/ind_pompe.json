@@ -1,0 +1,41 @@
+{
+  "id": "ind_pompe",
+  "title": {
+    "fr_fr": "La pompe électrique",
+    "en_us": "Electric Pump"
+  },
+  "description": {
+    "fr_fr": "Elle pompe n'importe quel liquide. Une **amélioration de filtre** lui fait extraire de l'**eau lourde** de l'eau.",
+    "en_us": "It pumps any fluid. A **filter upgrade** makes it draw **heavy water** from water."
+  },
+  "icon": {
+    "item": "mekanism:electric_pump"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:electric_pump",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_tuyaux"
+    ]
+  }
+}

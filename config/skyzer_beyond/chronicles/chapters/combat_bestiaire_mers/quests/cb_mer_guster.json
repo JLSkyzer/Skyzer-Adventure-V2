@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_guster",
+  "title": {
+    "fr_fr": "Les gusters",
+    "en_us": "Gusters"
+  },
+  "description": {
+    "fr_fr": "Esprits de sable qui n'apparaissent que par temps d'orage dans les déserts.",
+    "en_us": "Sand spirits that only manifest during desert storms."
+  },
+  "icon": {
+    "item": "alexsmobs:guster_eye"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:guster_eye",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

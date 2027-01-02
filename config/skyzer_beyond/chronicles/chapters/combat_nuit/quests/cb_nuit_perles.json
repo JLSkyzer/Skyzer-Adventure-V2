@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_perles",
+  "title": {
+    "fr_fr": "Les yeux de l'Ender",
+    "en_us": "Eyes of Ender"
+  },
+  "description": {
+    "fr_fr": "Perle plus poudre de Blaze. Ils indiquent le bastion enfoui et remplissent son portail : douze suffisent.",
+    "en_us": "Pearl plus blaze powder. They point to the stronghold and fill its portal: twelve are enough."
+  },
+  "icon": {
+    "item": "minecraft:ender_eye"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:ender_eye",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_enderman"
+    ]
+  }
+}

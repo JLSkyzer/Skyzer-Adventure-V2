@@ -1,0 +1,51 @@
+{
+  "id": "en_oc_reseau",
+  "title": {
+    "fr_fr": "Le réseau",
+    "en_us": "Networking"
+  },
+  "description": {
+    "fr_fr": "Carte, connecteurs et câble : tes ordinateurs se parlent.",
+    "en_us": "Card, connectors and cable: your computers talk."
+  },
+  "icon": {
+    "item": "oc2r:network_interface_card"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:network_interface_card",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "oc2r:network_connector",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "oc2r:network_cable",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_cable"
+    ]
+  }
+}

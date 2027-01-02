@@ -1,0 +1,46 @@
+{
+  "id": "en_fx_controleur",
+  "title": {
+    "fr_fr": "La recharge sans fil",
+    "en_us": "Wireless Charging"
+  },
+  "description": {
+    "fr_fr": "Le contrôleur recharge à distance ce que tu portes ; le configurateur copie les réglages d'un appareil à l'autre.",
+    "en_us": "The controller charges what you carry from afar; the configurator copies settings between devices."
+  },
+  "icon": {
+    "item": "fluxnetworks:flux_controller"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "fluxnetworks:flux_configurator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fx_prise"
+    ]
+  }
+}

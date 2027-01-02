@@ -1,0 +1,40 @@
+{
+  "id": "ind_hydro",
+  "title": {
+    "fr_fr": "Raffinage haute pres.",
+    "en_us": "Hydrotreater"
+  },
+  "description": {
+    "fr_fr": "Il désulfure le diesel et craque les coupes : essence, plastiques et plus.",
+    "en_us": "It desulfurizes diesel and cracks fractions: gasoline, plastics and more."
+  },
+  "icon": {
+    "item": "immersivepetroleum:hydrotreater"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersivepetroleum:main/mb_hydrotreater"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_distillation"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vie_ver_tropiques",
+  "title": {
+    "fr_fr": "Banane et coco",
+    "en_us": "Banana, Coconut"
+  },
+  "description": {
+    "fr_fr": "Sous les tropiques. La coco parfume les currys, la banane finit en banana split.",
+    "en_us": "In the tropics. Coconut flavours curries, bananas end up in a banana split."
+  },
+  "icon": {
+    "item": "pamhc2trees:bananaitem"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2trees:bananaitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2trees:coconutitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_debut"
+    ]
+  }
+}

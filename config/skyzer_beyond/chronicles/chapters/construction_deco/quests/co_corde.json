@@ -1,0 +1,46 @@
+{
+  "id": "co_corde",
+  "title": {
+    "fr_fr": "La corde de lin",
+    "en_us": "Flax Rope"
+  },
+  "description": {
+    "fr_fr": "Le **lin** pousse à l'état sauvage. Il donne la corde, et le sac, lourd à porter à plusieurs.",
+    "en_us": "**Flax** grows wild. It gives rope, and the sack, heavy when you carry several."
+  },
+  "icon": {
+    "item": "supplementaries:rope"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "supplementaries:rope",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "supplementaries:sack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

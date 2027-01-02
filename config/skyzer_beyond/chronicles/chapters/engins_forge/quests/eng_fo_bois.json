@@ -1,0 +1,41 @@
+{
+  "id": "eng_fo_bois",
+  "title": {
+    "fr_fr": "L'entraînement",
+    "en_us": "Practice Sword"
+  },
+  "description": {
+    "fr_fr": "Les armes de bois se font à l'établi : apprends à parer en bloquant juste avant le coup.",
+    "en_us": "Wooden weapons are made at the workbench: learn to parry by blocking just before the hit."
+  },
+  "icon": {
+    "item": "megasarms:wooden_arming_sword"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:wooden_arming_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_marteau"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_invocateur",
+  "title": {
+    "fr_fr": "L'invocateur",
+    "en_us": "The Invoker"
+  },
+  "description": {
+    "fr_fr": "250 points de vie, crocs, vexs et téléportation. Le plus dangereux des illageois.",
+    "en_us": "250 health, fangs, vexes and teleports. The deadliest illager."
+  },
+  "icon": {
+    "item": "minecraft:totem_of_undying"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "illagerinvasion:invoker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_manoir"
+    ]
+  }
+}

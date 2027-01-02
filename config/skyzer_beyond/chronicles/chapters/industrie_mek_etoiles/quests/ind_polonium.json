@@ -1,0 +1,42 @@
+{
+  "id": "ind_polonium",
+  "title": {
+    "fr_fr": "Billes de polonium",
+    "en_us": "Polonium Pellets"
+  },
+  "description": {
+    "fr_fr": "Polonium, eau et fluorite dans la chambre de réaction.",
+    "en_us": "Polonium, water and fluorite in the reaction chamber."
+  },
+  "icon": {
+    "item": "mekanism:pellet_polonium"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:pellet_polonium",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_activateur",
+      "ind_reacteur_pression"
+    ]
+  }
+}

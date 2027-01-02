@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_sable",
+  "title": {
+    "fr_fr": "Sable de poche",
+    "en_us": "Pocket Sand"
+  },
+  "description": {
+    "fr_fr": "Œil de guster, cuir et sable : de quoi aveugler en fuyant.",
+    "en_us": "Guster eye, leather and sand: blind them as you flee."
+  },
+  "icon": {
+    "item": "alexsmobs:pocket_sand"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:pocket_sand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_guster"
+    ]
+  }
+}

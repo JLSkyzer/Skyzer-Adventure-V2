@@ -1,0 +1,41 @@
+{
+  "id": "en_ceramique",
+  "title": {
+    "fr_fr": "La céramique",
+    "en_us": "Ceramics"
+  },
+  "description": {
+    "fr_fr": "Argile, sable et eau donnent une pâte, cuite au four puis assemblée en plaques. Elle résiste au feu.",
+    "en_us": "Clay, sand and water make a paste, fired then pressed into plates. It resists fire."
+  },
+  "icon": {
+    "item": "electrodynamics:ceramicplate"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:ceramicplate",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit2"
+    ]
+  }
+}

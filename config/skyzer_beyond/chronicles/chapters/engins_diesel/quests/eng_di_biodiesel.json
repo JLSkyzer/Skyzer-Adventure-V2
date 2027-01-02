@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_biodiesel",
+  "title": {
+    "fr_fr": "Le biodiesel",
+    "en_us": "Biodiesel"
+  },
+  "description": {
+    "fr_fr": "Huile végétale et éthanol au mixeur. Un carburant renouvelable, accepté aussi par les véhicules **Immersive Vehicles**.",
+    "en_us": "Plant oil and ethanol in the mixer. A renewable fuel that **Immersive Vehicles** engines accept too."
+  },
+  "icon": {
+    "item": "createdieselgenerators:biodiesel_bucket"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:biodiesel_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_vegetal"
+    ]
+  }
+}

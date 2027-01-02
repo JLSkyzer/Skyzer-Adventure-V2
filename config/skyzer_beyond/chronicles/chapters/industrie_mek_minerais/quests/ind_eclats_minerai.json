@@ -1,0 +1,41 @@
+{
+  "id": "ind_eclats_minerai",
+  "title": {
+    "fr_fr": "Les éclats de métal",
+    "en_us": "Metal Shards"
+  },
+  "description": {
+    "fr_fr": "Injecte de l'or brut : les éclats repassent ensuite par les mottes et les poudres.",
+    "en_us": "Inject raw gold: shards then run through clumps and dusts."
+  },
+  "icon": {
+    "item": "mekanism:shard_gold"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:shard_gold",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_injection"
+    ]
+  }
+}

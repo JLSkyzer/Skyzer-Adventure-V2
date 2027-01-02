@@ -1,0 +1,41 @@
+{
+  "id": "eng_se_codes",
+  "title": {
+    "fr_fr": "Le casseur de codes",
+    "en_us": "Codebreaker"
+  },
+  "description": {
+    "fr_fr": "Avec une étoile du Nether : il force digicodes et lecteurs (5 usages). Garde tes propres codes secrets !",
+    "en_us": "With a nether star: it cracks keypads and readers (5 uses). Keep your own codes secret!"
+  },
+  "icon": {
+    "item": "securitycraft:codebreaker"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:codebreaker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_modules"
+    ]
+  }
+}

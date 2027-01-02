@@ -1,0 +1,46 @@
+{
+  "id": "eng_co_enchanteur",
+  "title": {
+    "fr_fr": "L'enchanteur à Blaze",
+    "en_us": "Blaze Enchanter"
+  },
+  "description": {
+    "fr_fr": "Accroupi, clic droit avec le guide sur un brûleur à Blaze : il enchante à la chaîne avec ton expérience liquide. Règle d'abord le guide.",
+    "en_us": "Sneak right-click a blaze burner with the guide: it enchants in series using liquid XP. Configure the guide first."
+  },
+  "icon": {
+    "item": "create:blaze_burner"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:blaze_burner",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_enchantment_industry:enchanting_guide",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_livre"
+    ]
+  }
+}

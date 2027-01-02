@@ -1,0 +1,42 @@
+{
+  "id": "en_combustion",
+  "title": {
+    "fr_fr": "Moteur à éthanol",
+    "en_us": "Combustion Chamber"
+  },
+  "description": {
+    "fr_fr": "Chaudron, engrenages de fer, moteur et bobine : elle brûle l'éthanol ou l'hydrogène pour produire du courant.",
+    "en_us": "A cauldron, iron gears, a motor and a coil: it burns ethanol or hydrogen into power."
+  },
+  "icon": {
+    "item": "electrodynamics:combustionchamber"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:combustionchamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fermenteur",
+      "en_tuyaux"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "eng_re_cloture",
+  "title": {
+    "fr_fr": "La clôture",
+    "en_us": "Electric Fence"
+  },
+  "description": {
+    "fr_fr": "Un électrificateur et des fils de fer : les monstres réfléchiront avant d'approcher.",
+    "en_us": "An energizer and iron wire: monsters think twice."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:electric_fence"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:electric_fence",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:fence_energizer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_disjoncteur"
+    ]
+  }
+}

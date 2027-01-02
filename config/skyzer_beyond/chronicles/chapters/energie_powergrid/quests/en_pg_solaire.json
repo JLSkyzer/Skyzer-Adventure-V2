@@ -1,0 +1,42 @@
+{
+  "id": "en_pg_solaire",
+  "title": {
+    "fr_fr": "Panneaux Power Grid",
+    "en_us": "Grid Solar Panels"
+  },
+  "description": {
+    "fr_fr": "Assemblés à la chaîne. Ils veulent le soleil de face et sans obstacle, et rendent moins dans la chaleur du désert.",
+    "en_us": "Built by sequenced assembly. They want the sun head-on and unobstructed, and yield less in desert heat."
+  },
+  "icon": {
+    "item": "powergrid:solar_panel"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:solar_panel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_jauges",
+      "en_pg_assemblage"
+    ]
+  }
+}

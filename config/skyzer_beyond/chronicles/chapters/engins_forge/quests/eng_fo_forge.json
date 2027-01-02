@@ -1,0 +1,51 @@
+{
+  "id": "eng_fo_forge",
+  "title": {
+    "fr_fr": "La forge",
+    "en_us": "The Forge"
+  },
+  "description": {
+    "fr_fr": "Four, bloc de fer, seau d'eau et ton établi. Le marteau de cuivre forge l'or, le marteau de fer forge le cuivre.",
+    "en_us": "Furnace, iron block, water bucket and your workbench. A copper hammer forges gold, an iron one forges copper."
+  },
+  "icon": {
+    "item": "megasarms:forge_block"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:forge_block",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:copper_smithing_hammer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:iron_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_marteau"
+    ]
+  }
+}

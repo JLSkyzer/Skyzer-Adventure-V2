@@ -1,0 +1,35 @@
+{
+  "id": "mag_lexique",
+  "title": {
+    "fr_fr": "La Lexica Botania",
+    "en_us": "Lexica Botania"
+  },
+  "description": {
+    "fr_fr": "Un **livre** et une **pousse d'arbre** donnent le grimoire des botanistes. Lis ses entrées en italique : la Sève des Skyzer y parle, et elle y explique tout.",
+    "en_us": "A **book** and a **sapling** make the botanist's grimoire. Read the entries in italics first: the Skyzer Sap speaks there and explains everything."
+  },
+  "icon": {
+    "item": "botania:lexicon"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:lexicon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

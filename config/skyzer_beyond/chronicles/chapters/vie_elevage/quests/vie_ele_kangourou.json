@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_kangourou",
+  "title": {
+    "fr_fr": "Burger de kangourou",
+    "en_us": "Kangaroo Burger"
+  },
+  "description": {
+    "fr_fr": "La viande de kangourou, cuite, entre deux pains. Les kangourous de savane se défendent à coups de pattes.",
+    "en_us": "Cooked kangaroo meat between two breads. Savanna kangaroos kick back hard."
+  },
+  "icon": {
+    "item": "alexsmobs:kangaroo_burger"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:kangaroo_burger",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_dico"
+    ]
+  }
+}

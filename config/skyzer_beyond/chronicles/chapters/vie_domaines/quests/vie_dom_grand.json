@@ -1,0 +1,39 @@
+{
+  "id": "vie_dom_grand",
+  "title": {
+    "fr_fr": "Agrandir",
+    "en_us": "Grow"
+  },
+  "description": {
+    "fr_fr": "Onglet Domaine : cliquez ou glissez sur la carte pour acheter des terres voisines. Les terres achetées coûtent un **entretien** hebdomadaire. Cochez une fois lu.",
+    "en_us": "Domain tab: click or drag on the map to buy neighbouring land. Bought land costs a weekly **upkeep**. Tick once read."
+  },
+  "icon": {
+    "item": "minecraft:filled_map"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_domaine"
+    ]
+  }
+}

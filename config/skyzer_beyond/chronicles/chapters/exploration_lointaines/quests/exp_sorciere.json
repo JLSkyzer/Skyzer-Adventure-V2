@@ -1,0 +1,45 @@
+{
+  "id": "exp_sorciere",
+  "title": {
+    "fr_fr": "Forêt pleureuse",
+    "en_us": "Weeping Forest"
+  },
+  "description": {
+    "fr_fr": "L'**hamamélis** sous des champignons géants. Le village de Salem s'y cache.",
+    "en_us": "**Witch hazel** under huge mushrooms. The Salem village hides here."
+  },
+  "icon": {
+    "item": "biomeswevegone:witch_hazel_log"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:weeping_witch_forest"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:witch_hazel_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mangroveblanche"
+    ]
+  }
+}

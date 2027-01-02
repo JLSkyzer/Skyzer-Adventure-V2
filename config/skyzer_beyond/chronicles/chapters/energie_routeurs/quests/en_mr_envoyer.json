@@ -1,0 +1,41 @@
+{
+  "id": "en_mr_envoyer",
+  "title": {
+    "fr_fr": "Envoyer",
+    "en_us": "Sender Module"
+  },
+  "description": {
+    "fr_fr": "Il expédie le contenu en ligne droite vers un inventaire visible.",
+    "en_us": "It ships items in a straight line to a visible inventory."
+  },
+  "icon": {
+    "item": "modularrouters:sender_module_1"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:sender_module_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_module"
+    ]
+  }
+}

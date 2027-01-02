@@ -1,0 +1,35 @@
+{
+  "id": "vie_abe_fumee",
+  "title": {
+    "fr_fr": "La fumée",
+    "en_us": "Smoke"
+  },
+  "description": {
+    "fr_fr": "Un **feu de camp** placé sous un nid calme les abeilles : on récolte sans se faire piquer. Les nids sauvages sont dans les plaines fleuries et sous certains chênes.",
+    "en_us": "A **campfire** under a nest calms bees: harvest without stings. Wild nests are in flowery plains and under some oaks."
+  },
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:campfire",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

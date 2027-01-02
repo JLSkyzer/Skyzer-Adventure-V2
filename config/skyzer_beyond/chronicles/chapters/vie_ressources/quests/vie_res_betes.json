@@ -1,0 +1,46 @@
+{
+  "id": "vie_res_betes",
+  "title": {
+    "fr_fr": "Graines de bêtes",
+    "en_us": "Mob Seeds"
+  },
+  "description": {
+    "fr_fr": "Graine vierge de **soulium**, bocaux pleins et prudentium à l'autel : cuir, viande et bien plus poussent en culture.",
+    "en_us": "**Soulium** seed base, full jars and prudentium at the altar: leather, meat and more grow as crops."
+  },
+  "icon": {
+    "item": "mysticalagriculture:cow_seeds"
+  },
+  "x": 6,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:cow_seeds",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:pig_seeds",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_dague"
+    ]
+  }
+}

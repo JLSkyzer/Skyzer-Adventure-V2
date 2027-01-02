@@ -1,0 +1,41 @@
+{
+  "id": "vie_eve_table",
+  "title": {
+    "fr_fr": "La table de bricolage",
+    "en_us": "Tinkering Table"
+  },
+  "description": {
+    "fr_fr": "Pierre et poudre de soulium. On y pose les augmentations sur outils et armures d'essence.",
+    "en_us": "Stone and soulium dust. This is where augments go onto essence gear."
+  },
+  "icon": {
+    "item": "mysticalagriculture:tinkering_table"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:tinkering_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_armure"
+    ]
+  }
+}

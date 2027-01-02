@@ -1,0 +1,47 @@
+{
+  "id": "ind_citerne",
+  "title": {
+    "fr_fr": "La citerne dynamique",
+    "en_us": "Dynamic Tank"
+  },
+  "description": {
+    "fr_fr": "Une cuve multibloc géante pour les fluides et les gaz. Sa taille est libre.",
+    "en_us": "A giant multiblock store for fluids and gases, of any size."
+  },
+  "icon": {
+    "item": "mekanism:dynamic_tank"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:dynamic_tank",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "mekanism:dynamic_valve",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cuve_fluide",
+      "ind_circuit"
+    ]
+  }
+}

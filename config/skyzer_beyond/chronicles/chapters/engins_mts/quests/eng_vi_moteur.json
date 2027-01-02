@@ -1,0 +1,41 @@
+{
+  "id": "eng_vi_moteur",
+  "title": {
+    "fr_fr": "Un quatre-cylindres",
+    "en_us": "Four-Cylinder"
+  },
+  "description": {
+    "fr_fr": "L'AMC I4 : un moteur de voiture accessible. Place-le sur le châssis posé au sol.",
+    "en_us": "The AMC I4: an approachable car engine. Fit it onto a placed chassis."
+  },
+  "icon": {
+    "item": "mts:mtsofficialpack.engineamci4"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mtsofficialpack.engineamci4",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_moteurbench"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "exp_erables",
+  "title": {
+    "fr_fr": "Les érables",
+    "en_us": "Maple Woods"
+  },
+  "description": {
+    "fr_fr": "Un automne permanent d'**érables** rouges.",
+    "en_us": "An endless autumn of red **maple**."
+  },
+  "icon": {
+    "item": "biomesoplenty:maple_log"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:maple_woods"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:maple_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_sapins"
+    ]
+  }
+}

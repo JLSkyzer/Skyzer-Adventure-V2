@@ -1,0 +1,41 @@
+{
+  "id": "ind_scierie",
+  "title": {
+    "fr_fr": "La scierie",
+    "en_us": "Precision Sawmill"
+  },
+  "description": {
+    "fr_fr": "Elle tire plus de planches d'une bûche et produit de la **sciure**, utile pour le carton.",
+    "en_us": "It gets more planks from a log and yields **sawdust**, used for cardboard."
+  },
+  "icon": {
+    "item": "mekanism:precision_sawmill"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:precision_sawmill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carter"
+    ]
+  }
+}

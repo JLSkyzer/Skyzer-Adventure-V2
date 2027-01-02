@@ -1,0 +1,41 @@
+{
+  "id": "co_obsidienne",
+  "title": {
+    "fr_fr": "Le portail ouvragé",
+    "en_us": "Framed Obsidian"
+  },
+  "description": {
+    "fr_fr": "L'obsidienne aussi se taille. Encadre un passage.",
+    "en_us": "Obsidian can be carved too. Frame a doorway."
+  },
+  "icon": {
+    "item": "rechiseled:obsidian_bordered"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "rechiseled:obsidian_bordered",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ciseau"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_illuminant",
+  "title": {
+    "fr_fr": "La lumière nette",
+    "en_us": "Clean Light"
+  },
+  "description": {
+    "fr_fr": "**Simply Light** : un bloc lumineux sobre, qu'on peut piloter à la redstone.",
+    "en_us": "**Simply Light**: a plain glowing block that redstone can drive."
+  },
+  "icon": {
+    "item": "simplylight:illuminant_block"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "simplylight:illuminant_block",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

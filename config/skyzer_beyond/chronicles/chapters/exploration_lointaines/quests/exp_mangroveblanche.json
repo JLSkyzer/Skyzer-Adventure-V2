@@ -1,0 +1,45 @@
+{
+  "id": "exp_mangroveblanche",
+  "title": {
+    "fr_fr": "Mangrove blanche",
+    "en_us": "White Mangrove"
+  },
+  "description": {
+    "fr_fr": "Un marais pâle aux racines claires.",
+    "en_us": "A pale marsh with light roots."
+  },
+  "icon": {
+    "item": "biomeswevegone:white_mangrove_log"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:white_mangrove_marshes"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:white_mangrove_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cypres"
+    ]
+  }
+}

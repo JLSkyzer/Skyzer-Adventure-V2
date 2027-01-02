@@ -1,0 +1,41 @@
+{
+  "id": "exp_generateur",
+  "title": {
+    "fr_fr": "Le générateur",
+    "en_us": "Coal Generator"
+  },
+  "description": {
+    "fr_fr": "Le plus simple des générateurs : il brûle du combustible et alimente les machines.",
+    "en_us": "The simplest generator: it burns fuel and powers the machines."
+  },
+  "icon": {
+    "item": "ad_astra:coal_generator"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:coal_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_espace"
+    ]
+  }
+}

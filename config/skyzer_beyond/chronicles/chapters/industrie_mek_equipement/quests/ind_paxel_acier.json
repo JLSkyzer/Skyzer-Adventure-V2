@@ -1,0 +1,42 @@
+{
+  "id": "ind_paxel_acier",
+  "title": {
+    "fr_fr": "Le paxel d'acier",
+    "en_us": "Steel Paxel"
+  },
+  "description": {
+    "fr_fr": "Plus dur, plus durable.",
+    "en_us": "Harder and longer lasting."
+  },
+  "icon": {
+    "item": "mekanismtools:steel_paxel"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismtools:steel_paxel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_paxel",
+      "ind_acier"
+    ]
+  }
+}

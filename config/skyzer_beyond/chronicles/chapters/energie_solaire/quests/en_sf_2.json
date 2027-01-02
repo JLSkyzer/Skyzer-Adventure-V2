@@ -1,0 +1,41 @@
+{
+  "id": "en_sf_2",
+  "title": {
+    "fr_fr": "Panneau II",
+    "en_us": "Solar Panel II"
+  },
+  "description": {
+    "fr_fr": "Huit panneaux I autour d'un piston : le même courant, sur un seul bloc.",
+    "en_us": "Eight Panel I around a piston: the same power in one block."
+  },
+  "icon": {
+    "item": "solarflux:sp_2"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "solarflux:sp_2",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sf_1"
+    ]
+  }
+}

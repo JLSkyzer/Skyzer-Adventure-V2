@@ -1,0 +1,41 @@
+{
+  "id": "co_couchage",
+  "title": {
+    "fr_fr": "Le duvet",
+    "en_us": "Sleeping Bag"
+  },
+  "description": {
+    "fr_fr": "Un duvet à dérouler au sol : on dort sans transporter de lit.",
+    "en_us": "A sleeping bag to lay on the ground: sleep without carrying a bed."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:sleeping_upgrade"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:sleeping_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_outils_auto"
+    ]
+  }
+}

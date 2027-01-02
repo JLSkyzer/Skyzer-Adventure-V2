@@ -1,0 +1,41 @@
+{
+  "id": "eng_ar_tourelle",
+  "title": {
+    "fr_fr": "La tourelle de fortune",
+    "en_us": "Scrap Turret"
+  },
+  "description": {
+    "fr_fr": "**TaCZ Turrets** : à l'établi des tourelles (barreaux, fer, établi), assemble une base puis donne-lui une arme et des munitions.",
+    "en_us": "**TaCZ Turrets**: at the turret workbench (iron bars, iron, crafting table), build a base, then give it a gun and ammo."
+  },
+  "icon": {
+    "item": "tacz_turrets:scrap_turret"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz_turrets:scrap_turret",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_arme"
+    ]
+  }
+}

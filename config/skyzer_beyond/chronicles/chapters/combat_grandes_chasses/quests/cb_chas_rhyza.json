@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_rhyza",
+  "title": {
+    "fr_fr": "La Rhyza",
+    "en_us": "Rhyza"
+  },
+  "description": {
+    "fr_fr": "Dans les îles extérieures de l'End. Rapide, aveuglante.",
+    "en_us": "On the outer End islands. Fast and blinding."
+  },
+  "icon": {
+    "item": "monsterexpansion:rhyza_claw"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterexpansion:rhyza",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_leive"
+    ]
+  }
+}

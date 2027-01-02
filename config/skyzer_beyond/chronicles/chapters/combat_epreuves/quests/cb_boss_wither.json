@@ -1,0 +1,42 @@
+{
+  "id": "cb_boss_wither",
+  "title": {
+    "fr_fr": "Le Wither",
+    "en_us": "The Wither"
+  },
+  "description": {
+    "fr_fr": "Crânes sur du sable des âmes en T. Invoque-le loin de chez toi, sous terre : il détruit tout.",
+    "en_us": "Skulls on a T of soul sand. Summon it far from home, underground: it destroys everything."
+  },
+  "icon": {
+    "item": "minecraft:nether_star"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:wither",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_wsq",
+      "cb_boss_blaze"
+    ]
+  }
+}

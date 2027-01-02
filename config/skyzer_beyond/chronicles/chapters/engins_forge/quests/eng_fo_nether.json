@@ -1,0 +1,46 @@
+{
+  "id": "eng_fo_nether",
+  "title": {
+    "fr_fr": "La forge du Nether",
+    "en_us": "Nether Forge"
+  },
+  "description": {
+    "fr_fr": "Briques rouges, haut fourneau, bâton de Blaze, bloc d'acier et ta forge : seule elle travaille l'acier et la netherite.",
+    "en_us": "Red nether bricks, blast furnace, blaze rod, steel block and your forge: only it works steel and netherite."
+  },
+  "icon": {
+    "item": "megasarms:nether_forge_block"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:nether_forge_block",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:diamond_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_acier"
+    ]
+  }
+}

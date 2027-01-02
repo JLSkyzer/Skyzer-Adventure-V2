@@ -1,0 +1,40 @@
+{
+  "id": "ind_diesel",
+  "title": {
+    "fr_fr": "Groupe diesel",
+    "en_us": "Diesel Generator"
+  },
+  "description": {
+    "fr_fr": "Une puissance énorme en haute tension, tant qu'on le ravitaille.",
+    "en_us": "Huge high-voltage power, as long as you keep it fed."
+  },
+  "icon": {
+    "item": "immersiveengineering:generator"
+  },
+  "x": 12,
+  "y": 15.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_dieselgen"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_raffinerie"
+    ]
+  }
+}

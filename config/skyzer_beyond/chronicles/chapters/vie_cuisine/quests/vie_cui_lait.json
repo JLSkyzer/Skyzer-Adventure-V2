@@ -1,0 +1,41 @@
+{
+  "id": "vie_cui_lait",
+  "title": {
+    "fr_fr": "Le lait",
+    "en_us": "Milk"
+  },
+  "description": {
+    "fr_fr": "Trayez une vache avec un seau : huit doses de **lait frais** par seau.",
+    "en_us": "Milk a cow with a bucket: eight **fresh milk** per bucket."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:freshmilkitem"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:freshmilkitem",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_sel"
+    ]
+  }
+}

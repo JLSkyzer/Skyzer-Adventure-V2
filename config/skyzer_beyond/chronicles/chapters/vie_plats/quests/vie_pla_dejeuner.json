@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_dejeuner",
+  "title": {
+    "fr_fr": "La tartine",
+    "en_us": "Jelly Toast"
+  },
+  "description": {
+    "fr_fr": "Toast et confiture sur la planche. Simple, nourrissant, et déjà bien meilleur que du pain sec.",
+    "en_us": "Toast and jelly on the board. Simple, filling, and far better than dry bread."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:applejellytoastitem"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:applejellytoastitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_confiture"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_flamant",
+  "title": {
+    "fr_fr": "Le flamant d'hélium",
+    "en_us": "Helium Flamingo"
+  },
+  "description": {
+    "fr_fr": "Nager dans les airs pendant un court moment. Ridicule, et redoutablement utile.",
+    "en_us": "Swim through the air for a short while. Silly, and terribly useful."
+  },
+  "icon": {
+    "item": "artifacts:helium_flamingo"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:helium_flamingo",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bouteille"
+    ]
+  }
+}

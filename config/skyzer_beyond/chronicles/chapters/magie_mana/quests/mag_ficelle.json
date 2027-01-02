@@ -1,0 +1,41 @@
+{
+  "id": "mag_ficelle",
+  "title": {
+    "fr_fr": "La ficelle de mana",
+    "en_us": "Mana String"
+  },
+  "description": {
+    "fr_fr": "De la **ficelle** infusée : pendentifs, arcs et tissu magique.",
+    "en_us": "Infused **string**: pendants, bows and magic cloth."
+  },
+  "icon": {
+    "item": "botania:mana_string"
+  },
+  "x": 4,
+  "y": 22.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_string",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bassin"
+    ]
+  }
+}

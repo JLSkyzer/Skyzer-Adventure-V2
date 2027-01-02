@@ -1,0 +1,45 @@
+{
+  "id": "exp_cypres",
+  "title": {
+    "fr_fr": "Les cyprès",
+    "en_us": "Cypress Swamp"
+  },
+  "description": {
+    "fr_fr": "Marécages où poussent les **cyprès** et parfois un village lacustre.",
+    "en_us": "Swamps of **cypress**, sometimes with a swamp village."
+  },
+  "icon": {
+    "item": "biomeswevegone:cypress_log"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:cypress_swamplands"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:cypress_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bwg"
+    ]
+  }
+}

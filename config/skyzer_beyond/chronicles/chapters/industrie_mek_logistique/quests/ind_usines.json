@@ -1,0 +1,42 @@
+{
+  "id": "ind_usines",
+  "title": {
+    "fr_fr": "L'usine",
+    "en_us": "Factory"
+  },
+  "description": {
+    "fr_fr": "Trois enrichissements en un bloc. Les paliers suivants en font cinq, sept puis neuf.",
+    "en_us": "Three enrichment chambers in one block. Higher tiers make it five, seven, then nine."
+  },
+  "icon": {
+    "item": "mekanism:basic_enriching_factory"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_enriching_factory",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_installeur",
+      "ind_enrichissement"
+    ]
+  }
+}

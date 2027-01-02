@@ -1,0 +1,41 @@
+{
+  "id": "mag_livre",
+  "title": {
+    "fr_fr": "Les livres de sorts",
+    "en_us": "Spell Books"
+  },
+  "description": {
+    "fr_fr": "Un livre et quatre cristaux. Les plus puissants se trouvent dans les coffres et chez les sorciers, pas dans la grille.",
+    "en_us": "A book and four crystals. The mighty ones are found in chests and from wizards, not in the grid."
+  },
+  "icon": {
+    "item": "ebwizardry:spell_book"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:spell_book",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_cristal"
+    ]
+  }
+}

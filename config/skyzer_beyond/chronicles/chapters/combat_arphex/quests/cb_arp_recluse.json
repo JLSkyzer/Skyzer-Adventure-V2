@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_recluse",
+  "title": {
+    "fr_fr": "Les recluses",
+    "en_us": "Recluse Spiders"
+  },
+  "description": {
+    "fr_fr": "Fréquentes la nuit dans la plupart des biomes. Le fil vient avec elles.",
+    "en_us": "Common at night in most biomes. They give string."
+  },
+  "icon": {
+    "item": "minecraft:string"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "arphex:spider_recluse",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_debut"
+    ]
+  }
+}

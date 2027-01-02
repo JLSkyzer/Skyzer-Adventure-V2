@@ -1,0 +1,41 @@
+{
+  "id": "exp_coeur",
+  "title": {
+    "fr_fr": "Cœur des profondeurs",
+    "en_us": "Heart of the Deep"
+  },
+  "description": {
+    "fr_fr": "Le Warden le laisse en tombant. Applique-le sur le grand cadre de la cité : le portail vers **l'Otherside** s'ouvre.",
+    "en_us": "The Warden drops it. Use it on the city's great frame: the portal to the **Otherside** opens."
+  },
+  "icon": {
+    "item": "deeperdarker:heart_of_the_deep"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "deeperdarker:heart_of_the_deep",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cite"
+    ]
+  }
+}

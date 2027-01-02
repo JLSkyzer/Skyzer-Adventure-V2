@@ -1,0 +1,41 @@
+{
+  "id": "en_arc",
+  "title": {
+    "fr_fr": "Le four à arc",
+    "en_us": "Arc Furnace"
+  },
+  "description": {
+    "fr_fr": "Le four électrique allié à un haut fourneau : la fonte à haute cadence.",
+    "en_us": "An electric furnace joined with a blast furnace: high-speed smelting."
+  },
+  "icon": {
+    "item": "electrodynamics:electricarcfurnace"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:electricarcfurnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_four"
+    ]
+  }
+}

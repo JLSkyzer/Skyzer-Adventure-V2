@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_crabe",
+  "title": {
+    "fr_fr": "Crabes épineux",
+    "en_us": "Thorn Crabs"
+  },
+  "description": {
+    "fr_fr": "Rivières et mangroves. Leur carapace épineuse fait une armure.",
+    "en_us": "Rivers and mangroves. Their spiny shell makes armor."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:spiny_shell"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:thornshell_crab",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_debut"
+    ]
+  }
+}

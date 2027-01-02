@@ -1,0 +1,41 @@
+{
+  "id": "exp_nature",
+  "title": {
+    "fr_fr": "Boussole de la Nature",
+    "en_us": "Nature's Compass"
+  },
+  "description": {
+    "fr_fr": "Une boussole, des bûches et des pousses. Clic droit pour **choisir un biome** et obtenir sa direction : elle guidera toutes les quêtes de biomes.",
+    "en_us": "A compass, logs and saplings. Right-click to **pick a biome** and get its direction: it will guide every biome quest."
+  },
+  "icon": {
+    "item": "naturescompass:naturescompass"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "naturescompass:naturescompass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_boussole"
+    ]
+  }
+}

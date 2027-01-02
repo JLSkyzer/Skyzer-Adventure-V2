@@ -1,0 +1,40 @@
+{
+  "id": "exp_puits",
+  "title": {
+    "fr_fr": "Le puits aux vœux",
+    "en_us": "Wishing Well"
+  },
+  "description": {
+    "fr_fr": "Fais un vœu, puis regarde au fond.",
+    "en_us": "Make a wish, then look down."
+  },
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:wishing_well"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_marchands"
+    ]
+  }
+}

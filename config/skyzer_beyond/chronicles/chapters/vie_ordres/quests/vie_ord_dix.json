@@ -1,0 +1,41 @@
+{
+  "id": "vie_ord_dix",
+  "title": {
+    "fr_fr": "L'homme des Ordres",
+    "en_us": "Sworn to the Orders"
+  },
+  "description": {
+    "fr_fr": "Dix Contrats. La **réputation** monte et débloque titres, particules, cadres et articles du Comptoir.",
+    "en_us": "Ten contracts. **Reputation** rises and unlocks titles, particles, frames and shop items."
+  },
+  "icon": {
+    "item": "minecraft:writable_book"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "contract_done",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_un"
+    ]
+  }
+}

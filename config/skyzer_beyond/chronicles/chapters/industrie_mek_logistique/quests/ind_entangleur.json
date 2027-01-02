@@ -1,0 +1,42 @@
+{
+  "id": "ind_entangleur",
+  "title": {
+    "fr_fr": "L'entangleur",
+    "en_us": "Entangloporter"
+  },
+  "description": {
+    "fr_fr": "Il envoie objets, fluides, gaz et énergie à très grande distance, même d'une dimension à l'autre.",
+    "en_us": "It sends items, fluids, gas and power over vast distances, even across dimensions."
+  },
+  "icon": {
+    "item": "mekanism:quantum_entangloporter"
+  },
+  "x": 6,
+  "y": 22.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:quantum_entangloporter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_teleporteur",
+      "ind_circuit_ultime"
+    ]
+  }
+}

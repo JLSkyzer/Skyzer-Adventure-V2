@@ -1,0 +1,41 @@
+{
+  "id": "en_foreuse",
+  "title": {
+    "fr_fr": "La foreuse",
+    "en_us": "Electric Drill"
+  },
+  "description": {
+    "fr_fr": "Batterie, moteur et tête d'acier. Clic droit pour y mettre des améliorations (chance, toucher de soie) ; la touche d'échange de batterie la remplace.",
+    "en_us": "Battery, motor and steel head. Right-click to add upgrades (fortune, silk touch); the swap-battery key replaces it."
+  },
+  "icon": {
+    "item": "electrodynamics:electricdrill"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:electricdrill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere_depart"
+    ]
+  }
+}

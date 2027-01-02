@@ -1,0 +1,42 @@
+{
+  "id": "ind_plutonium",
+  "title": {
+    "fr_fr": "Billes de plutonium",
+    "en_us": "Plutonium Pellets"
+  },
+  "description": {
+    "fr_fr": "Centrifuge les déchets, puis passe le plutonium dans la chambre de réaction.",
+    "en_us": "Centrifuge waste, then run plutonium through the reaction chamber."
+  },
+  "icon": {
+    "item": "mekanism:pellet_plutonium"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:pellet_plutonium",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_etoiles",
+      "ind_centrifugeuse"
+    ]
+  }
+}

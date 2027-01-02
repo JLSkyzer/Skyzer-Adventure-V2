@@ -1,0 +1,46 @@
+{
+  "id": "eng_au_route",
+  "title": {
+    "fr_fr": "La route",
+    "en_us": "Roads"
+  },
+  "description": {
+    "fr_fr": "Asphalte et pinceau à lignes : flèches, zébras et places de parking.",
+    "en_us": "Asphalt and a line painter: arrows, crossings and parking bays."
+  },
+  "icon": {
+    "item": "car:asphalt"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:asphalt",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "car:painter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_voiture"
+    ]
+  }
+}

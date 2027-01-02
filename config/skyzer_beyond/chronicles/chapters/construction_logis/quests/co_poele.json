@@ -1,0 +1,46 @@
+{
+  "id": "co_poele",
+  "title": {
+    "fr_fr": "La poêle",
+    "en_us": "Frying Pan"
+  },
+  "description": {
+    "fr_fr": "Poêle sur le feu, spatule en main.",
+    "en_us": "Pan on the heat, spatula in hand."
+  },
+  "icon": {
+    "item": "refurbished_furniture:frying_pan"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:frying_pan",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "refurbished_furniture:spatula",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_planche"
+    ]
+  }
+}

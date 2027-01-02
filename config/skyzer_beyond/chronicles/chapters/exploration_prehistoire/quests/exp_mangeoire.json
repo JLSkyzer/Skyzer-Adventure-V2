@@ -1,0 +1,46 @@
+{
+  "id": "exp_mangeoire",
+  "title": {
+    "fr_fr": "L'élevage",
+    "en_us": "Rearing"
+  },
+  "description": {
+    "fr_fr": "La **mangeoire** nourrit le troupeau ; le **Dinopédia** dit tout de ton animal.",
+    "en_us": "The **feeder** feeds the herd; the **Dinopedia** tells all about your beast."
+  },
+  "icon": {
+    "item": "fossil:feeder"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:feeder",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "fossil:dinopedia",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_oeuf"
+    ]
+  }
+}

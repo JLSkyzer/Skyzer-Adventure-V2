@@ -1,0 +1,41 @@
+{
+  "id": "ind_activateur",
+  "title": {
+    "fr_fr": "Activateur solaire",
+    "en_us": "Neutron Activator"
+  },
+  "description": {
+    "fr_fr": "Le soleil change les déchets en **polonium**, et le lithium gazeux en **tritium**.",
+    "en_us": "Sunlight turns waste into **polonium**, and lithium gas into **tritium**."
+  },
+  "icon": {
+    "item": "mekanism:solar_neutron_activator"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:solar_neutron_activator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_etoiles"
+    ]
+  }
+}

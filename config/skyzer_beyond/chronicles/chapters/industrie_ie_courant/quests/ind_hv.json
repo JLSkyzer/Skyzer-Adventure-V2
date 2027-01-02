@@ -1,0 +1,52 @@
+{
+  "id": "ind_hv",
+  "title": {
+    "fr_fr": "La haute tension",
+    "en_us": "High Voltage"
+  },
+  "description": {
+    "fr_fr": "Fils d'acier et d'aluminium : le transport à très fort débit.",
+    "en_us": "Steel and aluminium wire: very high throughput."
+  },
+  "icon": {
+    "item": "immersiveengineering:wirecoil_steel"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:wirecoil_steel",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:connector_hv",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:transformer_hv",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_transformateur",
+      "ind_acier_ie"
+    ]
+  }
+}

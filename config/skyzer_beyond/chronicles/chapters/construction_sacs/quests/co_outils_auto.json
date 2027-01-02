@@ -1,0 +1,41 @@
+{
+  "id": "co_outils_auto",
+  "title": {
+    "fr_fr": "Le porte-outils",
+    "en_us": "Tool Swapper"
+  },
+  "description": {
+    "fr_fr": "Il met en main l'outil adapté au bloc que tu frappes.",
+    "en_us": "It puts the right tool in your hand for the block you hit."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:tool_swapper_upgrade"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:tool_swapper_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac"
+    ]
+  }
+}

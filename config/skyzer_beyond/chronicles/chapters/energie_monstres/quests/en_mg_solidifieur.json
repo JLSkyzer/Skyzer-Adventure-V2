@@ -1,0 +1,46 @@
+{
+  "id": "en_mg_solidifieur",
+  "title": {
+    "fr_fr": "L'XP en bonbons",
+    "en_us": "XP Solidifier"
+  },
+  "description": {
+    "fr_fr": "Avec un moule (pépites d'or et XP), il change l'XP liquide en gelées comestibles.",
+    "en_us": "With a mould (gold nuggets and XP) it turns liquid XP into edible jellies."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:xpsolidifier"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:xpsolidifier",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:solid_xp_mould_blank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_cuve"
+    ]
+  }
+}

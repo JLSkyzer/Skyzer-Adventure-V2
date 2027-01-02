@@ -1,0 +1,41 @@
+{
+  "id": "co_pont_pierre",
+  "title": {
+    "fr_fr": "Le pont de pierre",
+    "en_us": "Stone Bridge"
+  },
+  "description": {
+    "fr_fr": "Le grand ouvrage, comme les viaducs des Comptoirs.",
+    "en_us": "The great work, like the viaducts of the Trading Posts."
+  },
+  "icon": {
+    "item": "mcwbridges:stone_brick_bridge"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwbridges:stone_brick_bridge",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_pont_bois"
+    ]
+  }
+}

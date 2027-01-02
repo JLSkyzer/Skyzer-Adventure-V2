@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_creuset",
+  "title": {
+    "fr_fr": "Le creuset",
+    "en_us": "Foundry Lid"
+  },
+  "description": {
+    "fr_fr": "Posé sur un bassin **chauffé**, il fait fondre fonte, bronze ou acier en métal liquide à pomper vers les moules.",
+    "en_us": "On a **heated** basin, it melts iron, bronze or steel into liquid metal to pump to the casts."
+  },
+  "icon": {
+    "item": "createbigcannons:basin_foundry_lid"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:basin_foundry_lid",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_fonte"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_petrole",
+  "title": {
+    "fr_fr": "Le pétrole",
+    "en_us": "Oil"
+  },
+  "description": {
+    "fr_fr": "Il stagne dans les **océans** ; des puits de forage s'y dressent. Remplis un seau.",
+    "en_us": "It pools in the **oceans**; oil wells stand there. Fill a bucket."
+  },
+  "icon": {
+    "item": "ad_astra:oil_bucket"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:oil_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_raffinerie"
+    ]
+  }
+}

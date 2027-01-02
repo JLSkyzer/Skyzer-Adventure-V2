@@ -1,0 +1,51 @@
+{
+  "id": "eng_re_compteur",
+  "title": {
+    "fr_fr": "Le tableau",
+    "en_us": "Fuse Box"
+  },
+  "description": {
+    "fr_fr": "La boîte à fusibles partage le courant en **4 circuits**, reliés à la bobine de câble ; le compteur mesure ce qui passe et garde l'historique.",
+    "en_us": "The fuse box splits power into **4 circuits**, wired with a spool; the meter measures the flow and keeps a history."
+  },
+  "icon": {
+    "item": "create:electron_tube"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:electron_tube",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:power_meter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:fuse_box",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_outils"
+    ]
+  }
+}

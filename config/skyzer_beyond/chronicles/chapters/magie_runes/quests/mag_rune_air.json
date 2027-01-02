@@ -1,0 +1,41 @@
+{
+  "id": "mag_rune_air",
+  "title": {
+    "fr_fr": "Rune de l'air",
+    "en_us": "Rune of Air"
+  },
+  "description": {
+    "fr_fr": "Poudre de mana, manacier, tapis, plume et ficelle.",
+    "en_us": "Mana powder, manasteel, carpet, feather and string."
+  },
+  "icon": {
+    "item": "botania:rune_air"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_air",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_autel"
+    ]
+  }
+}

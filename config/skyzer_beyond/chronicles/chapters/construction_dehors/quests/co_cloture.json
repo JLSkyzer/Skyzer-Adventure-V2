@@ -1,0 +1,41 @@
+{
+  "id": "co_cloture",
+  "title": {
+    "fr_fr": "La clôture",
+    "en_us": "Picket Fence"
+  },
+  "description": {
+    "fr_fr": "Enclos le potager.",
+    "en_us": "Fence in the kitchen garden."
+  },
+  "icon": {
+    "item": "mcwfences:oak_picket_fence"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfences:oak_picket_fence",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_abords"
+    ]
+  }
+}

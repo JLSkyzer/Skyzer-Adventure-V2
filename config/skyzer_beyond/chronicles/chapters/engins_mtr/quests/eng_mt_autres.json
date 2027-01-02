@@ -1,0 +1,51 @@
+{
+  "id": "eng_mt_autres",
+  "title": {
+    "fr_fr": "Bateaux et cabines",
+    "en_us": "Ferries and Cabins"
+  },
+  "description": {
+    "fr_fr": "Même principe sur l'eau (nœuds et tableau bateau) et dans les airs (téléphérique).",
+    "en_us": "Same idea on water (boat nodes and dashboard) and in the air (cable car)."
+  },
+  "icon": {
+    "item": "mtr:dashboard_2"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:dashboard_2",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mtr:boat_node",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "mtr:rail_connector_cable_car",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_tableau"
+    ]
+  }
+}

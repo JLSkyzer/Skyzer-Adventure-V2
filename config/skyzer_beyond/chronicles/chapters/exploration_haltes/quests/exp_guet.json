@@ -1,0 +1,40 @@
+{
+  "id": "exp_guet",
+  "title": {
+    "fr_fr": "La tour de guet",
+    "en_us": "Watchtower"
+  },
+  "description": {
+    "fr_fr": "Monte : la vue révèle ce que la plaine cachait.",
+    "en_us": "Climb up: the view reveals what the plains hid."
+  },
+  "icon": {
+    "item": "minecraft:ladder"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "explorify:watchtower/plains"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ferme"
+    ]
+  }
+}

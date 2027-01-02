@@ -1,0 +1,41 @@
+{
+  "id": "en_transfo_plus",
+  "title": {
+    "fr_fr": "Rapport réglable",
+    "en_us": "Tunable Ratio"
+  },
+  "description": {
+    "fr_fr": "Le modèle Mk2 : rapport réglable dans l'interface et boîtier fermé qui n'électrocute plus. Il demande de l'acier inoxydable, voir le chapitre des alliages.",
+    "en_us": "The Mk2: ratio set in the GUI and a closed casing that no longer shocks. It needs stainless steel, see the alloys chapter."
+  },
+  "icon": {
+    "item": "electrodynamics:advancedupgradetransformer"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:advancedupgradetransformer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_elevateur"
+    ]
+  }
+}

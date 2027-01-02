@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_bouclier",
+  "title": {
+    "fr_fr": "Le bouclier",
+    "en_us": "Shield"
+  },
+  "description": {
+    "fr_fr": "Six planches et un lingot de fer. Maintiens le clic droit pour parer flèches et coups : contre les squelettes, il change tout.",
+    "en_us": "Six planks and one iron ingot. Hold right-click to block arrows and blows: against skeletons it changes everything."
+  },
+  "icon": {
+    "item": "minecraft:shield"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:shield",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_debut"
+    ]
+  }
+}

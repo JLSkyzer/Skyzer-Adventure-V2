@@ -1,0 +1,41 @@
+{
+  "id": "ind_pastilles",
+  "title": {
+    "fr_fr": "Pastilles de PEHD",
+    "en_us": "HDPE Pellets"
+  },
+  "description": {
+    "fr_fr": "Substrat, éthylène liquide et oxygène : le plastique.",
+    "en_us": "Substrate, liquid ethene and oxygen: plastic."
+  },
+  "icon": {
+    "item": "mekanism:hdpe_pellet"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:hdpe_pellet",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_substrat"
+    ]
+  }
+}

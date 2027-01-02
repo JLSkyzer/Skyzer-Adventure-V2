@@ -1,0 +1,42 @@
+{
+  "id": "en_matiere_noire",
+  "title": {
+    "fr_fr": "La matière noire",
+    "en_us": "Dark Matter"
+  },
+  "description": {
+    "fr_fr": "Les deux particules au-dessus de **99,99 %** de la vitesse de la lumière : la matière noire est alors certaine.",
+    "en_us": "Both particles above **99.99%** of light speed: dark matter is then certain."
+  },
+  "icon": {
+    "item": "nuclearscience:celldarkmatter"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:celldarkmatter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_antimatiere",
+      "en_cyclotron"
+    ]
+  }
+}

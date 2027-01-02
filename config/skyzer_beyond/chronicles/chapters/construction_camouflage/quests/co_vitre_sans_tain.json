@@ -1,0 +1,41 @@
+{
+  "id": "co_vitre_sans_tain",
+  "title": {
+    "fr_fr": "La vitre sans tain",
+    "en_us": "One-way Window"
+  },
+  "description": {
+    "fr_fr": "La clé choisit la face qui laisse voir.",
+    "en_us": "The wrench picks the see-through side."
+  },
+  "icon": {
+    "item": "framedblocks:framed_one_way_window"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "framedblocks:framed_one_way_window",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_porte_cachee"
+    ]
+  }
+}

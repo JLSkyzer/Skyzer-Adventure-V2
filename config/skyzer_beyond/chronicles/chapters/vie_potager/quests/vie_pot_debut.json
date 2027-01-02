@@ -1,0 +1,33 @@
+{
+  "id": "vie_pot_debut",
+  "title": {
+    "fr_fr": "La terre nourricière",
+    "en_us": "The Good Earth"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer bâtissaient des cités, mais ils mangeaient d'abord. Ici commence la vie : champs, cuisine, troupeaux et ruches.",
+    "en_us": "The Skyzer built cities, but they ate first. Here life begins: fields, kitchen, herds and hives."
+  },
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

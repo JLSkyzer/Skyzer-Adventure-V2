@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_fonceur",
+  "title": {
+    "fr_fr": "Les fonceurs",
+    "en_us": "Rushers"
+  },
+  "description": {
+    "fr_fr": "Rapides et coriaces. Bouclier levé avant le choc.",
+    "en_us": "Fast and tough. Raise your shield before impact."
+  },
+  "icon": {
+    "item": "minecraft:iron_boots"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:rusher_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_vomisseur"
+    ]
+  }
+}

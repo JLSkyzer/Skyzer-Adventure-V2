@@ -1,0 +1,41 @@
+{
+  "id": "en_combustible",
+  "title": {
+    "fr_fr": "Le combustible",
+    "en_us": "Fuel Rods"
+  },
+  "description": {
+    "fr_fr": "Six verres et trois U-238 (ou un mélange avec U-235 ou plutonium, plus chaud). Quatre barreaux dans le cœur.",
+    "en_us": "Six glass and three U-238 (or a hotter mix with U-235 or plutonium). Four rods in the core."
+  },
+  "icon": {
+    "item": "nuclearscience:fuelleuo2"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:fuelleuo2",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_coeur"
+    ]
+  }
+}

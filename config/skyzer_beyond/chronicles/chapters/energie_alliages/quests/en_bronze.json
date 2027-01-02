@@ -1,0 +1,41 @@
+{
+  "id": "en_bronze",
+  "title": {
+    "fr_fr": "Le bronze",
+    "en_us": "Bronze"
+  },
+  "description": {
+    "fr_fr": "Deux poudres de cuivre et une d'étain, puis au four. Engrenages de bronze : ils servent partout.",
+    "en_us": "Two copper dusts and one tin dust, then smelted. Bronze gears are used everywhere."
+  },
+  "icon": {
+    "item": "mekanism:ingot_bronze"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ingot_bronze",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit2"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "eng_mt_noeud",
+  "title": {
+    "fr_fr": "Les nœuds de rail",
+    "en_us": "Rail Nodes"
+  },
+  "description": {
+    "fr_fr": "Pose des nœuds, puis relie-les deux à deux avec un connecteur : le mod calcule la courbe.",
+    "en_us": "Place nodes, then join pairs with a connector: the mod draws the curve."
+  },
+  "icon": {
+    "item": "mtr:rail"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:rail",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_entree"
+    ]
+  }
+}

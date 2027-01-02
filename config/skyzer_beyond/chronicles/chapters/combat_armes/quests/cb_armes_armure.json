@@ -1,0 +1,56 @@
+{
+  "id": "cb_armes_armure",
+  "title": {
+    "fr_fr": "L'armure de fer",
+    "en_us": "Iron Armor"
+  },
+  "description": {
+    "fr_fr": "Vingt-quatre lingots pour la panoplie. C'est le minimum avant d'aller chercher les ennuis.",
+    "en_us": "Twenty-four ingots for the full set. The bare minimum before looking for trouble."
+  },
+  "icon": {
+    "item": "minecraft:iron_helmet"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:iron_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:iron_leggings",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:iron_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_epee"
+    ]
+  }
+}

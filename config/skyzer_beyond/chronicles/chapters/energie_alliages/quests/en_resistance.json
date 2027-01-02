@@ -1,0 +1,41 @@
+{
+  "id": "en_resistance",
+  "title": {
+    "fr_fr": "La résistance",
+    "en_us": "Titanium Heat Coil"
+  },
+  "description": {
+    "fr_fr": "Neuf lingots de titane passés à la tréfileuse. Le titane vient de son minerai concassé en oxyde, puis du four à oxydation avec du sel.",
+    "en_us": "Nine titanium ingots through the wire mill. Titanium comes from crushed ore turned to oxide, then an oxidation furnace with salt."
+  },
+  "icon": {
+    "item": "electrodynamics:titaniumheatcoil"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:titaniumheatcoil",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_bronze"
+    ]
+  }
+}

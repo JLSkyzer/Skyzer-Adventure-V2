@@ -1,0 +1,46 @@
+{
+  "id": "eng_ar_cible",
+  "title": {
+    "fr_fr": "Le stand de tir",
+    "en_us": "Firing Range"
+  },
+  "description": {
+    "fr_fr": "Cibles fixes et mobiles pour régler ta visée avant le vrai combat.",
+    "en_us": "Still and moving targets to zero your aim."
+  },
+  "icon": {
+    "item": "tacz:target"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz:target",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "tacz:target_minecart",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_arme"
+    ]
+  }
+}

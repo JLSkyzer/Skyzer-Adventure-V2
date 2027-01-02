@@ -1,0 +1,40 @@
+{
+  "id": "cb_arp_chateau",
+  "title": {
+    "fr_fr": "Le Crawling",
+    "en_us": "The Crawling"
+  },
+  "description": {
+    "fr_fr": "Allume le portail du château avec un cristal abyssal. Les profondeurs y sont des couches, de plus en plus dangereuses.",
+    "en_us": "Light the castle portal with an abyssal crystal. Its layers grow deadlier the deeper you go."
+  },
+  "icon": {
+    "item": "arphex:crawling_compass"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "arphex:the_crawling"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_antenne"
+    ]
+  }
+}

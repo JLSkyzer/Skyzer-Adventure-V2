@@ -1,0 +1,40 @@
+{
+  "id": "exp_nidmeca",
+  "title": {
+    "fr_fr": "Nid mécanique",
+    "en_us": "Mechanical Nest"
+  },
+  "description": {
+    "fr_fr": "Un repaire d'engrenages, vestige du Règne.",
+    "en_us": "A lair of cogs, relic of the Reign."
+  },
+  "icon": {
+    "item": "minecraft:iron_block"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:mechanical_nest"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_dirigeable"
+    ]
+  }
+}

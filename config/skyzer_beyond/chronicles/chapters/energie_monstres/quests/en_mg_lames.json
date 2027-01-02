@@ -1,0 +1,46 @@
+{
+  "id": "en_mg_lames",
+  "title": {
+    "fr_fr": "Lames améliorées",
+    "en_us": "Masher Upgrades"
+  },
+  "description": {
+    "fr_fr": "Tranchant, butin, feu, décapitation... chaque amélioration s'empile dans la scie.",
+    "en_us": "Sharpness, looting, fire, beheading... each upgrade stacks in the masher."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:saw_upgrade_sharpness"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:saw_upgrade_sharpness",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:saw_upgrade_looting",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_broyeur"
+    ]
+  }
+}

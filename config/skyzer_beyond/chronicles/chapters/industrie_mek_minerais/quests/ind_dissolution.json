@@ -1,0 +1,44 @@
+{
+  "id": "ind_dissolution",
+  "title": {
+    "fr_fr": "La dissolution",
+    "en_us": "Dissolution Chamber"
+  },
+  "description": {
+    "fr_fr": "L'acide sulfurique dissout le minerai en **boue sale**. Le sommet du traitement : le palier x5.",
+    "en_us": "Sulfuric acid dissolves ore into **dirty slurry**. The peak of processing: the x5 tier."
+  },
+  "icon": {
+    "item": "mekanism:chemical_dissolution_chamber"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_dissolution_chamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_circuit_ultime",
+      "ind_oxydeur",
+      "ind_fluorite",
+      "ind_injection"
+    ]
+  }
+}

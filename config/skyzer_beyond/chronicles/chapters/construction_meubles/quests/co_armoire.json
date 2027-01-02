@@ -1,0 +1,41 @@
+{
+  "id": "co_armoire",
+  "title": {
+    "fr_fr": "L'armoire",
+    "en_us": "Wardrobe"
+  },
+  "description": {
+    "fr_fr": "Des meubles qui rangent vraiment : ouvre-les.",
+    "en_us": "Furniture that really stores: open it."
+  },
+  "icon": {
+    "item": "mcwfurnitures:oak_wardrobe"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwfurnitures:oak_wardrobe",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_bureau"
+    ]
+  }
+}

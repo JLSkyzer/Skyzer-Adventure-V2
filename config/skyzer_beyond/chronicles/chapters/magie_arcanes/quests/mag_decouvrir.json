@@ -1,0 +1,40 @@
+{
+  "id": "mag_decouvrir",
+  "title": {
+    "fr_fr": "Essais et erreurs",
+    "en_us": "Trial and Error"
+  },
+  "description": {
+    "fr_fr": "Un sort inconnu ne dit pas son nom. Le lancer le révèle, mais il peut se retourner contre toi.",
+    "en_us": "An unknown spell keeps its name. Casting it reveals it, but it can backfire."
+  },
+  "icon": {
+    "item": "ebwizardry:spell_book"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:discover_spell"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_livre"
+    ]
+  }
+}

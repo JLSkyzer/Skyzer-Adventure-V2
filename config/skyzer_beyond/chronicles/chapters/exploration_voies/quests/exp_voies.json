@@ -1,0 +1,33 @@
+{
+  "id": "exp_voies",
+  "title": {
+    "fr_fr": "Les voies",
+    "en_us": "The Ways"
+  },
+  "description": {
+    "fr_fr": "Eau, rail, selle ou ciel : chaque route a sa monture. Le jeu compte la distance parcourue sur chacune.",
+    "en_us": "Water, rail, saddle or sky: every road has its mount. The game counts the distance on each."
+  },
+  "icon": {
+    "item": "minecraft:oak_boat"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

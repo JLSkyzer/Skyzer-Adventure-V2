@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_totem",
+  "title": {
+    "fr_fr": "Totem d'immortalité",
+    "en_us": "Totem of Undying"
+  },
+  "description": {
+    "fr_fr": "Les Évocateurs des manoirs et des raids le laissent tomber. En main, il annule une mort.",
+    "en_us": "Evokers from mansions and raids drop it. Held in hand, it cancels one death."
+  },
+  "icon": {
+    "item": "minecraft:totem_of_undying"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:totem_of_undying",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_debut"
+    ]
+  }
+}

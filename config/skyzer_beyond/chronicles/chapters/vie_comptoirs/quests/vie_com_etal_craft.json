@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_etal_craft",
+  "title": {
+    "fr_fr": "L'Étal",
+    "en_us": "The Stall"
+  },
+  "description": {
+    "fr_fr": "Dalles de bois, lingot d'or, tonneau et alliage d'andésite. Posez un **coffre** contre lui : c'est sa réserve.",
+    "en_us": "Wooden slabs, gold ingot, barrel and andesite alloy. Put a **chest** against it: that is its stock."
+  },
+  "icon": {
+    "item": "skyzer_beyond:stall"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:stall",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_vendre"
+    ]
+  }
+}

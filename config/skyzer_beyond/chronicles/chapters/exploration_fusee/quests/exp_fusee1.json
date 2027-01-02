@@ -1,0 +1,44 @@
+{
+  "id": "exp_fusee1",
+  "title": {
+    "fr_fr": "La première fusée",
+    "en_us": "First Rocket"
+  },
+  "description": {
+    "fr_fr": "Six blocs d'acier, quatre ailerons, deux réservoirs, un nez et un moteur. Pose-la, Maj + clic pour le carburant.",
+    "en_us": "Six steel blocks, four fins, two tanks, a nose and an engine. Place it, shift-click to load fuel."
+  },
+  "icon": {
+    "item": "ad_astra:tier_1_rocket"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:tier_1_rocket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_moteur",
+      "exp_cuves",
+      "exp_nez",
+      "exp_etabli"
+    ]
+  }
+}

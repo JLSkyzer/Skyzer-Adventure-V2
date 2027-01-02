@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_maraca",
+  "title": {
+    "fr_fr": "La maraca",
+    "en_us": "Maraca"
+  },
+  "description": {
+    "fr_fr": "Grelot, planches et bâton : les cafards du coin adorent.",
+    "en_us": "Rattle, planks and a stick: local cockroaches love it."
+  },
+  "icon": {
+    "item": "alexsmobs:maraca"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:maraca",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_serpent"
+    ]
+  }
+}

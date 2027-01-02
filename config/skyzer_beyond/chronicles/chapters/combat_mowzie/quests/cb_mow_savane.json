@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_savane",
+  "title": {
+    "fr_fr": "Les chefs masqués",
+    "en_us": "Masked Raptors"
+  },
+  "description": {
+    "fr_fr": "Les Umvuthana des savanes. Les raptors mènent la troupe.",
+    "en_us": "Umvuthana of the savannas. Raptors lead them."
+  },
+  "icon": {
+    "item": "mowziesmobs:umvuthana_mask_fury"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "mowziesmobs:umvuthana_raptor",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_pa_crafteur",
+  "title": {
+    "fr_fr": "L'atelier à colis",
+    "en_us": "Package Crafter"
+  },
+  "description": {
+    "fr_fr": "Le déballeur à côté lui envoie les recettes d'établi : il fabrique et éjecte, tant qu'il a du FE.",
+    "en_us": "The unpackager beside it sends crafting recipes: it crafts and ejects while it has FE."
+  },
+  "icon": {
+    "item": "packagedauto:crafter"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:crafter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_deballeur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_vol",
+  "title": {
+    "fr_fr": "Maître du ciel",
+    "en_us": "Sky Master"
+  },
+  "description": {
+    "fr_fr": "**50 km** en élytres, relancé par des feux d'artifice. Le monde n'a plus de frontières.",
+    "en_us": "**50 km** gliding, boosted by fireworks. The world has no borders left."
+  },
+  "icon": {
+    "item": "minecraft:firework_rocket"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:aviate_one_cm",
+      "value": 5000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ailes"
+    ]
+  }
+}

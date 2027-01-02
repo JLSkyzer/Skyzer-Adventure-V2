@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_imperium",
+  "title": {
+    "fr_fr": "L'Imperium",
+    "en_us": "Imperium"
+  },
+  "description": {
+    "fr_fr": "Quatre tertium et le cristal. Rang 4 : or, lapis, Blaze, Enderman, End.",
+    "en_us": "Four tertium and the crystal. Tier 4: gold, lapis, Blaze, Enderman, End."
+  },
+  "icon": {
+    "item": "mysticalagriculture:imperium_essence"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:imperium_essence",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_tertium"
+    ]
+  }
+}

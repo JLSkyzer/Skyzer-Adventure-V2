@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_tarte",
+  "title": {
+    "fr_fr": "Les tartes",
+    "en_us": "Pie Order"
+  },
+  "description": {
+    "fr_fr": "**8 tartes** aux pommes pour la taverne.",
+    "en_us": "**8 apple pies** for the tavern."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:applepieitem"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:applepieitem",
+      "count": 8,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_miel"
+    ]
+  }
+}

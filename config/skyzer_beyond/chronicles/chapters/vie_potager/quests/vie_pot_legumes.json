@@ -1,0 +1,46 @@
+{
+  "id": "vie_pot_legumes",
+  "title": {
+    "fr_fr": "Carottes et patates",
+    "en_us": "Carrots, Potatoes"
+  },
+  "description": {
+    "fr_fr": "Trouvées dans les champs des villages ou parfois sur les zombies. Elles se replantent telles quelles et nourrissent cochons et lapins.",
+    "en_us": "Found in village fields or on zombies. Replant them as they are; they feed pigs and rabbits."
+  },
+  "icon": {
+    "item": "minecraft:carrot"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:carrot",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:potato",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_seau"
+    ]
+  }
+}

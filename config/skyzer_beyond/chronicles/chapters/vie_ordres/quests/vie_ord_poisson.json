@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_poisson",
+  "title": {
+    "fr_fr": "La marée",
+    "en_us": "Fish Order"
+  },
+  "description": {
+    "fr_fr": "**24 morues** cuites.",
+    "en_us": "**24 cooked cod**."
+  },
+  "icon": {
+    "item": "minecraft:cooked_cod"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:cooked_cod",
+      "count": 24,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_transporteurs",
+  "title": {
+    "fr_fr": "Les transporteurs",
+    "en_us": "Transporters"
+  },
+  "description": {
+    "fr_fr": "Des tubes à objets : configure les sorties des machines et tout circule.",
+    "en_us": "Item pipes: set machine outputs and everything flows."
+  },
+  "icon": {
+    "item": "mekanism:basic_logistical_transporter"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_logistical_transporter",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_logistique"
+    ]
+  }
+}

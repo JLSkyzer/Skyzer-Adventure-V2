@@ -1,0 +1,41 @@
+{
+  "id": "en_if_diamant",
+  "title": {
+    "fr_fr": "Le four de diamant",
+    "en_us": "Diamond Furnace"
+  },
+  "description": {
+    "fr_fr": "Diamants, verre et le four d'or.",
+    "en_us": "Diamonds, glass and the golden furnace."
+  },
+  "icon": {
+    "item": "ironfurnaces:diamond_furnace"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:diamond_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_or"
+    ]
+  }
+}

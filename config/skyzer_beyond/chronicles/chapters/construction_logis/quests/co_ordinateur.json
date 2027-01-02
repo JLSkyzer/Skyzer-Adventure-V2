@@ -1,0 +1,41 @@
+{
+  "id": "co_ordinateur",
+  "title": {
+    "fr_fr": "L'ordinateur",
+    "en_us": "Computer"
+  },
+  "description": {
+    "fr_fr": "Son application **Smart Home** allume et éteint les appareils du même réseau. Renomme-les à l'enclume avant de les poser pour t'y retrouver.",
+    "en_us": "Its **Smart Home** app switches devices on the same network. Rename them on an anvil before placing to tell them apart."
+  },
+  "icon": {
+    "item": "refurbished_furniture:computer"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:computer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tele"
+    ]
+  }
+}

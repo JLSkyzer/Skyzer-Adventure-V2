@@ -1,0 +1,41 @@
+{
+  "id": "co_cuivre",
+  "title": {
+    "fr_fr": "Le coffre de cuivre",
+    "en_us": "Copper Chest"
+  },
+  "description": {
+    "fr_fr": "Premier palier : plus de cases.",
+    "en_us": "First tier: more slots."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:copper_chest"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:copper_chest",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tonneau"
+    ]
+  }
+}

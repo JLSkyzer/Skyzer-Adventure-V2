@@ -1,0 +1,41 @@
+{
+  "id": "en_pg_carter",
+  "title": {
+    "fr_fr": "Le carter conducteur",
+    "en_us": "Conductive Casing"
+  },
+  "description": {
+    "fr_fr": "Applique un lingot de zinc sur un carter d'andésite. Il entre dans presque tout l'appareillage.",
+    "en_us": "Apply a zinc ingot to andesite casing. It goes into nearly all the switchgear."
+  },
+  "icon": {
+    "item": "powergrid:conductive_casing"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:conductive_casing",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_toles"
+    ]
+  }
+}

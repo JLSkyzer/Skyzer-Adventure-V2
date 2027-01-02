@@ -1,0 +1,41 @@
+{
+  "id": "co_recyclage",
+  "title": {
+    "fr_fr": "La broyeuse",
+    "en_us": "Recycle Bin"
+  },
+  "description": {
+    "fr_fr": "Alimentée, elle détruit ce dont tu ne veux plus et te rend un peu d'expérience.",
+    "en_us": "Once powered, it destroys what you no longer want and gives back a little experience."
+  },
+  "icon": {
+    "item": "refurbished_furniture:recycle_bin"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:recycle_bin",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_generateur"
+    ]
+  }
+}

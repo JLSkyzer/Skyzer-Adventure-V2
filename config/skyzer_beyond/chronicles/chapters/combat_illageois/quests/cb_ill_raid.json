@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_raid",
+  "title": {
+    "fr_fr": "Héros du village",
+    "en_us": "Village Hero"
+  },
+  "description": {
+    "fr_fr": "Déclenche un raid avec Mauvais Présage et gagne-le. Les nouveaux illageois y prennent part.",
+    "en_us": "Trigger a raid with Bad Omen and win it. The new illagers join in."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:adventure/hero_of_the_village"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_marauder",
+      "cb_ill_basher"
+    ]
+  }
+}

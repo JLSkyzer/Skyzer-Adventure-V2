@@ -1,0 +1,39 @@
+{
+  "id": "en_atome",
+  "title": {
+    "fr_fr": "L'âge de l'atome",
+    "en_us": "The Atomic Age"
+  },
+  "description": {
+    "fr_fr": "Les Skyzer ont touché au cœur de la matière, et s'y sont brûlés. Protège-toi **avant** de manipuler l'uranium : les radiations tuent.",
+    "en_us": "The Skyzer touched the heart of matter and got burnt. Protect yourself **before** handling uranium: radiation kills."
+  },
+  "icon": {
+    "item": "nuclearscience:geigercounter"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_circuit2"
+    ]
+  }
+}

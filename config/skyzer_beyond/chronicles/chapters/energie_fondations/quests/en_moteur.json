@@ -1,0 +1,42 @@
+{
+  "id": "en_moteur",
+  "title": {
+    "fr_fr": "Le moteur",
+    "en_us": "Motor"
+  },
+  "description": {
+    "fr_fr": "Bobine, deux lingots d'acier, deux fils isolés. C'est la pièce qui fait bouger les générateurs et les machines.",
+    "en_us": "A coil, two steel ingots, two insulated wires. It is what makes generators and machines move."
+  },
+  "icon": {
+    "item": "electrodynamics:motor"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:motor",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_bobine",
+      "en_plaque"
+    ]
+  }
+}

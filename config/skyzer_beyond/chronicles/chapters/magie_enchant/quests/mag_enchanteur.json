@@ -1,0 +1,41 @@
+{
+  "id": "mag_enchanteur",
+  "title": {
+    "fr_fr": "L'enchanteur choisi",
+    "en_us": "The Enchanter"
+  },
+  "description": {
+    "fr_fr": "Table d'enchantement, bloc d'or et émeraude. On y règle soi-même le niveau ; trop haut, il peut ne rien donner.",
+    "en_us": "Enchanting table, gold block and emerald. You set the level yourself; too high may give nothing."
+  },
+  "icon": {
+    "item": "enhanced_enchanting:enchanter"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "enhanced_enchanting:enchanter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_enchanter"
+    ]
+  }
+}

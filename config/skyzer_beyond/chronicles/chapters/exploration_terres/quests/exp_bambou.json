@@ -1,0 +1,45 @@
+{
+  "id": "exp_bambou",
+  "title": {
+    "fr_fr": "La bambouseraie",
+    "en_us": "Bamboo Jungle"
+  },
+  "description": {
+    "fr_fr": "Le bambou sert d'échafaudage, de combustible et de bois. Des pandas y vivent.",
+    "en_us": "Bamboo makes scaffolding, fuel and planks. Pandas live there."
+  },
+  "icon": {
+    "item": "minecraft:bamboo"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:bamboo_jungle"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bamboo",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_jungle"
+    ]
+  }
+}

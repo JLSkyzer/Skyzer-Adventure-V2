@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_casserole",
+  "title": {
+    "fr_fr": "Casserole et saladier",
+    "en_us": "Saucepan and Bowl"
+  },
+  "description": {
+    "fr_fr": "La casserole cuit yaourt, chocolat, caramel et confitures ; le saladier mélange pâte, crème et glace.",
+    "en_us": "The saucepan makes yogurt, chocolate, caramel and jam; the mixing bowl mixes dough, cream and ice cream."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:saucepanitem"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:saucepanitem",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:mixingbowlitem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_marmite"
+    ]
+  }
+}

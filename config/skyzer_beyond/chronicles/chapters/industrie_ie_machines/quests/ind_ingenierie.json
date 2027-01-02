@@ -1,0 +1,46 @@
+{
+  "id": "ind_ingenierie",
+  "title": {
+    "fr_fr": "Blocs d'ingénierie",
+    "en_us": "Engineering Blocks"
+  },
+  "description": {
+    "fr_fr": "Les blocs mécaniques des petites et moyennes machines ; le bloc redstone les commande.",
+    "en_us": "The mechanical blocks of small and mid machines; the redstone block controls them."
+  },
+  "icon": {
+    "item": "immersiveengineering:light_engineering"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:light_engineering",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:rs_engineering",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_tole_metal"
+    ]
+  }
+}

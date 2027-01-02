@@ -1,0 +1,41 @@
+{
+  "id": "ind_cloche",
+  "title": {
+    "fr_fr": "La cloche de jardin",
+    "en_us": "Garden Cloche"
+  },
+  "description": {
+    "fr_fr": "Eau et courant : les cultures poussent seules, plus vite avec de l'engrais.",
+    "en_us": "Water and power: crops grow on their own, faster with fertilizer."
+  },
+  "icon": {
+    "item": "immersiveengineering:cloche"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:cloche",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie"
+    ]
+  }
+}

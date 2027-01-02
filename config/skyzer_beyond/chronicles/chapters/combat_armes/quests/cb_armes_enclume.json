@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_enclume",
+  "title": {
+    "fr_fr": "L'enclume",
+    "en_us": "Anvil"
+  },
+  "description": {
+    "fr_fr": "Blocs et lingots de fer. Elle répare ton équipement et fusionne les enchantements de deux pièces.",
+    "en_us": "Iron blocks and ingots. It repairs your gear and merges enchantments."
+  },
+  "icon": {
+    "item": "minecraft:anvil"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:anvil",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_enchant"
+    ]
+  }
+}

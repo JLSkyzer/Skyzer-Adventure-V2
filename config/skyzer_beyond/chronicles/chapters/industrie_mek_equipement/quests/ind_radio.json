@@ -1,0 +1,46 @@
+{
+  "id": "ind_radio",
+  "title": {
+    "fr_fr": "Mesurer le danger",
+    "en_us": "Measuring Danger"
+  },
+  "description": {
+    "fr_fr": "Le compteur Geiger mesure la radiation ambiante, le dosimètre celle que tu as prise.",
+    "en_us": "The Geiger counter reads ambient radiation, the dosimeter your own dose."
+  },
+  "icon": {
+    "item": "mekanism:geiger_counter"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:geiger_counter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:dosimeter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_equipement"
+    ]
+  }
+}

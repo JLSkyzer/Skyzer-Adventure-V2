@@ -1,0 +1,41 @@
+{
+  "id": "df_gateau",
+  "title": {
+    "fr_fr": "Le mensonge",
+    "en_us": "The Lie"
+  },
+  "description": {
+    "fr_fr": "Il existait donc. Cinquante parts.",
+    "en_us": "So it was real. Fifty slices."
+  },
+  "icon": {
+    "item": "minecraft:cake"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:eat_cake_slice",
+      "value": 50
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

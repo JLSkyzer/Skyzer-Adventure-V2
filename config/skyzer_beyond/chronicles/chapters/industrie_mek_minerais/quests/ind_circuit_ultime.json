@@ -1,0 +1,41 @@
+{
+  "id": "ind_circuit_ultime",
+  "title": {
+    "fr_fr": "Le circuit ultime",
+    "en_us": "Ultimate Circuit"
+  },
+  "description": {
+    "fr_fr": "Circuit d'élite et alliages **atomiques** (obsidienne enrichie infusée dans l'alliage renforcé). Il ouvre le x5 et le nucléaire.",
+    "en_us": "Elite circuit plus **atomic** alloys (enriched obsidian infused into reinforced alloy). It opens x5 and nuclear."
+  },
+  "icon": {
+    "item": "mekanism:ultimate_control_circuit"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ultimate_control_circuit",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_circuit_elite"
+    ]
+  }
+}

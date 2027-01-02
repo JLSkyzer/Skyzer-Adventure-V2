@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_soupe",
+  "title": {
+    "fr_fr": "La soupe du soir",
+    "en_us": "Evening Soup"
+  },
+  "description": {
+    "fr_fr": "**8 soupes** de pommes de terre pour les veilleurs.",
+    "en_us": "**8 potato soups** for the night watch."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:potatosoupitem"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:potatosoupitem",
+      "count": 8,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_poisson"
+    ]
+  }
+}

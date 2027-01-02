@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_sel",
+  "title": {
+    "fr_fr": "Eau et sel",
+    "en_us": "Water and Salt"
+  },
+  "description": {
+    "fr_fr": "Un seau d'eau donne huit **eaux fraîches** ; une eau à la marmite donne du sel. Les deux reviennent dans des dizaines de recettes.",
+    "en_us": "A water bucket gives eight **fresh water**; water in the pot gives salt. Both come back in dozens of recipes."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:freshwateritem"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:freshwateritem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:saltitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_marmite"
+    ]
+  }
+}

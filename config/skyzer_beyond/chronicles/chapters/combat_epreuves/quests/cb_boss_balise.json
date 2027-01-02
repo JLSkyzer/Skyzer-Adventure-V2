@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_balise",
+  "title": {
+    "fr_fr": "La balise",
+    "en_us": "Beacon"
+  },
+  "description": {
+    "fr_fr": "Étoile du Nether, obsidienne et verre : des effets permanents autour d'une pyramide.",
+    "en_us": "Nether star, obsidian and glass: permanent effects around a pyramid."
+  },
+  "icon": {
+    "item": "minecraft:beacon"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:beacon",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_wither"
+    ]
+  }
+}

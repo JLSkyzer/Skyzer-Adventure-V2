@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_four",
+  "title": {
+    "fr_fr": "Moule et presse",
+    "en_us": "Bakeware and Juicer"
+  },
+  "description": {
+    "fr_fr": "Deux ustensiles en **terre cuite** : le moule pour tartes, gâteaux et plats au four ; la presse pour jus, mayonnaise et sauces.",
+    "en_us": "Two **terracotta** tools: bakeware for pies, cakes and oven dishes; the juicer for juices, mayonnaise and sauces."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:bakewareitem"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:bakewareitem",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:juiceritem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_planche"
+    ]
+  }
+}

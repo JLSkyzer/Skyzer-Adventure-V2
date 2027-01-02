@@ -1,0 +1,41 @@
+{
+  "id": "ind_feuilles",
+  "title": {
+    "fr_fr": "Les feuilles de PEHD",
+    "en_us": "HDPE Sheets"
+  },
+  "description": {
+    "fr_fr": "Enrichis les pastilles. Les feuilles équipent la station de modification et toute la MekaSuit.",
+    "en_us": "Enrich the pellets. Sheets equip the modification station and the whole MekaSuit."
+  },
+  "icon": {
+    "item": "mekanism:hdpe_sheet"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:hdpe_sheet",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_pastilles"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ind_coque_fission",
+  "title": {
+    "fr_fr": "La cuve de fission",
+    "en_us": "Fission Casing"
+  },
+  "description": {
+    "fr_fr": "Acier plombé. Les ports font entrer le combustible et l'eau et sortir vapeur et déchets.",
+    "en_us": "Lead-lined steel. Ports bring in fuel and water and let out steam and waste."
+  },
+  "icon": {
+    "item": "mekanismgenerators:fission_reactor_casing"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:fission_reactor_casing",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:fission_reactor_port",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_yellowcake",
+      "ind_centrifugeuse"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_andesite_brique",
+  "title": {
+    "fr_fr": "L'andésite maçonnée",
+    "en_us": "Andesite Bricks"
+  },
+  "description": {
+    "fr_fr": "L'andésite n'encombre plus tes coffres : taille-la en briques et monte un mur.",
+    "en_us": "No more andesite clogging your chests: carve it into bricks and raise a wall."
+  },
+  "icon": {
+    "item": "rechiseled:andesite_bricks"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "rechiseled:andesite_bricks",
+      "count": 48
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ciseau"
+    ]
+  }
+}

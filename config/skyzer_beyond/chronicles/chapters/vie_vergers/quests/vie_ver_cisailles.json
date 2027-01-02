@@ -1,0 +1,41 @@
+{
+  "id": "vie_ver_cisailles",
+  "title": {
+    "fr_fr": "Les cisailles",
+    "en_us": "Shears"
+  },
+  "description": {
+    "fr_fr": "Deux lingots de fer. Sur un bloc-fruit, elles ramassent le **fruit entier** au lieu du seul fruit mûr. Elles tondent aussi vos moutons.",
+    "en_us": "Two iron ingots. On a fruit block they take the **whole block** instead of the ripe fruit. They also shear sheep."
+  },
+  "icon": {
+    "item": "minecraft:shears"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:shears",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_plant"
+    ]
+  }
+}

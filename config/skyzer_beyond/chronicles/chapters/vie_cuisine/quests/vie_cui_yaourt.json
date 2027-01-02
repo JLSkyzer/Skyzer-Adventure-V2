@@ -1,0 +1,41 @@
+{
+  "id": "vie_cui_yaourt",
+  "title": {
+    "fr_fr": "Le yaourt",
+    "en_us": "Yogurt"
+  },
+  "description": {
+    "fr_fr": "Du lait à la casserole. Avec un fruit, il se parfume ; avec des épices, il part dans le curry.",
+    "en_us": "Milk in the saucepan. Add fruit to flavour it, or spices for curry."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:yogurtitem"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:yogurtitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_beurre"
+    ]
+  }
+}

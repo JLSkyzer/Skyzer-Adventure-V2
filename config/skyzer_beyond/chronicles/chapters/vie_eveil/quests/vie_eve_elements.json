@@ -1,0 +1,50 @@
+{
+  "id": "vie_eve_elements",
+  "title": {
+    "fr_fr": "Les quatre éléments",
+    "en_us": "The Four Elements"
+  },
+  "description": {
+    "fr_fr": "Des **agglomérats** d'air, de terre, d'eau et de feu se fabriquent à l'établi ; leurs graines en rendent l'essence. Dix de chaque pour l'éveil.",
+    "en_us": "Craft air, earth, water and fire **agglomeratio**; their seeds yield the essences. Ten of each for the awakening."
+  },
+  "icon": {
+    "item": "mysticalagriculture:air_essence"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:air_essence",
+      "count": 10
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:earth_essence",
+      "count": 10
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:water_essence",
+      "count": 10
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:fire_essence",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

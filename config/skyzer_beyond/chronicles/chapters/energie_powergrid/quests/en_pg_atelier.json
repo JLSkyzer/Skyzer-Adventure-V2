@@ -1,0 +1,55 @@
+{
+  "id": "en_pg_atelier",
+  "title": {
+    "fr_fr": "L'atelier d'abord",
+    "en_us": "The Workshop First"
+  },
+  "description": {
+    "fr_fr": "**Power Grid** branche un vrai réseau électrique sur Create. Il te faut d'abord la presse, la scie, le mélangeur, son bassin et un brûleur à Blaze.",
+    "en_us": "**Power Grid** adds a true electrical grid to Create. First you need the press, the saw, the mixer, its basin and a blaze burner."
+  },
+  "icon": {
+    "item": "create:mechanical_press"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_press",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_saw",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:mechanical_mixer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:basin",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:blaze_burner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

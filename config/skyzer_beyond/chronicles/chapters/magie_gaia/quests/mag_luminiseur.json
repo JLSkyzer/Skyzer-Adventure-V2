@@ -1,0 +1,41 @@
+{
+  "id": "mag_luminiseur",
+  "title": {
+    "fr_fr": "Les luminiseurs",
+    "en_us": "Luminizers"
+  },
+  "description": {
+    "fr_fr": "Ficelle rouge, dragonite et glowstone. Relie-les à la baguette : un trajet de lumière te transporte.",
+    "en_us": "Red string, dragonstone and glowstone. Bind them with the wand: a trail of light carries you."
+  },
+  "icon": {
+    "item": "botania:light_relay"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:light_relay",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_fil_rouge"
+    ]
+  }
+}

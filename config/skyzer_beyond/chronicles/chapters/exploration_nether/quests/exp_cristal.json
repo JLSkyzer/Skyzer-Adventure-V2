@@ -1,0 +1,40 @@
+{
+  "id": "exp_cristal",
+  "title": {
+    "fr_fr": "Gouffre de cristal",
+    "en_us": "Crystal Chasm"
+  },
+  "description": {
+    "fr_fr": "Des parois de cristaux roses.",
+    "en_us": "Walls of pink crystals."
+  },
+  "icon": {
+    "item": "biomesoplenty:rose_quartz_cluster"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:crystalline_chasm"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_infernal"
+    ]
+  }
+}

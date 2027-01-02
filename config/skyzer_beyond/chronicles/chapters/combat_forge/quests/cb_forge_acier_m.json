@@ -1,0 +1,42 @@
+{
+  "id": "cb_forge_acier_m",
+  "title": {
+    "fr_fr": "Le marteau d'acier",
+    "en_us": "Steel Hammer"
+  },
+  "description": {
+    "fr_fr": "Cinq lingots d'acier. Il permet enfin de forger les armes de fer.",
+    "en_us": "Five steel ingots. Now you can forge iron weapons."
+  },
+  "icon": {
+    "item": "megasarms:steel_smithing_hammer"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:steel_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_acier",
+      "cb_forge_fer_m"
+    ]
+  }
+}

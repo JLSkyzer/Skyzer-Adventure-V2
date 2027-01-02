@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_hazmat",
+  "title": {
+    "fr_fr": "Les combinaisons",
+    "en_us": "Hazmats"
+  },
+  "description": {
+    "fr_fr": "Ils laissent des fioles vides.",
+    "en_us": "They drop empty bottles."
+  },
+  "icon": {
+    "item": "minecraft:glass_bottle"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:hazmat_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_pompier"
+    ]
+  }
+}

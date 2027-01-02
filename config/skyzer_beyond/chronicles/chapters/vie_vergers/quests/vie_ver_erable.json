@@ -1,0 +1,46 @@
+{
+  "id": "vie_ver_erable",
+  "title": {
+    "fr_fr": "Érable et noix",
+    "en_us": "Maple and Walnut"
+  },
+  "description": {
+    "fr_fr": "Le sirop d'érable couronne les crêpes ; la noix entre dans le baklava. Les noix se grillent aussi.",
+    "en_us": "Maple syrup tops pancakes; walnuts go into baklava. Nuts can also be roasted."
+  },
+  "icon": {
+    "item": "pamhc2trees:maplesyrupitem"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2trees:maplesyrupitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2trees:walnutitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_debut"
+    ]
+  }
+}

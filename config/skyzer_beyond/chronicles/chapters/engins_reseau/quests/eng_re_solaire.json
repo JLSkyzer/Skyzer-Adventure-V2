@@ -1,0 +1,41 @@
+{
+  "id": "eng_re_solaire",
+  "title": {
+    "fr_fr": "Le soleil",
+    "en_us": "Solar Panels"
+  },
+  "description": {
+    "fr_fr": "De petits panneaux sans carburant ; ils s'agrandissent en modèles moyens puis larges.",
+    "en_us": "Small fuel-free panels; upgradeable to medium and large."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:solar_panel"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:solar_panel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_outils"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "cb_mow_debut",
+  "title": {
+    "fr_fr": "Les vieux maîtres",
+    "en_us": "Old Masters"
+  },
+  "description": {
+    "fr_fr": "Mowzie's Mobs : peu de créatures, toutes mémorables. Leurs reliques ne se brisent jamais pour certaines.",
+    "en_us": "Mowzie's Mobs: few creatures, all memorable. Some of their relics never break."
+  },
+  "icon": {
+    "item": "mowziesmobs:wrought_helmet"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

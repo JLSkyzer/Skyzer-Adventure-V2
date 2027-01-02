@@ -1,0 +1,46 @@
+{
+  "id": "eng_fo_maitre",
+  "title": {
+    "fr_fr": "La lame du maître",
+    "en_us": "Master Blade"
+  },
+  "description": {
+    "fr_fr": "Marteau de netherite à la table de forge, puis une épée à deux mains d'acier promue en netherite. L'œuvre d'une vie.",
+    "en_us": "Netherite hammer at the smithing table, then a steel zweihander upgraded to netherite. A life's work."
+  },
+  "icon": {
+    "item": "megasarms:netherite_smithing_hammer"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:netherite_smithing_hammer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:netherite_zweihander",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_lame"
+    ]
+  }
+}

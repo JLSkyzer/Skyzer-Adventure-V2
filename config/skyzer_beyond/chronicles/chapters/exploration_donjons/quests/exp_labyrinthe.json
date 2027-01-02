@@ -1,0 +1,40 @@
+{
+  "id": "exp_labyrinthe",
+  "title": {
+    "fr_fr": "Le dédale",
+    "en_us": "Monster Maze"
+  },
+  "description": {
+    "fr_fr": "Dans les forêts sombres et les séquoias.",
+    "en_us": "In dark and redwood forests."
+  },
+  "icon": {
+    "item": "minecraft:cobweb"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:monster_maze"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_donjons"
+    ]
+  }
+}

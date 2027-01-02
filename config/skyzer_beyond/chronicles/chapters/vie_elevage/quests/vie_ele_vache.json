@@ -1,0 +1,46 @@
+{
+  "id": "vie_ele_vache",
+  "title": {
+    "fr_fr": "Les vaches",
+    "en_us": "Cows"
+  },
+  "description": {
+    "fr_fr": "Blé pour les reproduire. Lait pour la crémerie, cuir pour les livres et le sac.",
+    "en_us": "Wheat breeds them. Milk for the dairy, leather for books and bags."
+  },
+  "icon": {
+    "item": "minecraft:milk_bucket"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:milk_bucket",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:leather",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_enclos"
+    ]
+  }
+}

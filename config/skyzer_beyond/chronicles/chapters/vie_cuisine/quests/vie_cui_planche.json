@@ -1,0 +1,35 @@
+{
+  "id": "vie_cui_planche",
+  "title": {
+    "fr_fr": "La planche à découper",
+    "en_us": "Cutting Board"
+  },
+  "description": {
+    "fr_fr": "Un lingot de cuivre, un bâton, une planche. Les ustensiles de cuisine **restent dans la grille** et servent sans fin. La planche assemble salades et sandwichs.",
+    "en_us": "A copper ingot, a stick, a plank. Kitchen tools **stay in the grid** and last forever. The board assembles salads and sandwiches."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:cuttingboarditem"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:cuttingboarditem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

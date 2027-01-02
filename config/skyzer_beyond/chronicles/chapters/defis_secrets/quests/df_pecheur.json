@@ -1,0 +1,41 @@
+{
+  "id": "df_pecheur",
+  "title": {
+    "fr_fr": "Le silence du lac",
+    "en_us": "Quiet Waters"
+  },
+  "description": {
+    "fr_fr": "Cent prises au bout d'un fil.",
+    "en_us": "A hundred catches on a line."
+  },
+  "icon": {
+    "item": "minecraft:fishing_rod"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:fish_caught",
+      "value": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

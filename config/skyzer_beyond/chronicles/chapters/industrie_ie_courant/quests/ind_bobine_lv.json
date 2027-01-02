@@ -1,0 +1,41 @@
+{
+  "id": "ind_bobine_lv",
+  "title": {
+    "fr_fr": "Les bobines LV",
+    "en_us": "LV Wire Coils"
+  },
+  "description": {
+    "fr_fr": "Quatre fils de cuivre et un bâton. Clic sur un premier bloc puis le second pour tendre le câble.",
+    "en_us": "Four copper wires and a stick. Click one block then another to string the cable."
+  },
+  "icon": {
+    "item": "immersiveengineering:wirecoil_copper"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:wirecoil_copper",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_courant"
+    ]
+  }
+}

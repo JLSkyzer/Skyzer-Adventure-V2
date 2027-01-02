@@ -1,0 +1,41 @@
+{
+  "id": "co_bricoleur",
+  "title": {
+    "fr_fr": "La table de bricolage",
+    "en_us": "Tinkering Table"
+  },
+  "description": {
+    "fr_fr": "Lanternes, lampes de redstone, lanternes marines et barreaux de fer : la lumière et le métal léger.",
+    "en_us": "Lanterns, redstone lamps, sea lanterns and iron bars: light and light metal."
+  },
+  "icon": {
+    "item": "chipped:tinkering_table"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:tinkering_table",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chantier"
+    ]
+  }
+}

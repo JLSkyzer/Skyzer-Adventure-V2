@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_acier",
+  "title": {
+    "fr_fr": "L'acier",
+    "en_us": "Steel"
+  },
+  "description": {
+    "fr_fr": "Deux fers et du charbon au mixeur chauffé. Il mène aux canons **frettés**, les plus solides avec le nethersteel.",
+    "en_us": "Two iron and coal in a heated mixer. It leads to **built-up** cannons, the strongest along with nethersteel."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_steel"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_bronze"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_mem_archiviste",
+  "title": {
+    "fr_fr": "L'archiviste",
+    "en_us": "The Archivist"
+  },
+  "description": {
+    "fr_fr": "Trente pages lues. Vous en savez plus sur la Rupture que quiconque au Seuil.",
+    "en_us": "Thirty pages read. You know more of the Rupture than anyone at the Threshold."
+  },
+  "icon": {
+    "item": "minecraft:written_book"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "codex_read",
+      "count": 30
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_collection"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_enrichissement",
+  "title": {
+    "fr_fr": "L'enrichissement",
+    "en_us": "Enrichment Chamber"
+  },
+  "description": {
+    "fr_fr": "La première machine qui **double tes minerais** : un bloc de minerai donne deux poudres, à cuire ensuite. Elle enrichit aussi le charbon et la redstone pour l'infuseur.",
+    "en_us": "The first machine that **doubles your ores**: one ore block gives two dusts to smelt. It also enriches carbon and redstone for the infuser."
+  },
+  "icon": {
+    "item": "mekanism:enrichment_chamber"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:enrichment_chamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carter"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "exp_mangrove",
+  "title": {
+    "fr_fr": "La mangrove",
+    "en_us": "Mangrove Swamp"
+  },
+  "description": {
+    "fr_fr": "Racines, boue et grenouilles. Les Skyzer y cachaient leurs caches.",
+    "en_us": "Roots, mud and frogs. The Skyzer hid their caches there."
+  },
+  "icon": {
+    "item": "minecraft:mangrove_propagule"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:mangrove_swamp"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:mangrove_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cerisier"
+    ]
+  }
+}

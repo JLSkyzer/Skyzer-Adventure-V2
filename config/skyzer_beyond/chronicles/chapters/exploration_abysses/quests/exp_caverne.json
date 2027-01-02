@@ -1,0 +1,40 @@
+{
+  "id": "exp_caverne",
+  "title": {
+    "fr_fr": "Cavernes en fleurs",
+    "en_us": "Blooming Caverns"
+  },
+  "description": {
+    "fr_fr": "Les donjons de l'Otherside s'y creusent.",
+    "en_us": "Otherside dungeons are dug there."
+  },
+  "icon": {
+    "item": "deeperdarker:blooming_sculk_stone"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "deeperdarker:blooming_caverns"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_otherside"
+    ]
+  }
+}

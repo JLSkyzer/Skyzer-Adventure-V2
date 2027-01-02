@@ -1,0 +1,41 @@
+{
+  "id": "eng_re_transfo",
+  "title": {
+    "fr_fr": "Le transformateur",
+    "en_us": "Transformer"
+  },
+  "description": {
+    "fr_fr": "Il relie la haute tension des pylônes au réseau basse tension de ta maison, avec un peu de perte.",
+    "en_us": "It links the pylons' high voltage to your home's low voltage grid, with a small loss."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:transformer"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:transformer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_pylones"
+    ]
+  }
+}

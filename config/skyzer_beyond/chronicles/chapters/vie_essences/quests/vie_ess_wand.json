@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_wand",
+  "title": {
+    "fr_fr": "Le bâton mystique",
+    "en_us": "The Wand"
+  },
+  "description": {
+    "fr_fr": "Un bâton, une pierre et une essence d'inferium. Clic sur l'autel pour lancer l'infusion.",
+    "en_us": "A stick, stone and inferium essence. Click the altar to start the infusion."
+  },
+  "icon": {
+    "item": "mysticalagriculture:wand"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:wand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_autel"
+    ]
+  }
+}

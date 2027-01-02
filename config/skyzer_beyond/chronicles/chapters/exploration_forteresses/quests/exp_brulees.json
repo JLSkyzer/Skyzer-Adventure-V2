@@ -1,0 +1,40 @@
+{
+  "id": "exp_brulees",
+  "title": {
+    "fr_fr": "Mines brûlées",
+    "en_us": "Scorched Mines"
+  },
+  "description": {
+    "fr_fr": "Dans les déserts.",
+    "en_us": "In deserts."
+  },
+  "icon": {
+    "item": "minecraft:orange_terracotta"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:scorched_mines"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mines"
+    ]
+  }
+}

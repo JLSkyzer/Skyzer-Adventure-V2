@@ -1,0 +1,41 @@
+{
+  "id": "co_frigo",
+  "title": {
+    "fr_fr": "Le réfrigérateur",
+    "en_us": "Fridge"
+  },
+  "description": {
+    "fr_fr": "Il range les vivres. Son compartiment congélateur fige certains liquides.",
+    "en_us": "It stores food. Its freezer compartment turns some liquids solid."
+  },
+  "icon": {
+    "item": "refurbished_furniture:light_fridge"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:light_fridge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_generateur"
+    ]
+  }
+}

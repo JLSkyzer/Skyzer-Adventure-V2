@@ -1,0 +1,35 @@
+{
+  "id": "en_acier",
+  "title": {
+    "fr_fr": "L'acier d'abord",
+    "en_us": "Steel First"
+  },
+  "description": {
+    "fr_fr": "Toute l'électricité des Skyzer repose sur l'**acier** : passe des lingots de fer au **haut fourneau**. Il en faudra des piles entières.",
+    "en_us": "All Skyzer electricity rests on **steel**: run iron ingots through a **blast furnace**. You will need stacks of it."
+  },
+  "icon": {
+    "item": "immersiveengineering:ingot_steel"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:ingot_steel",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

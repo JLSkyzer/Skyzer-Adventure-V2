@@ -1,0 +1,46 @@
+{
+  "id": "en_mg_cuve",
+  "title": {
+    "fr_fr": "Cuve et robinet",
+    "en_us": "Tank and XP Tap"
+  },
+  "description": {
+    "fr_fr": "La cuve garde l'XP liquide ; le robinet, sur son côté, la rend en orbes.",
+    "en_us": "The tank keeps liquid XP; the tap on its side turns it back into orbs."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:tank"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:tank",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:xp_tap",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_entonnoir"
+    ]
+  }
+}

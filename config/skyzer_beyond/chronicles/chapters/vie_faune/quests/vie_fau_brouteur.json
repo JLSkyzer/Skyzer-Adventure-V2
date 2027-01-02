@@ -1,0 +1,41 @@
+{
+  "id": "vie_fau_brouteur",
+  "title": {
+    "fr_fr": "La mousse de sève",
+    "en_us": "Sap Moss"
+  },
+  "description": {
+    "fr_fr": "Le **brouteur de sève** des forêts se tond aux cisailles et repousse avec le temps. Ne le tuez pas : il ne laisse rien.",
+    "en_us": "The forest **sap grazer** can be sheared and regrows. Do not kill it: it drops nothing."
+  },
+  "icon": {
+    "item": "skyzer_beyond:seve_moss"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:seve_moss",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_debut"
+    ]
+  }
+}

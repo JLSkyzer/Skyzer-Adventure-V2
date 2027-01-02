@@ -1,0 +1,41 @@
+{
+  "id": "ind_coeur_electro",
+  "title": {
+    "fr_fr": "Le cœur électrolytique",
+    "en_us": "Electrolytic Core"
+  },
+  "description": {
+    "fr_fr": "Poudres de fer, d'or et d'osmium autour d'alliage : la pièce maîtresse de l'électrolyseur et du générateur à gaz.",
+    "en_us": "Iron, gold and osmium dusts around alloy: the key part of the separator and gas generator."
+  },
+  "icon": {
+    "item": "mekanism:electrolytic_core"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:electrolytic_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_minerais"
+    ]
+  }
+}

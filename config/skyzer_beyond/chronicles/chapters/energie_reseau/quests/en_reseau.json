@@ -1,0 +1,40 @@
+{
+  "id": "en_reseau",
+  "title": {
+    "fr_fr": "Maîtriser le réseau",
+    "en_us": "Master the Grid"
+  },
+  "description": {
+    "fr_fr": "Avec des bobines, un circuit et de l'acier, tu peux aller plus loin : changer la tension, protéger tes lignes et produire sans carburant.",
+    "en_us": "With coils, a circuit and steel you can go further: change voltage, protect your lines and generate without fuel."
+  },
+  "icon": {
+    "item": "electrodynamics:wireinsulatedgoldblack"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_bobine",
+      "en_circuit"
+    ]
+  }
+}

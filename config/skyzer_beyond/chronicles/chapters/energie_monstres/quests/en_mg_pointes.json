@@ -1,0 +1,41 @@
+{
+  "id": "en_mg_pointes",
+  "title": {
+    "fr_fr": "Les pointes de fer",
+    "en_us": "Iron Spikes"
+  },
+  "description": {
+    "fr_fr": "La mort simple : elles laissent aussi l'XP, mais ne comptent pas comme tes victimes.",
+    "en_us": "Simple death: XP still drops, but they are not counted as your kills."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:spikes"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:spikes",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_ecouvillon"
+    ]
+  }
+}

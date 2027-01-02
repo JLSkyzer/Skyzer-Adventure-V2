@@ -1,0 +1,41 @@
+{
+  "id": "en_oc_boitier",
+  "title": {
+    "fr_fr": "L'ordinateur",
+    "en_us": "Computer"
+  },
+  "description": {
+    "fr_fr": "Le boîtier. Il ne démarre qu'avec processeur, mémoire, mémoire flash et du courant.",
+    "en_us": "The case. It only boots with a CPU, memory, flash memory and power."
+  },
+  "icon": {
+    "item": "oc2r:computer"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:computer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_carte"
+    ]
+  }
+}

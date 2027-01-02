@@ -1,0 +1,41 @@
+{
+  "id": "co_rambarde",
+  "title": {
+    "fr_fr": "Les rambardes",
+    "en_us": "Railings"
+  },
+  "description": {
+    "fr_fr": "Borde l'escalier et la mezzanine.",
+    "en_us": "Edge your stairs and mezzanine."
+  },
+  "icon": {
+    "item": "mcwstairs:oak_railing"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwstairs:oak_railing",
+      "count": 12
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_escalier"
+    ]
+  }
+}

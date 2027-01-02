@@ -1,0 +1,42 @@
+{
+  "id": "ind_mottes",
+  "title": {
+    "fr_fr": "Les mottes",
+    "en_us": "Clumps"
+  },
+  "description": {
+    "fr_fr": "Les mottes vont au broyeur (poudre sale), puis à l'enrichissement, puis au four. La chaîne s'allonge : automatise-la.",
+    "en_us": "Clumps go to the crusher (dirty dust), then enrichment, then the furnace. The chain grows: automate it."
+  },
+  "icon": {
+    "item": "mekanism:clump_iron"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:clump_iron",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_purification",
+      "ind_broyeur"
+    ]
+  }
+}

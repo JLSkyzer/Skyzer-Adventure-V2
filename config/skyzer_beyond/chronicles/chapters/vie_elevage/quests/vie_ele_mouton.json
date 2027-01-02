@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_mouton",
+  "title": {
+    "fr_fr": "Les moutons",
+    "en_us": "Sheep"
+  },
+  "description": {
+    "fr_fr": "Tondus aux cisailles, ils donnent jusqu'à trois laines et broutent pour repousser. Les autels mystiques en demandent de la colorée.",
+    "en_us": "Shorn, they give up to three wool and graze to regrow. Mystical altars want coloured wool."
+  },
+  "icon": {
+    "item": "minecraft:white_wool"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:white_wool",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_enclos"
+    ]
+  }
+}

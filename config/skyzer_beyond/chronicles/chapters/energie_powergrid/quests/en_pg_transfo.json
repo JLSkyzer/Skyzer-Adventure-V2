@@ -1,0 +1,41 @@
+{
+  "id": "en_pg_transfo",
+  "title": {
+    "fr_fr": "Les transformateurs",
+    "en_us": "Transformer Cores"
+  },
+  "description": {
+    "fr_fr": "Bobine un primaire et un secondaire au fil : le rapport des spires change la tension. Les longues lignes perdent moins en haute tension.",
+    "en_us": "Wind a primary and a secondary: the turn ratio changes voltage. Long lines lose less at high voltage."
+  },
+  "icon": {
+    "item": "powergrid:transformer_core"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:transformer_core",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_generateur"
+    ]
+  }
+}

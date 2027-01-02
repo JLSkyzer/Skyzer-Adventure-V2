@@ -1,0 +1,41 @@
+{
+  "id": "mag_corporea",
+  "title": {
+    "fr_fr": "Le réseau corporea",
+    "en_us": "Corporea"
+  },
+  "description": {
+    "fr_fr": "Étincelle, poudre féerique et air du néant. Posées sur des coffres, elles mettent les stocks en réseau. Il faut une étincelle maîtresse.",
+    "en_us": "Spark, pixie dust and ender air. Placed on chests, they network your storage. One master spark is required."
+  },
+  "icon": {
+    "item": "botania:corporea_spark"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:corporea_spark",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_air_ender"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "exp_gemme",
+  "title": {
+    "fr_fr": "La gemme scarabée",
+    "en_us": "Scarab Gem"
+  },
+  "description": {
+    "fr_fr": "Rare : blocs fossiles, académie ou maison d'archéologue. **Elle ouvre le sarcophage.**",
+    "en_us": "Rare: fossil blocks, academy or archaeologist house. **It opens the sarcophagus.**"
+  },
+  "icon": {
+    "item": "fossil:scarab_gem"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:scarab_gem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_academie"
+    ]
+  }
+}

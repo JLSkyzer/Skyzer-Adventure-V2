@@ -1,0 +1,41 @@
+{
+  "id": "en_four",
+  "title": {
+    "fr_fr": "Le four électrique",
+    "en_us": "Electric Furnace"
+  },
+  "description": {
+    "fr_fr": "Circuit, moteur et sept plaques : il cuit sans combustible.",
+    "en_us": "A circuit, a motor and seven plates: it smelts with no fuel."
+  },
+  "icon": {
+    "item": "electrodynamics:electricfurnace"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:electricfurnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atelier"
+    ]
+  }
+}

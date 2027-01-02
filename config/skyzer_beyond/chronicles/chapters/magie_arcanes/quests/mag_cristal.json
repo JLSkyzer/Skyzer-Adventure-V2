@@ -1,0 +1,35 @@
+{
+  "id": "mag_cristal",
+  "title": {
+    "fr_fr": "Les cristaux magiques",
+    "en_us": "Magic Crystals"
+  },
+  "description": {
+    "fr_fr": "Mine le **minerai de cristal** ou broie des **fleurs cristallines**. Tout l'art des sorciers se paie en cristaux.",
+    "en_us": "Mine **crystal ore** or craft **crystal flowers** down. All of wizardry is paid for in crystals."
+  },
+  "icon": {
+    "item": "ebwizardry:magic_crystal"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:magic_crystal",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

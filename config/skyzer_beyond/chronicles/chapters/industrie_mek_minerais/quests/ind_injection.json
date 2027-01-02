@@ -1,0 +1,43 @@
+{
+  "id": "ind_injection",
+  "title": {
+    "fr_fr": "L'injection",
+    "en_us": "Injection Chamber"
+  },
+  "description": {
+    "fr_fr": "Au chlorure d'hydrogène, le minerai devient des **éclats** : le palier x4. Les éclats rejoignent la purification.",
+    "en_us": "With hydrogen chloride, ore becomes **shards**: the x4 tier. Shards then feed purification."
+  },
+  "icon": {
+    "item": "mekanism:chemical_injection_chamber"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chemical_injection_chamber",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_purification",
+      "ind_infuseur_chimique",
+      "ind_circuit_elite"
+    ]
+  }
+}

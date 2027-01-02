@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_pain",
+  "title": {
+    "fr_fr": "Le pain",
+    "en_us": "Bread"
+  },
+  "description": {
+    "fr_fr": "Trois blés alignés à l'établi. Plusieurs plats demandent un « pain » : hamburgers, croque-monsieur, sandwichs.",
+    "en_us": "Three wheat in a row. Many dishes need bread: burgers, grilled cheese, sandwiches."
+  },
+  "icon": {
+    "item": "minecraft:bread"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_ble"
+    ]
+  }
+}

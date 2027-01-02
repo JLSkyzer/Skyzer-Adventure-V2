@@ -1,0 +1,33 @@
+{
+  "id": "exp_depart",
+  "title": {
+    "fr_fr": "Le voyageur",
+    "en_us": "The Wayfarer"
+  },
+  "description": {
+    "fr_fr": "Avant les Comptoirs, les Skyzer marchaient. Ce livre suit leurs pas : routes, biomes, ruines, mondes lointains. Choisis par où commencer.",
+    "en_us": "Before the Trading Posts, the Skyzer walked. This book follows their steps: roads, biomes, ruins, far worlds. Pick where to start."
+  },
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

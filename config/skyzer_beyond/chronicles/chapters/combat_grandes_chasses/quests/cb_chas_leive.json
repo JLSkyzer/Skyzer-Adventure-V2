@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_leive",
+  "title": {
+    "fr_fr": "Le Leivekilth",
+    "en_us": "Leivekilth"
+  },
+  "description": {
+    "fr_fr": "1000 PV, sur l'océan gelé. Prépare un bateau et de quoi résister au froid.",
+    "en_us": "1000 HP, on frozen oceans. Bring a boat and cold protection."
+  },
+  "icon": {
+    "item": "monsterexpansion:leivekilth_tusk"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterexpansion:leivekilth",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_rakoth"
+    ]
+  }
+}

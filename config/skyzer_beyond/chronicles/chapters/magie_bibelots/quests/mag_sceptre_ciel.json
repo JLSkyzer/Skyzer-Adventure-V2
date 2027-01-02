@@ -1,0 +1,41 @@
+{
+  "id": "mag_sceptre_ciel",
+  "title": {
+    "fr_fr": "Le bâton des cieux",
+    "en_us": "Rod of the Skies"
+  },
+  "description": {
+    "fr_fr": "Plume, rune de l'air et brindille : un grand bond porté par le vent, pour franchir un ravin.",
+    "en_us": "Feather, rune of air and a twig: a great wind-borne leap, to clear a ravine."
+  },
+  "icon": {
+    "item": "botania:tornado_rod"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:tornado_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibelots"
+    ]
+  }
+}

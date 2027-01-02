@@ -1,0 +1,41 @@
+{
+  "id": "mag_patte",
+  "title": {
+    "fr_fr": "Le pied chanceux",
+    "en_us": "Lucky Foot"
+  },
+  "description": {
+    "fr_fr": "Lâchée rarement par les lapins. Avec une potion étrange, elle donne la **Chance** (Apotheosis ajoute aussi Hâte et Résistance).",
+    "en_us": "Rarely dropped by rabbits. With an awkward potion it brews **Luck** (Apotheosis also adds Haste and Resistance)."
+  },
+  "icon": {
+    "item": "apotheosis:lucky_foot"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:lucky_foot",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_larme"
+    ]
+  }
+}

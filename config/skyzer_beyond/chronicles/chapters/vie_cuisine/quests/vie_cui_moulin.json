@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_moulin",
+  "title": {
+    "fr_fr": "Moulin et rouleau",
+    "en_us": "Grinder and Roller"
+  },
+  "description": {
+    "fr_fr": "Le moulin (andésite) broie farine, viande et épices ; le rouleau (bâton et bûche) presse l'huile et étire les pâtes.",
+    "en_us": "The grinder (andesite) grinds flour, meat and spices; the roller (stick and log) presses oil and rolls pasta."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:grinderitem"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:grinderitem",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:rolleritem",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_planche"
+    ]
+  }
+}

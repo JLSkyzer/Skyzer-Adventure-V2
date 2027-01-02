@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_colibri",
+  "title": {
+    "fr_fr": "La mangeoire",
+    "en_us": "Bird Feeder"
+  },
+  "description": {
+    "fr_fr": "Cuivre, tournesols et bouteille. Remplie d'eau et de sucre, elle retient les **colibris**, qui pollinisent les cultures mieux que les abeilles.",
+    "en_us": "Copper, sunflowers and a bottle. Filled with water and sugar it keeps **hummingbirds**, better pollinators than bees."
+  },
+  "icon": {
+    "item": "alexsmobs:hummingbird_feeder"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:hummingbird_feeder",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_dico"
+    ]
+  }
+}

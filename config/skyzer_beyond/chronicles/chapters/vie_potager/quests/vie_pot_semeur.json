@@ -1,0 +1,42 @@
+{
+  "id": "vie_pot_semeur",
+  "title": {
+    "fr_fr": "Le fermier accompli",
+    "en_us": "Seasoned Farmer"
+  },
+  "description": {
+    "fr_fr": "Du blé aux vaches et aux moutons, des carottes aux cochons, des graines aux poules : **dix naissances**. Le champ nourrit désormais le troupeau.",
+    "en_us": "Wheat for cows and sheep, carrots for pigs, seeds for hens: **ten births**. The field now feeds the herd."
+  },
+  "icon": {
+    "item": "minecraft:hay_block"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:animals_bred",
+      "value": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_pain",
+      "vie_pot_os"
+    ]
+  }
+}

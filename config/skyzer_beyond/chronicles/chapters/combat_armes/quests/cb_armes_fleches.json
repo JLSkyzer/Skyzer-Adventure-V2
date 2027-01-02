@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_fleches",
+  "title": {
+    "fr_fr": "Flèches spectrales",
+    "en_us": "Spectral Arrows"
+  },
+  "description": {
+    "fr_fr": "Poudre de pierre lumineuse autour d'une flèche : la cible brille à travers les murs. Parfait contre les fuyards.",
+    "en_us": "Glowstone dust around an arrow: the target glows through walls. Great against runners."
+  },
+  "icon": {
+    "item": "minecraft:spectral_arrow"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:spectral_arrow",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_arbalete"
+    ]
+  }
+}

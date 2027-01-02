@@ -1,0 +1,40 @@
+{
+  "id": "cb_forge_parade",
+  "title": {
+    "fr_fr": "La parade",
+    "en_us": "The Parry"
+  },
+  "description": {
+    "fr_fr": "Bloque juste avant l'impact : la parade réduit les dégâts sans user la garde. Entraîne-toi avec une lame de bois.",
+    "en_us": "Block just before impact: a parry cuts damage without wearing down guard. Practise with a wooden blade."
+  },
+  "icon": {
+    "item": "megasarms:wooden_longsword"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "megasarms:b_parry_any"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_etabli"
+    ]
+  }
+}

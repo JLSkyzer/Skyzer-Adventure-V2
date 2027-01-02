@@ -1,0 +1,46 @@
+{
+  "id": "eng_co_batterie",
+  "title": {
+    "fr_fr": "La batterie cinétique",
+    "en_us": "Kinetic Battery"
+  },
+  "description": {
+    "fr_fr": "Elle stocke de la contrainte : elle se charge quand tu as du surplus et la rend plus tard. Chargée, elle se déplace même en objet.",
+    "en_us": "It stores stress: charge it on surplus, release later. A full one keeps its charge as an item."
+  },
+  "icon": {
+    "item": "create:precision_mechanism"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:precision_mechanism",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_connected:kinetic_battery",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_surcharge"
+    ]
+  }
+}

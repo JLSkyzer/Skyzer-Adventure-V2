@@ -1,0 +1,43 @@
+{
+  "id": "ind_module_base",
+  "title": {
+    "fr_fr": "La base de module",
+    "en_us": "Module Base"
+  },
+  "description": {
+    "fr_fr": "PEHD, étain et bronze : le socle de tous les modules.",
+    "en_us": "HDPE, tin and bronze: the base of every module."
+  },
+  "icon": {
+    "item": "mekanism:module_base"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:module_base",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_feuilles",
+      "ind_bronze",
+      "ind_equipement"
+    ]
+  }
+}

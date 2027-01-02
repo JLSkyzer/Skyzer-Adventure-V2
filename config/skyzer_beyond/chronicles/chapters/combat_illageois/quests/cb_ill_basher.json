@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_basher",
+  "title": {
+    "fr_fr": "Les briseurs",
+    "en_us": "Bashers"
+  },
+  "description": {
+    "fr_fr": "Ils avancent derrière un bouclier : contourne-les ou frappe quand ils le baissent.",
+    "en_us": "They advance behind a shield: flank them or strike when it drops."
+  },
+  "icon": {
+    "item": "minecraft:shield"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "illagerinvasion:basher",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_res_charbon",
+  "title": {
+    "fr_fr": "Graine de charbon",
+    "en_us": "Coal Seeds"
+  },
+  "description": {
+    "fr_fr": "Même principe avec du charbon et du prudentium : combustible gratuit pour vos fours.",
+    "en_us": "Same idea with coal and prudentium: free fuel for your furnaces."
+  },
+  "icon": {
+    "item": "mysticalagriculture:coal_seeds"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:coal_seeds",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_fer"
+    ]
+  }
+}

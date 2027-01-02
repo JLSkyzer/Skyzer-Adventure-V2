@@ -1,0 +1,41 @@
+{
+  "id": "en_extracteur",
+  "title": {
+    "fr_fr": "L’extracteur",
+    "en_us": "Chemical Extractor"
+  },
+  "description": {
+    "fr_fr": "Avec de l'eau, il change l'uranium brut en **yellowcake** et remplit des cellules d'eau lourde puis de deutérium.",
+    "en_us": "With water it turns raw uranium into **yellowcake** and fills cells with heavy water, then deuterium."
+  },
+  "icon": {
+    "item": "nuclearscience:chemicalextractor"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:chemicalextractor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_geiger"
+    ]
+  }
+}

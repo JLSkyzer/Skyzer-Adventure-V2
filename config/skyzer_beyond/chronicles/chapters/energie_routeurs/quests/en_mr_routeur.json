@@ -1,0 +1,35 @@
+{
+  "id": "en_mr_routeur",
+  "title": {
+    "fr_fr": "Le routeur",
+    "en_us": "Modular Router"
+  },
+  "description": {
+    "fr_fr": "Barreaux de fer, lingots et un module vierge. Seul il ne fait rien : ses **modules** lui donnent des gestes.",
+    "en_us": "Iron bars, ingots and a blank module. Alone it does nothing: **modules** give it actions."
+  },
+  "icon": {
+    "item": "modularrouters:modular_router"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:modular_router",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

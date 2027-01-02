@@ -1,0 +1,41 @@
+{
+  "id": "mag_grand_cristal",
+  "title": {
+    "fr_fr": "Les grands cristaux",
+    "en_us": "Grand Crystals"
+  },
+  "description": {
+    "fr_fr": "On les trouve dans les coffres des donjons, des obélisques et des sanctuaires.",
+    "en_us": "Found in the chests of dungeons, obelisks and shrines."
+  },
+  "icon": {
+    "item": "ebwizardry:magic_crystal_grand"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:magic_crystal_grand",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibliotheque"
+    ]
+  }
+}

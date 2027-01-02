@@ -1,0 +1,40 @@
+{
+  "id": "cb_mow_gel",
+  "title": {
+    "fr_fr": "La tanière gelée",
+    "en_us": "Frozen Lair"
+  },
+  "description": {
+    "fr_fr": "Dans les plaines enneigées. Il dort : approche doucement.",
+    "en_us": "In snowy plains. It sleeps: come gently."
+  },
+  "icon": {
+    "item": "minecraft:packed_ice"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "mowziesmobs:frostmaw_spawn"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

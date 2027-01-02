@@ -1,0 +1,42 @@
+{
+  "id": "en_thermo",
+  "title": {
+    "fr_fr": "Courant de lave",
+    "en_us": "Power from Lava"
+  },
+  "description": {
+    "fr_fr": "Ta première source, celle que conseille le manuel : un **générateur thermoélectrique** avec de la **lave** collée à son dos.",
+    "en_us": "Your first power source, the one the guidebook advises: a **thermoelectric generator** with **lava** against its back."
+  },
+  "icon": {
+    "item": "electrodynamics:thermoelectricgenerator"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:thermoelectricgenerator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_plaque",
+      "en_guide"
+    ]
+  }
+}

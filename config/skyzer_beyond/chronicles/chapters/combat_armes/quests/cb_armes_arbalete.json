@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_arbalete",
+  "title": {
+    "fr_fr": "L'arbalète",
+    "en_us": "Crossbow"
+  },
+  "description": {
+    "fr_fr": "Bâtons, fils, lingot de fer et crochet. Lente à charger mais frappe fort, et on la garde armée.",
+    "en_us": "Sticks, strings, an iron ingot and a tripwire hook. Slow to load but hard-hitting, and it stays cocked."
+  },
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:crossbow",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_arc"
+    ]
+  }
+}

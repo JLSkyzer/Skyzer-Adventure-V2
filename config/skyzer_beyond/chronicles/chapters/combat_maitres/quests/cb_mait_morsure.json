@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_morsure",
+  "title": {
+    "fr_fr": "Épée morsure",
+    "en_us": "Spider Bite"
+  },
+  "description": {
+    "fr_fr": "Quatre mandibules, métal et manche : les ennemis infectés peuvent libérer des araignées apprivoisées.",
+    "en_us": "Four mandibles, metal and a handle: infected foes can release tamed spiders."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:spider_bite_sword"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:spider_bite_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_araignee"
+    ]
+  }
+}

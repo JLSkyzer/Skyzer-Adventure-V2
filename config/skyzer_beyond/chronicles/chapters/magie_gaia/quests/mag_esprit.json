@@ -1,0 +1,41 @@
+{
+  "id": "mag_esprit",
+  "title": {
+    "fr_fr": "Les esprits de Gaïa",
+    "en_us": "Gaia Spirits"
+  },
+  "description": {
+    "fr_fr": "La récompense du rituel. Recommence-le : les objets les plus puissants en demandent beaucoup.",
+    "en_us": "The ritual's reward. Run it again: the strongest items demand plenty."
+  },
+  "icon": {
+    "item": "botania:life_essence"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:life_essence",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_gaia"
+    ]
+  }
+}

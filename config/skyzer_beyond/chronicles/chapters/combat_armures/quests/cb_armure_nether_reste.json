@@ -1,0 +1,48 @@
+{
+  "id": "cb_armure_nether_reste",
+  "title": {
+    "fr_fr": "Netherite : extrémités",
+    "en_us": "Netherite Rest"
+  },
+  "description": {
+    "fr_fr": "Complète la panoplie. C'est la base de toutes les armures d'élite du pack.",
+    "en_us": "Complete the set. It is the base of every elite armor in the pack."
+  },
+  "icon": {
+    "item": "minecraft:netherite_helmet"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:netherite_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_gabarit",
+      "cb_armure_debris",
+      "cb_armure_casque"
+    ]
+  }
+}

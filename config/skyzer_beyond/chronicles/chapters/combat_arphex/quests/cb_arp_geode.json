@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_geode",
+  "title": {
+    "fr_fr": "Éclats du vide",
+    "en_us": "Void Shards"
+  },
+  "description": {
+    "fr_fr": "Des araignées faucheuses dans les forêts. Quatre font une géode.",
+    "en_us": "From reaper spiders in forests. Four make a geode."
+  },
+  "icon": {
+    "item": "arphex:void_geode_shard"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:void_geode_shard",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_cristal"
+    ]
+  }
+}

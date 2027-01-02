@@ -1,0 +1,41 @@
+{
+  "id": "mag_poussiere",
+  "title": {
+    "fr_fr": "La poudre féerique",
+    "en_us": "Pixie Dust"
+  },
+  "description": {
+    "fr_fr": "Une perle de mana dans le portail. Elle ouvre les fleurs elfiques.",
+    "en_us": "A mana pearl into the portal. It unlocks the elven flowers."
+  },
+  "icon": {
+    "item": "botania:pixie_dust"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:pixie_dust",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_portail"
+    ]
+  }
+}

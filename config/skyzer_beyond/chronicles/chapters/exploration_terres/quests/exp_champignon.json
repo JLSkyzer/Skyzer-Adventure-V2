@@ -1,0 +1,40 @@
+{
+  "id": "exp_champignon",
+  "title": {
+    "fr_fr": "L'île aux champignons",
+    "en_us": "Mushroom Fields"
+  },
+  "description": {
+    "fr_fr": "Une île perdue en océan, sans monstres. Très rare : la boussole est indispensable.",
+    "en_us": "A lone ocean island, free of monsters. Very rare: you need the compass."
+  },
+  "icon": {
+    "item": "minecraft:red_mushroom_block"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:mushroom_fields"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bambou"
+    ]
+  }
+}

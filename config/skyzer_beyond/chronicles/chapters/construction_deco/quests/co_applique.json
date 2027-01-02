@@ -1,0 +1,41 @@
+{
+  "id": "co_applique",
+  "title": {
+    "fr_fr": "Les appliques",
+    "en_us": "Sconces"
+  },
+  "description": {
+    "fr_fr": "Des torchères murales.",
+    "en_us": "Wall-mounted torches."
+  },
+  "icon": {
+    "item": "supplementaries:sconce"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "supplementaries:sconce",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_details"
+    ]
+  }
+}

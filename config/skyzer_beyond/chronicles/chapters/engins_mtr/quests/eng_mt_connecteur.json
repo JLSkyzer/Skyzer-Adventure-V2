@@ -1,0 +1,46 @@
+{
+  "id": "eng_mt_connecteur",
+  "title": {
+    "fr_fr": "Les voies",
+    "en_us": "Rail Connectors"
+  },
+  "description": {
+    "fr_fr": "Le matériau fixe la vitesse maximale : bois 20, pierre 40, fer 80 km/h et au-delà jusqu'à 300 en diamant.",
+    "en_us": "The material sets top speed: wood 20, stone 40, iron 80 km/h and up to 300 with diamond."
+  },
+  "icon": {
+    "item": "mtr:rail_connector_20"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:rail_connector_20",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "mtr:rail_connector_80",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_noeud"
+    ]
+  }
+}

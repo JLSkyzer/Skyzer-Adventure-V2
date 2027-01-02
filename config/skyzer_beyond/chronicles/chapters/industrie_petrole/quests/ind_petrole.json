@@ -1,0 +1,40 @@
+{
+  "id": "ind_petrole",
+  "title": {
+    "fr_fr": "Le pétrole",
+    "en_us": "Petroleum"
+  },
+  "description": {
+    "fr_fr": "Sous le socle rocheux dorment des **réservoirs** d'or noir. Trouver, forer, pomper, distiller.",
+    "en_us": "Beneath bedrock sleep **reservoirs** of black gold. Find, drill, pump, distil."
+  },
+  "icon": {
+    "item": "immersivepetroleum:derrick"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie_lourde",
+      "ind_raffinerie"
+    ]
+  }
+}

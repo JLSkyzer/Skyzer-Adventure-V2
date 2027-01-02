@@ -1,0 +1,42 @@
+{
+  "id": "cb_forge_maitre",
+  "title": {
+    "fr_fr": "Le grand nodachi",
+    "en_us": "Netherite Nodachi"
+  },
+  "description": {
+    "fr_fr": "Le sommet de la forge des Skyzer : un sabre long de netherite. Peu de choses survivent à son arc.",
+    "en_us": "The summit of Skyzer smithing: a netherite nodachi. Little survives its sweep."
+  },
+  "icon": {
+    "item": "megasarms:netherite_nodachi"
+  },
+  "x": 16,
+  "y": 12.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:netherite_nodachi",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_netherite_m",
+      "cb_forge_zweihander"
+    ]
+  }
+}

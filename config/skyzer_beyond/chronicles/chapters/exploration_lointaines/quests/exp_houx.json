@@ -1,0 +1,45 @@
+{
+  "id": "exp_houx",
+  "title": {
+    "fr_fr": "Les crêtes de dacite",
+    "en_us": "Dacite Ridges"
+  },
+  "description": {
+    "fr_fr": "Roche claire et **houx** à baies.",
+    "en_us": "Pale stone and berry **holly**."
+  },
+  "icon": {
+    "item": "biomeswevegone:holly_log"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:dacite_ridges"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:holly_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bwg"
+    ]
+  }
+}

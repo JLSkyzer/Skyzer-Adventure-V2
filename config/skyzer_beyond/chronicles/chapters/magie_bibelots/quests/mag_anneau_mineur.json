@@ -1,0 +1,41 @@
+{
+  "id": "mag_anneau_mineur",
+  "title": {
+    "fr_fr": "Anneau de célérité",
+    "en_us": "Ring of the Mantle"
+  },
+  "description": {
+    "fr_fr": "Rune de terre, manacier et pioche en or : tu mines plus vite tant qu'il a du mana.",
+    "en_us": "Rune of earth, manasteel and a golden pickaxe: you mine faster while it has mana."
+  },
+  "icon": {
+    "item": "botania:mining_ring"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mining_ring",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sceptre_terre"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "df_marchand",
+  "title": {
+    "fr_fr": "Hmm, hmm",
+    "en_us": "Hmm, Hmm"
+  },
+  "description": {
+    "fr_fr": "Cinq cents marchés conclus avec des gens au grand nez.",
+    "en_us": "Five hundred deals with the big-nosed folk."
+  },
+  "icon": {
+    "item": "minecraft:emerald_block"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:traded_with_villager",
+      "value": 500
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_eleveur"
+    ]
+  }
+}

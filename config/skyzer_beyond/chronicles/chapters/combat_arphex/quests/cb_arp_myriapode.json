@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_myriapode",
+  "title": {
+    "fr_fr": "La chitine",
+    "en_us": "Chitin"
+  },
+  "description": {
+    "fr_fr": "Les mille-pattes maraudeurs la lâchent ; quatre crocs nécrotiques en donnent aussi.",
+    "en_us": "Millipede marauders drop it; four necrotic fangs also make one."
+  },
+  "icon": {
+    "item": "arphex:chitin"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:chitin",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_debut"
+    ]
+  }
+}

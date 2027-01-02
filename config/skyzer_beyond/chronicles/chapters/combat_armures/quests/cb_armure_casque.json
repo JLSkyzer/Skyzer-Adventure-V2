@@ -1,0 +1,46 @@
+{
+  "id": "cb_armure_casque",
+  "title": {
+    "fr_fr": "Casque et bottes",
+    "en_us": "Helmet and Boots"
+  },
+  "description": {
+    "fr_fr": "Neuf diamants. Chute amortie pour les bottes, Respiration pour le casque : enchante-les.",
+    "en_us": "Nine diamonds. Feather Falling on boots, Respiration on the helmet: enchant them."
+  },
+  "icon": {
+    "item": "minecraft:diamond_helmet"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:diamond_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:diamond_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_debut"
+    ]
+  }
+}

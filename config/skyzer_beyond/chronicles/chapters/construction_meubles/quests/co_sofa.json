@@ -1,0 +1,41 @@
+{
+  "id": "co_sofa",
+  "title": {
+    "fr_fr": "Le sofa rouge",
+    "en_us": "Red Sofa"
+  },
+  "description": {
+    "fr_fr": "Un sofa modulable.",
+    "en_us": "A modular sofa."
+  },
+  "icon": {
+    "item": "refurbished_furniture:red_sofa"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "refurbished_furniture:red_sofa",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_chaise_rf"
+    ]
+  }
+}

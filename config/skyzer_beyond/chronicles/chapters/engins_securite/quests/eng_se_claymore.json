@@ -1,0 +1,46 @@
+{
+  "id": "eng_se_claymore",
+  "title": {
+    "fr_fr": "Les pièges",
+    "en_us": "Claymores"
+  },
+  "description": {
+    "fr_fr": "La mine bondissante saute avant d'exploser ; la claymore frappe à 5 blocs devant elle.",
+    "en_us": "The bouncing betty leaps before bursting; the claymore strikes 5 blocks ahead."
+  },
+  "icon": {
+    "item": "securitycraft:bouncing_betty"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:bouncing_betty",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:claymore",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_mines"
+    ]
+  }
+}

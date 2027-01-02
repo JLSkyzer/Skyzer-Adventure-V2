@@ -1,0 +1,41 @@
+{
+  "id": "co_porte",
+  "title": {
+    "fr_fr": "La porte de chaumière",
+    "en_us": "Cottage Door"
+  },
+  "description": {
+    "fr_fr": "Macaw a des dizaines de modèles. Commence par la porte de campagne.",
+    "en_us": "Macaw has dozens of models. Start with the country door."
+  },
+  "icon": {
+    "item": "mcwdoors:oak_cottage_door"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwdoors:oak_cottage_door",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_plans"
+    ]
+  }
+}

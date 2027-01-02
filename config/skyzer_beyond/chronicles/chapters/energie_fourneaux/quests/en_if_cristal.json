@@ -1,0 +1,41 @@
+{
+  "id": "en_if_cristal",
+  "title": {
+    "fr_fr": "Le four de cristal",
+    "en_us": "Crystal Furnace"
+  },
+  "description": {
+    "fr_fr": "Du verre et un œil de l'Ender autour du four de diamant. Il ouvre lui aussi la voie au four d'obsidienne.",
+    "en_us": "Glass and an eye of ender around the diamond furnace. It also leads to the obsidian furnace."
+  },
+  "icon": {
+    "item": "ironfurnaces:crystal_furnace"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:crystal_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_diamant"
+    ]
+  }
+}

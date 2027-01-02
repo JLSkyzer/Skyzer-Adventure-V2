@@ -1,0 +1,35 @@
+{
+  "id": "eng_au_entree",
+  "title": {
+    "fr_fr": "L'atelier automobile",
+    "en_us": "Car Workshop"
+  },
+  "description": {
+    "fr_fr": "Le mod **Car** : une voiture que tu assembles pièce par pièce et nourris en biodiesel de colza. Premiers outils.",
+    "en_us": "The **Car** mod: a vehicle you assemble part by part and fuel with canola biodiesel. First tools."
+  },
+  "icon": {
+    "item": "car:screw_driver"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:screw_driver",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

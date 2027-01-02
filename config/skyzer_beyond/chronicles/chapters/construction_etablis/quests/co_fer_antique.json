@@ -1,0 +1,41 @@
+{
+  "id": "co_fer_antique",
+  "title": {
+    "fr_fr": "Le fer des anciens",
+    "en_us": "Ancient Iron"
+  },
+  "description": {
+    "fr_fr": "Un bloc de fer patiné qui paraît avoir mille ans.",
+    "en_us": "A weathered iron block that looks a thousand years old."
+  },
+  "icon": {
+    "item": "chipped:ancient_iron_block"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:ancient_iron_block",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_alchimiste"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_limite",
+  "title": {
+    "fr_fr": "Le tonneau unique",
+    "en_us": "Limited Barrel"
+  },
+  "description": {
+    "fr_fr": "Une seule case, mais profonde, et son contenu affiché en façade.",
+    "en_us": "One deep slot, with its content shown on the front."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:limited_barrel_1"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:limited_barrel_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tonneau"
+    ]
+  }
+}

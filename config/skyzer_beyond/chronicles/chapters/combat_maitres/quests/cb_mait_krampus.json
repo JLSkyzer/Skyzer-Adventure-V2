@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_krampus",
+  "title": {
+    "fr_fr": "Krampus",
+    "en_us": "Krampus"
+  },
+  "description": {
+    "fr_fr": "250 points de vie, dans les biomes froids après une dizaine de jours. Corne et éclats de gel.",
+    "en_us": "250 health, in cold biomes after about ten days. Horn and permafrost."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:krampus_horn"
+  },
+  "x": 2,
+  "y": 20.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:krampus",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_debut"
+    ]
+  }
+}

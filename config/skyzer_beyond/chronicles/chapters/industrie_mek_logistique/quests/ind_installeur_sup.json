@@ -1,0 +1,42 @@
+{
+  "id": "ind_installeur_sup",
+  "title": {
+    "fr_fr": "Usines avancées",
+    "en_us": "Advanced Factories"
+  },
+  "description": {
+    "fr_fr": "Le palier suivant : cinq opérations en parallèle.",
+    "en_us": "Next tier: five operations in parallel."
+  },
+  "icon": {
+    "item": "mekanism:advanced_tier_installer"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:advanced_tier_installer",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_usines",
+      "ind_circuit_avance"
+    ]
+  }
+}

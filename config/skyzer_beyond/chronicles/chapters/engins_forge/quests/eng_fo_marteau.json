@@ -1,0 +1,46 @@
+{
+  "id": "eng_fo_marteau",
+  "title": {
+    "fr_fr": "Marteau et poignée",
+    "en_us": "Hammer and Handle"
+  },
+  "description": {
+    "fr_fr": "Forger demande un marteau du bon rang. La poignée (bâton et cuir) équipe les épées.",
+    "en_us": "Forging needs a hammer of the right tier. Handles (stick and leather) fit swords."
+  },
+  "icon": {
+    "item": "megasarms:wooden_smithing_hammer"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:wooden_smithing_hammer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:handle",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_etabli"
+    ]
+  }
+}

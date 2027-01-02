@@ -1,0 +1,40 @@
+{
+  "id": "mag_amelioration",
+  "title": {
+    "fr_fr": "Bricolage arcanique",
+    "en_us": "Arcane Tinkering"
+  },
+  "description": {
+    "fr_fr": "Pose une amélioration de baguette (réserve, portée, durée...) à la table des arcanes. Elles se trouvent dans les coffres.",
+    "en_us": "Fit a wand upgrade (storage, range, duration...) at the workbench. They are found in chests."
+  },
+  "icon": {
+    "item": "ebwizardry:storage_upgrade"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:special_upgrade"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_baguette_element"
+    ]
+  }
+}

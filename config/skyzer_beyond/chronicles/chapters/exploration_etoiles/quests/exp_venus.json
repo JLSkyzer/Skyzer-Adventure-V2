@@ -1,0 +1,40 @@
+{
+  "id": "exp_venus",
+  "title": {
+    "fr_fr": "Vénus",
+    "en_us": "Venus"
+  },
+  "description": {
+    "fr_fr": "Une fournaise jaune, patrie des Pygros.",
+    "en_us": "A yellow furnace, home of the Pygros."
+  },
+  "icon": {
+    "item": "ad_astra:venus_stone"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "ad_astra:venus"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_fusee3"
+    ]
+  }
+}

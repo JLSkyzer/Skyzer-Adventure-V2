@@ -1,0 +1,46 @@
+{
+  "id": "en_cy_enclume",
+  "title": {
+    "fr_fr": "Réparer et séparer",
+    "en_us": "Anvil and Disenchanter"
+  },
+  "description": {
+    "fr_fr": "L'enclume répare contre du FE ; le désenchanteur transfère les enchantements sur des livres.",
+    "en_us": "The anvil repairs for FE; the disenchanter moves enchantments onto books."
+  },
+  "icon": {
+    "item": "cyclic:anvil"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:anvil",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "cyclic:disenchanter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_obsidienne"
+    ]
+  }
+}

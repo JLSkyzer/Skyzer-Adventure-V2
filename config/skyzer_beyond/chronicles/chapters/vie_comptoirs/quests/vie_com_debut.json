@@ -1,0 +1,33 @@
+{
+  "id": "vie_com_debut",
+  "title": {
+    "fr_fr": "Les Comptoirs",
+    "en_us": "The Counters"
+  },
+  "description": {
+    "fr_fr": "« Les Comptoirs ne dormaient jamais. » L'argent du Réseau, c'est l'**Éclat**. Le livre réunit Achats, Étals, Courrier et bien plus. /spawn ramène au Seuil.",
+    "en_us": "\"The Counters never slept.\" Network money is the **Éclat**. The book gathers shop, stalls, mail and more. /spawn takes you back."
+  },
+  "icon": {
+    "item": "skyzer_beyond:coin_1"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

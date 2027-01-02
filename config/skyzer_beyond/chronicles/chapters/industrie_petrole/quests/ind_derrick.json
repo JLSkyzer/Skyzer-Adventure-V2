@@ -1,0 +1,40 @@
+{
+  "id": "ind_derrick",
+  "title": {
+    "fr_fr": "Le derrick",
+    "en_us": "Derrick"
+  },
+  "description": {
+    "fr_fr": "Il fore un **puits** avec de l'eau et des tuyaux posés à la main. Pas sous le niveau de la mer.",
+    "en_us": "It drills a **well** using water and hand-fed pipes. Not below water level."
+  },
+  "icon": {
+    "item": "immersivepetroleum:derrick"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersivepetroleum:main/mb_derrick"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_sismique"
+    ]
+  }
+}

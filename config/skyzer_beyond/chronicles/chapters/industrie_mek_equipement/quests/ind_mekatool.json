@@ -1,0 +1,43 @@
+{
+  "id": "ind_mekatool",
+  "title": {
+    "fr_fr": "Le Meka-Tool",
+    "en_us": "Meka-Tool"
+  },
+  "description": {
+    "fr_fr": "L'outil ultime, à modules.",
+    "en_us": "The ultimate modular tool."
+  },
+  "icon": {
+    "item": "mekanism:meka_tool"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:meka_tool",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_station",
+      "ind_polonium_usage",
+      "ind_disassembleur"
+    ]
+  }
+}

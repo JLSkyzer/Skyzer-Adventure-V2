@@ -1,0 +1,41 @@
+{
+  "id": "en_radiogene",
+  "title": {
+    "fr_fr": "Pile radioactive",
+    "en_us": "Radioisotope Generator"
+  },
+  "description": {
+    "fr_fr": "Pose-y un objet radioactif : sa chaleur seule produit du courant. Plus il rayonne, plus il donne.",
+    "en_us": "Put a radioactive item in it: its heat alone makes power. The hotter the source, the more you get."
+  },
+  "icon": {
+    "item": "nuclearscience:radioisotopegenerator"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:radioisotopegenerator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_barre"
+    ]
+  }
+}

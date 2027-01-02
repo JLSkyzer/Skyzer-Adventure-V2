@@ -1,0 +1,45 @@
+{
+  "id": "exp_neige",
+  "title": {
+    "fr_fr": "Les plaines gelées",
+    "en_us": "Snowy Plains"
+  },
+  "description": {
+    "fr_fr": "Le froid mord : couvre-toi. Igloos et villages de neige y attendent.",
+    "en_us": "The cold bites: dress warm. Igloos and snow villages await."
+  },
+  "icon": {
+    "item": "minecraft:snow_block"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:snowy_plains"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:snowball",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_terres"
+    ]
+  }
+}

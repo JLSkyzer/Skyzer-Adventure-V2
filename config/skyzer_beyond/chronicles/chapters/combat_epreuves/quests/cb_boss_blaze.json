@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_blaze",
+  "title": {
+    "fr_fr": "Les bâtons de Blaze",
+    "en_us": "Blaze Rods"
+  },
+  "description": {
+    "fr_fr": "Alambics, poudre pour les yeux de l'Ender, et quantité de machines.",
+    "en_us": "Brewing stands, eyes of ender and many machines."
+  },
+  "icon": {
+    "item": "minecraft:blaze_rod"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:blaze_rod",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_forteresse"
+    ]
+  }
+}

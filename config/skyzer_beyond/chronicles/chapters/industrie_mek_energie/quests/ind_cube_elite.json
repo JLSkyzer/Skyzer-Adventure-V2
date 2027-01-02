@@ -1,0 +1,42 @@
+{
+  "id": "ind_cube_elite",
+  "title": {
+    "fr_fr": "Le cube d'élite",
+    "en_us": "Elite Cube"
+  },
+  "description": {
+    "fr_fr": "De quoi absorber les pics de consommation d'une grosse usine.",
+    "en_us": "Enough to soak the spikes of a big factory."
+  },
+  "icon": {
+    "item": "mekanism:elite_energy_cube"
+  },
+  "x": 8,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:elite_energy_cube",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cube_avance",
+      "ind_alliage_renforce"
+    ]
+  }
+}

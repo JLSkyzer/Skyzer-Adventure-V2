@@ -1,0 +1,42 @@
+{
+  "id": "ind_module_vol",
+  "title": {
+    "fr_fr": "Le module jetpack",
+    "en_us": "Jetpack Unit"
+  },
+  "description": {
+    "fr_fr": "Le jetpack intégré à la cuirasse.",
+    "en_us": "The jetpack built into the chestplate."
+  },
+  "icon": {
+    "item": "mekanism:module_jetpack_unit"
+  },
+  "x": 10,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:module_jetpack_unit",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_mekasuit",
+      "ind_jetpack"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "co_sac",
+  "title": {
+    "fr_fr": "Le sac à dos",
+    "en_us": "Backpack"
+  },
+  "description": {
+    "fr_fr": "Cuir, fil et un coffre. Posable comme un bloc, portable dans le dos, et évolutif comme tes coffres.",
+    "en_us": "Leather, string and a chest. Place it as a block or wear it, and upgrade it like your chests."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:backpack"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:backpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

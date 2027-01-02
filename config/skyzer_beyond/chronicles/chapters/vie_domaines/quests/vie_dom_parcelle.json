@@ -1,0 +1,39 @@
+{
+  "id": "vie_dom_parcelle",
+  "title": {
+    "fr_fr": "Les Parcelles",
+    "en_us": "Plots"
+  },
+  "description": {
+    "fr_fr": "Découpez une **Parcelle** de votre terre pour la louer, la vendre ou la prêter. L'annuaire /stalls montre celles à prendre.",
+    "en_us": "Carve a **plot** from your land to rent, sell or lend. The /stalls directory lists what is available."
+  },
+  "icon": {
+    "item": "minecraft:oak_sign"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_grand"
+    ]
+  }
+}

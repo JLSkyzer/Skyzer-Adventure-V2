@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_cauchemar",
+  "title": {
+    "fr_fr": "Le Cauchemar",
+    "en_us": "Nightmare Stalker"
+  },
+  "description": {
+    "fr_fr": "Il apparaît après quelques jours. Il laisse griffes, peau et crâne.",
+    "en_us": "Appears after a few days. Drops claws, skin and skull."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:nightmare_claw"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:nightmare_stalker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_debut"
+    ]
+  }
+}

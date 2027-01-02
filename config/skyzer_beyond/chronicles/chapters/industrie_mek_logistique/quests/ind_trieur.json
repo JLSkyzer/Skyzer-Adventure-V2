@@ -1,0 +1,41 @@
+{
+  "id": "ind_trieur",
+  "title": {
+    "fr_fr": "Le trieur",
+    "en_us": "Logistical Sorter"
+  },
+  "description": {
+    "fr_fr": "Des filtres décident quoi sort du coffre et dans quel couloir.",
+    "en_us": "Filters decide what leaves the chest and down which lane."
+  },
+  "icon": {
+    "item": "mekanism:logistical_sorter"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:logistical_sorter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_transporteurs"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_mr_main",
+  "title": {
+    "fr_fr": "Agir et poser",
+    "en_us": "Activate and Place"
+  },
+  "description": {
+    "fr_fr": "L'activateur clique comme un joueur ; le poseur installe des blocs.",
+    "en_us": "The activator clicks like a player; the placer sets blocks."
+  },
+  "icon": {
+    "item": "modularrouters:activator_module"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:activator_module",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "modularrouters:placer_module",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_module"
+    ]
+  }
+}

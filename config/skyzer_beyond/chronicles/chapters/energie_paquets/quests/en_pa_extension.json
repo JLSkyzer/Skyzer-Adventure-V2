@@ -1,0 +1,41 @@
+{
+  "id": "en_pa_extension",
+  "title": {
+    "fr_fr": "L'extension",
+    "en_us": "Packager Extension"
+  },
+  "description": {
+    "fr_fr": "Posée dans les 3x3x3 autour d'un emballeur, elle copie son travail : deux fois plus de colis.",
+    "en_us": "Placed within 3x3x3 of a packager, it copies its job: twice the packages."
+  },
+  "icon": {
+    "item": "packagedauto:packager_extension"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:packager_extension",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_emballeur"
+    ]
+  }
+}

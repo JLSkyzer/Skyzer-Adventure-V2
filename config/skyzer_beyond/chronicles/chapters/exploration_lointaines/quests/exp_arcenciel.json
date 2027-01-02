@@ -1,0 +1,45 @@
+{
+  "id": "exp_arcenciel",
+  "title": {
+    "fr_fr": "Les jardins de roc",
+    "en_us": "Crag Gardens"
+  },
+  "description": {
+    "fr_fr": "L'**eucalyptus arc-en-ciel** pousse sur des pitons couverts de jungle.",
+    "en_us": "**Rainbow eucalyptus** grows on jungle-clad crags."
+  },
+  "icon": {
+    "item": "biomeswevegone:rainbow_eucalyptus_log"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:crag_gardens"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:rainbow_eucalyptus_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bwg"
+    ]
+  }
+}

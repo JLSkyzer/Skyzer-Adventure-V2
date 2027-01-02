@@ -1,0 +1,41 @@
+{
+  "id": "co_fanions",
+  "title": {
+    "fr_fr": "Les étendards",
+    "en_us": "Flags"
+  },
+  "description": {
+    "fr_fr": "Fais flotter tes couleurs.",
+    "en_us": "Fly your colours."
+  },
+  "icon": {
+    "item": "supplementaries:flag_red"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "supplementaries:flag_red",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_corde"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_jar_coton",
+  "title": {
+    "fr_fr": "Le coton",
+    "en_us": "Cotton"
+  },
+  "description": {
+    "fr_fr": "Le coton se cultive comme le reste, à partir de sa graine. Une fibre de plus à côté de la laine de vos moutons.",
+    "en_us": "Cotton is grown like the rest from its seed. One more fibre beside your sheep's wool."
+  },
+  "icon": {
+    "item": "pamhc2crops:cottonitem"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:cottonitem",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_froid"
+    ]
+  }
+}

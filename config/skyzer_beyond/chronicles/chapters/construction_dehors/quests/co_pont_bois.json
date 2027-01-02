@@ -1,0 +1,41 @@
+{
+  "id": "co_pont_bois",
+  "title": {
+    "fr_fr": "Le pont de bois",
+    "en_us": "Log Bridge"
+  },
+  "description": {
+    "fr_fr": "Seize travées de pont : la rivière n'arrête plus personne.",
+    "en_us": "Sixteen bridge spans: the river stops no one."
+  },
+  "icon": {
+    "item": "mcwbridges:oak_log_bridge_middle"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwbridges:oak_log_bridge_middle",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_abords"
+    ]
+  }
+}

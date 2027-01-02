@@ -1,0 +1,47 @@
+{
+  "id": "eng_vi_avion",
+  "title": {
+    "fr_fr": "Décoller",
+    "en_us": "Take Off"
+  },
+  "description": {
+    "fr_fr": "L'établi des hélices. Le manuel de vol explique la suite : les avions se pilotent vraiment.",
+    "en_us": "The propeller bench. The flight manual explains the rest: planes really fly."
+  },
+  "icon": {
+    "item": "mts:mts.propellerbench"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.propellerbench",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mts:mtsofficialpack.propellersmall2blade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_etabli",
+      "eng_vi_moteurbench"
+    ]
+  }
+}

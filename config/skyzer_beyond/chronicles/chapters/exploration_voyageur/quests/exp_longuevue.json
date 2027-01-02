@@ -1,0 +1,41 @@
+{
+  "id": "exp_longuevue",
+  "title": {
+    "fr_fr": "La longue-vue",
+    "en_us": "Spyglass"
+  },
+  "description": {
+    "fr_fr": "Des éclats d'améthyste et du cuivre. Repère tours et navires sans t'en approcher.",
+    "en_us": "Amethyst shards and copper. Spot towers and ships without getting close."
+  },
+  "icon": {
+    "item": "minecraft:spyglass"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:spyglass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_carte"
+    ]
+  }
+}

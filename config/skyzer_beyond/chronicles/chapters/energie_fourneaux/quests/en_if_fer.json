@@ -1,0 +1,35 @@
+{
+  "id": "en_if_fer",
+  "title": {
+    "fr_fr": "Le four de fer",
+    "en_us": "Iron Furnace"
+  },
+  "description": {
+    "fr_fr": "Huit lingots de fer autour d'un four : plus rapide que la pierre.",
+    "en_us": "Eight iron ingots around a furnace: faster than stone."
+  },
+  "icon": {
+    "item": "ironfurnaces:iron_furnace"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:iron_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

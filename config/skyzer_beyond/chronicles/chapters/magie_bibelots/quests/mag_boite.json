@@ -1,0 +1,41 @@
+{
+  "id": "mag_boite",
+  "title": {
+    "fr_fr": "La boîte à bibelots",
+    "en_us": "Trinket Case"
+  },
+  "description": {
+    "fr_fr": "Coffre, or et manacier : tous tes accessoires au même endroit.",
+    "en_us": "Chest, gold and manasteel: all your trinkets in one place."
+  },
+  "icon": {
+    "item": "botania:bauble_box"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:bauble_box",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibelots"
+    ]
+  }
+}

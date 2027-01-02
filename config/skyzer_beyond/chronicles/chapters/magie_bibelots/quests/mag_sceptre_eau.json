@@ -1,0 +1,41 @@
+{
+  "id": "mag_sceptre_eau",
+  "title": {
+    "fr_fr": "Le bâton des mers",
+    "en_us": "Rod of the Seas"
+  },
+  "description": {
+    "fr_fr": "Fiole d'eau, rune de l'eau et brindille : de l'eau partout, y compris pour remplir l'apothicaire.",
+    "en_us": "Water bottle, rune of water and a twig: water anywhere, including for the apothecary."
+  },
+  "icon": {
+    "item": "botania:water_rod"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:water_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibelots"
+    ]
+  }
+}

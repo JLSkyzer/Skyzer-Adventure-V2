@@ -1,0 +1,41 @@
+{
+  "id": "en_oxydation",
+  "title": {
+    "fr_fr": "Le four à oxydation",
+    "en_us": "Oxidation Furnace"
+  },
+  "description": {
+    "fr_fr": "Four électrique, moteur, engrenage d'acier : il produit l'aluminium, le titane, le chrome et les oxydes de la chimie.",
+    "en_us": "An electric furnace, a motor and a steel gear: it makes aluminium, titanium, chromium and the chemical oxides."
+  },
+  "icon": {
+    "item": "electrodynamics:oxidationfurnace"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:oxidationfurnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_elite"
+    ]
+  }
+}

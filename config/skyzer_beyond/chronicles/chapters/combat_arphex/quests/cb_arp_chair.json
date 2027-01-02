@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_chair",
+  "title": {
+    "fr_fr": "Chair de goliath",
+    "en_us": "Goliath Flesh"
+  },
+  "description": {
+    "fr_fr": "Les araignées goliaths des jungles et grottes luxuriantes. Elle sert à invoquer le Papillon-araignée.",
+    "en_us": "Goliath spiders of jungles and lush caves. Used to summon the Spider Moth."
+  },
+  "icon": {
+    "item": "arphex:mangled_spider_flesh"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:mangled_spider_flesh",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "df_sable",
+  "title": {
+    "fr_fr": "Le désert recule",
+    "en_us": "The Shrinking Desert"
+  },
+  "description": {
+    "fr_fr": "Retire trois mille blocs de sable.",
+    "en_us": "Remove three thousand sand blocks."
+  },
+  "icon": {
+    "item": "minecraft:sand"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "break",
+      "block": "minecraft:sand",
+      "count": 3000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_inventaire_terre"
+    ]
+  }
+}

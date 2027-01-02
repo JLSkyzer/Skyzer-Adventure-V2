@@ -1,0 +1,46 @@
+{
+  "id": "eng_re_ville",
+  "title": {
+    "fr_fr": "La voirie",
+    "en_us": "Street Works"
+  },
+  "description": {
+    "fr_fr": "Lampadaires et feux pour les routes de tes quartiers.",
+    "en_us": "Street lamps and traffic lights for your roads."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:street_lamp"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:street_lamp",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:traffic_light",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_lampes"
+    ]
+  }
+}

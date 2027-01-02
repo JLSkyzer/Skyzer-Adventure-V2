@@ -1,0 +1,41 @@
+{
+  "id": "vie_mem_fragment",
+  "title": {
+    "fr_fr": "Un fragment",
+    "en_us": "A Fragment"
+  },
+  "description": {
+    "fr_fr": "Les **fragments du Codex** dorment dans les coffres, bien plus souvent dans ceux des Ruines.",
+    "en_us": "**Codex fragments** lie in chests, far more often in ruin chests."
+  },
+  "icon": {
+    "item": "skyzer_beyond:codex_fragment"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:codex_fragment",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_debut"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "exp_basalte",
+  "title": {
+    "fr_fr": "Deltas de basalte",
+    "en_us": "Basalt Deltas"
+  },
+  "description": {
+    "fr_fr": "Colonnes, lave et sauts périlleux.",
+    "en_us": "Pillars, lava and risky jumps."
+  },
+  "icon": {
+    "item": "minecraft:basalt"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:basalt_deltas"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:basalt",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ames"
+    ]
+  }
+}

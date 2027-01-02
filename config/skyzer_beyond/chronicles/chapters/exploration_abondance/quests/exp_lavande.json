@@ -1,0 +1,40 @@
+{
+  "id": "exp_lavande",
+  "title": {
+    "fr_fr": "Champs de lavande",
+    "en_us": "Lavender Fields"
+  },
+  "description": {
+    "fr_fr": "Une mer violette. Les plus beaux panoramas du continent.",
+    "en_us": "A sea of violet. The finest views on the continent."
+  },
+  "icon": {
+    "item": "biomesoplenty:wildflower"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:lavender_field"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_toundra"
+    ]
+  }
+}

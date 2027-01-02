@@ -1,0 +1,41 @@
+{
+  "id": "mag_bague_mana",
+  "title": {
+    "fr_fr": "La bague de mana",
+    "en_us": "Band of Mana"
+  },
+  "description": {
+    "fr_fr": "Manacier et tablette : une réserve portée au doigt, qui libère une case d'inventaire.",
+    "en_us": "Manasteel and a tablet: a mana reserve worn on your finger, freeing an inventory slot."
+  },
+  "icon": {
+    "item": "botania:mana_ring"
+  },
+  "x": 8,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_ring",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_tablette"
+    ]
+  }
+}

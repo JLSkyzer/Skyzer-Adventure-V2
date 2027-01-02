@@ -1,0 +1,41 @@
+{
+  "id": "mag_persistante",
+  "title": {
+    "fr_fr": "Les potions de zone",
+    "en_us": "Lingering Potions"
+  },
+  "description": {
+    "fr_fr": "Une potion jetable plus le souffle : elle laisse un nuage, et trempe des flèches à effet.",
+    "en_us": "A splash potion plus breath: it leaves a cloud and can tip arrows."
+  },
+  "icon": {
+    "item": "minecraft:lingering_potion"
+  },
+  "x": 12,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:lingering_potion",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_dragon_souffle"
+    ]
+  }
+}

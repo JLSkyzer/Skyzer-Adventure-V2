@@ -1,0 +1,46 @@
+{
+  "id": "eng_ra_atelier",
+  "title": {
+    "fr_fr": "Scie et déployeur",
+    "en_us": "Saw and Deployer"
+  },
+  "description": {
+    "fr_fr": "La **scie** taille moules et antennes, le **déployeur** remplit les douilles et monte les écrans.",
+    "en_us": "The **saw** cuts moulds and antennas, the **deployer** fills cartridges and builds screens."
+  },
+  "icon": {
+    "item": "create:mechanical_saw"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:mechanical_saw",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:deployer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_entree"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_alliage_renforce",
+  "title": {
+    "fr_fr": "Alliage renforcé",
+    "en_us": "Reinforced Alloy"
+  },
+  "description": {
+    "fr_fr": "Infuse du **diamant** dans l'alliage infusé. Palier vers les circuits d'élite.",
+    "en_us": "Infuse **diamond** into infused alloy. A step toward elite circuits."
+  },
+  "icon": {
+    "item": "mekanism:alloy_reinforced"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:alloy_reinforced",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_alliage"
+    ]
+  }
+}

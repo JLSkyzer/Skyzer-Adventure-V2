@@ -1,0 +1,41 @@
+{
+  "id": "ind_tete_acier",
+  "title": {
+    "fr_fr": "La tête en acier",
+    "en_us": "Steel Drill Head"
+  },
+  "description": {
+    "fr_fr": "Plus résistante, elle mine plus dur.",
+    "en_us": "Tougher, mines harder rock."
+  },
+  "icon": {
+    "item": "immersiveengineering:drillhead_steel"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:drillhead_steel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_foreuse"
+    ]
+  }
+}

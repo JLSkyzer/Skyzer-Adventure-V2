@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_connecteur",
+  "title": {
+    "fr_fr": "Les connecteurs",
+    "en_us": "Connectors"
+  },
+  "description": {
+    "fr_fr": "Pose-les contre les machines et relie-les avec une bobine, jusqu'à 16 blocs. La clé à molette choisit si le connecteur pousse ou tire le courant.",
+    "en_us": "Place them on machines and link them with a spool, up to 16 blocks. The wrench sets whether a connector pushes or pulls power."
+  },
+  "icon": {
+    "item": "createaddition:connector"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:connector",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_tiges"
+    ]
+  }
+}

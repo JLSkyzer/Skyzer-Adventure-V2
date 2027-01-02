@@ -1,0 +1,41 @@
+{
+  "id": "vie_pec_chat",
+  "title": {
+    "fr_fr": "Le poisson-chat",
+    "en_us": "Catfish"
+  },
+  "description": {
+    "fr_fr": "Dans les rivières et les marais. Les grands spécimens des marais gobent de petites créatures : gare à vos animaux.",
+    "en_us": "In rivers and swamps. Big swamp catfish swallow small creatures: watch your pets."
+  },
+  "icon": {
+    "item": "alexsmobs:cooked_catfish"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:cooked_catfish",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_canne"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_faux",
+  "title": {
+    "fr_fr": "Faux du cauchemar",
+    "en_us": "Nightmare Scythe"
+  },
+  "description": {
+    "fr_fr": "Griffes, lingot et manches. Elle te soigne et flétrit la cible.",
+    "en_us": "Claws, ingot and handles. It heals you and withers the target."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:nightmare_scythe"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:nightmare_scythe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_cauchemar"
+    ]
+  }
+}

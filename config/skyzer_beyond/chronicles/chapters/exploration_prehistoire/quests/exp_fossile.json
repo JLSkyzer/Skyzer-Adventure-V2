@@ -1,0 +1,35 @@
+{
+  "id": "exp_fossile",
+  "title": {
+    "fr_fr": "Les fossiles",
+    "en_us": "Fossils"
+  },
+  "description": {
+    "fr_fr": "Sous terre, des blocs fossiles. Casse-les : ils livrent des **os** et des fragments anciens. C'est le début de l'archéologie.",
+    "en_us": "Underground lie fossil blocks. Break them for **bones** and old fragments. Archaeology begins."
+  },
+  "icon": {
+    "item": "fossil:fossil_bio"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:fossil_bio",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "eng_co_catalyseur",
+  "title": {
+    "fr_fr": "Catalyseurs",
+    "en_us": "Fan Catalysts"
+  },
+  "description": {
+    "fr_fr": "Une cage de laiton remplie de matière : placée devant le ventilateur, elle lave sans eau qui déborde. Il en existe pour la fumée, la fonte et le hantage.",
+    "en_us": "A brass cage filled with material: put it before a fan to wash without spilling water. There are ones for smoking, blasting and haunting."
+  },
+  "icon": {
+    "item": "create:encased_fan"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:encased_fan",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create:spout",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_connected:empty_fan_catalyst",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_connected:fan_splashing_catalyst",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_atelier"
+    ]
+  }
+}

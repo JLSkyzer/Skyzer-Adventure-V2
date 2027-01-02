@@ -1,0 +1,51 @@
+{
+  "id": "eng_fr_guides",
+  "title": {
+    "fr_fr": "Les virages",
+    "en_us": "Guide Rails"
+  },
+  "description": {
+    "fr_fr": "Sous l'eau, ils forcent la trajectoire dans les passages étroits ; le détecteur émet un signal au passage.",
+    "en_us": "Underwater, they force the path through tight spots; the detector signals passing boats."
+  },
+  "icon": {
+    "item": "littlelogistics:guide_rail_tug"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "littlelogistics:guide_rail_tug",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:guide_rail_corner",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "littlelogistics:vessel_detector",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fr_route"
+    ]
+  }
+}

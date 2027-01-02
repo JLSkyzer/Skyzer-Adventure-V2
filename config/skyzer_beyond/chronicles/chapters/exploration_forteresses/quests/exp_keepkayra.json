@@ -1,0 +1,40 @@
+{
+  "id": "exp_keepkayra",
+  "title": {
+    "fr_fr": "Donjon de Kayra",
+    "en_us": "Keep Kayra"
+  },
+  "description": {
+    "fr_fr": "Dans les marais et mangroves.",
+    "en_us": "In swamps and mangroves."
+  },
+  "icon": {
+    "item": "minecraft:mossy_stone_bricks"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:keep_kayra"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_colisee"
+    ]
+  }
+}

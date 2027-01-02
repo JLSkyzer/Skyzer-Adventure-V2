@@ -1,0 +1,40 @@
+{
+  "id": "cb_boss_monument",
+  "title": {
+    "fr_fr": "Le monument",
+    "en_us": "Ocean Monument"
+  },
+  "description": {
+    "fr_fr": "Une cité noyée gardée par des gardiens. Apporte respiration aquatique.",
+    "en_us": "A drowned city held by guardians. Bring water breathing."
+  },
+  "icon": {
+    "item": "minecraft:prismarine"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:monument"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_debut"
+    ]
+  }
+}

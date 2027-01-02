@@ -1,0 +1,41 @@
+{
+  "id": "en_oc_carte",
+  "title": {
+    "fr_fr": "La carte mère",
+    "en_us": "Circuit Board"
+  },
+  "description": {
+    "fr_fr": "Or, argile et transistor.",
+    "en_us": "Gold, clay and a transistor."
+  },
+  "icon": {
+    "item": "oc2r:circuit_board"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:circuit_board",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_transistor"
+    ]
+  }
+}

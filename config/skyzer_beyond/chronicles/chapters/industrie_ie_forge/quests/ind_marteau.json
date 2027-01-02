@@ -1,0 +1,35 @@
+{
+  "id": "ind_marteau",
+  "title": {
+    "fr_fr": "Le marteau d'ingénieur",
+    "en_us": "Engineer's Hammer"
+  },
+  "description": {
+    "fr_fr": "Fer, bâtons et ficelle. C'est lui qui **forme les multiblocs**, plie les tôles et règle les machines. Immersive Engineering commence là.",
+    "en_us": "Iron, sticks and string. It **forms multiblocks**, shapes plates and configures machines. Immersive Engineering starts here."
+  },
+  "icon": {
+    "item": "immersiveengineering:hammer"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

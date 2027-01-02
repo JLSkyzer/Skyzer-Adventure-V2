@@ -1,0 +1,52 @@
+{
+  "id": "ind_cadre_fusion",
+  "title": {
+    "fr_fr": "Réacteur à fusion",
+    "en_us": "Fusion Reactor"
+  },
+  "description": {
+    "fr_fr": "Cadres au polonium, alliages atomiques et un contrôleur : la structure de la fusion.",
+    "en_us": "Polonium frames, atomic alloys and a controller: the fusion structure."
+  },
+  "icon": {
+    "item": "mekanismgenerators:fusion_reactor_frame"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:fusion_reactor_frame",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:fusion_reactor_controller",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanismgenerators:fusion_reactor_port",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_polonium",
+      "ind_turbine"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_epee",
+  "title": {
+    "fr_fr": "Lame aiguisée",
+    "en_us": "Sharpened Blade"
+  },
+  "description": {
+    "fr_fr": "Deux lingots sombres et un manche. Dégâts accrus contre les morts-vivants.",
+    "en_us": "Two dark ingots and a handle. Extra damage to the undead."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:sharpened_dark_metal_sword"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:sharpened_dark_metal_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_debut"
+    ]
+  }
+}

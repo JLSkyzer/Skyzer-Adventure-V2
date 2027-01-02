@@ -1,0 +1,41 @@
+{
+  "id": "df_musicien",
+  "title": {
+    "fr_fr": "La petite musique",
+    "en_us": "Little Tune"
+  },
+  "description": {
+    "fr_fr": "Deux cents notes tirées d'une boîte en bois.",
+    "en_us": "Two hundred notes drawn from a wooden box."
+  },
+  "icon": {
+    "item": "minecraft:note_block"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:play_noteblock",
+      "value": 200
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_cloche"
+    ]
+  }
+}

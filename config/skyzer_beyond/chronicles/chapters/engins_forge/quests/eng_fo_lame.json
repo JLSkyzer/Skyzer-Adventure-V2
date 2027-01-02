@@ -1,0 +1,41 @@
+{
+  "id": "eng_fo_lame",
+  "title": {
+    "fr_fr": "L'épée longue",
+    "en_us": "Longsword"
+  },
+  "description": {
+    "fr_fr": "Marteau de diamant, nuggets et lingots d'acier et une poignée. Chaque arme a sa portée et sa garde.",
+    "en_us": "Diamond hammer, steel nuggets and ingots, a handle. Each weapon has its reach and guard."
+  },
+  "icon": {
+    "item": "megasarms:steel_longsword"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:steel_longsword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_nether"
+    ]
+  }
+}

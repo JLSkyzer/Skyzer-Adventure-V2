@@ -1,0 +1,46 @@
+{
+  "id": "ind_filtre_amelio",
+  "title": {
+    "fr_fr": "Filtre et silence",
+    "en_us": "Filter and Muffling"
+  },
+  "description": {
+    "fr_fr": "Le filtre sert à l'eau lourde, le silence à la paix de ton atelier.",
+    "en_us": "Filter for heavy water, muffling for your peace of mind."
+  },
+  "icon": {
+    "item": "mekanism:upgrade_filter"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:upgrade_filter",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:upgrade_muffling",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_vitesse"
+    ]
+  }
+}

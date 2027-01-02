@@ -1,0 +1,41 @@
+{
+  "id": "co_laine_cubique",
+  "title": {
+    "fr_fr": "La laine en pavés",
+    "en_us": "Blocky Wool"
+  },
+  "description": {
+    "fr_fr": "De la laine découpée en petits pavés : des tentures et des voiles de navire.",
+    "en_us": "Wool cut into small squares: for hangings and sails."
+  },
+  "icon": {
+    "item": "chipped:blocky_white_wool"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:blocky_white_wool",
+      "count": 24
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_metier"
+    ]
+  }
+}

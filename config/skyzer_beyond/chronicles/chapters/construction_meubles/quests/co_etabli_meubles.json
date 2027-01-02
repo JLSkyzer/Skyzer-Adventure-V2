@@ -1,0 +1,35 @@
+{
+  "id": "co_etabli_meubles",
+  "title": {
+    "fr_fr": "L'atelier de meubles",
+    "en_us": "Furniture Workbench"
+  },
+  "description": {
+    "fr_fr": "Deux écoles : **Macaw** se fabrique à l'établi ordinaire, **Refurbished Furniture** à son propre atelier (scie à pierre, fer, redstone). Cet atelier puise aussi dans les coffres voisins.",
+    "en_us": "Two schools: **Macaw** is crafted at a normal table, **Refurbished Furniture** at its own workbench (stonecutter, iron, redstone). That bench also draws from neighbouring chests."
+  },
+  "icon": {
+    "item": "refurbished_furniture:workbench"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:workbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

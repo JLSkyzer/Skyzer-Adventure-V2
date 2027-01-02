@@ -1,0 +1,33 @@
+{
+  "id": "exp_terres",
+  "title": {
+    "fr_fr": "Les terres connues",
+    "en_us": "Known Lands"
+  },
+  "description": {
+    "fr_fr": "Les biomes du vieux monde. La Boussole de la Nature les désigne ; chacun garde ses ressources.",
+    "en_us": "The biomes of the old world. The Nature's Compass points to them; each keeps its resources."
+  },
+  "icon": {
+    "item": "minecraft:grass_block"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

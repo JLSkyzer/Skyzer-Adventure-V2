@@ -1,0 +1,46 @@
+{
+  "id": "vie_res_fertile",
+  "title": {
+    "fr_fr": "L'engrais mystique",
+    "en_us": "Mystical Fertilizer"
+  },
+  "description": {
+    "fr_fr": "Les cultures de ressources ignorent la poudre d'os. L'**essence fertile**, laissée par les récoltes, et l'engrais mystique les font pousser d'un coup.",
+    "en_us": "Resource crops ignore bone meal. **Fertilized essence**, dropped by harvests, and mystical fertilizer grow them at once."
+  },
+  "icon": {
+    "item": "mysticalagriculture:fertilized_essence"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:fertilized_essence",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:mystical_fertilizer",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_res_lingots"
+    ]
+  }
+}

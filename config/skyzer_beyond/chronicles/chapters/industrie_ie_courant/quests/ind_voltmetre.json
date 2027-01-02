@@ -1,0 +1,41 @@
+{
+  "id": "ind_voltmetre",
+  "title": {
+    "fr_fr": "Le multimètre",
+    "en_us": "Multimeter"
+  },
+  "description": {
+    "fr_fr": "Il mesure charge et débit.",
+    "en_us": "It measures charge and flow."
+  },
+  "icon": {
+    "item": "immersiveengineering:voltmeter"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:voltmeter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_connecteur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_bobine_bloc",
+  "title": {
+    "fr_fr": "Les blocs de bobine",
+    "en_us": "Coil Blocks"
+  },
+  "description": {
+    "fr_fr": "Fer et bobines : la pièce des dynamos et des appareils.",
+    "en_us": "Iron and coils: used in dynamos and gadgets."
+  },
+  "icon": {
+    "item": "immersiveengineering:coil_lv"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:coil_lv",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_bobine_lv"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_boisreve",
+  "title": {
+    "fr_fr": "Le boisrêve",
+    "en_us": "Dreamwood"
+  },
+  "description": {
+    "fr_fr": "Les Elfes échangent : jette du vifbois dans le portail. Ce bois conduit le mana bien mieux.",
+    "en_us": "The Elves trade: throw livingwood into the portal. This wood carries mana far better."
+  },
+  "icon": {
+    "item": "botania:dreamwood_log"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:dreamwood_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_portail"
+    ]
+  }
+}

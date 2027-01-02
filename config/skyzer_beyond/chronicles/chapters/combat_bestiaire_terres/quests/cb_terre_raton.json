@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_raton",
+  "title": {
+    "fr_fr": "Le raton laveur",
+    "en_us": "Raccoon"
+  },
+  "description": {
+    "fr_fr": "Forêts et plaines, voleur de coffres. Sa queue tombe parfois.",
+    "en_us": "Forests and plains, a chest thief. Sometimes drops its tail."
+  },
+  "icon": {
+    "item": "alexsmobs:raccoon_tail"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:raccoon_tail",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_ours"
+    ]
+  }
+}

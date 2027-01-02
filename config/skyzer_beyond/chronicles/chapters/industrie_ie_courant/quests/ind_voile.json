@@ -1,0 +1,41 @@
+{
+  "id": "ind_voile",
+  "title": {
+    "fr_fr": "Les voiles",
+    "en_us": "Windmill Sails"
+  },
+  "description": {
+    "fr_fr": "De la toile de chanvre : ajoute-les au moulin pour plus de puissance.",
+    "en_us": "Hemp fabric: add them for more power."
+  },
+  "icon": {
+    "item": "immersiveengineering:windmill_sail"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:windmill_sail",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_moulin"
+    ]
+  }
+}

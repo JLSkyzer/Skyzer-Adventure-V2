@@ -1,0 +1,42 @@
+{
+  "id": "ind_condensateur",
+  "title": {
+    "fr_fr": "Le condensateur",
+    "en_us": "Condensentrator"
+  },
+  "description": {
+    "fr_fr": "Il transforme un gaz en liquide, et l'inverse : c'est lui qui fait la **vapeur d'eau**.",
+    "en_us": "Turns gas into liquid and back: it makes **water vapour**."
+  },
+  "icon": {
+    "item": "mekanism:rotary_condensentrator"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:rotary_condensentrator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cuve_gaz",
+      "ind_cuve_fluide"
+    ]
+  }
+}

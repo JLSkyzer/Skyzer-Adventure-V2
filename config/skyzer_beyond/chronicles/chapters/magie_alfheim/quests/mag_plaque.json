@@ -1,0 +1,41 @@
+{
+  "id": "mag_plaque",
+  "title": {
+    "fr_fr": "La plaque terrestre",
+    "en_us": "Terrestrial Plate"
+  },
+  "description": {
+    "fr_fr": "Lapis, manacier et cinq runes (quatre éléments et mana). Pose-la sur un **damier** de lapis et de viveroche, avec des étincelles pour l'alimenter.",
+    "en_us": "Lapis, manasteel and five runes (four elements and mana). Put it on a **checkerboard** of lapis and livingrock, fed by sparks."
+  },
+  "icon": {
+    "item": "botania:terra_plate"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:terra_plate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_etincelle"
+    ]
+  }
+}

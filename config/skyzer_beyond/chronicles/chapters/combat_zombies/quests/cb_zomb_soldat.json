@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_soldat",
+  "title": {
+    "fr_fr": "Les soldats",
+    "en_us": "Soldiers"
+  },
+  "description": {
+    "fr_fr": "Cinquante points de vie, et du fer en butin.",
+    "en_us": "Fifty health, and iron as loot."
+  },
+  "icon": {
+    "item": "minecraft:iron_ingot"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:military_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_emeutier"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "co_planche",
+  "title": {
+    "fr_fr": "La planche",
+    "en_us": "Cutting Board"
+  },
+  "description": {
+    "fr_fr": "Pose un aliment sur la planche et tranche-le au couteau : pain en tranches, fromage...",
+    "en_us": "Put food on the board and slice it with the knife: sliced bread, cheese..."
+  },
+  "icon": {
+    "item": "refurbished_furniture:oak_cutting_board"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:oak_cutting_board",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "refurbished_furniture:knife",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_generateur"
+    ]
+  }
+}

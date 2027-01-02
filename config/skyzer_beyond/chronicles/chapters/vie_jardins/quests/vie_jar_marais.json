@@ -1,0 +1,41 @@
+{
+  "id": "vie_jar_marais",
+  "title": {
+    "fr_fr": "Jardin détrempé",
+    "en_us": "Soggy Garden"
+  },
+  "description": {
+    "fr_fr": "Dans les **marais** et lieux humides. Riz, asperge, myrtille, canneberge, raisin vert, chou frisé, gombo. Le riz est la base des sushis.",
+    "en_us": "In **swamps** and wet places. Rice, asparagus, blueberry, cranberry, green grape, kale, okra. Rice is the base of sushi."
+  },
+  "icon": {
+    "item": "pamhc2crops:riceitem"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2crops:riceitem",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_jar_debut"
+    ]
+  }
+}

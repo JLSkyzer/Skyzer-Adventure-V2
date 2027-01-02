@@ -1,0 +1,41 @@
+{
+  "id": "mag_charme",
+  "title": {
+    "fr_fr": "Le charme de potion",
+    "en_us": "Potion Charm"
+  },
+  "description": {
+    "fr_fr": "Trois potions identiques et de la poudre de blaze : un charme qui distribue l'effet à la demande, bien plus longtemps. Il se porte en accessoire.",
+    "en_us": "Three identical potions and blaze powder: a charm that gives the effect on demand, far longer. It can be worn."
+  },
+  "icon": {
+    "item": "apotheosis:potion_charm"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:potion_charm",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_patte"
+    ]
+  }
+}

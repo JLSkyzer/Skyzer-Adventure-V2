@@ -1,0 +1,46 @@
+{
+  "id": "eng_se_digicode",
+  "title": {
+    "fr_fr": "Le digicode",
+    "en_us": "Keypad"
+  },
+  "description": {
+    "fr_fr": "Pose un **cadre**, clic droit avec le panneau, choisis un code : la porte n'obéit qu'à lui.",
+    "en_us": "Place a **frame**, right-click with the panel, set a code: the door obeys only that."
+  },
+  "icon": {
+    "item": "securitycraft:keypad_frame"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:keypad_frame",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:keypad",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_panneau"
+    ]
+  }
+}

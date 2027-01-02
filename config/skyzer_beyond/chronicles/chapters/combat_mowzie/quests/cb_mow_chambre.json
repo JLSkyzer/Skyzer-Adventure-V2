@@ -1,0 +1,40 @@
+{
+  "id": "cb_mow_chambre",
+  "title": {
+    "fr_fr": "La chambre de fer",
+    "en_us": "Wrought Chamber"
+  },
+  "description": {
+    "fr_fr": "Une salle souterraine où attend le colosse de fer forgé.",
+    "en_us": "An underground hall where the wrought colossus waits."
+  },
+  "icon": {
+    "item": "minecraft:iron_block"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "mowziesmobs:wrought_chamber"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

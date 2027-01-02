@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_bison",
+  "title": {
+    "fr_fr": "La fourrure de bison",
+    "en_us": "Bison Fur"
+  },
+  "description": {
+    "fr_fr": "Les bisons des plaines se tondent aux cisailles. Approchez doucement : ils chargent.",
+    "en_us": "Plains bison can be sheared. Approach gently: they charge."
+  },
+  "icon": {
+    "item": "alexsmobs:bison_fur"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:bison_fur",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_dico"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "df_nage",
+  "title": {
+    "fr_fr": "Le nageur",
+    "en_us": "The Swimmer"
+  },
+  "description": {
+    "fr_fr": "Deux kilomètres à la nage.",
+    "en_us": "Two kilometres of swimming."
+  },
+  "icon": {
+    "item": "minecraft:turtle_helmet"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:swim_one_cm",
+      "value": 200000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_depart"
+    ]
+  }
+}

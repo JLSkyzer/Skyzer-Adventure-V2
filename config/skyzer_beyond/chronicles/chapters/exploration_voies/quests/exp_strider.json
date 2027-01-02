@@ -1,0 +1,41 @@
+{
+  "id": "exp_strider",
+  "title": {
+    "fr_fr": "L'arpenteur de lave",
+    "en_us": "Strider"
+  },
+  "description": {
+    "fr_fr": "Dans le Nether, selle un strider et guide-le avec un champignon biscornu au bout d'une canne : **2 km** sur la lave.",
+    "en_us": "In the Nether, saddle a strider and steer it with a warped fungus on a stick: **2 km** over lava."
+  },
+  "icon": {
+    "item": "minecraft:warped_fungus_on_a_stick"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:strider_one_cm",
+      "value": 200000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_cheval"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "ind_scaphandre",
+  "title": {
+    "fr_fr": "Le scaphandre",
+    "en_us": "Scuba Gear"
+  },
+  "description": {
+    "fr_fr": "Remplis le réservoir d'oxygène et respire sous l'eau ou dans le vide.",
+    "en_us": "Fill the tank with oxygen and breathe underwater or in the void."
+  },
+  "icon": {
+    "item": "mekanism:scuba_mask"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:scuba_mask",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:scuba_tank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_equipement",
+      "ind_cuve_gaz"
+    ]
+  }
+}

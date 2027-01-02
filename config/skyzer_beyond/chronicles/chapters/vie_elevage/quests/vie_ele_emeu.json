@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_emeu",
+  "title": {
+    "fr_fr": "L'œuf d'émeu",
+    "en_us": "Emu Egg"
+  },
+  "description": {
+    "fr_fr": "Les émeus vivent en **savane** et dans les badlands. Leur œuf se cuit au four ou au feu de camp. Ne les attaquez pas sans armure.",
+    "en_us": "Emus live in **savannas** and badlands. Boil their egg in a furnace or campfire. Do not attack them unarmoured."
+  },
+  "icon": {
+    "item": "alexsmobs:boiled_emu_egg"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:boiled_emu_egg",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_dico"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_nether",
+  "title": {
+    "fr_fr": "Bibliothèques d'Enfer",
+    "en_us": "Hellshelves"
+  },
+  "description": {
+    "fr_fr": "Briques du Nether, bâton de blaze et bibliothèque. Elles poussent la table au-delà du niveau 30, jusqu'à 45.",
+    "en_us": "Nether bricks, a blaze rod and a bookshelf. They push the table past level 30, up to 45."
+  },
+  "icon": {
+    "item": "apotheosis:hellshelf"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:hellshelf",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rayons"
+    ]
+  }
+}

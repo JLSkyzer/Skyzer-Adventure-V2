@@ -1,0 +1,35 @@
+{
+  "id": "ind_osmium",
+  "title": {
+    "fr_fr": "L'osmium",
+    "en_us": "Osmium"
+  },
+  "description": {
+    "fr_fr": "Le métal de base de Mekanism : un minerai pâle, présent à presque toutes les hauteurs. Fonds-le en lingots. Les ingénieurs Skyzer en faisaient le cœur de toutes leurs machines.",
+    "en_us": "Mekanism's base metal: a pale ore found at almost any height. Smelt it into ingots. Skyzer engineers put it at the heart of every machine."
+  },
+  "icon": {
+    "item": "mekanism:ingot_osmium"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ingot_osmium",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

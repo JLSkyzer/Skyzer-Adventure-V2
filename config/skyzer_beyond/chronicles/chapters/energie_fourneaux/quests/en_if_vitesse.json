@@ -1,0 +1,46 @@
+{
+  "id": "en_if_vitesse",
+  "title": {
+    "fr_fr": "Les augments",
+    "en_us": "Augments"
+  },
+  "description": {
+    "fr_fr": "Vitesse : deux fois plus vite pour deux fois plus de combustible. Économie : la chaleur dure deux fois plus, cuisson ralentie d'un quart.",
+    "en_us": "Speed: twice as fast for twice the fuel. Efficiency: fuel lasts twice as long, cooking slows by a quarter."
+  },
+  "icon": {
+    "item": "ironfurnaces:augment_speed"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:augment_speed",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ironfurnaces:augment_fuel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_fer"
+    ]
+  }
+}

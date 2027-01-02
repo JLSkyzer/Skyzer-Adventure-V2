@@ -1,0 +1,41 @@
+{
+  "id": "en_mr_joueur",
+  "title": {
+    "fr_fr": "Le module joueur",
+    "en_us": "Player Module"
+  },
+  "description": {
+    "fr_fr": "Il échange à distance entre le routeur et **ton** inventaire. Un crâne de wither squelette le scelle.",
+    "en_us": "It moves items between the router and **your** inventory from afar. A wither skull seals it."
+  },
+  "icon": {
+    "item": "modularrouters:player_module"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:player_module",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_sender3"
+    ]
+  }
+}

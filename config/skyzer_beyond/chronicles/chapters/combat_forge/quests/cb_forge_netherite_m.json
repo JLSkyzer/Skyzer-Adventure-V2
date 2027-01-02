@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_netherite_m",
+  "title": {
+    "fr_fr": "Marteau de netherite",
+    "en_us": "Netherite Hammer"
+  },
+  "description": {
+    "fr_fr": "Gabarit de netherite, marteau de diamant et lingot. Le dernier marteau.",
+    "en_us": "Netherite template, diamond hammer and ingot. The last hammer."
+  },
+  "icon": {
+    "item": "megasarms:netherite_smithing_hammer"
+  },
+  "x": 14,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:netherite_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_diamant_m"
+    ]
+  }
+}

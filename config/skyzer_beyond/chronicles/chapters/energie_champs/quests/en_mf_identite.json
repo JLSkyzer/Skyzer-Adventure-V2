@@ -1,0 +1,46 @@
+{
+  "id": "en_mf_identite",
+  "title": {
+    "fr_fr": "Qui peut passer",
+    "en_us": "Identity"
+  },
+  "description": {
+    "fr_fr": "Assigne une carte à chaque joueur et coche **Warp** : il traverse en restant accroupi jusqu'au bout. Se relever dedans est mortel.",
+    "en_us": "Give each player a card and tick **Warp**: they cross while sneaking all the way. Standing up inside kills."
+  },
+  "icon": {
+    "item": "mffs:biometric_identifier"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:biometric_identifier",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mffs:id_card",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_projecteur"
+    ]
+  }
+}

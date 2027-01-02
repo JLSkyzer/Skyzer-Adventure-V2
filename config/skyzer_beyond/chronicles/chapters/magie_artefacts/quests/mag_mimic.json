@@ -1,0 +1,41 @@
+{
+  "id": "mag_mimic",
+  "title": {
+    "fr_fr": "La mimique",
+    "en_us": "The Mimic"
+  },
+  "description": {
+    "fr_fr": "Certains coffres des campements sont des **mimiques**. Abats-en un : il rend un artefact.",
+    "en_us": "Some campsite chests are **mimics**. Kill one: it gives up an artifact."
+  },
+  "icon": {
+    "item": "artifacts:digging_claws"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "artifacts:mimic",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_artefact"
+    ]
+  }
+}

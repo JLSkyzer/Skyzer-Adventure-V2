@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_fonte",
+  "title": {
+    "fr_fr": "La fonte",
+    "en_us": "Cast Iron"
+  },
+  "description": {
+    "fr_fr": "Les lingots de fonte se **compactent** à partir de métal fondu. C'est le premier métal des canons, fragile mais bon marché.",
+    "en_us": "Cast iron ingots are **compacted** from molten metal. It is the first cannon metal: brittle but cheap."
+  },
+  "icon": {
+    "item": "createbigcannons:cast_iron_ingot"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cast_iron_ingot",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_atelier"
+    ]
+  }
+}

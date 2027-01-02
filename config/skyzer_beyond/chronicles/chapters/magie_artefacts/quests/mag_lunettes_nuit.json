@@ -1,0 +1,41 @@
+{
+  "id": "mag_lunettes_nuit",
+  "title": {
+    "fr_fr": "Vision nocturne",
+    "en_us": "Night Goggles"
+  },
+  "description": {
+    "fr_fr": "Voir dans le noir sans torche ni potion.",
+    "en_us": "See in the dark without torches or potions."
+  },
+  "icon": {
+    "item": "artifacts:night_vision_goggles"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:night_vision_goggles",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_mimic"
+    ]
+  }
+}

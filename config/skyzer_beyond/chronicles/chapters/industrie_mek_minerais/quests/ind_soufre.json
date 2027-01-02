@@ -1,0 +1,41 @@
+{
+  "id": "ind_soufre",
+  "title": {
+    "fr_fr": "Le soufre",
+    "en_us": "Sulfur"
+  },
+  "description": {
+    "fr_fr": "La chambre de réaction en tire du charbon, Immersive Engineering l'extrait aussi. Oxydé puis infusé d'oxygène et de vapeur d'eau, il devient l'**acide sulfurique**.",
+    "en_us": "The reaction chamber draws it from coal, Immersive Engineering too. Oxidised, then blended with oxygen and water vapour, it becomes **sulfuric acid**."
+  },
+  "icon": {
+    "item": "immersiveengineering:dust_sulfur"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:dust_sulfur",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_oxydeur"
+    ]
+  }
+}

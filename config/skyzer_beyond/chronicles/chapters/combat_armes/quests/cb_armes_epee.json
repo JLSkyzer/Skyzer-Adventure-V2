@@ -1,0 +1,41 @@
+{
+  "id": "cb_armes_epee",
+  "title": {
+    "fr_fr": "L'épée de fer",
+    "en_us": "Iron Sword"
+  },
+  "description": {
+    "fr_fr": "Deux lingots de fer et un bâton. Attends la fin de la recharge avant de frapper : un coup plein vaut trois coups précipités.",
+    "en_us": "Two iron ingots and a stick. Wait for the cooldown before striking: one full hit beats three rushed ones."
+  },
+  "icon": {
+    "item": "minecraft:iron_sword"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:iron_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_debut"
+    ]
+  }
+}

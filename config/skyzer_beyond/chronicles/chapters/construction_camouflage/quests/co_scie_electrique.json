@@ -1,0 +1,41 @@
+{
+  "id": "co_scie_electrique",
+  "title": {
+    "fr_fr": "La scie électrique",
+    "en_us": "Powered Saw"
+  },
+  "description": {
+    "fr_fr": "Alimentée en énergie, elle découpe toute seule la forme choisie.",
+    "en_us": "Given energy, it cuts the chosen shape on its own."
+  },
+  "icon": {
+    "item": "framedblocks:powered_framing_saw"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "framedblocks:powered_framing_saw",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_pentes"
+    ]
+  }
+}

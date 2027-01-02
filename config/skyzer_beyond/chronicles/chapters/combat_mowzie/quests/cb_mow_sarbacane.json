@@ -1,0 +1,46 @@
+{
+  "id": "cb_mow_sarbacane",
+  "title": {
+    "fr_fr": "La sarbacane",
+    "en_us": "Blowgun"
+  },
+  "description": {
+    "fr_fr": "Bambou et fil, puis des fléchettes à croc de naga : tir rapide, courte portée, empoisonnant.",
+    "en_us": "Bamboo and string, then naga fang darts: quick, short-range, poisonous."
+  },
+  "icon": {
+    "item": "mowziesmobs:blowgun"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:blowgun",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mowziesmobs:dart",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_naga"
+    ]
+  }
+}

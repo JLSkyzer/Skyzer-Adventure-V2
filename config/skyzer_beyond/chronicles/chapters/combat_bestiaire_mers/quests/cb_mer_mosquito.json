@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_mosquito",
+  "title": {
+    "fr_fr": "Moustique écarlate",
+    "en_us": "Crimson Mosquito"
+  },
+  "description": {
+    "fr_fr": "Forêts carmin : il s'accroche et boit ton sang.",
+    "en_us": "Crimson forests: it latches on and drinks your blood."
+  },
+  "icon": {
+    "item": "alexsmobs:mosquito_proboscis"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:mosquito_proboscis",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

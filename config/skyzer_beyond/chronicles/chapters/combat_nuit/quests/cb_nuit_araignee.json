@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_araignee",
+  "title": {
+    "fr_fr": "Les araignées",
+    "en_us": "Spiders"
+  },
+  "description": {
+    "fr_fr": "Elles grimpent : un rebord en surplomb les arrête. Le fil sert aux arcs et aux lignes.",
+    "en_us": "They climb: an overhang stops them. String is for bows and rods."
+  },
+  "icon": {
+    "item": "minecraft:string"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:spider",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_debut"
+    ]
+  }
+}

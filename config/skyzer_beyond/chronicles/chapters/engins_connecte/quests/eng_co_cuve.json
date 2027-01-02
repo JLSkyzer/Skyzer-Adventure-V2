@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_cuve",
+  "title": {
+    "fr_fr": "La cuve couchée",
+    "en_us": "Fluid Vessel"
+  },
+  "description": {
+    "fr_fr": "Une cuve horizontale, pratique sous un plafond bas ; moins efficace en chaudière.",
+    "en_us": "A horizontal tank for low ceilings; weaker as a boiler."
+  },
+  "icon": {
+    "item": "create_connected:fluid_vessel"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_connected:fluid_vessel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_entree"
+    ]
+  }
+}

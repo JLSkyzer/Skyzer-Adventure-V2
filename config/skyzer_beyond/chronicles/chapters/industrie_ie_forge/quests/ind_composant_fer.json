@@ -1,0 +1,41 @@
+{
+  "id": "ind_composant_fer",
+  "title": {
+    "fr_fr": "Composants de fer",
+    "en_us": "Iron Components"
+  },
+  "description": {
+    "fr_fr": "La pièce mécanique de base de presque tout.",
+    "en_us": "The basic mechanical part of almost everything."
+  },
+  "icon": {
+    "item": "immersiveengineering:component_iron"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:component_iron",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_plan"
+    ]
+  }
+}

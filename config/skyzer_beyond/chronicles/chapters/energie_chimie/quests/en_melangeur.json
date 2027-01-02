@@ -1,0 +1,41 @@
+{
+  "id": "en_melangeur",
+  "title": {
+    "fr_fr": "Mélangeur chimique",
+    "en_us": "Chemical Mixer"
+  },
+  "description": {
+    "fr_fr": "Acide sulfurique, fluide hydraulique, polyéthylène : le mélangeur unit un fluide et une poudre.",
+    "en_us": "Sulfuric acid, hydraulic fluid, polyethylene: the mixer joins a fluid and a solid."
+  },
+  "icon": {
+    "item": "electrodynamics:chemicalmixer"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:chemicalmixer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_labo"
+    ]
+  }
+}

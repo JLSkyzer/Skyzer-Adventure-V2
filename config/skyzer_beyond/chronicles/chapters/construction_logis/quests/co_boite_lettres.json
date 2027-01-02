@@ -1,0 +1,46 @@
+{
+  "id": "co_boite_lettres",
+  "title": {
+    "fr_fr": "La poste",
+    "en_us": "The Post"
+  },
+  "description": {
+    "fr_fr": "Nomme ta boîte aux lettres. La boîte postale envoie des colis à la boîte d'un autre joueur (cherche-le avec @).",
+    "en_us": "Name your mailbox. The post box sends packages to another player's mailbox (search with @)."
+  },
+  "icon": {
+    "item": "refurbished_furniture:post_box"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:post_box",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "refurbished_furniture:oak_mail_box",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_generateur"
+    ]
+  }
+}

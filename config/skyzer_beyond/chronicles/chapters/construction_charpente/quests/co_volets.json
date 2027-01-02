@@ -1,0 +1,41 @@
+{
+  "id": "co_volets",
+  "title": {
+    "fr_fr": "Les volets",
+    "en_us": "Shutters"
+  },
+  "description": {
+    "fr_fr": "Des volets qui s'ouvrent de chaque côté de tes fenêtres.",
+    "en_us": "Shutters opening on both sides of your windows."
+  },
+  "icon": {
+    "item": "mcwwindows:oak_shutter"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwwindows:oak_shutter",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_fenetre"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vie_res_faux",
+  "title": {
+    "fr_fr": "La serpe",
+    "en_us": "The Sickle"
+  },
+  "description": {
+    "fr_fr": "Trois diamants et un bâton. Elle fauche les végétaux en zone ; la **faux** récolte les cultures mûres sans les déraciner.",
+    "en_us": "Three diamonds and a stick. It clears plants in an area; the **scythe** harvests ripe crops without uprooting them."
+  },
+  "icon": {
+    "item": "mysticalagriculture:diamond_sickle"
+  },
+  "x": 0,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:diamond_sickle",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

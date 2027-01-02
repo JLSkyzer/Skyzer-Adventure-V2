@@ -1,0 +1,41 @@
+{
+  "id": "df_bouclier",
+  "title": {
+    "fr_fr": "Le rempart",
+    "en_us": "The Rampart"
+  },
+  "description": {
+    "fr_fr": "Le bois et le fer encaissent mille points de dégâts à ta place (les statistiques comptent en dixièmes).",
+    "en_us": "Wood and iron take a thousand damage for you (statistics count in tenths)."
+  },
+  "icon": {
+    "item": "minecraft:shield"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:damage_blocked_by_shield",
+      "value": 10000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

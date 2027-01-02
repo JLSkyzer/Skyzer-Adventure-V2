@@ -1,0 +1,40 @@
+{
+  "id": "exp_glacio",
+  "title": {
+    "fr_fr": "Proxima du Centaure",
+    "en_us": "Proxima Centauri"
+  },
+  "description": {
+    "fr_fr": "**Glacio** : de l'air, de la neige, et un autre soleil. Les Skyzer voulaient aller jusque-là.",
+    "en_us": "**Glacio**: air, snow and another sun. The Skyzer meant to get this far."
+  },
+  "icon": {
+    "item": "ad_astra:glacio_stone"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "ad_astra:glacio"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_fusee4"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "vie_ver_vanille",
+  "title": {
+    "fr_fr": "La gousse de vanille",
+    "en_us": "Vanilla Bean"
+  },
+  "description": {
+    "fr_fr": "Au four de cuisine, la gousse devient de la vanille pour la glace. Les Comptoirs en faisaient venir par caisses entières.",
+    "en_us": "In the bakeware the bean becomes vanilla for ice cream. The Counters shipped it by the crate."
+  },
+  "icon": {
+    "item": "pamhc2trees:vanillabeanitem"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2trees:vanillabeanitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ver_epices",
+      "vie_ver_erable"
+    ]
+  }
+}

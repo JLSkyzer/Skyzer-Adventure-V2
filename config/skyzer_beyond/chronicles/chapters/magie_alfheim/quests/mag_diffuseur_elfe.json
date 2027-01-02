@@ -1,0 +1,42 @@
+{
+  "id": "mag_diffuseur_elfe",
+  "title": {
+    "fr_fr": "Le diffuseur elfique",
+    "en_us": "Elven Spreader"
+  },
+  "description": {
+    "fr_fr": "Boisrêve et élémentium : des salves plus grosses, plus rapides, qui perdent moins de mana en route.",
+    "en_us": "Dreamwood and elementium: bigger, faster bursts that lose less mana on the way."
+  },
+  "icon": {
+    "item": "botania:elven_spreader"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:elven_spreader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_boisreve",
+      "mag_elementium"
+    ]
+  }
+}

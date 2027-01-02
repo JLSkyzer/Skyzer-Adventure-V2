@@ -1,0 +1,33 @@
+{
+  "id": "co_abords",
+  "title": {
+    "fr_fr": "Devant la porte",
+    "en_us": "Beyond the Door"
+  },
+  "description": {
+    "fr_fr": "Une base n'est pas finie tant qu'on s'enfonce dans la boue pour y entrer. Trace des allées, éclaire-les, franchis la rivière.",
+    "en_us": "A base is not finished while you wade through mud to reach it. Lay paths, light them, cross the river."
+  },
+  "icon": {
+    "item": "mcwpaths:andesite_flagstone"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_sorciere",
+  "title": {
+    "fr_fr": "Les sorcières",
+    "en_us": "Witches"
+  },
+  "description": {
+    "fr_fr": "Dans les marais et la nuit un peu partout. Approche vite : elles se soignent. Redstone, pierre lumineuse et fioles.",
+    "en_us": "In swamps and anywhere at night. Close in fast: they heal. Redstone, glowstone and bottles."
+  },
+  "icon": {
+    "item": "minecraft:glass_bottle"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:witch",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_zombie"
+    ]
+  }
+}

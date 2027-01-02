@@ -1,0 +1,41 @@
+{
+  "id": "co_mousse_bleue",
+  "title": {
+    "fr_fr": "La mousse bleue",
+    "en_us": "Blue Moss"
+  },
+  "description": {
+    "fr_fr": "Dépose de la mousse dans l'établi : parmi les variantes, une mousse bleue pour des jardins qui ne ressemblent à aucun autre.",
+    "en_us": "Put moss in the bench: among the variants is a blue moss for gardens like no other."
+  },
+  "icon": {
+    "item": "chipped:blue_moss_block"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:blue_moss_block",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_botaniste"
+    ]
+  }
+}

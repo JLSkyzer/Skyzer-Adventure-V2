@@ -1,0 +1,41 @@
+{
+  "id": "co_vannerie",
+  "title": {
+    "fr_fr": "Le plancher tressé",
+    "en_us": "Woven Floor"
+  },
+  "description": {
+    "fr_fr": "Des planches de chêne tressées comme un panier. Pose-en quarante-huit : c'est le sol d'une première grande salle.",
+    "en_us": "Oak planks woven like a basket. Place forty-eight: the floor of a first great hall."
+  },
+  "icon": {
+    "item": "chipped:basket_woven_oak_planks"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "chipped:basket_woven_oak_planks",
+      "count": 48
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_tailleur"
+    ]
+  }
+}

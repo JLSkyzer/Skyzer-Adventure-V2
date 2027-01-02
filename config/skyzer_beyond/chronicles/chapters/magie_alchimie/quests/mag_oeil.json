@@ -1,0 +1,41 @@
+{
+  "id": "mag_oeil",
+  "title": {
+    "fr_fr": "L'œil fermenté",
+    "en_us": "Fermented Eye"
+  },
+  "description": {
+    "fr_fr": "Œil d'araignée, champignon et sucre. Il **corrompt** une potion : soin en dégâts, vitesse en lenteur.",
+    "en_us": "Spider eye, mushroom and sugar. It **corrupts** a potion: healing to harm, speed to slowness."
+  },
+  "icon": {
+    "item": "minecraft:fermented_spider_eye"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:fermented_spider_eye",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brassage"
+    ]
+  }
+}

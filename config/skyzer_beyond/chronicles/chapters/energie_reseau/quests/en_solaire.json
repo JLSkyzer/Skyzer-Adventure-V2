@@ -1,0 +1,41 @@
+{
+  "id": "en_solaire",
+  "title": {
+    "fr_fr": "Le panneau solaire",
+    "en_us": "Solar Panel"
+  },
+  "description": {
+    "fr_fr": "Plaques solaires, circuits et fer. Les biomes chauds produisent davantage, la pluie moins.",
+    "en_us": "Solar plates, circuits and iron. Hot biomes produce more, rain less."
+  },
+  "icon": {
+    "item": "electrodynamics:solarpanel"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:solarpanel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_reseau"
+    ]
+  }
+}

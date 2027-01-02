@@ -1,0 +1,41 @@
+{
+  "id": "exp_rodeur",
+  "title": {
+    "fr_fr": "Les Rôdeurs",
+    "en_us": "Prowlers"
+  },
+  "description": {
+    "fr_fr": "Quatre mini-boss à la chasse : leurs quatre éclats, à l'établi, font un second **cristal abyssal**.",
+    "en_us": "Four minibosses to hunt: their four shards make a second **abyssal crystal** at the bench."
+  },
+  "icon": {
+    "item": "arphex:abyssal_shard"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "arphex:spider_prowler",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_phalene"
+    ]
+  }
+}

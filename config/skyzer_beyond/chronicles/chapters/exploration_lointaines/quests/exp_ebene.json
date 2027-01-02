@@ -1,0 +1,45 @@
+{
+  "id": "exp_ebene",
+  "title": {
+    "fr_fr": "Les bois d'ébène",
+    "en_us": "Ebony Woods"
+  },
+  "description": {
+    "fr_fr": "L'**ébène**, un bois très sombre, sous des champignons géants.",
+    "en_us": "Very dark **ebony** wood, under huge mushrooms."
+  },
+  "icon": {
+    "item": "biomeswevegone:ebony_log"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:ebony_woods"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:ebony_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_houx"
+    ]
+  }
+}

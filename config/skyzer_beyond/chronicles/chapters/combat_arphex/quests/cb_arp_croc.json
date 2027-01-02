@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_croc",
+  "title": {
+    "fr_fr": "Crocs nécrotiques",
+    "en_us": "Necrotic Fangs"
+  },
+  "description": {
+    "fr_fr": "Scolopendres traqueuses et grands frelons les lâchent.",
+    "en_us": "Stalking centipedes and giant hornets drop them."
+  },
+  "icon": {
+    "item": "arphex:necrotic_fang"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:necrotic_fang",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_debut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_sac_diamant",
+  "title": {
+    "fr_fr": "Le sac de diamant",
+    "en_us": "Diamond Backpack"
+  },
+  "description": {
+    "fr_fr": "Le coffre d'un explorateur.",
+    "en_us": "An explorer's vault."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:diamond_backpack"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:diamond_backpack",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac_fer"
+    ]
+  }
+}

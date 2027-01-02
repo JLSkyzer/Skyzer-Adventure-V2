@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_sable",
+  "title": {
+    "fr_fr": "Le sable de coulée",
+    "en_us": "Casting Sand"
+  },
+  "description": {
+    "fr_fr": "Il entoure les moules et forme le creux où couler le métal.",
+    "en_us": "It surrounds the moulds and forms the cavity for the metal."
+  },
+  "icon": {
+    "item": "createbigcannons:casting_sand"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:casting_sand",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_moules"
+    ]
+  }
+}

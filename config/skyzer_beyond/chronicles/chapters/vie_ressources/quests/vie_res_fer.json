@@ -1,0 +1,35 @@
+{
+  "id": "vie_res_fer",
+  "title": {
+    "fr_fr": "Graine de fer",
+    "en_us": "Iron Seeds"
+  },
+  "description": {
+    "fr_fr": "À l'**autel d'infusion** : la graine vierge au centre, quatre lingots de fer et quatre essences de tertium autour. Le métal pousse enfin dans vos champs.",
+    "en_us": "At the **infusion altar**: seed base in the middle, four iron ingots and four tertium essences around. Metal now grows in your fields."
+  },
+  "icon": {
+    "item": "mysticalagriculture:iron_seeds"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:iron_seeds",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

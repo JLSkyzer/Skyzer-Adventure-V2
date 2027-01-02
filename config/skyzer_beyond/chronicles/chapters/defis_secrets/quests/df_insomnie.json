@@ -1,0 +1,41 @@
+{
+  "id": "df_insomnie",
+  "title": {
+    "fr_fr": "Les yeux ouverts",
+    "en_us": "Wide Awake"
+  },
+  "description": {
+    "fr_fr": "Reste dix jours de jeu sans fermer l'œil. Ce qui plane au-dessus de toi l'aura remarqué.",
+    "en_us": "Ten game days without sleep. What circles above has noticed."
+  },
+  "icon": {
+    "item": "minecraft:phantom_membrane"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:time_since_rest",
+      "value": 240000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_dormeur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_lampadaire_sl",
+  "title": {
+    "fr_fr": "Les réverbères",
+    "en_us": "Lamp Posts"
+  },
+  "description": {
+    "fr_fr": "Des réverbères modernes.",
+    "en_us": "Modern lamp posts."
+  },
+  "icon": {
+    "item": "simplylight:lamp_post"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "simplylight:lamp_post",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_illuminant"
+    ]
+  }
+}

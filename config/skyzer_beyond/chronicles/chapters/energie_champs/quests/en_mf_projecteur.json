@@ -1,0 +1,41 @@
+{
+  "id": "en_mf_projecteur",
+  "title": {
+    "fr_fr": "Le projecteur",
+    "en_us": "Force Field Projector"
+  },
+  "description": {
+    "fr_fr": "Alimenté en Fortron, doté d'un mode et activé par redstone, il dresse le champ.",
+    "en_us": "Fed Fortron, given a mode and powered by redstone, it raises the field."
+  },
+  "icon": {
+    "item": "mffs:projector"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mffs:projector",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mf_condensateur"
+    ]
+  }
+}

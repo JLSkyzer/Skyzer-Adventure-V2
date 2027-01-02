@@ -1,0 +1,41 @@
+{
+  "id": "ind_centrifugeuse",
+  "title": {
+    "fr_fr": "La centrifugeuse",
+    "en_us": "Centrifuge"
+  },
+  "description": {
+    "fr_fr": "Elle sépare les isotopes : combustible et, plus tard, plutonium.",
+    "en_us": "It separates isotopes: fuel and, later, plutonium."
+  },
+  "icon": {
+    "item": "mekanism:isotopic_centrifuge"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:isotopic_centrifuge",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_nucleaire"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "vie_mem_restaurer",
+  "title": {
+    "fr_fr": "Relever une Ruine",
+    "en_us": "Restore a Ruin"
+  },
+  "description": {
+    "fr_fr": "Abattez les Sentinelles jusqu'à la dernière : la Ruine se **restaure**. Parfois, un Héraut vient voir qui a osé.",
+    "en_us": "Slay every Sentinel: the ruin is **restored**. Sometimes a Herald comes to see who dared."
+  },
+  "icon": {
+    "item": "skyzer_beyond:chiseled_skyzer_stone"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "ruin_restored",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_ruine"
+    ]
+  }
+}

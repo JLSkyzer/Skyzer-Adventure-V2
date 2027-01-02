@@ -1,0 +1,40 @@
+{
+  "id": "exp_endcite",
+  "title": {
+    "fr_fr": "La cité de l'End",
+    "en_us": "End City"
+  },
+  "description": {
+    "fr_fr": "Au-delà des portails de l'île centrale. Coquilles de shulker et navires aux élytres.",
+    "en_us": "Beyond the gateways of the main island. Shulker shells and ships with elytra."
+  },
+  "icon": {
+    "item": "minecraft:purpur_block"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:end_city"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_end"
+    ]
+  }
+}

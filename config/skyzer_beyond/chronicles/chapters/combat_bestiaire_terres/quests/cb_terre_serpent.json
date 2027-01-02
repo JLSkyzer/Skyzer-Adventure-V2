@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_serpent",
+  "title": {
+    "fr_fr": "Le serpent à sonnette",
+    "en_us": "Rattlesnake"
+  },
+  "description": {
+    "fr_fr": "Déserts et badlands. Le grelot prévient avant la morsure.",
+    "en_us": "Deserts and badlands. The rattle warns before the bite."
+  },
+  "icon": {
+    "item": "alexsmobs:rattlesnake_rattle"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:rattlesnake_rattle",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_dico"
+    ]
+  }
+}

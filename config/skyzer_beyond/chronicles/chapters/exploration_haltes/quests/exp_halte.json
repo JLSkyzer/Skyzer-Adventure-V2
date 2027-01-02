@@ -1,0 +1,33 @@
+{
+  "id": "exp_halte",
+  "title": {
+    "fr_fr": "Les haltes",
+    "en_us": "Waystops"
+  },
+  "description": {
+    "fr_fr": "Villages, tavernes, camps : là où souffler, commercer et remplir son sac avant les ruines.",
+    "en_us": "Villages, taverns, camps: places to rest, trade and restock before the ruins."
+  },
+  "icon": {
+    "item": "minecraft:bell"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

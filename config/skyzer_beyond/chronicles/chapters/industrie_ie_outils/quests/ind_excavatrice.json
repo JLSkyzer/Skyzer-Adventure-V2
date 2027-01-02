@@ -1,0 +1,41 @@
+{
+  "id": "ind_excavatrice",
+  "title": {
+    "fr_fr": "L'excavatrice",
+    "en_us": "Excavator"
+  },
+  "description": {
+    "fr_fr": "La roue à godets extrait des veines inaccessibles à la pioche, jusqu'à épuisement.",
+    "en_us": "The bucket wheel digs veins no pickaxe can reach, until they run dry."
+  },
+  "icon": {
+    "item": "immersiveengineering:bucket_wheel"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_excavator"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carottier",
+      "ind_ingenierie_lourde"
+    ]
+  }
+}

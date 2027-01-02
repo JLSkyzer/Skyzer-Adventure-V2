@@ -1,0 +1,41 @@
+{
+  "id": "ind_generateur_portable",
+  "title": {
+    "fr_fr": "Générateur portable",
+    "en_us": "Portable Generator"
+  },
+  "description": {
+    "fr_fr": "Du courant LV ou MV à partir de carburant, et il se déplace rempli.",
+    "en_us": "LV or MV power from fuel, and it moves full."
+  },
+  "icon": {
+    "item": "immersivepetroleum:gas_generator"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:gas_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_distillation"
+    ]
+  }
+}

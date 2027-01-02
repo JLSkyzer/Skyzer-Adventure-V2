@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_creeper",
+  "title": {
+    "fr_fr": "Les creepers",
+    "en_us": "Creepers"
+  },
+  "description": {
+    "fr_fr": "Frappe, recule, recommence. Leur poudre alimente fusées, dynamite et, plus tard, les munitions.",
+    "en_us": "Hit, back off, repeat. Their powder feeds rockets, TNT and later ammunition."
+  },
+  "icon": {
+    "item": "minecraft:gunpowder"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:creeper",
+      "count": 10
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_debut"
+    ]
+  }
+}

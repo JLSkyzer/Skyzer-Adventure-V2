@@ -1,0 +1,41 @@
+{
+  "id": "mag_tresor",
+  "title": {
+    "fr_fr": "Les trésors arcaniques",
+    "en_us": "Treasure Shelf"
+  },
+  "description": {
+    "fr_fr": "Blocs d'or, d'émeraude, diamants et bibliothèque profonde : les enchantements **trésor** apparaissent à la table (malédictions comprises).",
+    "en_us": "Gold and emerald blocks, diamonds and a deepshelf: **treasure** enchantments show up at the table (curses included)."
+  },
+  "icon": {
+    "item": "apotheosis:treasure_shelf"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "apotheosis:treasure_shelf",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_profonde"
+    ]
+  }
+}

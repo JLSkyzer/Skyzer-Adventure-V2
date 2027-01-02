@@ -1,0 +1,40 @@
+{
+  "id": "mag_parchemin",
+  "title": {
+    "fr_fr": "Les parchemins",
+    "en_us": "Spell Scrolls"
+  },
+  "description": {
+    "fr_fr": "Papier et ficelle font un **parchemin vierge** ; la table des arcanes y inscrit un sort. Utile en secours, sans baguette.",
+    "en_us": "Paper and string make a **blank scroll**; the arcane workbench writes a spell on it. A handy backup without a wand."
+  },
+  "icon": {
+    "item": "ebwizardry:blank_scroll"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "ebwizardry:enchant_scroll"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_atelier_arcane"
+    ]
+  }
+}

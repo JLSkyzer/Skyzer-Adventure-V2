@@ -1,0 +1,41 @@
+{
+  "id": "ind_dechets",
+  "title": {
+    "fr_fr": "Les déchets",
+    "en_us": "Nuclear Waste"
+  },
+  "description": {
+    "fr_fr": "Ne laisse jamais les déchets s'accumuler, et ne casse **jamais** un baril plein.",
+    "en_us": "Never let waste pile up, and **never** break a full barrel."
+  },
+  "icon": {
+    "item": "mekanism:radioactive_waste_barrel"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:radioactive_waste_barrel",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_barres"
+    ]
+  }
+}

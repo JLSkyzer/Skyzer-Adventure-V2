@@ -1,0 +1,56 @@
+{
+  "id": "eng_re_pylones",
+  "title": {
+    "fr_fr": "Les pylônes",
+    "en_us": "HV Pylons"
+  },
+  "description": {
+    "fr_fr": "Pied, segments, tête et bras : des lignes hautes tension qui traversent les Comptoirs.",
+    "en_us": "Foot, segments, top and arms: high-voltage lines across the land."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:pylon_foot"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:pylon_foot",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:pylon_segment",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:pylon_top",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:pylon_arm",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_compteur"
+    ]
+  }
+}

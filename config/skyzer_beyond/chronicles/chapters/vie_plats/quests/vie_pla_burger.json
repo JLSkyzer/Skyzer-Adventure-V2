@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_burger",
+  "title": {
+    "fr_fr": "Le hamburger",
+    "en_us": "Hamburger"
+  },
+  "description": {
+    "fr_fr": "Bœuf haché (moulin), condiment et pain, à la poêle. Le début d'une longue carte de burgers.",
+    "en_us": "Ground beef (grinder), a condiment and bread in the skillet. The start of a long burger menu."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:basichamburgeritem"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:basichamburgeritem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_debut"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "vie_ess_autel",
+  "title": {
+    "fr_fr": "L'autel d'infusion",
+    "en_us": "Infusion Altar"
+  },
+  "description": {
+    "fr_fr": "Pierre, laine rouge et or. Un autel et **huit piédestaux** (il montre leur place) ; déclenchez à la redstone ou au bâton mystique. Les graines de ressources naissent ici.",
+    "en_us": "Stone, red wool and gold. One altar and **eight pedestals** (it shows where); trigger with redstone or the wand. Resource seeds are born here."
+  },
+  "icon": {
+    "item": "mysticalagriculture:infusion_altar"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:infusion_altar",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:infusion_pedestal",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_base",
+      "vie_ess_inferium"
+    ]
+  }
+}

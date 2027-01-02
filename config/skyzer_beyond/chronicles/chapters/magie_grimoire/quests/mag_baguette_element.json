@@ -1,0 +1,41 @@
+{
+  "id": "mag_baguette_element",
+  "title": {
+    "fr_fr": "La baguette ardente",
+    "en_us": "Wand of Embers"
+  },
+  "description": {
+    "fr_fr": "Pépite d'or, bâton et cristal élémentaire. Les sorts de son élément y sont plus forts.",
+    "en_us": "Gold nugget, stick and an elemental crystal. Spells of its element hit harder."
+  },
+  "icon": {
+    "item": "ebwizardry:wand_novice_fire"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:wand_novice_fire",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_cristal_element"
+    ]
+  }
+}

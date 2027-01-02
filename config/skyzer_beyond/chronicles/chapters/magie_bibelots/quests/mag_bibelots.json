@@ -1,0 +1,39 @@
+{
+  "id": "mag_bibelots",
+  "title": {
+    "fr_fr": "Les bibelots",
+    "en_us": "Trinkets"
+  },
+  "description": {
+    "fr_fr": "Anneaux, ceintures, pendentifs : ouvre l'inventaire des accessoires et porte-les. Les bâtons, eux, se tiennent en main et puisent dans ton mana.",
+    "en_us": "Rings, belts, pendants: open the accessory inventory and wear them. Rods are held in hand and draw on your mana."
+  },
+  "icon": {
+    "item": "botania:bauble_box"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_manaacier"
+    ]
+  }
+}

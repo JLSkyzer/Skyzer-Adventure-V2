@@ -1,0 +1,41 @@
+{
+  "id": "ind_bitume",
+  "title": {
+    "fr_fr": "Le bitume",
+    "en_us": "Bitumen"
+  },
+  "description": {
+    "fr_fr": "Le résidu de la distillation : de l'asphalte ou du coke.",
+    "en_us": "The distillation residue: asphalt or coke."
+  },
+  "icon": {
+    "item": "immersivepetroleum:bitumen"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:bitumen",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_distillation"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_roue_eau",
+  "title": {
+    "fr_fr": "La roue à eau",
+    "en_us": "Water Wheel"
+  },
+  "description": {
+    "fr_fr": "Fais couler l'eau en demi-cercle autour. Jusqu'à trois côte à côte.",
+    "en_us": "Pour water in a half circle around it. Up to three side by side."
+  },
+  "icon": {
+    "item": "immersiveengineering:watermill"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:watermill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_dynamo"
+    ]
+  }
+}

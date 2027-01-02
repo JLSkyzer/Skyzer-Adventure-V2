@@ -1,0 +1,41 @@
+{
+  "id": "df_planeur",
+  "title": {
+    "fr_fr": "Les ailes",
+    "en_us": "Wings"
+  },
+  "description": {
+    "fr_fr": "Dix kilomètres en vol plané avec des élytres, trouvées dans les cités de l'End.",
+    "en_us": "Ten kilometres gliding with elytra, found in End cities."
+  },
+  "icon": {
+    "item": "minecraft:elytra"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:aviate_one_cm",
+      "value": 1000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_depart"
+    ]
+  }
+}

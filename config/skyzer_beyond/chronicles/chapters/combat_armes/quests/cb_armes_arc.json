@@ -1,0 +1,46 @@
+{
+  "id": "cb_armes_arc",
+  "title": {
+    "fr_fr": "L'arc",
+    "en_us": "Bow"
+  },
+  "description": {
+    "fr_fr": "Trois fils et trois bâtons. Les flèches demandent silex, bâton et plume. Indispensable contre tout ce qui explose.",
+    "en_us": "Three strings and three sticks. Arrows need flint, stick and feather. A must against anything that explodes."
+  },
+  "icon": {
+    "item": "minecraft:bow"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:bow",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:arrow",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armes_debut"
+    ]
+  }
+}

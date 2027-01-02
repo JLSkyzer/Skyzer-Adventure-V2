@@ -1,0 +1,39 @@
+{
+  "id": "en_carriere_depart",
+  "title": {
+    "fr_fr": "La grande carrière",
+    "en_us": "The Quarry"
+  },
+  "description": {
+    "fr_fr": "La carrière d'Electrodynamics creuse seule. Il faut du courant en **240 V**, de l'eau et des circuits d'élite : prépare-toi.",
+    "en_us": "The Electrodynamics quarry digs on its own. It needs **240 V**, water and elite circuits: get ready."
+  },
+  "icon": {
+    "item": "electrodynamics:quarry"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_elite"
+    ]
+  }
+}

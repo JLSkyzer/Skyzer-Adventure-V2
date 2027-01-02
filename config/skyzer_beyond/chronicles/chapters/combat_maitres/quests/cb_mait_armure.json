@@ -1,0 +1,46 @@
+{
+  "id": "cb_mait_armure",
+  "title": {
+    "fr_fr": "Armure noire",
+    "en_us": "Dark Armor"
+  },
+  "description": {
+    "fr_fr": "Netherite, plaque sombre (peau de monstre et lingots) et amélioration. En panoplie : rage en fin de vie et résistance au Wither.",
+    "en_us": "Netherite, a dark armor plate (monster skin and ingots) and the upgrade. Full set: rampage at low health and wither resistance."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:dark_metal_armor_chestplate"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:dark_metal_armor_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:dark_metal_armor_helmet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_chevalier"
+    ]
+  }
+}

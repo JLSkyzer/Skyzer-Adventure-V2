@@ -1,0 +1,41 @@
+{
+  "id": "exp_bateau5",
+  "title": {
+    "fr_fr": "Cabotage",
+    "en_us": "Coasting"
+  },
+  "description": {
+    "fr_fr": "Rame sur **5 km**. Longe les côtes : phares, épaves et ports s'y cachent.",
+    "en_us": "Row **5 km**. Follow the coast: lighthouses, wrecks and ships hide there."
+  },
+  "icon": {
+    "item": "minecraft:oak_boat"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:boat_one_cm",
+      "value": 500000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bateau"
+    ]
+  }
+}

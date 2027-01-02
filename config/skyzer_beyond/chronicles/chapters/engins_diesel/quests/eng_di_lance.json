@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_lance",
+  "title": {
+    "fr_fr": "La lance chimique",
+    "en_us": "Chemical Sprayer"
+  },
+  "description": {
+    "fr_fr": "Remplie au bec verseur, elle projette n'importe quel fluide. Avec un briquet par-dessus, elle devient un lance-flammes.",
+    "en_us": "Filled at a spout, it sprays any fluid. Add a lighter and it becomes a flamethrower."
+  },
+  "icon": {
+    "item": "createdieselgenerators:chemical_sprayer"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:chemical_sprayer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_brut"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_tissu",
+  "title": {
+    "fr_fr": "La manasoie",
+    "en_us": "Manaweave Cloth"
+  },
+  "description": {
+    "fr_fr": "La ficelle de mana tissée. La tenue complète renforce les effets de tes bâtons de Botania.",
+    "en_us": "Woven mana string. The full outfit powers up your rods."
+  },
+  "icon": {
+    "item": "botania:manaweave_cloth"
+  },
+  "x": 6,
+  "y": 22.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:manaweave_cloth",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_ficelle"
+    ]
+  }
+}

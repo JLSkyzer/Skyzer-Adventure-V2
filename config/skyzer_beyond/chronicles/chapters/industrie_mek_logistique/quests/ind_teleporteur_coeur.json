@@ -1,0 +1,42 @@
+{
+  "id": "ind_teleporteur_coeur",
+  "title": {
+    "fr_fr": "Noyau de téléport.",
+    "en_us": "Teleportation Core"
+  },
+  "description": {
+    "fr_fr": "Alliages **atomiques**, lapis, or et diamant. Le cœur des technologies de déplacement des Skyzer.",
+    "en_us": "**Atomic** alloy, lapis, gold and diamond. The heart of Skyzer travel tech."
+  },
+  "icon": {
+    "item": "mekanism:teleportation_core"
+  },
+  "x": 2,
+  "y": 20.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:teleportation_core",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_alliage_renforce",
+      "ind_logistique"
+    ]
+  }
+}

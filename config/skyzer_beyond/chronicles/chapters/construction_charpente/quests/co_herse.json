@@ -1,0 +1,41 @@
+{
+  "id": "co_herse",
+  "title": {
+    "fr_fr": "La herse",
+    "en_us": "Portcullis"
+  },
+  "description": {
+    "fr_fr": "Une vraie herse de fer à l'entrée de la forteresse.",
+    "en_us": "A real iron portcullis at your fortress gate."
+  },
+  "icon": {
+    "item": "mcwdoors:iron_portcullis"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwdoors:iron_portcullis",
+      "count": 6
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_porte_grange"
+    ]
+  }
+}

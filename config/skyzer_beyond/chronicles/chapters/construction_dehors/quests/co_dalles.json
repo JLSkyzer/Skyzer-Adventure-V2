@@ -1,0 +1,41 @@
+{
+  "id": "co_dalles",
+  "title": {
+    "fr_fr": "Les dalles",
+    "en_us": "Flagstones"
+  },
+  "description": {
+    "fr_fr": "La scie à pierre donne les pavages Macaw. Quarante-huit dalles pour la cour.",
+    "en_us": "The stonecutter makes Macaw's paving. Forty-eight flags for the yard."
+  },
+  "icon": {
+    "item": "mcwpaths:andesite_flagstone"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwpaths:andesite_flagstone",
+      "count": 48
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_abords"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mag_brassage",
+  "title": {
+    "fr_fr": "Premier brassage",
+    "en_us": "First Potion"
+  },
+  "description": {
+    "fr_fr": "Fioles d'eau, puis verrue, puis un ingrédient d'effet. Sors une potion de l'alambic.",
+    "en_us": "Water bottles, then wart, then an effect ingredient. Take a potion from the stand."
+  },
+  "icon": {
+    "item": "minecraft:potion"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:nether/brew_potion"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_verrue"
+    ]
+  }
+}

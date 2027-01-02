@@ -1,0 +1,41 @@
+{
+  "id": "exp_selle",
+  "title": {
+    "fr_fr": "La selle",
+    "en_us": "Saddle"
+  },
+  "description": {
+    "fr_fr": "Elle ne se fabrique pas : cherche les coffres des donjons, temples et villages. Puis apprivoise un cheval en montant dessus.",
+    "en_us": "It cannot be crafted: search dungeon, temple and village chests. Then tame a horse by mounting it."
+  },
+  "icon": {
+    "item": "minecraft:saddle"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:saddle",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_voies"
+    ]
+  }
+}

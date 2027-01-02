@@ -1,0 +1,41 @@
+{
+  "id": "co_verre_clair",
+  "title": {
+    "fr_fr": "Le verre limpide",
+    "en_us": "Clear Glass"
+  },
+  "description": {
+    "fr_fr": "**Connected Glass** donne un verre dont les bords se fondent d'un bloc à l'autre. Pose une vraie baie vitrée.",
+    "en_us": "**Connected Glass** gives glass whose edges merge from block to block. Build a real bay window."
+  },
+  "icon": {
+    "item": "connectedglass:clear_glass"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "connectedglass:clear_glass",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ciseau"
+    ]
+  }
+}

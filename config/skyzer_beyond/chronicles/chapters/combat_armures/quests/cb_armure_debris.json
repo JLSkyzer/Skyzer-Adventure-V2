@@ -1,0 +1,41 @@
+{
+  "id": "cb_armure_debris",
+  "title": {
+    "fr_fr": "La netherite",
+    "en_us": "Netherite"
+  },
+  "description": {
+    "fr_fr": "Débris antiques au plus profond du Nether : quatre débris cuits et quatre lingots d'or font un lingot.",
+    "en_us": "Ancient debris deep in the Nether: four smelted scraps and four gold ingots make one ingot."
+  },
+  "icon": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_ingot",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_torse"
+    ]
+  }
+}

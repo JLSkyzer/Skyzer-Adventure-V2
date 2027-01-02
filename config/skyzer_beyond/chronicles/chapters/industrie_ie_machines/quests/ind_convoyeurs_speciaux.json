@@ -1,0 +1,51 @@
+{
+  "id": "ind_convoyeurs_speciaux",
+  "title": {
+    "fr_fr": "Convoyeurs spéciaux",
+    "en_us": "Special Belts"
+  },
+  "description": {
+    "fr_fr": "Extraire d'un coffre, partager le flux, faire tomber par le dessous.",
+    "en_us": "Extract from chests, split the flow, drop items below."
+  },
+  "icon": {
+    "item": "immersiveengineering:conveyor_extract"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:conveyor_extract",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:conveyor_splitter",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:conveyor_dropper",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_convoyeurs"
+    ]
+  }
+}

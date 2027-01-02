@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_longue",
+  "title": {
+    "fr_fr": "Épée longue",
+    "en_us": "Longsword"
+  },
+  "description": {
+    "fr_fr": "Une épée longue de cuivre : allonge et garde correctes, à deux mains d'esprit.",
+    "en_us": "A copper longsword: decent reach and guard."
+  },
+  "icon": {
+    "item": "megasarms:copper_longsword"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:copper_longsword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_fer_m"
+    ]
+  }
+}

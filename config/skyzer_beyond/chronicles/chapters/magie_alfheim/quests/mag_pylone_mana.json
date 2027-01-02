@@ -1,0 +1,41 @@
+{
+  "id": "mag_pylone_mana",
+  "title": {
+    "fr_fr": "Les pylônes natura",
+    "en_us": "Natura Pylons"
+  },
+  "description": {
+    "fr_fr": "Pylône de mana (diamant, or, acier), œil de l'Ender et pépites de terracier. Il en faut deux, chacun posé au-dessus d'un bassin.",
+    "en_us": "Mana pylon (diamond, gold, manasteel), an eye of ender and terrasteel nuggets. You need two, each above a pool."
+  },
+  "icon": {
+    "item": "botania:natura_pylon"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:natura_pylon",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_terrasteel"
+    ]
+  }
+}

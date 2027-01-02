@@ -1,0 +1,41 @@
+{
+  "id": "eng_mt_clef",
+  "title": {
+    "fr_fr": "Les clefs de conduite",
+    "en_us": "Driver Keys"
+  },
+  "description": {
+    "fr_fr": "Le distributeur remet des clefs qui autorisent à conduire ou à ouvrir les portes.",
+    "en_us": "The dispenser hands out keys allowing driving or door control."
+  },
+  "icon": {
+    "item": "mtr:driver_key_dispenser"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:driver_key_dispenser",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_tableau"
+    ]
+  }
+}

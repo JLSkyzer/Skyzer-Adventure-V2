@@ -1,0 +1,41 @@
+{
+  "id": "ind_sel",
+  "title": {
+    "fr_fr": "Le sel",
+    "en_us": "Salt"
+  },
+  "description": {
+    "fr_fr": "Cristallise la saumure. Le sel, oxydé, redevient saumure.",
+    "en_us": "Crystallise brine. Oxidised, salt turns back into brine."
+  },
+  "icon": {
+    "item": "mekanism:salt"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:salt",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_vannes"
+    ]
+  }
+}

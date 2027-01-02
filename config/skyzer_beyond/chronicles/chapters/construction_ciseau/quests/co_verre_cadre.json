@@ -1,0 +1,41 @@
+{
+  "id": "co_verre_cadre",
+  "title": {
+    "fr_fr": "Le verre encadré",
+    "en_us": "Framed Glass"
+  },
+  "description": {
+    "fr_fr": "Le verre **Quark** serti d'un cadre : solide à l'œil, parfait pour un atelier.",
+    "en_us": "**Quark** glass in a frame: sturdy looking, perfect for a workshop."
+  },
+  "icon": {
+    "item": "quark:framed_glass"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "quark:framed_glass",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ciseau"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "df_navigation",
+  "title": {
+    "fr_fr": "Le batelier",
+    "en_us": "The Boatman"
+  },
+  "description": {
+    "fr_fr": "Vingt kilomètres en bateau.",
+    "en_us": "Twenty kilometres by boat."
+  },
+  "icon": {
+    "item": "minecraft:oak_boat"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:boat_one_cm",
+      "value": 2000000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_nage"
+    ]
+  }
+}

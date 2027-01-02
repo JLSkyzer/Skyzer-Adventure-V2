@@ -1,0 +1,41 @@
+{
+  "id": "exp_casque",
+  "title": {
+    "fr_fr": "Le casque antique",
+    "en_us": "Ancient Helmet"
+  },
+  "description": {
+    "fr_fr": "Comme l'épée, il se répare à l'établi d'archéologie : casque brisé et fragments de reliques.",
+    "en_us": "Like the sword, it is repaired at the archaeology workbench: broken helmet plus relic scraps."
+  },
+  "icon": {
+    "item": "fossil:ancient_helmet"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:ancient_helmet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_reliques"
+    ]
+  }
+}

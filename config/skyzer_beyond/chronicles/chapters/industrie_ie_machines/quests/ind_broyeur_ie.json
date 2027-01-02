@@ -1,0 +1,40 @@
+{
+  "id": "ind_broyeur_ie",
+  "title": {
+    "fr_fr": "Le concasseur",
+    "en_us": "Crusher"
+  },
+  "description": {
+    "fr_fr": "Il **double les minerais** en poudre. Tout ce qui ne se broie pas est détruit, et tout être vivant qui tombe dedans aussi.",
+    "en_us": "It **doubles ores** into dust. Anything uncrushable is destroyed, and so is any living thing that falls in."
+  },
+  "icon": {
+    "item": "immersiveengineering:heavy_engineering"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:multiblocks/mb_crusher"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_ingenierie_lourde"
+    ]
+  }
+}

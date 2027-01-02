@@ -1,0 +1,41 @@
+{
+  "id": "vie_ele_porc",
+  "title": {
+    "fr_fr": "Les cochons",
+    "en_us": "Pigs"
+  },
+  "description": {
+    "fr_fr": "Carotte, patate ou betterave. Le porc haché au moulin garnit hot-dogs et burgers.",
+    "en_us": "Carrot, potato or beetroot. Ground pork fills hot dogs and burgers."
+  },
+  "icon": {
+    "item": "minecraft:porkchop"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:porkchop",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ele_enclos"
+    ]
+  }
+}

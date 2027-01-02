@@ -1,0 +1,41 @@
+{
+  "id": "co_cuisiniere",
+  "title": {
+    "fr_fr": "La cuisinière",
+    "en_us": "Stove"
+  },
+  "description": {
+    "fr_fr": "Elle cuit au four des plats comme les pizzas du mod.",
+    "en_us": "It bakes dishes such as the mod's pizzas."
+  },
+  "icon": {
+    "item": "refurbished_furniture:light_stove"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:light_stove",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_frigo"
+    ]
+  }
+}

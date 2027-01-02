@@ -1,0 +1,41 @@
+{
+  "id": "ind_sismique",
+  "title": {
+    "fr_fr": "La prospection",
+    "en_us": "Seismic Survey"
+  },
+  "description": {
+    "fr_fr": "L'outil sismique dit ce qui dort sous tes pieds avant de construire la moindre tour.",
+    "en_us": "The seismic tool tells you what lies below before you raise a single tower."
+  },
+  "icon": {
+    "item": "immersivepetroleum:seismic_survey"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersivepetroleum:seismic_survey",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_petrole"
+    ]
+  }
+}

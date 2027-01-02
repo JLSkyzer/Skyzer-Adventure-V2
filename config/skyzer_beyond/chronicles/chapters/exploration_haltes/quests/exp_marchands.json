@@ -1,0 +1,40 @@
+{
+  "id": "exp_marchands",
+  "title": {
+    "fr_fr": "Camp de marchands",
+    "en_us": "Merchant Camp"
+  },
+  "description": {
+    "fr_fr": "Des marchands nomades dans les plaines et prairies. Ancêtres des Comptoirs.",
+    "en_us": "Nomad merchants on plains and meadows. Forerunners of the Trading Posts."
+  },
+  "icon": {
+    "item": "minecraft:emerald"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:merchant_campsite"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_halte"
+    ]
+  }
+}

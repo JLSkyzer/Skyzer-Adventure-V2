@@ -1,0 +1,33 @@
+{
+  "id": "cb_chaos_debut",
+  "title": {
+    "fr_fr": "Nés du chaos",
+    "en_us": "Born in Chaos"
+  },
+  "description": {
+    "fr_fr": "Born in Chaos peuple la nuit de créatures maudites. Beaucoup laissent des fragments de métal sombre : c'est lui qu'il te faut.",
+    "en_us": "Born in Chaos fills the night with cursed creatures. Many leave dark metal fragments: that is what you want."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:pieceofdarkmetal"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

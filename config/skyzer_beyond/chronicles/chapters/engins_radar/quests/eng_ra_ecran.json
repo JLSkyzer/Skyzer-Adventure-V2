@@ -1,0 +1,46 @@
+{
+  "id": "eng_ra_ecran",
+  "title": {
+    "fr_fr": "L'écran de contrôle",
+    "en_us": "Radar Monitor"
+  },
+  "description": {
+    "fr_fr": "Relie radar et moniteur avec des **liaisons de données** : tout ce qui approche s'affiche.",
+    "en_us": "Link radar and monitor with **data links**: anything approaching shows up."
+  },
+  "icon": {
+    "item": "create_radar:monitor"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_radar:monitor",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:data_link",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_radar"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_tunnel",
+  "title": {
+    "fr_fr": "Réserve quantique",
+    "en_us": "Quantum Capacitor"
+  },
+  "description": {
+    "fr_fr": "Une réserve sans limite, partagée entre tes condensateurs de même fréquence. Elle sort en 1,92 kV.",
+    "en_us": "Unlimited storage shared by your capacitors on one frequency. It outputs at 1.92 kV."
+  },
+  "icon": {
+    "item": "nuclearscience:quantumcapacitor"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:quantumcapacitor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_matiere_noire"
+    ]
+  }
+}

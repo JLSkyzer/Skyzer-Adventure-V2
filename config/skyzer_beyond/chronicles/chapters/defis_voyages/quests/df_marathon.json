@@ -1,0 +1,41 @@
+{
+  "id": "df_marathon",
+  "title": {
+    "fr_fr": "Le marathon",
+    "en_us": "The Marathon"
+  },
+  "description": {
+    "fr_fr": "Quarante-deux kilomètres de marche. La distance d'une légende.",
+    "en_us": "Forty-two kilometres on foot. A legendary distance."
+  },
+  "icon": {
+    "item": "minecraft:iron_boots"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:walk_one_cm",
+      "value": 4200000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_marche"
+    ]
+  }
+}

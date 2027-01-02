@@ -1,0 +1,35 @@
+{
+  "id": "eng_mt_entree",
+  "title": {
+    "fr_fr": "Le métro",
+    "en_us": "Metro Lines"
+  },
+  "description": {
+    "fr_fr": "**Minecraft Transit Railway** : métros, bateaux, téléphériques et avions sur des lignes que tu traces. Un pinceau sert à peaufiner les blocs.",
+    "en_us": "**Minecraft Transit Railway**: metros, ferries, cable cars and planes on lines you draw. The brush fine-tunes blocks."
+  },
+  "icon": {
+    "item": "mtr:brush"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:brush",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

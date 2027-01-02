@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_frostmaw",
+  "title": {
+    "fr_fr": "Le cristal de glace",
+    "en_us": "Ice Crystal"
+  },
+  "description": {
+    "fr_fr": "Le Frostmaw (250 PV) le porte. On peut le voler pendant son sommeil, ou l'abattre. Il projette une tempête glacée.",
+    "en_us": "Frostmaw (250 HP) carries it. Steal it while it sleeps, or slay it. It channels an icy storm."
+  },
+  "icon": {
+    "item": "mowziesmobs:ice_crystal"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:ice_crystal",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_gel"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ind_gen_chaleur",
+  "title": {
+    "fr_fr": "Générateur thermique",
+    "en_us": "Heat Generator"
+  },
+  "description": {
+    "fr_fr": "Planches, fer, cuivre, osmium et un four. Pose de la **lave** contre ses côtés, ou nourris-le de combustible.",
+    "en_us": "Planks, iron, copper, osmium and a furnace. Put **lava** next to it or feed it fuel."
+  },
+  "icon": {
+    "item": "mekanismgenerators:heat_generator"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismgenerators:heat_generator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_energie"
+    ]
+  }
+}

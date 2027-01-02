@@ -1,0 +1,41 @@
+{
+  "id": "co_aimant_sac",
+  "title": {
+    "fr_fr": "L'aimant",
+    "en_us": "Magnet"
+  },
+  "description": {
+    "fr_fr": "Les butins viennent à toi.",
+    "en_us": "Loot comes to you."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:magnet_upgrade"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:magnet_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_ramasse"
+    ]
+  }
+}

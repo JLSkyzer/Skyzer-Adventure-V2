@@ -1,0 +1,40 @@
+{
+  "id": "exp_tombe",
+  "title": {
+    "fr_fr": "La tombe",
+    "en_us": "Desert Tomb"
+  },
+  "description": {
+    "fr_fr": "Une sépulture du désert, plus fréquente que le temple.",
+    "en_us": "A desert grave, more common than the temple."
+  },
+  "icon": {
+    "item": "minecraft:bone_block"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_enhanced:desert_tomb"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_temple"
+    ]
+  }
+}

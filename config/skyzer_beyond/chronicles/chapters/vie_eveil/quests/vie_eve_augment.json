@@ -1,0 +1,41 @@
+{
+  "id": "vie_eve_augment",
+  "title": {
+    "fr_fr": "Le vol",
+    "en_us": "Flight Augment"
+  },
+  "description": {
+    "fr_fr": "À l'autel d'infusion : une augmentation vierge, quatre **étoiles du Nether** et quatre essences de supremium. Posée sur le plastron, elle donne le vol.",
+    "en_us": "At the infusion altar: a blank augment, four **Nether stars** and four supremium essences. On the chestplate it grants flight."
+  },
+  "icon": {
+    "item": "mysticalagriculture:flight_augment"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:flight_augment",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_table"
+    ]
+  }
+}

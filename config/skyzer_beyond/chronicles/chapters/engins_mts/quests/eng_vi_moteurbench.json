@@ -1,0 +1,41 @@
+{
+  "id": "eng_vi_moteurbench",
+  "title": {
+    "fr_fr": "L'établi moteur",
+    "en_us": "Engine Bench"
+  },
+  "description": {
+    "fr_fr": "Les moteurs sortent d'ici : essence, diesel ou aviation, chacun son carburant.",
+    "en_us": "Engines are built here: gasoline, diesel or avgas."
+  },
+  "icon": {
+    "item": "mts:mts.enginebench"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.enginebench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_vi_pieces"
+    ]
+  }
+}

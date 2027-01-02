@@ -1,0 +1,42 @@
+{
+  "id": "eng_ca_tir",
+  "title": {
+    "fr_fr": "La culasse coulissante",
+    "en_us": "Sliding Breech"
+  },
+  "description": {
+    "fr_fr": "Coulée, forée puis complétée avec son bloc de culasse : elle se charge par l'arrière. Le canon des forteresses est né.",
+    "en_us": "Cast, bored, then fitted with its breechblock: load from the rear. The fortress gun is born."
+  },
+  "icon": {
+    "item": "createbigcannons:cast_iron_sliding_breech"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cast_iron_sliding_breech",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_charger",
+      "eng_ca_tubes"
+    ]
+  }
+}

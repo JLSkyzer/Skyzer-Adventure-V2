@@ -1,0 +1,41 @@
+{
+  "id": "co_ramasse",
+  "title": {
+    "fr_fr": "Le ramasseur",
+    "en_us": "Pickup"
+  },
+  "description": {
+    "fr_fr": "Ce que tu ramasses file droit dans le sac.",
+    "en_us": "What you pick up goes straight into the bag."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:pickup_upgrade"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:pickup_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac"
+    ]
+  }
+}

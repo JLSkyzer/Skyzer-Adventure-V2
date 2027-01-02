@@ -1,0 +1,56 @@
+{
+  "id": "ind_combinaison",
+  "title": {
+    "fr_fr": "La combinaison",
+    "en_us": "Hazmat Suit"
+  },
+  "description": {
+    "fr_fr": "Plomb et teinture orange. **Obligatoire** avant de toucher au nucléaire.",
+    "en_us": "Lead and orange dye. **Mandatory** before touching nuclear."
+  },
+  "icon": {
+    "item": "mekanism:hazmat_mask"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:hazmat_mask",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:hazmat_gown",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:hazmat_pants",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mekanism:hazmat_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_radio"
+    ]
+  }
+}

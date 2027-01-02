@@ -1,0 +1,41 @@
+{
+  "id": "vie_com_etal",
+  "title": {
+    "fr_fr": "Ouvrir boutique",
+    "en_us": "Open for Business"
+  },
+  "description": {
+    "fr_fr": "Ajoutez une offre à votre Étal, à vendre ou à racheter. Il commerce pendant votre absence et vous en rend compte au retour.",
+    "en_us": "Add an offer to your stall, to sell or to buy. It trades while you are away and reports when you return."
+  },
+  "icon": {
+    "item": "skyzer_beyond:stall"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "stall_opened",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_com_etal_craft"
+    ]
+  }
+}

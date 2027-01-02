@@ -1,0 +1,41 @@
+{
+  "id": "en_oc_manuel",
+  "title": {
+    "fr_fr": "Le manuel",
+    "en_us": "Computerist's Book"
+  },
+  "description": {
+    "fr_fr": "Un livre et le tournevis (qui n'est pas consommé). Toute la machine y est expliquée.",
+    "en_us": "A book and the scrench (not consumed). It explains the whole machine."
+  },
+  "icon": {
+    "item": "oc2r:manual"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:manual",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_flash"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "vie_abe_bougie",
+  "title": {
+    "fr_fr": "Cire et bougies",
+    "en_us": "Wax and Candles"
+  },
+  "description": {
+    "fr_fr": "Rayon et fil : une bougie. La cire protège aussi le cuivre de l'oxydation.",
+    "en_us": "Comb and string: a candle. Wax also keeps copper from oxidising."
+  },
+  "icon": {
+    "item": "minecraft:candle"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:candle",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "minecraft:honeycomb_block",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_rayon"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_petales",
+  "title": {
+    "fr_fr": "Les pétales",
+    "en_us": "Petals"
+  },
+  "description": {
+    "fr_fr": "Une fleur dans la grille d'artisanat donne deux **pétales**, une grande fleur en donne quatre. Commence par le blanc : la première plante magique en réclame.",
+    "en_us": "A flower in the crafting grid gives two **petals**, a tall one gives four. Start with white: the first magical plant needs them."
+  },
+  "icon": {
+    "item": "botania:white_petal"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:white_petal",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_fleurs"
+    ]
+  }
+}

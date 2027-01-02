@@ -1,0 +1,41 @@
+{
+  "id": "df_lave",
+  "title": {
+    "fr_fr": "Sur la mer de feu",
+    "en_us": "On the Sea of Fire"
+  },
+  "description": {
+    "fr_fr": "Un kilomètre à dos d'arpenteur, sur la lave du Nether.",
+    "en_us": "A kilometre on a strider, across Nether lava."
+  },
+  "icon": {
+    "item": "minecraft:warped_fungus_on_a_stick"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:strider_one_cm",
+      "value": 100000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_rails"
+    ]
+  }
+}

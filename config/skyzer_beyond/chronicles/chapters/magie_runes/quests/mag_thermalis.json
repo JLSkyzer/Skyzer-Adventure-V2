@@ -1,0 +1,42 @@
+{
+  "id": "mag_thermalis",
+  "title": {
+    "fr_fr": "La thermalys",
+    "en_us": "Thermalily"
+  },
+  "description": {
+    "fr_fr": "Pétales rouge et orange, runes de terre et de feu. Elle avale un bloc de **lave** et produit fort, puis se repose un moment.",
+    "en_us": "Red and orange petals, runes of earth and fire. It swallows a block of **lava**, produces strongly, then rests a while."
+  },
+  "icon": {
+    "item": "botania:thermalily"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:thermalily",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_rune_terre",
+      "mag_rune_feu"
+    ]
+  }
+}

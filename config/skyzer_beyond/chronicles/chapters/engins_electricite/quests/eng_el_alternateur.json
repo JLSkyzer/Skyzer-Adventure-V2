@@ -1,0 +1,43 @@
+{
+  "id": "eng_el_alternateur",
+  "title": {
+    "fr_fr": "L'alternateur",
+    "en_us": "Alternator"
+  },
+  "description": {
+    "fr_fr": "Il transforme la rotation en FE : à 256 tr/min il fournit 360 FE/t. Nourris-le avec tes roues à eau ou ta machine à vapeur, et l'énergie du pack est à toi.",
+    "en_us": "It turns rotation into FE: at 256 RPM it yields 360 FE/t. Feed it with water wheels or a steam engine and power is yours."
+  },
+  "icon": {
+    "item": "createaddition:alternator"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:alternator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_crafteur",
+      "eng_el_fils",
+      "eng_el_condensateur"
+    ]
+  }
+}

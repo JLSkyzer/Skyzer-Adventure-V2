@@ -1,0 +1,46 @@
+{
+  "id": "eng_fo_fer",
+  "title": {
+    "fr_fr": "Le fer",
+    "en_us": "Iron Blades"
+  },
+  "description": {
+    "fr_fr": "Avec le marteau d'acier, les armes de fer sortent de la forge : katana, hallebarde, rapière, au choix.",
+    "en_us": "With a steel hammer the forge turns out iron weapons: katana, halberd, rapier, your pick."
+  },
+  "icon": {
+    "item": "megasarms:steel_smithing_hammer"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:steel_smithing_hammer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "megasarms:iron_katana",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_fo_acier"
+    ]
+  }
+}

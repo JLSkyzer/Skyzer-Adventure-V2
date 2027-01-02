@@ -1,0 +1,41 @@
+{
+  "id": "df_grimpe",
+  "title": {
+    "fr_fr": "L'échelle sans fin",
+    "en_us": "The Endless Ladder"
+  },
+  "description": {
+    "fr_fr": "Un kilomètre d'échelles et de lianes.",
+    "en_us": "A kilometre of ladders and vines."
+  },
+  "icon": {
+    "item": "minecraft:ladder"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:climb_one_cm",
+      "value": 100000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_depart"
+    ]
+  }
+}

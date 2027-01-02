@@ -1,0 +1,46 @@
+{
+  "id": "vie_pot_canne",
+  "title": {
+    "fr_fr": "La canne à sucre",
+    "en_us": "Sugar Cane"
+  },
+  "description": {
+    "fr_fr": "Au bord de l'eau, sur sable ou terre. Le sucre entre dans presque tous les desserts ; le papier, dans les livres.",
+    "en_us": "On sand or dirt next to water. Sugar goes into nearly every dessert; paper into books."
+  },
+  "icon": {
+    "item": "minecraft:sugar_cane"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:sugar_cane",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "minecraft:sugar",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_seau"
+    ]
+  }
+}

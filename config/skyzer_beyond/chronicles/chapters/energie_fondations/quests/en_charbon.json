@@ -1,0 +1,42 @@
+{
+  "id": "en_charbon",
+  "title": {
+    "fr_fr": "Le groupe à charbon",
+    "en_us": "Coal Generator"
+  },
+  "description": {
+    "fr_fr": "Un fourneau, un moteur et sept plaques. Il brûle du charbon et chauffe jusqu'à 2500 °C : bien plus musclé que la lave.",
+    "en_us": "A furnace, a motor and seven plates. It burns coal and heats up to 2500 °C: far stronger than lava."
+  },
+  "icon": {
+    "item": "electrodynamics:coalgenerator"
+  },
+  "x": 12,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:coalgenerator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_moteur",
+      "en_thermo"
+    ]
+  }
+}

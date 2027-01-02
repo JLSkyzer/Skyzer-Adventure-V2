@@ -1,0 +1,42 @@
+{
+  "id": "eng_el_tesla",
+  "title": {
+    "fr_fr": "La bobine Tesla",
+    "en_us": "Tesla Coil"
+  },
+  "description": {
+    "fr_fr": "Alimentée en FE, elle **charge** les objets posés sous elle, par exemple le cuivre pour l'oxyder. Reste à bonne distance quand elle s'active.",
+    "en_us": "Powered with FE, it **charges** items below it, such as ageing copper. Keep your distance when it fires."
+  },
+  "icon": {
+    "item": "createaddition:tesla_coil"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:tesla_coil",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_accumulateur",
+      "eng_el_moteur"
+    ]
+  }
+}

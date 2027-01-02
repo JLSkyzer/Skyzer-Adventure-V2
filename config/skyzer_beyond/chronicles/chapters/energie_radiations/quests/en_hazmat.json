@@ -1,0 +1,56 @@
+{
+  "id": "en_hazmat",
+  "title": {
+    "fr_fr": "La combinaison",
+    "en_us": "Hazmat Suit"
+  },
+  "description": {
+    "fr_fr": "Cuir, laine, plomb et circuit. Les quatre pièces te protègent et s'usent ; répare-les à l'enclume avant qu'elles cèdent.",
+    "en_us": "Leather, wool, lead and a circuit. The four pieces protect you and wear out; repair them at an anvil."
+  },
+  "icon": {
+    "item": "nuclearscience:hazmathelmet"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:hazmathelmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:hazmatplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:hazmatlegs",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:hazmatboots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atome"
+    ]
+  }
+}

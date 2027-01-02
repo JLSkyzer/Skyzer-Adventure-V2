@@ -1,0 +1,41 @@
+{
+  "id": "mag_atelier_arcane",
+  "title": {
+    "fr_fr": "La table des arcanes",
+    "en_us": "Arcane Workbench"
+  },
+  "description": {
+    "fr_fr": "Pierre, lapis, or, tapis et cristaux. C'est ici qu'on lie les sorts à la baguette, qu'on la recharge en cristaux et qu'on pose ses améliorations.",
+    "en_us": "Stone, lapis, gold, carpet and crystals. Here you bind spells to your wand, refill it with crystals and fit upgrades."
+  },
+  "icon": {
+    "item": "ebwizardry:arcane_workbench"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ebwizardry:arcane_workbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_cristal"
+    ]
+  }
+}

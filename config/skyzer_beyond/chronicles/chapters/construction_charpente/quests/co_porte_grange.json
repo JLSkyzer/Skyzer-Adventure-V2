@@ -1,0 +1,41 @@
+{
+  "id": "co_porte_grange",
+  "title": {
+    "fr_fr": "La porte de grange",
+    "en_us": "Barn Door"
+  },
+  "description": {
+    "fr_fr": "Large et rustique, pour l'écurie ou l'atelier.",
+    "en_us": "Wide and rustic, for stable or workshop."
+  },
+  "icon": {
+    "item": "mcwdoors:oak_barn_door"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwdoors:oak_barn_door",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_porte"
+    ]
+  }
+}

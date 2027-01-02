@@ -1,0 +1,56 @@
+{
+  "id": "eng_ra_radar",
+  "title": {
+    "fr_fr": "L'antenne radar",
+    "en_us": "Radar Dish"
+  },
+  "description": {
+    "fr_fr": "Colle parabole, plaques et récepteur sur le palier radar : l'antenne tourne et balaie le ciel.",
+    "en_us": "Glue dish, plates and receiver onto the radar bearing: the antenna sweeps the sky."
+  },
+  "icon": {
+    "item": "create_radar:radar_bearing"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_radar:radar_bearing",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:radar_receiver_block",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:radar_dish_block",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "create_radar:radar_plate_block",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_atelier"
+    ]
+  }
+}

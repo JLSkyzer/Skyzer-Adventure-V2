@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_molosse",
+  "title": {
+    "fr_fr": "Les molosses",
+    "en_us": "Bulldogs"
+  },
+  "description": {
+    "fr_fr": "Trapus et nerveux.",
+    "en_us": "Stocky and nervous."
+  },
+  "icon": {
+    "item": "minecraft:leather"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:bulldog_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_fonceur"
+    ]
+  }
+}

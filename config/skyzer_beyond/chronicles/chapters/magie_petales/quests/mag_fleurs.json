@@ -1,0 +1,40 @@
+{
+  "id": "mag_fleurs",
+  "title": {
+    "fr_fr": "Les fleurs mystiques",
+    "en_us": "Mystical Flowers"
+  },
+  "description": {
+    "fr_fr": "Des fleurs qui scintillent poussent un peu partout, en **seize couleurs**. Cueilles-en : elles sont la matière première de toute la botanique magique.",
+    "en_us": "Sparkling flowers grow all around, in **sixteen colours**. Pick some: they are the raw material of all magical botany."
+  },
+  "icon": {
+    "item": "botania:white_mystical_flower"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "botania:main/flower_pickup"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_lexique"
+    ]
+  }
+}

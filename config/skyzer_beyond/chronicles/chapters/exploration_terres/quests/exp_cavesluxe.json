@@ -1,0 +1,45 @@
+{
+  "id": "exp_cavesluxe",
+  "title": {
+    "fr_fr": "Les grottes vives",
+    "en_us": "Lush Caves"
+  },
+  "description": {
+    "fr_fr": "Sous les azalées de surface : baies lumineuses et axolotls.",
+    "en_us": "Below surface azaleas: glow berries and axolotls."
+  },
+  "icon": {
+    "item": "minecraft:glow_berries"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "minecraft:lush_caves"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:glow_berries",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_terres"
+    ]
+  }
+}

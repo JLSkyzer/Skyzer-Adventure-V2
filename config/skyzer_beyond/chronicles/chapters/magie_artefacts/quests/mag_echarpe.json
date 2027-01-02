@@ -1,0 +1,41 @@
+{
+  "id": "mag_echarpe",
+  "title": {
+    "fr_fr": "L'écharpe chanceuse",
+    "en_us": "Lucky Scarf"
+  },
+  "description": {
+    "fr_fr": "Un niveau de **Fortune** en plus sur tout ce que tu mines.",
+    "en_us": "One extra level of **Fortune** on everything you mine."
+  },
+  "icon": {
+    "item": "artifacts:lucky_scarf"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:lucky_scarf",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_steak"
+    ]
+  }
+}

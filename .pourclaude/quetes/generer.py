@@ -13,8 +13,8 @@ import pack  # noqa: E402
 CHRONICLES = os.path.join(pack.ROOT, 'config', 'skyzer_beyond', 'chronicles')
 MANIFEST = os.path.join(HERE, 'genere.json')
 # importance : (Éclats, XP, forme, taille)
-TIERS = {'p': (2, 10, 'square', 1.0), 'n': (5, 25, 'circle', 1.2), 'g': (20, 80, 'hexagon', 1.5),
-         'f': (100, 300, 'gear', 2.0), 'r': (5, 20, 'diamond', 1.0)}
+TIERS = {'p': (1.5, 10, 'square', 1.0), 'n': (3, 25, 'circle', 1.2), 'g': (12, 80, 'hexagon', 1.5),
+         'f': (60, 300, 'gear', 2.0), 'r': (5, 20, 'diamond', 1.0)}
 GROUPS = [{'id': i, 'title': {'fr_fr': fr, 'en_us': en}, 'order': o, 'color': col} for i, fr, en, o, col in (
     ('technologie', 'Technologie', 'Technology', 10, '#fb923c'), ('magie', 'Magie', 'Magic', 20, '#a78bfa'),
     ('exploration', 'Exploration', 'Exploration', 30, '#38bdf8'), ('combat', 'Combat', 'Combat', 40, '#ef4444'),
@@ -40,6 +40,7 @@ def load_sheets(only=()):
         name = os.path.basename(path)[:-3]
         try:
             ns = runpy.run_path(path)
+            ns['CHAPTERS']
         except (Exception, SystemExit):
             if only and name not in only:
                 continue
@@ -97,6 +98,11 @@ def check(chapters, sources):
             ancestors[i] = out
         return ancestors[i]
 
+    # Almost Unified : les recettes ne donnent plus l'objet écarté, on demande son remplaçant.
+    swapped = pack.unified(tags)
+    for q in quests.values():
+        q['icon'] = swapped.get(q['icon'], q['icon'])
+        q['goals'] = [(o[0], swapped.get(o[1], o[1]), *o[2:]) if o[0] in ('item', 'deliver') else o for o in q['goals']]
     asked = {o[1] for q in quests.values() for o in q['goals'] if o[0] in ('item', 'deliver')}
     structures, advancements = pack.data_ids()
     registries = {'entity': pack.registry('entities'), 'block': pack.registry('block'),
@@ -146,7 +152,7 @@ def check(chapters, sources):
                         if machine in asked and machine != item and machine not in before:
                             errors.append(f'{i} : {item} exige {machine}, absent des prérequis')
     eclats = sum(TIERS[q['tier']][0] for q in quests.values())
-    print(f'{len(chapters)} chapitres, {len(quests)} quêtes, {eclats} Éclats')
+    print(f'{len(chapters)} chapitres, {len(quests)} quêtes, {eclats:.0f} Éclats')
     return errors
 
 
@@ -173,16 +179,18 @@ def documents(chapters):
         base = f"chapters/{c['id']}"
         docs[f'{base}/chapter.json'] = {
             'id': c['id'], 'title': text(c['title']), 'description': text(c['text']), 'icon': {'item': c['icon']},
-            'group': c['group'], 'act': 0, 'order': c['order']}
+            'group': c['group'], 'act': int(c['group'][5:]) if c['group'].startswith('acte_') else 0, 'order': c['order']}
         for q in c['quests']:
             cents, xp, shape, size = TIERS[q['tier']]
             d = {'id': q['id'], 'title': text(q['title']), 'description': text(q['text']),
                  'icon': {'item': q['icon']}, 'x': q['x'], 'y': q['y'], 'shape': shape, 'size': size,
                  'objectives': [goal_json(g) for g in q['goals']],
-                 'rewards': [{'type': 'eclats', 'cents': cents * 100}, {'type': 'xp', 'points': xp}]
+                 'rewards': [{'type': 'eclats', 'cents': round(cents * 100)}, {'type': 'xp', 'points': xp}]
                  + [{'type': 'item', 'item': i, 'count': n} for i, n in q['gifts']]}
             if q['tier'] == 'r':
                 d['repeatable'], d['repeat_cooldown_seconds'], d['optional'] = True, 86400, True
+            if q['sets_act']:
+                d['sets_act'] = q['sets_act']
             if q['after']:
                 d['dependencies'] = {'mode': 'any' if q['any'] else 'all', 'quests': q['after']}
             docs[f"{base}/quests/{q['id']}.json"] = d

@@ -1,0 +1,41 @@
+{
+  "id": "exp_boussole",
+  "title": {
+    "fr_fr": "La boussole",
+    "en_us": "Compass"
+  },
+  "description": {
+    "fr_fr": "Quatre lingots de fer autour d'une redstone. Elle montre le point d'apparition du monde : ton premier repère.",
+    "en_us": "Four iron ingots around redstone. It points to the world spawn: your first landmark."
+  },
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:compass",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_depart"
+    ]
+  }
+}

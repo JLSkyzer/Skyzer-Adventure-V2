@@ -1,0 +1,41 @@
+{
+  "id": "vie_pla_diner",
+  "title": {
+    "fr_fr": "Le dîner dominical",
+    "en_us": "Chicken Dinner"
+  },
+  "description": {
+    "fr_fr": "Poulet frit, purée et un légume sur la planche. Votre première grande assiette composée.",
+    "en_us": "Fried chicken, mash and a vegetable on the board. Your first great composed plate."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:chickendinneritem"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:chickendinneritem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_poulet"
+    ]
+  }
+}

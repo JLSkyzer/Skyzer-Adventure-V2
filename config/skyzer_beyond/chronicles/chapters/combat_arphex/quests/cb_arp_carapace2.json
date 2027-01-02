@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_carapace2",
+  "title": {
+    "fr_fr": "Chitine de rang 2",
+    "en_us": "Tier 2 Chitin"
+  },
+  "description": {
+    "fr_fr": "À la table de forgeron avec de la chitine.",
+    "en_us": "Smith it with chitin."
+  },
+  "icon": {
+    "item": "arphex:chitin_armour_tier_2_chestplate"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:chitin_armour_tier_2_chestplate",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_carapace"
+    ]
+  }
+}

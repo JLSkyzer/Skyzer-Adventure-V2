@@ -1,0 +1,41 @@
+{
+  "id": "mag_hydrangea",
+  "title": {
+    "fr_fr": "L’hydroangelle",
+    "en_us": "Hydroangeas"
+  },
+  "description": {
+    "fr_fr": "Pétales bleus et cyan. Elle boit l'eau **dormante** autour d'elle et produit doucement, sans surveillance, mais elle se fane au bout de quelques jours.",
+    "en_us": "Blue and cyan petals. It drinks **still** water around it and produces slowly without care, but decays after a few days."
+  },
+  "icon": {
+    "item": "botania:hydroangeas"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:hydroangeas",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_diffuseur"
+    ]
+  }
+}

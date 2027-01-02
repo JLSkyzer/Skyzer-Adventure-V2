@@ -1,0 +1,46 @@
+{
+  "id": "eng_se_coffre",
+  "title": {
+    "fr_fr": "Le coffre à code",
+    "en_us": "Locked Chest"
+  },
+  "description": {
+    "fr_fr": "Un panneau sur un coffre posé ; la mallette, elle, garde 12 cases sous code et se transporte.",
+    "en_us": "A panel onto a placed chest; the briefcase keeps 12 locked slots on the go."
+  },
+  "icon": {
+    "item": "securitycraft:keypad_chest"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:keypad_chest",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "securitycraft:briefcase",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_panneau"
+    ]
+  }
+}

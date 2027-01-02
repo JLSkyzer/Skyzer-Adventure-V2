@@ -1,0 +1,42 @@
+{
+  "id": "ind_vitesse",
+  "title": {
+    "fr_fr": "Amélioration vitesse",
+    "en_us": "Speed Upgrade"
+  },
+  "description": {
+    "fr_fr": "Insérée dans une machine, elle l'accélère au prix d'une consommation plus forte.",
+    "en_us": "Slot it into a machine: faster, but hungrier."
+  },
+  "icon": {
+    "item": "mekanism:upgrade_speed"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:upgrade_speed",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_logistique",
+      "ind_alliage"
+    ]
+  }
+}

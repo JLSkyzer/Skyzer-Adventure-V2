@@ -1,0 +1,39 @@
+{
+  "id": "vie_fau_glaneur",
+  "title": {
+    "fr_fr": "Le Glaneur",
+    "en_us": "The Gleaner"
+  },
+  "description": {
+    "fr_fr": "Rare, en plaine et en forêt. Offrez-lui un **cœur d'éveil** : il vous suit et ramasse les objets autour de lui. Cochez quand il est à vous.",
+    "en_us": "Rare, in plains and forests. Give it an **awakening core**: it follows you and picks up nearby items. Tick once it is yours."
+  },
+  "icon": {
+    "item": "skyzer_beyond:awakening_core"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_coeur"
+    ]
+  }
+}

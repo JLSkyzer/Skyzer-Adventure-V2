@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_grotte",
+  "title": {
+    "fr_fr": "Zombies des grottes",
+    "en_us": "Cave Zombies"
+  },
+  "description": {
+    "fr_fr": "Sous la surface.",
+    "en_us": "Below the surface."
+  },
+  "icon": {
+    "item": "minecraft:deepslate"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "zombie_variants:cave_zombie",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_marais"
+    ]
+  }
+}

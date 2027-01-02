@@ -1,0 +1,45 @@
+{
+  "id": "vie_ord_oeufs",
+  "title": {
+    "fr_fr": "Des œufs frais",
+    "en_us": "Fresh Eggs"
+  },
+  "description": {
+    "fr_fr": "**32 œufs** du poulailler.",
+    "en_us": "**32 eggs** from the coop."
+  },
+  "icon": {
+    "item": "minecraft:egg"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "diamond",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:egg",
+      "count": 32,
+      "consume": true
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 500
+    },
+    {
+      "type": "xp",
+      "points": 20
+    }
+  ],
+  "repeatable": true,
+  "repeat_cooldown_seconds": 86400,
+  "optional": true,
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ord_debut"
+    ]
+  }
+}

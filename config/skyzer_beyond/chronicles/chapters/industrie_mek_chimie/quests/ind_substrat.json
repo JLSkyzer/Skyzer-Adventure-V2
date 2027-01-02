@@ -1,0 +1,42 @@
+{
+  "id": "ind_substrat",
+  "title": {
+    "fr_fr": "Le substrat",
+    "en_us": "Substrate"
+  },
+  "description": {
+    "fr_fr": "Biocarburant, eau et hydrogène dans la chambre de réaction : du **substrat** et de l'**éthylène**. Substrat, eau et éthylène font ensuite plus de substrat.",
+    "en_us": "Bio fuel, water and hydrogen in the reaction chamber: **substrate** and **ethene**. Substrate, water and ethene then make more substrate."
+  },
+  "icon": {
+    "item": "mekanism:substrate"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:substrate",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_biocarburant",
+      "ind_reacteur_pression"
+    ]
+  }
+}

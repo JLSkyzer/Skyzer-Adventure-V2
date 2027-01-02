@@ -1,0 +1,41 @@
+{
+  "id": "mag_tablette",
+  "title": {
+    "fr_fr": "La tablette de mana",
+    "en_us": "Mana Tablet"
+  },
+  "description": {
+    "fr_fr": "De la viveroche autour d'une perle ou d'un diamant de mana. Jette-la dans un bassin pour la remplir : tes outils y puisent dans ton inventaire.",
+    "en_us": "Livingrock around a mana pearl or diamond. Toss it into a pool to fill it: your tools draw from it in your inventory."
+  },
+  "icon": {
+    "item": "botania:mana_tablet"
+  },
+  "x": 6,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_tablet",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_perle"
+    ]
+  }
+}

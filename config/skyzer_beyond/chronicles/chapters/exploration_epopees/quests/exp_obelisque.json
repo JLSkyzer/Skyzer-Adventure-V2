@@ -1,0 +1,40 @@
+{
+  "id": "exp_obelisque",
+  "title": {
+    "fr_fr": "L'obélisque",
+    "en_us": "Obelisk"
+  },
+  "description": {
+    "fr_fr": "Une aiguille de pierre qu'on repère de loin.",
+    "en_us": "A stone needle seen from afar."
+  },
+  "icon": {
+    "item": "minecraft:smooth_stone"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:plains_obelisk"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_egrand"
+    ]
+  }
+}

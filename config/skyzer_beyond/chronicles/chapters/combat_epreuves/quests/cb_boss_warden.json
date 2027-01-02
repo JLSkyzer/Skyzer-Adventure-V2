@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_warden",
+  "title": {
+    "fr_fr": "Le Warden",
+    "en_us": "The Warden"
+  },
+  "description": {
+    "fr_fr": "Rien ne t'y oblige, et il n'offre presque rien. Aveugle, il traque le son et l'odeur : frappe de loin, depuis une hauteur.",
+    "en_us": "Nothing forces you to, and it offers little. Blind, it hunts by sound and smell: strike from afar and above."
+  },
+  "icon": {
+    "item": "minecraft:sculk_catalyst"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:warden",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_cite"
+    ]
+  }
+}

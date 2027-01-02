@@ -1,0 +1,46 @@
+{
+  "id": "co_ports",
+  "title": {
+    "fr_fr": "Entrées et sorties",
+    "en_us": "Inputs and Outputs"
+  },
+  "description": {
+    "fr_fr": "Des bouches pour que les machines remplissent et vident l'entrepôt.",
+    "en_us": "Ports for machines to fill and empty the warehouse."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:storage_input"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:storage_input",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:storage_output",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_liaison"
+    ]
+  }
+}

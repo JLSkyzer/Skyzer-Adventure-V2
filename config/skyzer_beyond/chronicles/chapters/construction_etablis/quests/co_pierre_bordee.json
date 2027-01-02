@@ -1,0 +1,41 @@
+{
+  "id": "co_pierre_bordee",
+  "title": {
+    "fr_fr": "La pierre bordée",
+    "en_us": "Bordered Stone"
+  },
+  "description": {
+    "fr_fr": "Une pile entière de pierre à liseré. L'interface permet de convertir tout un lot d'un coup (**Craft All**).",
+    "en_us": "A full stack of rimmed stone. The screen can convert a whole batch at once (**Craft All**)."
+  },
+  "icon": {
+    "item": "chipped:bordered_stone"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "chipped:bordered_stone",
+      "count": 64
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_macon"
+    ]
+  }
+}

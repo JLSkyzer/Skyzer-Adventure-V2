@@ -1,0 +1,41 @@
+{
+  "id": "exp_grimpe",
+  "title": {
+    "fr_fr": "L'alpiniste",
+    "en_us": "Climber"
+  },
+  "description": {
+    "fr_fr": "Grimpe **500 m** cumulés sur des échelles ou des lianes : mines et tours vont t'y aider.",
+    "en_us": "Climb **500 m** in total on ladders or vines: mines and towers will help."
+  },
+  "icon": {
+    "item": "minecraft:ladder"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:climb_one_cm",
+      "value": 50000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_voies"
+    ]
+  }
+}

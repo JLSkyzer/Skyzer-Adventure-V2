@@ -1,0 +1,41 @@
+{
+  "id": "ind_chargeur",
+  "title": {
+    "fr_fr": "La dalle de charge",
+    "en_us": "Chargepad"
+  },
+  "description": {
+    "fr_fr": "Pose-toi dessus pour recharger les objets à énergie, de n'importe quel mod.",
+    "en_us": "Stand on it to recharge energy items from any mod."
+  },
+  "icon": {
+    "item": "mekanism:chargepad"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:chargepad",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cube"
+    ]
+  }
+}

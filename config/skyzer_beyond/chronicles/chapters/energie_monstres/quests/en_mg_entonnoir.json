@@ -1,0 +1,42 @@
+{
+  "id": "en_mg_entonnoir",
+  "title": {
+    "fr_fr": "L’aspirateur",
+    "en_us": "Absorption Hopper"
+  },
+  "description": {
+    "fr_fr": "Il aspire objets et orbes d'XP dans un cube de 7, les range et envoie l'XP liquide dans les cuves.",
+    "en_us": "It sucks items and XP orbs in a 7-block cube, stores them and sends liquid XP to tanks."
+  },
+  "icon": {
+    "item": "mob_grinding_utils:absorption_hopper"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mob_grinding_utils:absorption_hopper",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mg_ventilo",
+      "en_mg_tapis"
+    ]
+  }
+}

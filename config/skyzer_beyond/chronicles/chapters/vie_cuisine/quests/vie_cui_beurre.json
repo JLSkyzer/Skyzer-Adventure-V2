@@ -1,0 +1,52 @@
+{
+  "id": "vie_cui_beurre",
+  "title": {
+    "fr_fr": "La crémerie",
+    "en_us": "The Dairy"
+  },
+  "description": {
+    "fr_fr": "**Beurre** à la marmite, **fromage** à la marmite avec du sel, **crème** au saladier. Les grands plats en réclament sans cesse.",
+    "en_us": "**Butter** in the pot, **cheese** in the pot with salt, **cream** in the bowl. Great dishes keep asking for them."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:butteritem"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:butteritem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:cheeseitem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:creamitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_lait",
+      "vie_cui_casserole"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "vie_ess_prosperite",
+  "title": {
+    "fr_fr": "La Prospérité",
+    "en_us": "Prosperity"
+  },
+  "description": {
+    "fr_fr": "Le **minerai de prospérité** dort entre les hauteurs -60 et 24. Ses fragments fondent toute l'agriculture mystique.",
+    "en_us": "**Prosperity ore** lies between heights -60 and 24. Its shards found all of mystical agriculture."
+  },
+  "icon": {
+    "item": "mysticalagriculture:prosperity_shard"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:prosperity_shard",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

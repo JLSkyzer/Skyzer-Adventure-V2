@@ -1,0 +1,46 @@
+{
+  "id": "eng_au_reservoir",
+  "title": {
+    "fr_fr": "Le réservoir",
+    "en_us": "Fuel Tank"
+  },
+  "description": {
+    "fr_fr": "Sans réservoir, pas de départ.",
+    "en_us": "No tank, no trip."
+  },
+  "icon": {
+    "item": "car:tank"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:tank",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:small_tank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_entree"
+    ]
+  }
+}

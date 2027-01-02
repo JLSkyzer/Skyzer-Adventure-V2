@@ -1,0 +1,41 @@
+{
+  "id": "en_barre",
+  "title": {
+    "fr_fr": "La barre de contrôle",
+    "en_us": "Control Rod"
+  },
+  "description": {
+    "fr_fr": "Sous le cœur : clic droit l'enfonce, accroupi + clic la retire. Au-delà de **1417 °C** le réacteur risque la fusion.",
+    "en_us": "Under the core: right-click pushes it in, sneak + click pulls it out. Above **1417 °C** the core may melt down."
+  },
+  "icon": {
+    "item": "nuclearscience:fissioncontrolrod"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:fissioncontrolrod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_coeur"
+    ]
+  }
+}

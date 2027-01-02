@@ -1,0 +1,46 @@
+{
+  "id": "exp_cle_aa",
+  "title": {
+    "fr_fr": "Clé et barres",
+    "en_us": "Wrench and Rods"
+  },
+  "description": {
+    "fr_fr": "La **clé** règle câbles et tuyaux ; les barres de fer soutiennent l'établi.",
+    "en_us": "The **wrench** sets cables and pipes; iron rods hold up the bench."
+  },
+  "icon": {
+    "item": "ad_astra:wrench"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:wrench",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:stick_iron",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_plaquefer"
+    ]
+  }
+}

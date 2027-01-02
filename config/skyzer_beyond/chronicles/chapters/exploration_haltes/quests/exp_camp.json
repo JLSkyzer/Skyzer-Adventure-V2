@@ -1,0 +1,40 @@
+{
+  "id": "exp_camp",
+  "title": {
+    "fr_fr": "Le bivouac",
+    "en_us": "Campsite"
+  },
+  "description": {
+    "fr_fr": "Des tentes abandonnées dans la taïga et la toundra.",
+    "en_us": "Abandoned tents in taiga and tundra."
+  },
+  "icon": {
+    "item": "minecraft:campfire"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "explorify:campsite"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_halte"
+    ]
+  }
+}

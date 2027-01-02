@@ -1,0 +1,41 @@
+{
+  "id": "mag_bouteille",
+  "title": {
+    "fr_fr": "Nuage en bouteille",
+    "en_us": "Cloud in a Bottle"
+  },
+  "description": {
+    "fr_fr": "Porté en accessoire, il offre un double saut.",
+    "en_us": "Worn as an accessory, it grants a double jump."
+  },
+  "icon": {
+    "item": "artifacts:cloud_in_a_bottle"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:cloud_in_a_bottle",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_parapluie"
+    ]
+  }
+}

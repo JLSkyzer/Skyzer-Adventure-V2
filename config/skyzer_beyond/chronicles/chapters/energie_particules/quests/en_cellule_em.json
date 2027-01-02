@@ -1,0 +1,41 @@
+{
+  "id": "en_cellule_em",
+  "title": {
+    "fr_fr": "Cellules à champ",
+    "en_us": "EM Cells"
+  },
+  "description": {
+    "fr_fr": "Quatre bobines autour d'une cellule vide : elle capture le fruit de la collision.",
+    "en_us": "Four coils around an empty cell: it catches what the collision makes."
+  },
+  "icon": {
+    "item": "nuclearscience:cellelectromagnetic"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:cellelectromagnetic",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_electroaimant"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_chargeur",
+  "title": {
+    "fr_fr": "Le chargeur",
+    "en_us": "Charger"
+  },
+  "description": {
+    "fr_fr": "Il recharge outils et batteries. Choisis la **bonne tension** : un chargeur trop fort fait exploser l'objet, trop faible ne le remplit qu'en partie.",
+    "en_us": "It recharges tools and batteries. Match the **voltage**: too high explodes, too low only part-fills."
+  },
+  "icon": {
+    "item": "electrodynamics:chargerlv"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:chargerlv",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_elevateur"
+    ]
+  }
+}

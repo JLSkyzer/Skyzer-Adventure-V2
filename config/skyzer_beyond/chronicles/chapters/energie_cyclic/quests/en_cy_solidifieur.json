@@ -1,0 +1,41 @@
+{
+  "id": "en_cy_solidifieur",
+  "title": {
+    "fr_fr": "Le solidifieur",
+    "en_us": "Solidifier"
+  },
+  "description": {
+    "fr_fr": "Il coule un fluide en objet. C'est **lui seul** qui fabrique les gemmes d'ambre et d'obsidienne de Cyclic.",
+    "en_us": "It casts fluid into items. It **alone** makes Cyclic's amber and obsidian gems."
+  },
+  "icon": {
+    "item": "cyclic:solidifier"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "cyclic:solidifier",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_cy_generateur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_porte",
+  "title": {
+    "fr_fr": "Zombies à la porte",
+    "en_us": "Door Zombies"
+  },
+  "description": {
+    "fr_fr": "La porte leur sert de bouclier : prends-les par le côté.",
+    "en_us": "The door is their shield: hit them from the side."
+  },
+  "icon": {
+    "item": "minecraft:iron_door"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:door_knight",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_pourri"
+    ]
+  }
+}

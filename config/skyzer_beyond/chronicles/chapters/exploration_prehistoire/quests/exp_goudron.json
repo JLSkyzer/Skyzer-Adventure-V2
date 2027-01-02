@@ -1,0 +1,41 @@
+{
+  "id": "exp_goudron",
+  "title": {
+    "fr_fr": "Le goudron",
+    "en_us": "Tar"
+  },
+  "description": {
+    "fr_fr": "Des fosses à goudron s'ouvrent dans les plaines et marais. Attention aux gelées noires.",
+    "en_us": "Tar pits open on plains and swamps. Beware the black slimes."
+  },
+  "icon": {
+    "item": "fossil:tar_drop"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fossil:tar_drop",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_tamis"
+    ]
+  }
+}

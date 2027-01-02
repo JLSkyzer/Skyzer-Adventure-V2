@@ -1,0 +1,35 @@
+{
+  "id": "co_cube_cadre",
+  "title": {
+    "fr_fr": "Le cadre nu",
+    "en_us": "The Bare Frame"
+  },
+  "description": {
+    "fr_fr": "Planches et bâtons donnent le **bloc encadré**. Clic droit avec un autre bloc : il en prend l'apparence. Tout FramedBlocks part de là.",
+    "en_us": "Planks and sticks give the **framed block**. Right-click it with another block and it takes that look. All of FramedBlocks starts here."
+  },
+  "icon": {
+    "item": "framedblocks:framed_cube"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "framedblocks:framed_cube",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

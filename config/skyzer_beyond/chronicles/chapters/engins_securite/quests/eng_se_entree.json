@@ -1,0 +1,35 @@
+{
+  "id": "eng_se_entree",
+  "title": {
+    "fr_fr": "La sécurité",
+    "en_us": "Security"
+  },
+  "description": {
+    "fr_fr": "**SecurityCraft** : serrures, caméras et pièges qui ne reconnaissent que toi. Deux blocs laser face à face forment un faisceau d'alarme.",
+    "en_us": "**SecurityCraft**: locks, cameras and traps that only obey you. Two laser blocks facing each other form an alarm beam."
+  },
+  "icon": {
+    "item": "securitycraft:laser_block"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:laser_block",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

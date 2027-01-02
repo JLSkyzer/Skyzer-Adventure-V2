@@ -1,0 +1,41 @@
+{
+  "id": "ind_fer_enrichi",
+  "title": {
+    "fr_fr": "Le fer enrichi",
+    "en_us": "Enriched Iron"
+  },
+  "description": {
+    "fr_fr": "Fer infusé de charbon : la première moitié de la recette de l'acier.",
+    "en_us": "Iron infused with carbon: the first half of the steel recipe."
+  },
+  "icon": {
+    "item": "mekanism:enriched_iron"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:enriched_iron",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_infuseur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_alpha",
+  "title": {
+    "fr_fr": "Chef de meute",
+    "en_us": "Pack Leader"
+  },
+  "description": {
+    "fr_fr": "100 points de vie, et des crocs pour le piège à mâchoires.",
+    "en_us": "100 health, and fangs for the hound trap."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:fangofthe_hound_leader"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "born_in_chaos_v1:dire_hound_leader",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_limier"
+    ]
+  }
+}

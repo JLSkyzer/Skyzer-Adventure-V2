@@ -1,0 +1,41 @@
+{
+  "id": "df_dormeur",
+  "title": {
+    "fr_fr": "Le grand dormeur",
+    "en_us": "The Great Sleeper"
+  },
+  "description": {
+    "fr_fr": "Cent nuits sautées.",
+    "en_us": "A hundred nights skipped."
+  },
+  "icon": {
+    "item": "minecraft:red_bed"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:sleep_in_bed",
+      "value": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

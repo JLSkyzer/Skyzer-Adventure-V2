@@ -1,0 +1,41 @@
+{
+  "id": "ind_cables",
+  "title": {
+    "fr_fr": "Les câbles",
+    "en_us": "Universal Cables"
+  },
+  "description": {
+    "fr_fr": "Acier et redstone. Les câbles relient générateurs, cubes et machines.",
+    "en_us": "Steel and redstone. Cables link generators, cubes and machines."
+  },
+  "icon": {
+    "item": "mekanism:basic_universal_cable"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_universal_cable",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_energie"
+    ]
+  }
+}

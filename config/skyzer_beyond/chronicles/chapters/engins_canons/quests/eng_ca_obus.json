@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_obus",
+  "title": {
+    "fr_fr": "L'obus explosif",
+    "en_us": "HE Shell"
+  },
+  "description": {
+    "fr_fr": "Assemblé aux crafteurs mécaniques ; sans fusée il n'explose pas.",
+    "en_us": "Built on mechanical crafters; without a fuze it will not explode."
+  },
+  "icon": {
+    "item": "createbigcannons:he_shell"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:he_shell",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_boulet"
+    ]
+  }
+}

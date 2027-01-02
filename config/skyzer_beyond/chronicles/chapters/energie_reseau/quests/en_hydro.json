@@ -1,0 +1,41 @@
+{
+  "id": "en_hydro",
+  "title": {
+    "fr_fr": "La turbine à eau",
+    "en_us": "Hydro Generator"
+  },
+  "description": {
+    "fr_fr": "Moteur, pistons et bois : pose-la contre une eau qui coule pour un courant gratuit.",
+    "en_us": "A motor, pistons and planks: set it against flowing water for free power."
+  },
+  "icon": {
+    "item": "electrodynamics:hydroelectricgenerator"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:hydroelectricgenerator",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_reseau"
+    ]
+  }
+}

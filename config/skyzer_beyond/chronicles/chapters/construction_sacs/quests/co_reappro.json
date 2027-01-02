@@ -1,0 +1,41 @@
+{
+  "id": "co_reappro",
+  "title": {
+    "fr_fr": "Le réapprovisionneur",
+    "en_us": "Restock"
+  },
+  "description": {
+    "fr_fr": "Accroupi + clic droit sur un coffre : le sac se réapprovisionne.",
+    "en_us": "Sneak + right-click a chest: the bag restocks from it."
+  },
+  "icon": {
+    "item": "sophisticatedbackpacks:restock_upgrade"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:restock_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sac"
+    ]
+  }
+}

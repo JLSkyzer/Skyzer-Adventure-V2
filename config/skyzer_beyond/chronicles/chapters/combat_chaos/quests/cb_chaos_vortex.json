@@ -1,0 +1,41 @@
+{
+  "id": "cb_chaos_vortex",
+  "title": {
+    "fr_fr": "Le vortex sombre",
+    "en_us": "Dark Vortex"
+  },
+  "description": {
+    "fr_fr": "Le vortex laisse des tiges sombres : le manche de toutes les armes de métal noir.",
+    "en_us": "Vortexes drop dark rods: the grip of every dark metal weapon."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:dark_rod"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:dark_rod",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chaos_esprit"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ind_etabli",
+  "title": {
+    "fr_fr": "L'établi",
+    "en_us": "Engineer's Workbench"
+  },
+  "description": {
+    "fr_fr": "L'établi lit les **plans** : composants, cartouches, tubes, moules.",
+    "en_us": "The workbench reads **blueprints**: components, bullets, tubes, moulds."
+  },
+  "icon": {
+    "item": "immersiveengineering:workbench"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:workbench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_bois_traite",
+      "ind_tournevis"
+    ]
+  }
+}

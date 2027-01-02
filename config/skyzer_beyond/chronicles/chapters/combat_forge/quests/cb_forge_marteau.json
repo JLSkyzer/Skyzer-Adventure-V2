@@ -1,0 +1,35 @@
+{
+  "id": "cb_forge_marteau",
+  "title": {
+    "fr_fr": "Le marteau de bois",
+    "en_us": "Wooden Hammer"
+  },
+  "description": {
+    "fr_fr": "Mega's Arms ajoute des armes historiques, chacune avec sa garde. Tout commence par un marteau : cinq planches et deux bâtons.",
+    "en_us": "Mega's Arms adds historical weapons, each with its own guard. It starts with a hammer: five planks and two sticks."
+  },
+  "icon": {
+    "item": "megasarms:wooden_smithing_hammer"
+  },
+  "x": 0,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:wooden_smithing_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

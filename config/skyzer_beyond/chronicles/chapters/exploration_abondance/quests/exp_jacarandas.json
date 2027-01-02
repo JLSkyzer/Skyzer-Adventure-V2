@@ -1,0 +1,45 @@
+{
+  "id": "exp_jacarandas",
+  "title": {
+    "fr_fr": "Les jacarandas",
+    "en_us": "Jacaranda Glade"
+  },
+  "description": {
+    "fr_fr": "Une clairière aux fleurs mauves.",
+    "en_us": "A glade of mauve blossoms."
+  },
+  "icon": {
+    "item": "biomesoplenty:jacaranda_log"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:jacaranda_glade"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:jacaranda_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_palmiers"
+    ]
+  }
+}

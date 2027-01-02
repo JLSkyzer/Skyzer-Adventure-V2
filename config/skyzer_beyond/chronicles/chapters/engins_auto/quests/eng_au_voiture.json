@@ -1,0 +1,44 @@
+{
+  "id": "eng_au_voiture",
+  "title": {
+    "fr_fr": "La carrosserie",
+    "en_us": "Car Body"
+  },
+  "description": {
+    "fr_fr": "Carrosserie en bois, roues, moteur et réservoir dans l'atelier : ta première voiture. Des modèles en béton (berline, SUV, camion) existent en toutes couleurs.",
+    "en_us": "Wood body, wheels, engine and tank in the workshop: your first car. Concrete sports, SUV and truck bodies come in every colour."
+  },
+  "icon": {
+    "item": "car:oak_body"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:oak_body",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_atelier",
+      "eng_au_roues",
+      "eng_au_moteur",
+      "eng_au_reservoir"
+    ]
+  }
+}

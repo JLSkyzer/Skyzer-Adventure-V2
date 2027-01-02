@@ -1,0 +1,46 @@
+{
+  "id": "vie_pec_sushi",
+  "title": {
+    "fr_fr": "Sushis et makis",
+    "en_us": "Sushi and Rolls"
+  },
+  "description": {
+    "fr_fr": "Poisson cru, **algues** et riz sur la planche ; le rouleau californien ajoute avocat et concombre.",
+    "en_us": "Raw fish, **kelp** and rice on the board; the California roll adds avocado and cucumber."
+  },
+  "icon": {
+    "item": "pamhc2foodextended:sushiitem"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:sushiitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodextended:californiarollitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_cuit"
+    ]
+  }
+}

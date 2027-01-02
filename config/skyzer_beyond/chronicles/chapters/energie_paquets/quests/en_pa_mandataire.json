@@ -1,0 +1,46 @@
+{
+  "id": "en_pa_mandataire",
+  "title": {
+    "fr_fr": "Le mandataire",
+    "en_us": "Crafting Proxy"
+  },
+  "description": {
+    "fr_fr": "Il permet au déballeur d'envoyer à un atelier éloigné, désigné par un marqueur.",
+    "en_us": "It lets the unpackager feed a distant package crafter, chosen with a marker."
+  },
+  "icon": {
+    "item": "packagedauto:crafting_proxy"
+  },
+  "x": 12,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:crafting_proxy",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "packagedauto:proxy_marker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_crafteur"
+    ]
+  }
+}

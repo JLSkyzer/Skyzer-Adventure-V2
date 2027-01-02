@@ -1,0 +1,46 @@
+{
+  "id": "eng_re_disjoncteur",
+  "title": {
+    "fr_fr": "Fusibles et coupures",
+    "en_us": "Fuses and Breakers"
+  },
+  "description": {
+    "fr_fr": "Une surcharge grille le fusible ; le disjoncteur se réenclenche au levier. Un fusible grillé se répare avec du fil.",
+    "en_us": "An overload blows the fuse; a breaker resets. A burnt fuse is rebuilt with wire."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:fuse_16a"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:fuse_16a",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:breaker_16a",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_compteur"
+    ]
+  }
+}

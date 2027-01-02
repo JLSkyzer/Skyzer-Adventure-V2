@@ -1,0 +1,43 @@
+{
+  "id": "vie_fau_friandise",
+  "title": {
+    "fr_fr": "La friandise",
+    "en_us": "Sap Treat"
+  },
+  "description": {
+    "fr_fr": "Deux mousses, une poussière astrale et un cristal de sève. Les planeurs en raffolent.",
+    "en_us": "Two moss, one astral dust and a sap crystal. Gliders love it."
+  },
+  "icon": {
+    "item": "skyzer_beyond:sap_treat"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:sap_treat",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_brouteur",
+      "vie_fau_phalene",
+      "vie_fau_cristal"
+    ]
+  }
+}

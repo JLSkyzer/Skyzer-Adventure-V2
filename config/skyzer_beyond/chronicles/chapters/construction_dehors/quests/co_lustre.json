@@ -1,0 +1,41 @@
+{
+  "id": "co_lustre",
+  "title": {
+    "fr_fr": "Les lustres",
+    "en_us": "Chandeliers"
+  },
+  "description": {
+    "fr_fr": "Trois lustres dorés dans la grande salle.",
+    "en_us": "Three golden chandeliers in the great hall."
+  },
+  "icon": {
+    "item": "mcwlights:golden_chandelier"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwlights:golden_chandelier",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_torche_tiki"
+    ]
+  }
+}

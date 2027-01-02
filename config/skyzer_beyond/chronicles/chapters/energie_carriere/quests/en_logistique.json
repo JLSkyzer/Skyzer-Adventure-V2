@@ -1,0 +1,41 @@
+{
+  "id": "en_logistique",
+  "title": {
+    "fr_fr": "Vider la carrière",
+    "en_us": "Logistical Manager"
+  },
+  "description": {
+    "fr_fr": "Devant la carrière avec un coffre contre lui : les blocs partent tout seuls et une tête de forage de rechange est réinstallée.",
+    "en_us": "In front of the quarry with a chest against it: loot is moved out and a spare drill head is fitted."
+  },
+  "icon": {
+    "item": "electrodynamics:logisticalmanager"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:logisticalmanager",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_carriere"
+    ]
+  }
+}

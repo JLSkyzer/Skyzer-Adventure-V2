@@ -1,0 +1,39 @@
+{
+  "id": "ind_energie",
+  "title": {
+    "fr_fr": "L'énergie",
+    "en_us": "Power"
+  },
+  "description": {
+    "fr_fr": "Sans courant, rien ne tourne. Il faut **produire**, **transporter** et **stocker** l'énergie. Commence par un générateur, puis des câbles.",
+    "en_us": "Without power nothing runs. You must **generate**, **carry** and **store** energy. Start with a generator, then cables."
+  },
+  "icon": {
+    "item": "mekanism:basic_energy_cube"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carter"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_wsq",
+  "title": {
+    "fr_fr": "Les trois crânes",
+    "en_us": "Three Skulls"
+  },
+  "description": {
+    "fr_fr": "Rares sur les squelettes du Wither : Butin III aide beaucoup. Il en faut trois.",
+    "en_us": "Rare from wither skeletons: Looting III helps a lot. You need three."
+  },
+  "icon": {
+    "item": "minecraft:wither_skeleton_skull"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:wither_skeleton_skull",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_forteresse"
+    ]
+  }
+}

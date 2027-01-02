@@ -1,0 +1,41 @@
+{
+  "id": "en_pa_emballeur",
+  "title": {
+    "fr_fr": "L'emballeur",
+    "en_us": "Packager"
+  },
+  "description": {
+    "fr_fr": "Avec le porteur et du courant, il forme les colis et les éjecte dans l'inventaire voisin.",
+    "en_us": "Given the holder and power, it makes packages and ejects them into a neighbouring inventory."
+  },
+  "icon": {
+    "item": "packagedauto:packager"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "packagedauto:packager",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pa_encodeur"
+    ]
+  }
+}

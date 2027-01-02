@@ -1,0 +1,41 @@
+{
+  "id": "en_if_netherite",
+  "title": {
+    "fr_fr": "Four de netherite",
+    "en_us": "Netherite Furnace"
+  },
+  "description": {
+    "fr_fr": "Le sommet : netherite, crème de magma et sable des âmes.",
+    "en_us": "The summit: netherite, magma cream and soul sand."
+  },
+  "icon": {
+    "item": "ironfurnaces:netherite_furnace"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:netherite_furnace",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_obsidienne"
+    ]
+  }
+}

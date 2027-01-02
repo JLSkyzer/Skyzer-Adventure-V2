@@ -1,0 +1,41 @@
+{
+  "id": "mag_jet",
+  "title": {
+    "fr_fr": "Les potions jetables",
+    "en_us": "Splash Potions"
+  },
+  "description": {
+    "fr_fr": "De la poudre à canon rend une potion **jetable**, sur toi ou sur l'ennemi.",
+    "en_us": "Gunpowder makes a potion **splash**, on you or on your foes."
+  },
+  "icon": {
+    "item": "minecraft:splash_potion"
+  },
+  "x": 8,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:splash_potion",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_oeil"
+    ]
+  }
+}

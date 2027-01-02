@@ -1,0 +1,40 @@
+{
+  "id": "ind_four_coke",
+  "title": {
+    "fr_fr": "Le four à coke",
+    "en_us": "Coke Oven"
+  },
+  "description": {
+    "fr_fr": "Un cube de 3x3x3, puis un coup de marteau au centre d'un côté. Il donne du **coke** et de la **créosote**.",
+    "en_us": "A 3x3x3 cube, then hammer the centre of a side. It yields **coke** and **creosote**."
+  },
+  "icon": {
+    "item": "immersiveengineering:cokebrick"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "immersiveengineering:main/mb_cokeoven"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_brique_four"
+    ]
+  }
+}

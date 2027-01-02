@@ -1,0 +1,33 @@
+{
+  "id": "vie_dom_debut",
+  "title": {
+    "fr_fr": "Votre place",
+    "en_us": "Your Place"
+  },
+  "description": {
+    "fr_fr": "/sethome retient un lieu, /home vous y ramène, /rtp vous envoie au loin et /tpa vers un ami. Reste à protéger ce que vous bâtissez.",
+    "en_us": "/sethome marks a place, /home returns, /rtp sends you far and /tpa to a friend. Now protect what you build."
+  },
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

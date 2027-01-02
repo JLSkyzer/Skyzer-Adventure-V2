@@ -1,0 +1,42 @@
+{
+  "id": "ind_carter",
+  "title": {
+    "fr_fr": "Le carter d'acier",
+    "en_us": "Steel Casing"
+  },
+  "description": {
+    "fr_fr": "Acier, verre et osmium : le châssis de toutes les machines à venir.",
+    "en_us": "Steel, glass and osmium: the frame of every machine ahead."
+  },
+  "icon": {
+    "item": "mekanism:steel_casing"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:steel_casing",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_acier",
+      "ind_circuit"
+    ]
+  }
+}

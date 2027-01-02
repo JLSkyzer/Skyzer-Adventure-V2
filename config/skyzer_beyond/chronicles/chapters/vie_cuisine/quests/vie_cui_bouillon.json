@@ -1,0 +1,42 @@
+{
+  "id": "vie_cui_bouillon",
+  "title": {
+    "fr_fr": "Le bouillon",
+    "en_us": "Stock"
+  },
+  "description": {
+    "fr_fr": "Des os, de la viande ou du poisson crus à la marmite : le bouillon, cœur des soupes et des nouilles.",
+    "en_us": "Bones, raw meat or fish in the pot: stock, the heart of soups and noodle bowls."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:stockitem"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:stockitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_marmite",
+      "vie_cui_sel"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "exp_combinether",
+  "title": {
+    "fr_fr": "Tenue anti-chaleur",
+    "en_us": "Netherite Space Suit"
+  },
+  "description": {
+    "fr_fr": "Armure de netherite et plaques d'ostrum. Vénus brûle à plus de 400 degrés : **sans elle, n'y va pas**.",
+    "en_us": "Netherite armour plus ostrum plates. Venus burns above 400 degrees: **do not go without it**."
+  },
+  "icon": {
+    "item": "ad_astra:netherite_space_helmet"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:netherite_space_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:netherite_space_suit",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:netherite_space_pants",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ad_astra:netherite_space_boots",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

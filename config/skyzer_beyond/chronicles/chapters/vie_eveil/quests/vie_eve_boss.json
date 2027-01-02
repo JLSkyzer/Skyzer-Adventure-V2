@@ -1,0 +1,46 @@
+{
+  "id": "vie_eve_boss",
+  "title": {
+    "fr_fr": "Trophées de boss",
+    "en_us": "Boss Trophies"
+  },
+  "description": {
+    "fr_fr": "L'**âme flétrie** tombe du Wither, l'**écaille** du Dragon. Il en faut pour les socles.",
+    "en_us": "The Wither drops a **withering soul**, the Dragon **scales**. The cruxes need them."
+  },
+  "icon": {
+    "item": "mysticalagradditions:withering_soul"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagradditions:withering_soul",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "mysticalagradditions:dragon_scale",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_insanium"
+    ]
+  }
+}

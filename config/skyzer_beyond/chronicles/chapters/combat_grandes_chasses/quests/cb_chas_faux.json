@@ -1,0 +1,41 @@
+{
+  "id": "cb_chas_faux",
+  "title": {
+    "fr_fr": "Le Charcraw",
+    "en_us": "Charcraw"
+  },
+  "description": {
+    "fr_fr": "Bec, cuir, os et poche ignée : l'arme de l'Ignathos.",
+    "en_us": "Beak, hide, bone and ignition crop: the Ignathos weapon."
+  },
+  "icon": {
+    "item": "monsterexpansion:charcraw"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "monsterexpansion:charcraw",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_chas_ignathos"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_elevateur",
+  "title": {
+    "fr_fr": "Les transformateurs",
+    "en_us": "Transformers"
+  },
+  "description": {
+    "fr_fr": "Le premier double la tension, le second la divise par deux. Transporte en **haute tension** (moins de pertes), puis redescends près des machines. Nus, ils mordent : n'y touche pas.",
+    "en_us": "One doubles voltage, the other halves it. Carry power at **high voltage** (less loss), then step it down near machines. Bare ones bite: do not touch."
+  },
+  "icon": {
+    "item": "electrodynamics:upgradetransformer"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:upgradetransformer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "electrodynamics:downgradetransformer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_reseau"
+    ]
+  }
+}

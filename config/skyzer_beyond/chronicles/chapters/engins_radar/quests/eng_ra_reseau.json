@@ -1,0 +1,51 @@
+{
+  "id": "eng_ra_reseau",
+  "title": {
+    "fr_fr": "Le cerveau du réseau",
+    "en_us": "Network Core"
+  },
+  "description": {
+    "fr_fr": "Le **contrôleur de réseau** réunit radar et armes. Les filtres excluent les cibles à épargner et activent le tir automatique.",
+    "en_us": "The **network controller** joins radar and guns. Filters exclude friendly targets and enable auto targeting."
+  },
+  "icon": {
+    "item": "create_radar:network_filterer"
+  },
+  "x": 10,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_radar:network_filterer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:target_filter_item",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "create_radar:radar_filter_item",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_ecran"
+    ]
+  }
+}

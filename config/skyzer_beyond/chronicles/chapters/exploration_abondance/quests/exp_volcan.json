@@ -1,0 +1,45 @@
+{
+  "id": "exp_volcan",
+  "title": {
+    "fr_fr": "Le volcan",
+    "en_us": "Volcano"
+  },
+  "description": {
+    "fr_fr": "Lave en surface et roches noires. Approche avec un seau d'eau : tu repartiras avec de l'obsidienne.",
+    "en_us": "Surface lava and black rock. Bring a water bucket: leave with obsidian."
+  },
+  "icon": {
+    "item": "minecraft:obsidian"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:volcano"
+    },
+    {
+      "type": "item",
+      "item": "minecraft:obsidian",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_jacarandas"
+    ]
+  }
+}

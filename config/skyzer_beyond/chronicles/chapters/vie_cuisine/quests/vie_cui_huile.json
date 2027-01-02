@@ -1,0 +1,41 @@
+{
+  "id": "vie_cui_huile",
+  "title": {
+    "fr_fr": "L'huile",
+    "en_us": "Cooking Oil"
+  },
+  "description": {
+    "fr_fr": "Deux colzas (jardin venteux) sous le rouleau : quatre huiles. Frites, poulet frit, crêpes et gaufres en dépendent.",
+    "en_us": "Two canola (windy garden) under the roller: four oils. Fries, fried chicken, pancakes and waffles need it."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:cookingoilitem"
+  },
+  "x": 4,
+  "y": 15.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:cookingoilitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_moulin"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_ermite",
+  "title": {
+    "fr_fr": "L'ermite des abysses",
+    "en_us": "Abysswalker"
+  },
+  "description": {
+    "fr_fr": "Il plonge le joueur dans les ténèbres. Rare.",
+    "en_us": "It plunges you into darkness. Rare."
+  },
+  "icon": {
+    "item": "minecraft:crying_obsidian"
+  },
+  "x": 2,
+  "y": 15.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterplus:abyssologer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

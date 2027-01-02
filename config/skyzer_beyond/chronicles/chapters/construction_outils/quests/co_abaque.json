@@ -1,0 +1,41 @@
+{
+  "id": "co_abaque",
+  "title": {
+    "fr_fr": "L'abaque",
+    "en_us": "Abacus"
+  },
+  "description": {
+    "fr_fr": "Il compte la distance entre deux blocs (jusqu'à 48).",
+    "en_us": "It counts the distance between two blocks (up to 48)."
+  },
+  "icon": {
+    "item": "quark:abacus"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "quark:abacus",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_truelle"
+    ]
+  }
+}

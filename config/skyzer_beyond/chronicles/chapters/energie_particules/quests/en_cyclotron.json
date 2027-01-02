@@ -1,0 +1,46 @@
+{
+  "id": "en_cyclotron",
+  "title": {
+    "fr_fr": "L'anneau",
+    "en_us": "Cyclotron Ring"
+  },
+  "description": {
+    "fr_fr": "En anneau : la porte ne laisse passer qu'à la vitesse réglée, l'aiguillage inverse une particule sur deux.",
+    "en_us": "In a ring: the gateway lets through only fast enough particles, the switch flips every other one."
+  },
+  "icon": {
+    "item": "nuclearscience:electromagneticswitch"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:electromagneticswitch",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "nuclearscience:electromagneticgateway",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_injecteur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_teleporteur",
+  "title": {
+    "fr_fr": "Le téléporteur",
+    "en_us": "Teleporter"
+  },
+  "description": {
+    "fr_fr": "Aller simple : il en faut deux. Saisis les coordonnées ou importe-les d'une carte de fréquence.",
+    "en_us": "One way only: build two. Type coordinates or import them from a frequency card."
+  },
+  "icon": {
+    "item": "nuclearscience:teleporter"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:teleporter",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_matiere_noire"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "df_ancien",
+  "title": {
+    "fr_fr": "Cent heures",
+    "en_us": "A Hundred Hours"
+  },
+  "description": {
+    "fr_fr": "Cent heures de jeu. Le monde a fini par te considérer comme l'un des siens.",
+    "en_us": "A hundred hours of play. The world counts you as one of its own."
+  },
+  "icon": {
+    "item": "minecraft:nether_star"
+  },
+  "x": 6,
+  "y": 15.0,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:play_time",
+      "value": 7200000
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_contrats"
+    ]
+  }
+}

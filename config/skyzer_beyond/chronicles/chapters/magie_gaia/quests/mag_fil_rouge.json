@@ -1,0 +1,41 @@
+{
+  "id": "mag_fil_rouge",
+  "title": {
+    "fr_fr": "La ficelle rouge",
+    "en_us": "Red String"
+  },
+  "description": {
+    "fr_fr": "Ficelle, bloc de redstone, poudre féerique et air du néant. Les blocs à ficelle rouge agissent sur un autre bloc, à environ huit blocs.",
+    "en_us": "String, redstone block, pixie dust and ender air. Red-stringed blocks act on another block about eight blocks away."
+  },
+  "icon": {
+    "item": "botania:red_string"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:red_string",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_air_ender"
+    ]
+  }
+}

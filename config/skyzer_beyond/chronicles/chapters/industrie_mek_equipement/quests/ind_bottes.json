@@ -1,0 +1,42 @@
+{
+  "id": "ind_bottes",
+  "title": {
+    "fr_fr": "Les free runners",
+    "en_us": "Free Runners"
+  },
+  "description": {
+    "fr_fr": "Elles absorbent les chutes et franchissent les marches d'un bloc.",
+    "en_us": "They absorb falls and step up full blocks."
+  },
+  "icon": {
+    "item": "mekanism:free_runners"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:free_runners",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_equipement",
+      "ind_tablette"
+    ]
+  }
+}

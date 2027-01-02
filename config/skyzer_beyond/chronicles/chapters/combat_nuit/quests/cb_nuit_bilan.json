@@ -1,0 +1,44 @@
+{
+  "id": "cb_nuit_bilan",
+  "title": {
+    "fr_fr": "Veilleur de nuit",
+    "en_us": "Night Warden"
+  },
+  "description": {
+    "fr_fr": "500 victimes. La surface n'a plus grand-chose à t'apprendre : les créatures des mods, si.",
+    "en_us": "500 kills. The vanilla surface has little left to teach you: modded creatures do."
+  },
+  "icon": {
+    "item": "minecraft:totem_of_undying"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "stat",
+      "stat": "minecraft:mob_kills",
+      "value": 500
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_phantom",
+      "cb_nuit_trident",
+      "cb_nuit_perles",
+      "cb_nuit_cave"
+    ]
+  }
+}

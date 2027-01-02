@@ -1,0 +1,41 @@
+{
+  "id": "en_trefileuse",
+  "title": {
+    "fr_fr": "La tréfileuse",
+    "en_us": "Wire Mill"
+  },
+  "description": {
+    "fr_fr": "Un seul lingot donne un fil, au lieu de deux à l'établi. Elle fait aussi la résistance de titane.",
+    "en_us": "One ingot gives one wire instead of two by hand. It also makes the titanium heat coil."
+  },
+  "icon": {
+    "item": "electrodynamics:wiremill"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:wiremill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_atelier"
+    ]
+  }
+}

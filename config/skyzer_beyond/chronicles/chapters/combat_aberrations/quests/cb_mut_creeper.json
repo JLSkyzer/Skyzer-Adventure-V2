@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_creeper",
+  "title": {
+    "fr_fr": "Le creeper mutant",
+    "en_us": "Mutant Creeper"
+  },
+  "description": {
+    "fr_fr": "Gigantesques explosions. Son éclat est précieux.",
+    "en_us": "Enormous blasts. Its shard is precious."
+  },
+  "icon": {
+    "item": "mutantmonsters:creeper_shard"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:creeper_shard",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

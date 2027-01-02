@@ -1,0 +1,41 @@
+{
+  "id": "en_electrolyse",
+  "title": {
+    "fr_fr": "L'électrolyseur",
+    "en_us": "Electrolytic Separator"
+  },
+  "description": {
+    "fr_fr": "Il sépare l'eau en **hydrogène** et oxygène. L'hydrogène alimente le jetpack et le moteur.",
+    "en_us": "It splits water into **hydrogen** and oxygen. Hydrogen fuels the jetpack and the engine."
+  },
+  "icon": {
+    "item": "electrodynamics:electrolyticseparator"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:electrolyticseparator",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_tuyaux"
+    ]
+  }
+}

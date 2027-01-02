@@ -1,0 +1,41 @@
+{
+  "id": "mag_herbe",
+  "title": {
+    "fr_fr": "Les graines d'herbage",
+    "en_us": "Pasture Seeds"
+  },
+  "description": {
+    "fr_fr": "De l'herbe haute infusée. Semées sur de la terre, elles l'habillent d'herbe en un instant.",
+    "en_us": "Infused tall grass. Sown on dirt, they cover it with grass in a moment."
+  },
+  "icon": {
+    "item": "botania:grass_seeds"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:grass_seeds",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_sceptre_terre"
+    ]
+  }
+}

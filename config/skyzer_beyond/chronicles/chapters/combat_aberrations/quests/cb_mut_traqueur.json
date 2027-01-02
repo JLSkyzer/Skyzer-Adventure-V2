@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_traqueur",
+  "title": {
+    "fr_fr": "Le traqueur",
+    "en_us": "Minion Tracker"
+  },
+  "description": {
+    "fr_fr": "Fer et éclat de creeper : retrouve ton creeper apprivoisé.",
+    "en_us": "Iron and creeper shard: track your tamed creeper minion."
+  },
+  "icon": {
+    "item": "mutantmonsters:creeper_minion_tracker"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:creeper_minion_tracker",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_creeper"
+    ]
+  }
+}

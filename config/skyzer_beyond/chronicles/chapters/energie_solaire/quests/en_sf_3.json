@@ -1,0 +1,42 @@
+{
+  "id": "en_sf_3",
+  "title": {
+    "fr_fr": "Panneau III",
+    "en_us": "Solar Panel III"
+  },
+  "description": {
+    "fr_fr": "Panneaux II, cellules I et bloc de fer. Chaque palier suit ce schéma avec de meilleures cellules.",
+    "en_us": "Panel II, cell I and an iron block. Each tier follows this pattern with better cells."
+  },
+  "icon": {
+    "item": "solarflux:sp_3"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "solarflux:sp_3",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_sf_2",
+      "en_sf_cellule"
+    ]
+  }
+}

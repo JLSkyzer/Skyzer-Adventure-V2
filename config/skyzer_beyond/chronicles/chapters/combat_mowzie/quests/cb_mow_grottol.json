@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_grottol",
+  "title": {
+    "fr_fr": "Le grottol",
+    "en_us": "Grottol"
+  },
+  "description": {
+    "fr_fr": "Une créature minérale profonde qui fuit vite. Elle contient un diamant.",
+    "en_us": "A deep mineral creature that flees fast. It holds a diamond."
+  },
+  "icon": {
+    "item": "minecraft:diamond"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "mowziesmobs:grottol",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_debut"
+    ]
+  }
+}

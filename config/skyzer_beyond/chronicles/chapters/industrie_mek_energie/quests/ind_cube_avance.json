@@ -1,0 +1,42 @@
+{
+  "id": "ind_cube_avance",
+  "title": {
+    "fr_fr": "Le cube avancé",
+    "en_us": "Advanced Cube"
+  },
+  "description": {
+    "fr_fr": "Plus de capacité et de débit.",
+    "en_us": "More capacity and throughput."
+  },
+  "icon": {
+    "item": "mekanism:advanced_energy_cube"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:advanced_energy_cube",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cube",
+      "ind_alliage"
+    ]
+  }
+}

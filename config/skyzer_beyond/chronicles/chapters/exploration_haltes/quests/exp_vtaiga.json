@@ -1,0 +1,40 @@
+{
+  "id": "exp_vtaiga",
+  "title": {
+    "fr_fr": "Village de taïga",
+    "en_us": "Taiga Village"
+  },
+  "description": {
+    "fr_fr": "Sapins, fourneaux et baies. Parfait pour les provisions d'hiver.",
+    "en_us": "Spruce, furnaces and berries. Good for winter supplies."
+  },
+  "icon": {
+    "item": "minecraft:spruce_planks"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:village_taiga"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_vsavane"
+    ]
+  }
+}

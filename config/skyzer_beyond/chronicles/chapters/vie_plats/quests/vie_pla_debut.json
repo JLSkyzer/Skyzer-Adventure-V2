@@ -1,0 +1,33 @@
+{
+  "id": "vie_pla_debut",
+  "title": {
+    "fr_fr": "La table des Skyzer",
+    "en_us": "The Skyzer Table"
+  },
+  "description": {
+    "fr_fr": "Vos ustensiles sont prêts (chapitre **La cuisine**). Des plats plus riches nourrissent mieux et rassasient plus longtemps.",
+    "en_us": "Your tools are ready (see **The Kitchen**). Richer dishes feed better and keep you full longer."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:stewitem"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

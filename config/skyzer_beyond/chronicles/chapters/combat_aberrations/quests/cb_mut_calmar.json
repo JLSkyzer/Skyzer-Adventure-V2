@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_calmar",
+  "title": {
+    "fr_fr": "La mère des calmars",
+    "en_us": "Lava Squid Mother"
+  },
+  "description": {
+    "fr_fr": "Dans les lacs de lave du Nether, avec sa progéniture.",
+    "en_us": "In Nether lava lakes, with her brood."
+  },
+  "icon": {
+    "item": "minecraft:magma_cream"
+  },
+  "x": 2,
+  "y": 17.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "monsterplus:mother_lava_squid",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

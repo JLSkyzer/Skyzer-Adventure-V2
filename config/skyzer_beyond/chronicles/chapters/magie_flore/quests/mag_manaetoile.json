@@ -1,0 +1,41 @@
+{
+  "id": "mag_manaetoile",
+  "title": {
+    "fr_fr": "L’étoile de mana",
+    "en_us": "Manastar"
+  },
+  "description": {
+    "fr_fr": "Posée près d'un bassin, elle luit **rouge** quand il se vide et **bleu** quand il se remplit. Pratique pour régler une installation.",
+    "en_us": "Next to a pool, it glows **red** when it drains and **blue** when it fills. Handy for tuning a setup."
+  },
+  "icon": {
+    "item": "botania:manastar"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:manastar",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_fleur_argile"
+    ]
+  }
+}

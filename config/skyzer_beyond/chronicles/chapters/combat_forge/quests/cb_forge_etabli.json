@@ -1,0 +1,41 @@
+{
+  "id": "cb_forge_etabli",
+  "title": {
+    "fr_fr": "L'établi d'armes",
+    "en_us": "Weapon Workbench"
+  },
+  "description": {
+    "fr_fr": "Bûches, silex et bâton. On y fabrique toutes les armes en bois, marteau en main.",
+    "en_us": "Logs, flint and a stick. Make every wooden weapon here, hammer in hand."
+  },
+  "icon": {
+    "item": "megasarms:workbench_block"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "megasarms:workbench_block",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_forge_marteau"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_melon",
+  "title": {
+    "fr_fr": "Le melon scintillant",
+    "en_us": "Glistering Melon"
+  },
+  "description": {
+    "fr_fr": "Melon et pépite d'or : la potion de **soin**.",
+    "en_us": "Melon and gold nuggets: the potion of **healing**."
+  },
+  "icon": {
+    "item": "minecraft:glistering_melon_slice"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:glistering_melon_slice",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_brassage"
+    ]
+  }
+}

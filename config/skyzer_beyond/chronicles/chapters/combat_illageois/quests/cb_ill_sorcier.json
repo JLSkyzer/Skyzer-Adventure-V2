@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_sorcier",
+  "title": {
+    "fr_fr": "Poussière étrange",
+    "en_us": "Unusual Dust"
+  },
+  "description": {
+    "fr_fr": "Les sorciers la laissent.",
+    "en_us": "Sorcerers drop it."
+  },
+  "icon": {
+    "item": "illagerinvasion:unusual_dust"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "illagerinvasion:unusual_dust",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_hutte"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "mag_bibliotheque",
+  "title": {
+    "fr_fr": "La bibliothèque",
+    "en_us": "Library Ruins"
+  },
+  "description": {
+    "fr_fr": "Des ruines, parfois enterrées, gardent des rayonnages et un **autel d'infusion** avec ses réceptacles.",
+    "en_us": "Ruins, sometimes buried, hold shelves and an **imbuement altar** with its receptacles."
+  },
+  "icon": {
+    "item": "ebwizardry:oak_bookshelf"
+  },
+  "x": 0,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ebwizardry:library_ruins"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_apprenti"
+    ]
+  }
+}

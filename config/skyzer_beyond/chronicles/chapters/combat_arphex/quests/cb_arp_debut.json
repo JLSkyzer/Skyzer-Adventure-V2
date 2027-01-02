@@ -1,0 +1,33 @@
+{
+  "id": "cb_arp_debut",
+  "title": {
+    "fr_fr": "La vermine géante",
+    "en_us": "Giant Vermin"
+  },
+  "description": {
+    "fr_fr": "ArPhEx lâche des arthropodes géants dans le monde et le Crawling, sa dimension. Chitine, crocs et glandes arment le chasseur.",
+    "en_us": "ArPhEx unleashes giant arthropods in the world and in the Crawling, its dimension. Chitin, fangs and glands arm the hunter."
+  },
+  "icon": {
+    "item": "arphex:chitin"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

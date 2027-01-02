@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_marauder",
+  "title": {
+    "fr_fr": "Les maraudeurs",
+    "en_us": "Marauders"
+  },
+  "description": {
+    "fr_fr": "Fantassins à la hache, plus nombreux lors des raids.",
+    "en_us": "Axe infantry, common in raids."
+  },
+  "icon": {
+    "item": "minecraft:iron_axe"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "illagerinvasion:marauder",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_avantposte"
+    ]
+  }
+}

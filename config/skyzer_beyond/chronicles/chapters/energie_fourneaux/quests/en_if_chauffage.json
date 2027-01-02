@@ -1,0 +1,46 @@
+{
+  "id": "en_if_chauffage",
+  "title": {
+    "fr_fr": "Chauffer sans fil",
+    "en_us": "Wireless Heat"
+  },
+  "description": {
+    "fr_fr": "Lie le récepteur au transmetteur alimenté en FE, puis mets-le dans la case combustible d'un four de fer ou mieux.",
+    "en_us": "Bind the receiver to the FE-powered transmitter, then put it in the fuel slot of an iron furnace or better."
+  },
+  "icon": {
+    "item": "ironfurnaces:heater"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ironfurnaces:heater",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "ironfurnaces:item_heater",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_if_usine"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "co_marteau",
+  "title": {
+    "fr_fr": "Le marteau",
+    "en_us": "Framed Hammer"
+  },
+  "description": {
+    "fr_fr": "Il retire le camouflage et ajuste les blocs encadrés.",
+    "en_us": "It removes camouflage and adjusts framed blocks."
+  },
+  "icon": {
+    "item": "framedblocks:framed_hammer"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "framedblocks:framed_hammer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_cube_cadre"
+    ]
+  }
+}

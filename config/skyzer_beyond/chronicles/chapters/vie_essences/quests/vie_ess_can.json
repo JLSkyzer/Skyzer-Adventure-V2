@@ -1,0 +1,41 @@
+{
+  "id": "vie_ess_can",
+  "title": {
+    "fr_fr": "L'arrosoir",
+    "en_us": "Watering Can"
+  },
+  "description": {
+    "fr_fr": "Fer, bol et poudre d'os. Remplissez-le sur une source, puis maintenez le clic sur les cultures : elles poussent plus vite.",
+    "en_us": "Iron, bowl and bone meal. Fill it on a water source, then hold click on crops to speed them up."
+  },
+  "icon": {
+    "item": "mysticalagriculture:watering_can"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:watering_can",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_ess_graine"
+    ]
+  }
+}

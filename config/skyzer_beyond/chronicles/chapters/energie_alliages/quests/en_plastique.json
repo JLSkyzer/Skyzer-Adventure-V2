@@ -1,0 +1,41 @@
+{
+  "id": "en_plastique",
+  "title": {
+    "fr_fr": "Le plastique",
+    "en_us": "Plastic"
+  },
+  "description": {
+    "fr_fr": "De l'éthanol au mélangeur chimique, puis des fibres au cristallisoir, pressées au concasseur. Voir le chapitre de chimie.",
+    "en_us": "Ethanol in the chemical mixer, fibres in the crystallizer, pressed by the crusher. See the chemistry chapter."
+  },
+  "icon": {
+    "item": "electrodynamics:sheetplastic"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:sheetplastic",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oxydation"
+    ]
+  }
+}

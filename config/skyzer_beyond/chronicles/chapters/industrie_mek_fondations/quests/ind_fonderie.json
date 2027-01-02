@@ -1,0 +1,41 @@
+{
+  "id": "ind_fonderie",
+  "title": {
+    "fr_fr": "Le four électrique",
+    "en_us": "Energized Smelter"
+  },
+  "description": {
+    "fr_fr": "Un four qui avale de l'énergie au lieu du charbon, et qu'on peut améliorer.",
+    "en_us": "A furnace that eats power instead of coal, and accepts upgrades."
+  },
+  "icon": {
+    "item": "mekanism:energized_smelter"
+  },
+  "x": 10,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:energized_smelter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_carter"
+    ]
+  }
+}

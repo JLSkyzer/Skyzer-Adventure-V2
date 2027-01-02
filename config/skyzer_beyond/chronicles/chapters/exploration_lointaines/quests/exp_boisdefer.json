@@ -1,0 +1,45 @@
+{
+  "id": "exp_boisdefer",
+  "title": {
+    "fr_fr": "Le bois de fer",
+    "en_us": "Ironwood Gour"
+  },
+  "description": {
+    "fr_fr": "Des plateaux taillés par le vent, couverts de **bois de fer**.",
+    "en_us": "Wind-carved plateaus covered with **ironwood**."
+  },
+  "icon": {
+    "item": "biomeswevegone:ironwood_log"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:ironwood_gour"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:ironwood_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_paloverde"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "en_fil",
+  "title": {
+    "fr_fr": "Les câbles",
+    "en_us": "Wires"
+  },
+  "description": {
+    "fr_fr": "Deux lingots de cuivre font un fil nu, qui électrocute. Ajoute une **isolation** (laine ou cuir) : le fil devient sûr. Chaque fil a une intensité maximale, ne la dépasse pas.",
+    "en_us": "Two copper ingots make a bare wire, which shocks. Add **insulation** (wool or leather) and it is safe. Every wire has a maximum current: do not exceed it."
+  },
+  "icon": {
+    "item": "electrodynamics:wirecopper"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:wirecopper",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "electrodynamics:wireinsulatedcopperblack",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_acier"
+    ]
+  }
+}

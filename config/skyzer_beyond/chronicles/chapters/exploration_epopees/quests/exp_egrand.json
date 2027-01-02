@@ -1,0 +1,40 @@
+{
+  "id": "exp_egrand",
+  "title": {
+    "fr_fr": "Le grand donjon",
+    "en_us": "Great Dungeon"
+  },
+  "description": {
+    "fr_fr": "La version géante des plaines.",
+    "en_us": "The giant plains version."
+  },
+  "icon": {
+    "item": "minecraft:chiseled_stone_bricks"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:large_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_emoyen"
+    ]
+  }
+}

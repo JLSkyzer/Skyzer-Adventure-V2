@@ -1,0 +1,41 @@
+{
+  "id": "eng_se_commande",
+  "title": {
+    "fr_fr": "La télécommande",
+    "en_us": "Mine Remote"
+  },
+  "description": {
+    "fr_fr": "Lie tes mines à l'outil et gère-les à distance.",
+    "en_us": "Bind mines to it and control them from afar."
+  },
+  "icon": {
+    "item": "securitycraft:remote_access_mine"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:remote_access_mine",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_mines"
+    ]
+  }
+}

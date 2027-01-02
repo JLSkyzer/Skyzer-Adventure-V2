@@ -1,0 +1,51 @@
+{
+  "id": "eng_au_kit",
+  "title": {
+    "fr_fr": "La boîte à outils",
+    "en_us": "Toolbox"
+  },
+  "description": {
+    "fr_fr": "Le kit de réparation ne répare qu'une voiture très abîmée (plus de 90 %) : de quoi rentrer à l'atelier.",
+    "en_us": "The repair kit only works above 90% damage: enough to limp to the workshop."
+  },
+  "icon": {
+    "item": "car:wrench"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "car:wrench",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:hammer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "car:repair_kit",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_au_entree"
+    ]
+  }
+}

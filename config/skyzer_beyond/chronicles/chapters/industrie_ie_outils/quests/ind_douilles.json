@@ -1,0 +1,42 @@
+{
+  "id": "ind_douilles",
+  "title": {
+    "fr_fr": "Les douilles",
+    "en_us": "Empty Casings"
+  },
+  "description": {
+    "fr_fr": "Fabriquées à la presse à métal ou à l'établi.",
+    "en_us": "Made on the metal press or workbench."
+  },
+  "icon": {
+    "item": "immersiveengineering:empty_casing"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:empty_casing",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_revolver",
+      "ind_moules"
+    ]
+  }
+}

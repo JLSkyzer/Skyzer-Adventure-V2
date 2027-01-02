@@ -1,0 +1,41 @@
+{
+  "id": "ind_infuseur",
+  "title": {
+    "fr_fr": "L'infuseur",
+    "en_us": "Metallurgic Infuser"
+  },
+  "description": {
+    "fr_fr": "Fours, fer, redstone et un lingot d'osmium. Il **infuse** une matière (redstone, charbon, diamant...) dans un métal : presque tout Mekanism en sort.",
+    "en_us": "Furnaces, iron, redstone and an osmium ingot. It **infuses** a material (redstone, carbon, diamond...) into a metal: nearly all Mekanism comes from it."
+  },
+  "icon": {
+    "item": "mekanism:metallurgic_infuser"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:metallurgic_infuser",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_osmium"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "en_oc_cable",
+  "title": {
+    "fr_fr": "Piloter le monde",
+    "en_us": "Bus and Redstone"
+  },
+  "description": {
+    "fr_fr": "Le câble de bus relie les appareils à l'ordinateur ; l'interface redstone lit et écrit les signaux.",
+    "en_us": "Bus cable connects devices to the computer; the redstone interface reads and writes signals."
+  },
+  "icon": {
+    "item": "oc2r:bus_cable"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "oc2r:bus_cable",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "oc2r:bus_interface",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "oc2r:redstone_interface",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_oc_boitier"
+    ]
+  }
+}

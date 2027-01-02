@@ -1,0 +1,41 @@
+{
+  "id": "vie_pec_seau",
+  "title": {
+    "fr_fr": "Un vivier",
+    "en_us": "A Fish Pond"
+  },
+  "description": {
+    "fr_fr": "Un homard se ramasse dans un seau d'eau. Relâchez-en chez vous : un vivier à portée de cuisine.",
+    "en_us": "Scoop a lobster into a water bucket. Release some at home: a pond beside the kitchen."
+  },
+  "icon": {
+    "item": "alexsmobs:lobster_bucket"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:lobster_bucket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pec_homard"
+    ]
+  }
+}

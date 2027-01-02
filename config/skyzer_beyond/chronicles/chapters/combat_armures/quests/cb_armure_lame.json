@@ -1,0 +1,42 @@
+{
+  "id": "cb_armure_lame",
+  "title": {
+    "fr_fr": "Lame de netherite",
+    "en_us": "Netherite Blade"
+  },
+  "description": {
+    "fr_fr": "La meilleure épée vanilla, et l'ingrédient de certaines lames maudites.",
+    "en_us": "The best vanilla sword, and an ingredient of some cursed blades."
+  },
+  "icon": {
+    "item": "minecraft:netherite_sword"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:netherite_sword",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_armure_gabarit",
+      "cb_armure_debris"
+    ]
+  }
+}

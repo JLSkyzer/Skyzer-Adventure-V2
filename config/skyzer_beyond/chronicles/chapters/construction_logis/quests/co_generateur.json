@@ -1,0 +1,40 @@
+{
+  "id": "co_generateur",
+  "title": {
+    "fr_fr": "Le groupe électrogène",
+    "en_us": "The Generator"
+  },
+  "description": {
+    "fr_fr": "Un générateur brûle du combustible ; la **clé** de Refurbished le relie aux appareils, lien par lien. C'est le courant de toute la maison.",
+    "en_us": "A generator burns fuel; the Refurbished **wrench** links it to appliances, one wire at a time. That is the whole house's power."
+  },
+  "icon": {
+    "item": "refurbished_furniture:light_electricity_generator"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:light_electricity_generator",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "refurbished_furniture:wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ]
+}

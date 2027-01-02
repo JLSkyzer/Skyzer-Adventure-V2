@@ -1,0 +1,41 @@
+{
+  "id": "ind_cartouches",
+  "title": {
+    "fr_fr": "Les cartouches",
+    "en_us": "Cartridges"
+  },
+  "description": {
+    "fr_fr": "Douille, poudre et plomb. Il existe des balles perforantes, explosives, guidées...",
+    "en_us": "Casing, powder and lead. There are piercing, explosive and homing rounds too."
+  },
+  "icon": {
+    "item": "immersiveengineering:casull"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:casull",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_douilles"
+    ]
+  }
+}

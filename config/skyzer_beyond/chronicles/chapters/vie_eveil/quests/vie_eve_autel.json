@@ -1,0 +1,51 @@
+{
+  "id": "vie_eve_autel",
+  "title": {
+    "fr_fr": "L'autel d'éveil",
+    "en_us": "Awakening Altar"
+  },
+  "description": {
+    "fr_fr": "Pierre d'âme, laine orange et or. Un autel, quatre piédestaux et quatre **réceptacles** d'essences élémentaires, déclenchés à la redstone.",
+    "en_us": "Soulstone, orange wool and gold. One altar, four pedestals and four elemental **vessels**, triggered by redstone."
+  },
+  "icon": {
+    "item": "mysticalagriculture:awakening_altar"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mysticalagriculture:awakening_altar",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:awakening_pedestal",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "mysticalagriculture:essence_vessel",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_eve_elements"
+    ]
+  }
+}

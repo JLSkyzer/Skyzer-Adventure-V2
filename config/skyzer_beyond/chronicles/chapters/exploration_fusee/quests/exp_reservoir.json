@@ -1,0 +1,41 @@
+{
+  "id": "exp_reservoir",
+  "title": {
+    "fr_fr": "La bouteille",
+    "en_us": "Gas Tank"
+  },
+  "description": {
+    "fr_fr": "Plaques de fer et barre. Elle sert aux réservoirs, à la combinaison et au chargeur d'oxygène.",
+    "en_us": "Iron plates and a rod. Used by rocket tanks, suit and oxygen loader."
+  },
+  "icon": {
+    "item": "ad_astra:gas_tank"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:gas_tank",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_chantier"
+    ]
+  }
+}

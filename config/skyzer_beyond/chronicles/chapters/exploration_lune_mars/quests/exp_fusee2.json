@@ -1,0 +1,41 @@
+{
+  "id": "exp_fusee2",
+  "title": {
+    "fr_fr": "Deuxième fusée",
+    "en_us": "Tier 2 Rocket"
+  },
+  "description": {
+    "fr_fr": "Coque de desh, moteur et réservoirs de desh. Elle ouvre **Mars**.",
+    "en_us": "Desh hull, engine and tanks. It opens **Mars**."
+  },
+  "icon": {
+    "item": "ad_astra:tier_2_rocket"
+  },
+  "x": 6,
+  "y": 10.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:tier_2_rocket",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_plaquedesh"
+    ]
+  }
+}

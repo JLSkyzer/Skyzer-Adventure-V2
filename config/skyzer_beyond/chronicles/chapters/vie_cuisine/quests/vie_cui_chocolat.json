@@ -1,0 +1,46 @@
+{
+  "id": "vie_cui_chocolat",
+  "title": {
+    "fr_fr": "Le chocolat",
+    "en_us": "Chocolate"
+  },
+  "description": {
+    "fr_fr": "Fèves de cacao : à la casserole pour la tablette, au moulin pour la poudre. Gâteaux, lait chocolaté et fondants suivent.",
+    "en_us": "Cocoa beans: saucepan for bars, grinder for powder. Cakes, chocolate milk and fudge follow."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:chocolatebaritem"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:chocolatebaritem",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:cocoapowderitem",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_cui_casserole"
+    ]
+  }
+}

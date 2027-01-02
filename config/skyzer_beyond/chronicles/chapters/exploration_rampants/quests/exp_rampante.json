@@ -1,0 +1,40 @@
+{
+  "id": "exp_rampante",
+  "title": {
+    "fr_fr": "La descente",
+    "en_us": "The Descent"
+  },
+  "description": {
+    "fr_fr": "Trois strates superposées, chacune plus hostile.",
+    "en_us": "Three stacked layers, each more hostile."
+  },
+  "icon": {
+    "item": "arphex:crawling_altar"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_dimension",
+      "dimension": "arphex:the_crawling"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_chateau_r"
+    ]
+  }
+}

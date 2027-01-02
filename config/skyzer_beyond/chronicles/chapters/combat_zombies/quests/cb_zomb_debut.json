@@ -1,0 +1,33 @@
+{
+  "id": "cb_zomb_debut",
+  "title": {
+    "fr_fr": "L'épidémie",
+    "en_us": "The Outbreak"
+  },
+  "description": {
+    "fr_fr": "La Sève corrompue a modelé les morts selon leur terre. Chaque biome a sa variante, et des contaminés en tenue rôdent partout la nuit.",
+    "en_us": "Corrupted Sap shaped the dead to their land. Every biome has its variant, and uniformed infected roam everywhere at night."
+  },
+  "icon": {
+    "item": "minecraft:rotten_flesh"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

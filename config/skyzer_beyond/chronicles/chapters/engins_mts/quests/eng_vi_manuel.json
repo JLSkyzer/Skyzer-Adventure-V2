@@ -1,0 +1,35 @@
+{
+  "id": "eng_vi_manuel",
+  "title": {
+    "fr_fr": "Le manuel",
+    "en_us": "Read the Manual"
+  },
+  "description": {
+    "fr_fr": "**Immersive Vehicles** : voitures, avions et hélicos détaillés, montés aux établis. Lis le manuel avant tout.",
+    "en_us": "**Immersive Vehicles**: detailed cars, planes and helicopters built at benches. Read the manual first."
+  },
+  "icon": {
+    "item": "mts:mts.handbook_car"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mts:mts.handbook_car",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

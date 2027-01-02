@@ -1,0 +1,41 @@
+{
+  "id": "en_relais_sism",
+  "title": {
+    "fr_fr": "Le relais sismique",
+    "en_us": "Seismic Relay"
+  },
+  "description": {
+    "fr_fr": "Posé contre une balise, à l'extérieur d'un coin : il enregistre le tracé et range les balises. Améthyste et circuit ultime.",
+    "en_us": "Placed outside a corner beside a marker: it records the ring and collects the markers. Amethyst and an ultimate circuit."
+  },
+  "icon": {
+    "item": "electrodynamics:seismicrelay"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:seismicrelay",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_balises"
+    ]
+  }
+}

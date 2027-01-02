@@ -1,0 +1,41 @@
+{
+  "id": "mag_portail",
+  "title": {
+    "fr_fr": "La porte des Elfes",
+    "en_us": "The Elven Gate"
+  },
+  "description": {
+    "fr_fr": "Cadre de vifbois (dont 3 luisants), vifbois sigillaire, deux bassins **pleins** sous pylônes, puis la baguette au centre. La Lexica montre le plan exact.",
+    "en_us": "A livingwood frame (3 glimmering), the core, two **full** pools under pylons, then your wand on the core. The Lexica shows the exact layout."
+  },
+  "icon": {
+    "item": "botania:alfheim_portal"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "botania:main/elf_portal_open"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_coeur",
+      "mag_pylone_mana"
+    ]
+  }
+}

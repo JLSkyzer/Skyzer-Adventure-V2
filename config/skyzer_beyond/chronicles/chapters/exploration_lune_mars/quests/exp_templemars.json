@@ -1,0 +1,40 @@
+{
+  "id": "exp_templemars",
+  "title": {
+    "fr_fr": "Le temple martien",
+    "en_us": "Mars Temple"
+  },
+  "description": {
+    "fr_fr": "Un édifice oublié dans les plaines rouges.",
+    "en_us": "A forgotten building on the red plains."
+  },
+  "icon": {
+    "item": "ad_astra:polished_mars_stone"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "ad_astra:mars_temple"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_mars"
+    ]
+  }
+}

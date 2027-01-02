@@ -1,0 +1,40 @@
+{
+  "id": "df_niveau100",
+  "title": {
+    "fr_fr": "La centaine",
+    "en_us": "One Hundred"
+  },
+  "description": {
+    "fr_fr": "Niveau cent. Surtout, ne meurs pas maintenant.",
+    "en_us": "Level one hundred. Whatever you do, do not die now."
+  },
+  "icon": {
+    "item": "minecraft:enchanting_table"
+  },
+  "x": 4,
+  "y": 12.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "xp_level",
+      "level": 100
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_niveau30"
+    ]
+  }
+}

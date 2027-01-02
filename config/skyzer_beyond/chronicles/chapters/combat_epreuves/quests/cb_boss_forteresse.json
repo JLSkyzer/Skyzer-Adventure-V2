@@ -1,0 +1,40 @@
+{
+  "id": "cb_boss_forteresse",
+  "title": {
+    "fr_fr": "La forteresse",
+    "en_us": "The Fortress"
+  },
+  "description": {
+    "fr_fr": "Blazes et squelettes du Wither s'y concentrent.",
+    "en_us": "Blazes and wither skeletons gather there."
+  },
+  "icon": {
+    "item": "minecraft:nether_bricks"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:fortress"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_nether"
+    ]
+  }
+}

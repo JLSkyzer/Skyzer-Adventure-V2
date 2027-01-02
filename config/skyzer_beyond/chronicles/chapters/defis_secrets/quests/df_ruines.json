@@ -1,0 +1,41 @@
+{
+  "id": "df_ruines",
+  "title": {
+    "fr_fr": "Les pierres parlent",
+    "en_us": "Stones Speak"
+  },
+  "description": {
+    "fr_fr": "Quinze vestiges découverts.",
+    "en_us": "Fifteen remains discovered."
+  },
+  "icon": {
+    "item": "minecraft:mossy_cobblestone"
+  },
+  "x": 2,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "ruin_found",
+      "count": 15
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_murmure"
+    ]
+  }
+}

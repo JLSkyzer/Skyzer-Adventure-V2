@@ -1,0 +1,51 @@
+{
+  "id": "eng_mt_billet",
+  "title": {
+    "fr_fr": "La billetterie",
+    "en_us": "Ticketing"
+  },
+  "description": {
+    "fr_fr": "Machine à billets et portillons : le métro devient un commerce comme les Comptoirs.",
+    "en_us": "Ticket machine and barriers: the metro becomes a trade like any counter."
+  },
+  "icon": {
+    "item": "mtr:ticket_machine"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mtr:ticket_machine",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mtr:ticket_barrier_entrance_1",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "mtr:ticket_barrier_exit_1",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_mt_tableau"
+    ]
+  }
+}

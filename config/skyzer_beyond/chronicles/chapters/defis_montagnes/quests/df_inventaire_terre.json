@@ -1,0 +1,41 @@
+{
+  "id": "df_inventaire_terre",
+  "title": {
+    "fr_fr": "Le sac de terre",
+    "en_us": "Nothing but Dirt"
+  },
+  "description": {
+    "fr_fr": "Trente-six piles de terre : l'inventaire entier. Personne ne te demande pourquoi.",
+    "en_us": "Thirty-six stacks of dirt: the whole inventory. Nobody asks why."
+  },
+  "icon": {
+    "item": "minecraft:dirt"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:dirt",
+      "count": 2304
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "df_carriere"
+    ]
+  }
+}

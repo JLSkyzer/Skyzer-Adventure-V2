@@ -1,0 +1,46 @@
+{
+  "id": "mag_chaussures",
+  "title": {
+    "fr_fr": "Pieds légers",
+    "en_us": "Light Feet"
+  },
+  "description": {
+    "fr_fr": "Chaussures de course pour sprinter plus vite, chaussons lapin pour sauter haut sans dégâts de chute.",
+    "en_us": "Running shoes to sprint faster, bunny hoppers to jump high without fall damage."
+  },
+  "icon": {
+    "item": "artifacts:running_shoes"
+  },
+  "x": 4,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "artifacts:running_shoes",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "artifacts:bunny_hoppers",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_parapluie"
+    ]
+  }
+}

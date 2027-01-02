@@ -1,0 +1,41 @@
+{
+  "id": "vie_fau_planeur",
+  "title": {
+    "fr_fr": "Le planeur skyzéen",
+    "en_us": "Sky Glider"
+  },
+  "description": {
+    "fr_fr": "En **montagne**. Offrez des friandises jusqu'à l'apprivoiser, puis chevauchez-le pour planer. Le **harnais** le range et le transporte.",
+    "en_us": "In the **mountains**. Feed it treats until tamed, then ride it to glide. The **harness** stores and carries it."
+  },
+  "icon": {
+    "item": "skyzer_beyond:glider_harness"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "skyzer_beyond:glider_harness",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_fau_friandise"
+    ]
+  }
+}

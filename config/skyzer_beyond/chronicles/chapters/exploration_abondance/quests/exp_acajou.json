@@ -1,0 +1,45 @@
+{
+  "id": "exp_acajou",
+  "title": {
+    "fr_fr": "La forêt pluviale",
+    "en_us": "Rainforest"
+  },
+  "description": {
+    "fr_fr": "Lianes, humidité et **acajou**.",
+    "en_us": "Vines, humidity and **mahogany**."
+  },
+  "icon": {
+    "item": "biomesoplenty:mahogany_log"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:rainforest"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:mahogany_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_saules"
+    ]
+  }
+}

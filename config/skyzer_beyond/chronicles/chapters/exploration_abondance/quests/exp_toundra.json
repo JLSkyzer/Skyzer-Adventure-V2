@@ -1,0 +1,40 @@
+{
+  "id": "exp_toundra",
+  "title": {
+    "fr_fr": "La toundra",
+    "en_us": "Tundra"
+  },
+  "description": {
+    "fr_fr": "Des buissons roux sur une terre froide : campements et villages de taïga s'y montrent.",
+    "en_us": "Rusty shrubs on cold ground: camps and taiga villages show up."
+  },
+  "icon": {
+    "item": "minecraft:sweet_berries"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:tundra"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bop"
+    ]
+  }
+}

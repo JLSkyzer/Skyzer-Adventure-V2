@@ -1,0 +1,40 @@
+{
+  "id": "exp_mines",
+  "title": {
+    "fr_fr": "Le réseau minier",
+    "en_us": "Mining System"
+  },
+  "description": {
+    "fr_fr": "Des galeries sans fin, sous la surface.",
+    "en_us": "Endless galleries below ground."
+  },
+  "icon": {
+    "item": "minecraft:rail"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:mining_system"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_forts"
+    ]
+  }
+}

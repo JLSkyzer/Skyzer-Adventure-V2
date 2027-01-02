@@ -1,0 +1,41 @@
+{
+  "id": "eng_co_livre",
+  "title": {
+    "fr_fr": "Le désenchanteur",
+    "en_us": "Disenchanter"
+  },
+  "description": {
+    "fr_fr": "**Enchantment Industry** : il retire les enchantements et les change en **expérience liquide** ; debout dessus, tu y verses la tienne.",
+    "en_us": "**Enchantment Industry**: strips enchantments into **liquid experience**; stand on it to store your own XP."
+  },
+  "icon": {
+    "item": "create_enchantment_industry:disenchanter"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_enchantment_industry:disenchanter",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_co_catalyseur"
+    ]
+  }
+}

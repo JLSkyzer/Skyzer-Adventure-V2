@@ -1,0 +1,41 @@
+{
+  "id": "en_mr_sender3",
+  "title": {
+    "fr_fr": "Entre les mondes",
+    "en_us": "Sender Mk3"
+  },
+  "description": {
+    "fr_fr": "Pierre de l'End et coffre de l'Ender : vers n'importe quelle dimension.",
+    "en_us": "End stone and an ender chest: to any dimension."
+  },
+  "icon": {
+    "item": "modularrouters:sender_module_3"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "modularrouters:sender_module_3",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_mr_sender2"
+    ]
+  }
+}

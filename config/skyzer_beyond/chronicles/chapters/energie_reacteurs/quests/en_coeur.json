@@ -1,0 +1,41 @@
+{
+  "id": "en_coeur",
+  "title": {
+    "fr_fr": "Le cœur à fission",
+    "en_us": "Fission Reactor Core"
+  },
+  "description": {
+    "fr_fr": "Noie-le dans un bassin de 5x5 sur 2 de haut (7x7 conseillé), couvre l'eau de turbines : la chaleur des barreaux fait le reste.",
+    "en_us": "Sink it in a 5x5 pool two deep (7x7 advised), cover the water with turbines: the rods' heat does the rest."
+  },
+  "icon": {
+    "item": "nuclearscience:fissionreactorcore"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "nuclearscience:fissionreactorcore",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_turbine"
+    ]
+  }
+}

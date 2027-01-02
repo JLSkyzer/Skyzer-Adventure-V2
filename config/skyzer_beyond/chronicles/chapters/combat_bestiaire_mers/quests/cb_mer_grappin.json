@@ -1,0 +1,41 @@
+{
+  "id": "cb_mer_grappin",
+  "title": {
+    "fr_fr": "Grappin tentacule",
+    "en_us": "Squid Grapple"
+  },
+  "description": {
+    "fr_fr": "Trois tentacules perdus (les cachalots chassent les calmars géants), arbalète et cuivre.",
+    "en_us": "Three lost tentacles, a crossbow and copper."
+  },
+  "icon": {
+    "item": "alexsmobs:squid_grapple"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:squid_grapple",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mer_debut"
+    ]
+  }
+}

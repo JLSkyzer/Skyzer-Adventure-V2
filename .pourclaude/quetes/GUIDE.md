@@ -68,10 +68,10 @@ Hors `item`/`deliver`, `icon=` est obligatoire.
 
 | palier | pour | part visée | Éclats |
 |---|---|---|---|
-| `p` | petite étape | ~62 % | 2 |
-| `n` | étape notable | ~28 % | 5 |
-| `g` | jalon du mod | ~8 % | 20 |
-| `f` | fin d'une chaîne | ~2 % | 100 |
+| `p` | petite étape | ~62 % | 1,5 |
+| `n` | étape notable | ~28 % | 3 |
+| `g` | jalon du mod | ~8 % | 12 |
+| `f` | fin d'une chaîne | ~2 % | 60 |
 | `r` | répétable, 24 h (`deliver` seulement) | famille « vie » uniquement, 10 au plus | 5 |
 
 `gifts=(('minecraft:bread', 8),)` : rare, petit, jamais un objet qui saute une étape.

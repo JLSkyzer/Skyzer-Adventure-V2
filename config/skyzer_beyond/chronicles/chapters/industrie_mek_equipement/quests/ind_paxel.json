@@ -1,0 +1,42 @@
+{
+  "id": "ind_paxel",
+  "title": {
+    "fr_fr": "Le paxel",
+    "en_us": "Paxel"
+  },
+  "description": {
+    "fr_fr": "Pioche, hache et pelle en un seul outil. Fabrique d'abord les trois outils, puis réunis-les.",
+    "en_us": "Pickaxe, axe and shovel in one tool. Craft the three tools, then combine them."
+  },
+  "icon": {
+    "item": "mekanismtools:osmium_paxel"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanismtools:osmium_paxel",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_equipement",
+      "ind_osmium"
+    ]
+  }
+}

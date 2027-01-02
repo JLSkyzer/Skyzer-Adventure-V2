@@ -1,0 +1,41 @@
+{
+  "id": "en_cristal",
+  "title": {
+    "fr_fr": "Le cristallisoir",
+    "en_us": "Crystallizer"
+  },
+  "description": {
+    "fr_fr": "Il tire un solide d'un liquide : cristaux de métaux, fibres plastiques, obsidienne à partir de lave.",
+    "en_us": "It draws solids from liquids: metal crystals, plastic fibres, obsidian from lava."
+  },
+  "icon": {
+    "item": "electrodynamics:chemicalcrystallizer"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:chemicalcrystallizer",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_melangeur"
+    ]
+  }
+}

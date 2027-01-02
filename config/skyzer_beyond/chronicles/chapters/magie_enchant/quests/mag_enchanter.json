@@ -1,0 +1,40 @@
+{
+  "id": "mag_enchanter",
+  "title": {
+    "fr_fr": "Enchanter",
+    "en_us": "Enchant an Item"
+  },
+  "description": {
+    "fr_fr": "Dépense niveaux et lapis sur un objet. Le point d'interrogation de la table montre ce qui peut tomber.",
+    "en_us": "Spend levels and lapis on an item. The question mark in the table shows what can drop."
+  },
+  "icon": {
+    "item": "minecraft:lapis_lazuli"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "advancement",
+      "advancement": "minecraft:story/enchant_item"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_table"
+    ]
+  }
+}

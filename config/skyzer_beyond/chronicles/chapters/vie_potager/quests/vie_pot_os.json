@@ -1,0 +1,41 @@
+{
+  "id": "vie_pot_os",
+  "title": {
+    "fr_fr": "La poudre d'os",
+    "en_us": "Bone Meal"
+  },
+  "description": {
+    "fr_fr": "Du composteur ou des os de squelette. Gardez-en : elle entre plus tard dans l'arrosoir et l'engrais mystique.",
+    "en_us": "From the composter or skeleton bones. Keep some: later it goes into the watering can and mystical fertilizer."
+  },
+  "icon": {
+    "item": "minecraft:bone_meal"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:bone_meal",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pot_composteur"
+    ]
+  }
+}

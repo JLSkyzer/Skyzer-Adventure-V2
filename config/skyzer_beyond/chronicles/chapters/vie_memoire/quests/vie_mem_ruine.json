@@ -1,0 +1,41 @@
+{
+  "id": "vie_mem_ruine",
+  "title": {
+    "fr_fr": "Trouver une Ruine",
+    "en_us": "Find a Ruin"
+  },
+  "description": {
+    "fr_fr": "Trois familles : Sève, Engrenage, Étoiles. Des **Sentinelles** les gardent encore. Approchez armé.",
+    "en_us": "Three families: Sap, Gear, Stars. **Sentinels** still guard them. Come armed."
+  },
+  "icon": {
+    "item": "skyzer_beyond:skyzer_bricks"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "event",
+      "event": "ruin_found",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_mem_debut"
+    ]
+  }
+}

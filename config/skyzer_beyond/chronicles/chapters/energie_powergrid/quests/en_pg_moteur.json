@@ -1,0 +1,41 @@
+{
+  "id": "en_pg_moteur",
+  "title": {
+    "fr_fr": "Le moteur électrique",
+    "en_us": "Electric Motor"
+  },
+  "description": {
+    "fr_fr": "Au crafteur mécanique, avec deux **aimants**. Il refait de la rotation à partir du courant : la vitesse suit la tension.",
+    "en_us": "On mechanical crafters, with two **magnets**. It turns power back into rotation: speed follows voltage."
+  },
+  "icon": {
+    "item": "powergrid:electric_motor"
+  },
+  "x": 12,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:electric_motor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_generateur"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_fleur_pose",
+  "title": {
+    "fr_fr": "La rannuncarpus",
+    "en_us": "Rannuncarpus"
+  },
+  "description": {
+    "fr_fr": "Rune de terre. Elle pose les blocs qui traînent sur le sol désigné par le bloc sous sa terre : cultures et arbres replantés.",
+    "en_us": "A rune of earth. It places dropped blocks onto the ground named by the block under its soil: crops and trees replanted."
+  },
+  "icon": {
+    "item": "botania:rannuncarpus"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rannuncarpus",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_racine"
+    ]
+  }
+}

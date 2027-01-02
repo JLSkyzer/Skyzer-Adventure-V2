@@ -1,0 +1,40 @@
+{
+  "id": "exp_academie",
+  "title": {
+    "fr_fr": "L'académie",
+    "en_us": "Egyptian Academy"
+  },
+  "description": {
+    "fr_fr": "Dans les déserts : la gemme de **scarabée** s'y trouve parfois.",
+    "en_us": "In deserts: a **scarab gem** sometimes waits."
+  },
+  "icon": {
+    "item": "minecraft:chiseled_sandstone"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "fossil:egyptian_academy"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_azteque"
+    ]
+  }
+}

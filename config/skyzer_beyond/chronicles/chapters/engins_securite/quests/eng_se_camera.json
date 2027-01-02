@@ -1,0 +1,41 @@
+{
+  "id": "eng_se_camera",
+  "title": {
+    "fr_fr": "Le moniteur",
+    "en_us": "Camera Monitor"
+  },
+  "description": {
+    "fr_fr": "Lié à des caméras de surveillance (30 au plus), il montre leur vue en direct.",
+    "en_us": "Bound to security cameras (up to 30), it shows their live feeds."
+  },
+  "icon": {
+    "item": "securitycraft:camera_monitor"
+  },
+  "x": 6,
+  "y": 12.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "securitycraft:camera_monitor",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_se_renforceur"
+    ]
+  }
+}

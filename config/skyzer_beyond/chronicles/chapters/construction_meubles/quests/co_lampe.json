@@ -1,0 +1,41 @@
+{
+  "id": "co_lampe",
+  "title": {
+    "fr_fr": "Les lampes",
+    "en_us": "Lamps"
+  },
+  "description": {
+    "fr_fr": "Des lampes de chevet. Elles attendent le courant : voir « La maison branchée ».",
+    "en_us": "Bedside lamps. They wait for power: see “The Wired House”."
+  },
+  "icon": {
+    "item": "refurbished_furniture:white_lamp"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "refurbished_furniture:white_lamp",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_sofa"
+    ]
+  }
+}

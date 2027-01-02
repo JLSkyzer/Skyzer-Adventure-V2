@@ -1,0 +1,41 @@
+{
+  "id": "cb_arp_scorpion",
+  "title": {
+    "fr_fr": "Le dard",
+    "en_us": "The Stinger"
+  },
+  "description": {
+    "fr_fr": "Les scorpions frappeurs vivent dans les déserts et les badlands.",
+    "en_us": "Striker scorpions live in deserts and badlands."
+  },
+  "icon": {
+    "item": "arphex:venomous_appendage"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "arphex:venomous_appendage",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_arp_croc"
+    ]
+  }
+}

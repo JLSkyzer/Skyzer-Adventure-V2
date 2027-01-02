@@ -1,0 +1,41 @@
+{
+  "id": "mag_gaia",
+  "title": {
+    "fr_fr": "Le Gardien de Gaïa",
+    "en_us": "Gaia Guardian"
+  },
+  "description": {
+    "fr_fr": "Balise active, quatre pylônes, puis accroupi + clic sur la balise avec un lingot de terracier. Viens équipé ; l'effet de la balise sera coupé.",
+    "en_us": "Active beacon, four pylons, then sneak-click the beacon with a Terrasteel ingot. Come equipped; the beacon effect is cut off."
+  },
+  "icon": {
+    "item": "botania:gaia_head"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "gear",
+  "size": 2.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "botania:doppleganger",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 6000
+    },
+    {
+      "type": "xp",
+      "points": 300
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_pylone_gaia"
+    ]
+  }
+}

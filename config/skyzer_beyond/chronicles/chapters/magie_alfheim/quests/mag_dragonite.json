@@ -1,0 +1,41 @@
+{
+  "id": "mag_dragonite",
+  "title": {
+    "fr_fr": "La dragonite",
+    "en_us": "Dragonstone"
+  },
+  "description": {
+    "fr_fr": "Un diamant de mana dans le portail. La gemme des relais de l'Ender et des bâtons puissants.",
+    "en_us": "A mana diamond into the portal. The gem of ender devices and powerful rods."
+  },
+  "icon": {
+    "item": "botania:dragonstone"
+  },
+  "x": 10,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:dragonstone",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_portail"
+    ]
+  }
+}

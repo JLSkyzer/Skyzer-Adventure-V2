@@ -1,0 +1,41 @@
+{
+  "id": "cb_mait_hache",
+  "title": {
+    "fr_fr": "Hache du faucheur",
+    "en_us": "Reaper Axe"
+  },
+  "description": {
+    "fr_fr": "Quatre lingots, deux manches : chaque mise à mort d'affilée te met en rage, jusqu'à cinq fois.",
+    "en_us": "Four ingots, two handles: each kill in a row fuels rampage, up to five times."
+  },
+  "icon": {
+    "item": "born_in_chaos_v1:great_reaper_axe"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "born_in_chaos_v1:great_reaper_axe",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mait_epee"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "eng_ca_bronze",
+  "title": {
+    "fr_fr": "Le bronze",
+    "en_us": "Bronze"
+  },
+  "description": {
+    "fr_fr": "Cuivre et zinc avec un peu de poussière de braise, dans un bassin chauffé. Plus tenace que la fonte : il encaisse de plus grosses charges.",
+    "en_us": "Copper and zinc with some cinder flour in a heated basin. Tougher than cast iron: it takes bigger charges."
+  },
+  "icon": {
+    "item": "mekanism:ingot_bronze"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:ingot_bronze",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_creuset"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "eng_re_lampes",
+  "title": {
+    "fr_fr": "Que la lumière soit",
+    "en_us": "Lighting"
+  },
+  "description": {
+    "fr_fr": "Ampoules, lampes industrielles et interrupteurs : l'atelier ne dort plus.",
+    "en_us": "Bulbs, industrial lamps and switches: the workshop never sleeps."
+  },
+  "icon": {
+    "item": "light_bulb_addon_create_crafts_and__addions:light_bulb"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:light_bulb",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:industrial_lamp",
+      "count": 2
+    },
+    {
+      "type": "item",
+      "item": "light_bulb_addon_create_crafts_and__addions:light_switch",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_re_outils"
+    ]
+  }
+}

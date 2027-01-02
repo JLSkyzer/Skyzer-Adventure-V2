@@ -1,0 +1,41 @@
+{
+  "id": "co_torche_tiki",
+  "title": {
+    "fr_fr": "Les torches hautes",
+    "en_us": "Tiki Torches"
+  },
+  "description": {
+    "fr_fr": "Pour la plage ou le campement.",
+    "en_us": "For the beach or the camp."
+  },
+  "icon": {
+    "item": "mcwlights:oak_tiki_torch"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "place",
+      "block": "mcwlights:oak_tiki_torch",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_lampadaire"
+    ]
+  }
+}

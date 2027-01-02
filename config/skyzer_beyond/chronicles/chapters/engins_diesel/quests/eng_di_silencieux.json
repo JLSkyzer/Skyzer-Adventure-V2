@@ -1,0 +1,46 @@
+{
+  "id": "eng_di_silencieux",
+  "title": {
+    "fr_fr": "Silence et turbo",
+    "en_us": "Upgrades"
+  },
+  "description": {
+    "fr_fr": "Clic droit sur le moteur : le silencieux le fait taire, le turbocompresseur le rend plus rapide.",
+    "en_us": "Right-click the engine: the silencer quiets it, the turbocharger makes it faster."
+  },
+  "icon": {
+    "item": "createdieselgenerators:engine_silencer"
+  },
+  "x": 12,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:engine_silencer",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createdieselgenerators:engine_turbocharger",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_moteur"
+    ]
+  }
+}

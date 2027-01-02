@@ -1,0 +1,46 @@
+{
+  "id": "vie_pla_confiture",
+  "title": {
+    "fr_fr": "Confiture de pommes",
+    "en_us": "Apple Jelly"
+  },
+  "description": {
+    "fr_fr": "Deux pommes à la presse : un jus. Jus et sucre à la casserole : une confiture. Le schéma vaut pour presque tous les fruits.",
+    "en_us": "Two apples in the juicer: juice. Juice and sugar in the saucepan: jelly. The pattern works for most fruit."
+  },
+  "icon": {
+    "item": "pamhc2foodcore:applejuiceitem"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:applejuiceitem",
+      "count": 4
+    },
+    {
+      "type": "item",
+      "item": "pamhc2foodcore:applejellyitem",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_pla_oeuf"
+    ]
+  }
+}

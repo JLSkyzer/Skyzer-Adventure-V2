@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_rampant",
+  "title": {
+    "fr_fr": "Les rampants",
+    "en_us": "Crawlers"
+  },
+  "description": {
+    "fr_fr": "Petits et bas : regarde le sol.",
+    "en_us": "Small and low: watch the ground."
+  },
+  "icon": {
+    "item": "minecraft:bone_meal"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:crawler_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_debut"
+    ]
+  }
+}

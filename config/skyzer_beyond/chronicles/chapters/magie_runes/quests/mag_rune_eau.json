@@ -1,0 +1,41 @@
+{
+  "id": "mag_rune_eau",
+  "title": {
+    "fr_fr": "Rune de l'eau",
+    "en_us": "Rune of Water"
+  },
+  "description": {
+    "fr_fr": "Poudre de mana, manacier, poudre d'os, canne à sucre et canne à pêche.",
+    "en_us": "Mana powder, manasteel, bone meal, sugar cane and a fishing rod."
+  },
+  "icon": {
+    "item": "botania:rune_water"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:rune_water",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_autel"
+    ]
+  }
+}

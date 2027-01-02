@@ -1,0 +1,41 @@
+{
+  "id": "exp_fromage",
+  "title": {
+    "fr_fr": "Le fromage lunaire",
+    "en_us": "Moon Cheese"
+  },
+  "description": {
+    "fr_fr": "La Lune est faite de fromage, au moins un peu : fonds son minerai.",
+    "en_us": "The Moon is partly cheese: smelt its ore."
+  },
+  "icon": {
+    "item": "ad_astra:cheese"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "ad_astra:cheese",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_lune"
+    ]
+  }
+}

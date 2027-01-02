@@ -1,0 +1,45 @@
+{
+  "id": "exp_palmiers",
+  "title": {
+    "fr_fr": "Les tropiques",
+    "en_us": "Tropics"
+  },
+  "description": {
+    "fr_fr": "Plages, **palmiers** et eau claire.",
+    "en_us": "Beaches, **palms** and clear water."
+  },
+  "icon": {
+    "item": "biomesoplenty:palm_log"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomesoplenty:tropics"
+    },
+    {
+      "type": "item",
+      "item": "biomesoplenty:palm_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_bop"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_emeutier",
+  "title": {
+    "fr_fr": "Les émeutiers",
+    "en_us": "Riot Zombies"
+  },
+  "description": {
+    "fr_fr": "En tenue anti-émeute, plus résistants.",
+    "en_us": "In riot gear, tougher."
+  },
+  "icon": {
+    "item": "minecraft:iron_nugget"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:riot_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_hazmat"
+    ]
+  }
+}

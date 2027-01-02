@@ -1,0 +1,41 @@
+{
+  "id": "cb_boss_ghast",
+  "title": {
+    "fr_fr": "Les ghasts",
+    "en_us": "Ghasts"
+  },
+  "description": {
+    "fr_fr": "Renvoie leur boule de feu d'un coup, ou tire à l'arc. La larme sert à la régénération.",
+    "en_us": "Punch their fireball back, or use a bow. Tears brew regeneration."
+  },
+  "icon": {
+    "item": "minecraft:ghast_tear"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:ghast",
+      "count": 3
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_boss_nether"
+    ]
+  }
+}

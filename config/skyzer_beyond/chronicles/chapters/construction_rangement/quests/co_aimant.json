@@ -1,0 +1,41 @@
+{
+  "id": "co_aimant",
+  "title": {
+    "fr_fr": "L'aimant",
+    "en_us": "Magnet"
+  },
+  "description": {
+    "fr_fr": "Le coffre attire les objets tombés à portée : idéal au pied d'une ferme.",
+    "en_us": "The chest pulls in dropped items: ideal beside a farm."
+  },
+  "icon": {
+    "item": "sophisticatedstorage:magnet_upgrade"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "sophisticatedstorage:magnet_upgrade",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "co_compacteur"
+    ]
+  }
+}

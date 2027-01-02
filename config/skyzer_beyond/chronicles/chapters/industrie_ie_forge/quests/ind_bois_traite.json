@@ -1,0 +1,41 @@
+{
+  "id": "ind_bois_traite",
+  "title": {
+    "fr_fr": "Le bois traité",
+    "en_us": "Treated Wood"
+  },
+  "description": {
+    "fr_fr": "Huit planches autour d'un seau de créosote. La charpente de la moitié du mod.",
+    "en_us": "Eight planks around a bucket of creosote. The frame of half the mod."
+  },
+  "icon": {
+    "item": "immersiveengineering:treated_wood_horizontal"
+  },
+  "x": 6,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:treated_wood_horizontal",
+      "count": 32
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_four_coke"
+    ]
+  }
+}

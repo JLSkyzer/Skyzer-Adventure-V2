@@ -1,0 +1,41 @@
+{
+  "id": "cb_mut_enderman",
+  "title": {
+    "fr_fr": "La main d'âme",
+    "en_us": "Endersoul Hand"
+  },
+  "description": {
+    "fr_fr": "De l'enderman mutant : elle te téléporte jusqu'à 128 blocs.",
+    "en_us": "From the mutant enderman: teleports you up to 128 blocks."
+  },
+  "icon": {
+    "item": "mutantmonsters:endersoul_hand"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mutantmonsters:endersoul_hand",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mut_debut"
+    ]
+  }
+}

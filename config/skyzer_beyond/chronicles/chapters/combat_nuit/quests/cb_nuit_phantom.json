@@ -1,0 +1,41 @@
+{
+  "id": "cb_nuit_phantom",
+  "title": {
+    "fr_fr": "Les phantoms",
+    "en_us": "Phantoms"
+  },
+  "description": {
+    "fr_fr": "Ils viennent quand tu refuses de dormir plusieurs nuits. Leur membrane répare les élytres.",
+    "en_us": "They come when you skip sleep for several nights. Their membrane repairs elytra."
+  },
+  "icon": {
+    "item": "minecraft:phantom_membrane"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:phantom",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_nuit_sorciere"
+    ]
+  }
+}

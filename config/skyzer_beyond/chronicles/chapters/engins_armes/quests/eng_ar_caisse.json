@@ -1,0 +1,41 @@
+{
+  "id": "eng_ar_caisse",
+  "title": {
+    "fr_fr": "La boîte à munitions",
+    "en_us": "Ammo Box"
+  },
+  "description": {
+    "fr_fr": "Elle nourrit l'arme au rechargement ; il en existe en fer, en or et en diamant.",
+    "en_us": "It feeds reloads; iron, gold and diamond tiers exist."
+  },
+  "icon": {
+    "item": "tacz:ammo_box"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz:ammo_box",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_table"
+    ]
+  }
+}

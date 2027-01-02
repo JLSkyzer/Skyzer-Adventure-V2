@@ -1,0 +1,52 @@
+{
+  "id": "ind_moules",
+  "title": {
+    "fr_fr": "Les moules",
+    "en_us": "Press Moulds"
+  },
+  "description": {
+    "fr_fr": "Faits à l'établi avec un plan, des tôles d'acier et la pince.",
+    "en_us": "Made at the workbench with a blueprint, steel plates and the cutters."
+  },
+  "icon": {
+    "item": "immersiveengineering:mold_plate"
+  },
+  "x": 8,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:mold_plate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:mold_rod",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "immersiveengineering:mold_wire",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_presse",
+      "ind_plan"
+    ]
+  }
+}

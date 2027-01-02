@@ -1,0 +1,41 @@
+{
+  "id": "mag_diamant",
+  "title": {
+    "fr_fr": "Diamants de mana",
+    "en_us": "Mana Diamonds"
+  },
+  "description": {
+    "fr_fr": "Un **diamant** dans le bassin. Il coûte bien plus de mana que le fer : garde tes fleurs nourries.",
+    "en_us": "A **diamond** in the pool. It costs far more mana than iron: keep your flowers fed."
+  },
+  "icon": {
+    "item": "botania:mana_diamond"
+  },
+  "x": 4,
+  "y": 17.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:mana_diamond",
+      "count": 4
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bassin"
+    ]
+  }
+}

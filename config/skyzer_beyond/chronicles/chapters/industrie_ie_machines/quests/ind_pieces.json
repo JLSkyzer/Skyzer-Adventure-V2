@@ -1,0 +1,40 @@
+{
+  "id": "ind_pieces",
+  "title": {
+    "fr_fr": "Les grandes machines",
+    "en_us": "Big Machines"
+  },
+  "description": {
+    "fr_fr": "Chaque multibloc s'assemble à partir de tôles, d'échafaudages et de blocs d'ingénierie, puis d'un coup de marteau.",
+    "en_us": "Each multiblock is built from sheetmetal, scaffolding and engineering blocks, then a hammer blow."
+  },
+  "icon": {
+    "item": "immersiveengineering:light_engineering"
+  },
+  "x": 0,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_composant_acier",
+      "ind_composant_fer"
+    ]
+  }
+}

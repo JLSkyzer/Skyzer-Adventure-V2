@@ -1,0 +1,42 @@
+{
+  "id": "ind_foreuse",
+  "title": {
+    "fr_fr": "La foreuse d'ingénieur",
+    "en_us": "Mining Drill"
+  },
+  "description": {
+    "fr_fr": "Une foreuse à **diesel** qui creuse une zone entière. Accroupi, un seul bloc.",
+    "en_us": "A **diesel** drill that clears an area. Sneak for a single block."
+  },
+  "icon": {
+    "item": "immersiveengineering:drill"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "immersiveengineering:drill",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_foreuse_tete",
+      "ind_composant_acier"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "en_pg_bobine",
+  "title": {
+    "fr_fr": "Les bobines",
+    "en_us": "Copper Coils"
+  },
+  "description": {
+    "fr_fr": "Carton, bâton et quatre fils. Elles forment les enroulements des générateurs et des relais.",
+    "en_us": "Cardboard, a stick and four wires. They wind generators and relays."
+  },
+  "icon": {
+    "item": "powergrid:copper_coil"
+  },
+  "x": 6,
+  "y": 2.5,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "powergrid:copper_coil",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_fil"
+    ]
+  }
+}

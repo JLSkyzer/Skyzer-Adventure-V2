@@ -1,0 +1,41 @@
+{
+  "id": "vie_abe_rayon",
+  "title": {
+    "fr_fr": "Les rayons de miel",
+    "en_us": "Honeycomb"
+  },
+  "description": {
+    "fr_fr": "Quand le nid **dégouline**, des cisailles en tirent trois rayons.",
+    "en_us": "When a nest **drips**, shears take three combs from it."
+  },
+  "icon": {
+    "item": "minecraft:honeycomb"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "minecraft:honeycomb",
+      "count": 9
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_abe_fumee"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "exp_enchante",
+  "title": {
+    "fr_fr": "Fourré enchanté",
+    "en_us": "Enchanted Tangle"
+  },
+  "description": {
+    "fr_fr": "Bois **enchanté** bleu et vert. Le trophée du botaniste voyageur.",
+    "en_us": "Blue and green **enchanted wood**. The travelling botanist's prize."
+  },
+  "icon": {
+    "item": "biomeswevegone:blue_enchanted_log"
+  },
+  "x": 6,
+  "y": 7.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_biome",
+      "biome": "biomeswevegone:enchanted_tangle"
+    },
+    {
+      "type": "item",
+      "item": "biomeswevegone:blue_enchanted_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_ebene"
+    ]
+  }
+}

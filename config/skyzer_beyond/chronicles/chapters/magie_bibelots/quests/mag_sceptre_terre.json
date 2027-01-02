@@ -1,0 +1,41 @@
+{
+  "id": "mag_sceptre_terre",
+  "title": {
+    "fr_fr": "Le bâton des terres",
+    "en_us": "Rod of the Lands"
+  },
+  "description": {
+    "fr_fr": "Terre, rune de terre et brindille : il crée des blocs de terre à partir de mana. Fini les poches pleines de remblai.",
+    "en_us": "Dirt, a rune of earth and a twig: it conjures dirt from mana. No more pockets full of fill."
+  },
+  "icon": {
+    "item": "botania:dirt_rod"
+  },
+  "x": 2,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:dirt_rod",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_bibelots"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mag_boisvivant",
+  "title": {
+    "fr_fr": "Le vifbois",
+    "en_us": "Livingwood"
+  },
+  "description": {
+    "fr_fr": "Entoure la pâquerette de huit bûches et attends. Le **vifbois** sert aux brindilles, aux diffuseurs de mana et à la plupart des outils.",
+    "en_us": "Surround the daisy with eight logs and wait. **Livingwood** makes twigs, mana spreaders and most tools."
+  },
+  "icon": {
+    "item": "botania:livingwood_log"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "botania:livingwood_log",
+      "count": 16
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "mag_paquerette"
+    ]
+  }
+}

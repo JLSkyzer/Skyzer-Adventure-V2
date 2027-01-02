@@ -1,0 +1,40 @@
+{
+  "id": "cb_ill_manoir",
+  "title": {
+    "fr_fr": "Le manoir",
+    "en_us": "Woodland Mansion"
+  },
+  "description": {
+    "fr_fr": "Dans les forêts sombres, loin du point de départ. C'est là que se cache l'invocateur.",
+    "en_us": "In dark forests far from spawn. The invoker hides there."
+  },
+  "icon": {
+    "item": "minecraft:dark_oak_planks"
+  },
+  "x": 10,
+  "y": 0.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "minecraft:mansion"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_raid"
+    ]
+  }
+}

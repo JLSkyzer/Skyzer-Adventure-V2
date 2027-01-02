@@ -1,0 +1,41 @@
+{
+  "id": "eng_ar_arme",
+  "title": {
+    "fr_fr": "La première arme",
+    "en_us": "First Gun"
+  },
+  "description": {
+    "fr_fr": "Choisis un modèle à l'établi. Fer et cuivre pour les pistolets, bien plus pour les fusils d'assaut.",
+    "en_us": "Pick a model at the table. Iron and copper for pistols, far more for rifles."
+  },
+  "icon": {
+    "item": "tacz:modern_kinetic_gun"
+  },
+  "x": 2,
+  "y": 5.0,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ar_table"
+    ]
+  }
+}

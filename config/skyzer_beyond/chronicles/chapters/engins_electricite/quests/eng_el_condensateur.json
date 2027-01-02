@@ -1,0 +1,41 @@
+{
+  "id": "eng_el_condensateur",
+  "title": {
+    "fr_fr": "Le condensateur",
+    "en_us": "Capacitor"
+  },
+  "description": {
+    "fr_fr": "Une tôle de zinc, une tôle de cuivre et une torche de redstone. Presque toutes les machines électriques en demandent.",
+    "en_us": "A zinc sheet, a copper sheet and a redstone torch. Nearly every electric machine needs one."
+  },
+  "icon": {
+    "item": "createaddition:capacitor"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createaddition:capacitor",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_el_base"
+    ]
+  }
+}

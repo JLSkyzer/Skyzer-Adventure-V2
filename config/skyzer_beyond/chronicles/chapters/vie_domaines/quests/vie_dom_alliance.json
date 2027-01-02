@@ -1,0 +1,39 @@
+{
+  "id": "vie_dom_alliance",
+  "title": {
+    "fr_fr": "Les alliances",
+    "en_us": "Alliances"
+  },
+  "description": {
+    "fr_fr": "Les Équipages peuvent s'allier, et un Équipage peut tenir ses propres Domaines. Seul on va vite, ensemble on bâtit des cités.",
+    "en_us": "Crews can ally, and a crew can hold its own domains. Alone you go fast; together you build cities."
+  },
+  "icon": {
+    "item": "minecraft:blue_banner"
+  },
+  "x": 8,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "vie_dom_contrat"
+    ]
+  }
+}

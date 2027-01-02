@@ -1,0 +1,42 @@
+{
+  "id": "ind_combineur",
+  "title": {
+    "fr_fr": "Le combineur",
+    "en_us": "Combiner"
+  },
+  "description": {
+    "fr_fr": "Il rend un bloc de minerai à partir de minerai brut et de pierre. Il faut des alliages renforcés et des circuits d'élite.",
+    "en_us": "It rebuilds an ore block from raw ore and stone. Needs reinforced alloy and elite circuits."
+  },
+  "icon": {
+    "item": "mekanism:combiner"
+  },
+  "x": 12,
+  "y": 10.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:combiner",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_circuit_elite",
+      "ind_alliage_renforce"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "en_pg_toles",
+  "title": {
+    "fr_fr": "Les tôles du réseau",
+    "en_us": "Grid Sheets"
+  },
+  "description": {
+    "fr_fr": "Sous la presse : fer, cuivre et zinc en tôles. Toute l'installation en sort.",
+    "en_us": "Under the press: iron, copper and zinc into sheets. The whole installation comes from them."
+  },
+  "icon": {
+    "item": "create:iron_sheet"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create:iron_sheet",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "create:copper_sheet",
+      "count": 8
+    },
+    {
+      "type": "item",
+      "item": "powergrid:zinc_sheet",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_pg_atelier"
+    ]
+  }
+}

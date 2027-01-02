@@ -1,0 +1,41 @@
+{
+  "id": "cb_zomb_pompier",
+  "title": {
+    "fr_fr": "Les pompiers",
+    "en_us": "Firefighters"
+  },
+  "description": {
+    "fr_fr": "Anciens secours devenus dangers.",
+    "en_us": "Former rescuers, now threats."
+  },
+  "icon": {
+    "item": "minecraft:water_bucket"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "eggszombies:firefighter_zombie",
+      "count": 5
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_zomb_debut"
+    ]
+  }
+}

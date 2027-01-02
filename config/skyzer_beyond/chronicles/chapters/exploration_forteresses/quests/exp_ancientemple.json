@@ -1,0 +1,40 @@
+{
+  "id": "exp_ancientemple",
+  "title": {
+    "fr_fr": "Temple abandonné",
+    "en_us": "Abandoned Temple"
+  },
+  "description": {
+    "fr_fr": "La nature a repris ses droits.",
+    "en_us": "Nature has taken it back."
+  },
+  "icon": {
+    "item": "minecraft:vine"
+  },
+  "x": 4,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:abandoned_temple"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_taverneg"
+    ]
+  }
+}

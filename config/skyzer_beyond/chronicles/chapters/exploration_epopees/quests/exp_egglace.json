@@ -1,0 +1,40 @@
+{
+  "id": "exp_egglace",
+  "title": {
+    "fr_fr": "Géant de glace",
+    "en_us": "Ice Giant"
+  },
+  "description": {
+    "fr_fr": "Le grand donjon gelé.",
+    "en_us": "The great frozen dungeon."
+  },
+  "icon": {
+    "item": "minecraft:blue_ice"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "epic:large_ice_dungeon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_eglace"
+    ]
+  }
+}

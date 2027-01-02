@@ -1,0 +1,41 @@
+{
+  "id": "ind_cube",
+  "title": {
+    "fr_fr": "Le cube d'énergie",
+    "en_us": "Energy Cube"
+  },
+  "description": {
+    "fr_fr": "La réserve de ton usine. Il se charge d'un côté et débite de l'autre (configure-le au **configurateur**).",
+    "en_us": "Your factory's buffer. It charges on one side and feeds from another (set it with the **configurator**)."
+  },
+  "icon": {
+    "item": "mekanism:basic_energy_cube"
+  },
+  "x": 4,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mekanism:basic_energy_cube",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "ind_cables"
+    ]
+  }
+}

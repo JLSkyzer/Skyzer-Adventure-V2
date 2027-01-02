@@ -1,0 +1,41 @@
+{
+  "id": "en_eolienne",
+  "title": {
+    "fr_fr": "L'éolienne",
+    "en_us": "Windmill"
+  },
+  "description": {
+    "fr_fr": "Engrenage de fer, moteur et plaques. Plus tu la poses haut, plus elle rend : le manuel donne son record tout en haut du monde.",
+    "en_us": "An iron gear, a motor and plates. The higher you place it, the better: the guidebook quotes its best at the top of the world."
+  },
+  "icon": {
+    "item": "electrodynamics:windmill"
+  },
+  "x": 2,
+  "y": 10.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "electrodynamics:windmill",
+      "count": 2
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_reseau"
+    ]
+  }
+}

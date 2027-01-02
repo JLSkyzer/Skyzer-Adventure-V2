@@ -1,0 +1,41 @@
+{
+  "id": "eng_ra_jumelles",
+  "title": {
+    "fr_fr": "Les jumelles",
+    "en_us": "Binoculars"
+  },
+  "description": {
+    "fr_fr": "Appaire-les au contrôleur (accroupi + clic), zoome et maintiens le clic gauche : les canons suivent ton regard.",
+    "en_us": "Pair them with the controller (sneak-click), zoom and hold left click: the guns follow your aim."
+  },
+  "icon": {
+    "item": "create_radar:binoculars"
+  },
+  "x": 12,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "create_radar:binoculars",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ra_reseau"
+    ]
+  }
+}

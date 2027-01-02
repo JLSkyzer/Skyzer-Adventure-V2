@@ -1,0 +1,41 @@
+{
+  "id": "eng_di_moteur",
+  "title": {
+    "fr_fr": "Le moteur diesel",
+    "en_us": "Diesel Engine"
+  },
+  "description": {
+    "fr_fr": "Compact et puissant : 96 tr/min et 6144 su au diesel. Il remplace des rangées entières de roues à eau.",
+    "en_us": "Compact and strong: 96 RPM and 6144 su on diesel. It replaces whole rows of water wheels."
+  },
+  "icon": {
+    "item": "createdieselgenerators:diesel_engine"
+  },
+  "x": 10,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createdieselgenerators:diesel_engine",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_di_distillation"
+    ]
+  }
+}

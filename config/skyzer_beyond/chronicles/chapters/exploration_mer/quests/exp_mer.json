@@ -1,0 +1,33 @@
+{
+  "id": "exp_mer",
+  "title": {
+    "fr_fr": "Le grand large",
+    "en_us": "The Open Sea"
+  },
+  "description": {
+    "fr_fr": "Épaves, pirates et temples engloutis. Prends une barque, de l'air et de quoi respirer sous l'eau.",
+    "en_us": "Wrecks, pirates and drowned temples. Take a boat, air and something to breathe with."
+  },
+  "icon": {
+    "item": "minecraft:spruce_boat"
+  },
+  "x": 0,
+  "y": 5.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "checkbox"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ]
+}

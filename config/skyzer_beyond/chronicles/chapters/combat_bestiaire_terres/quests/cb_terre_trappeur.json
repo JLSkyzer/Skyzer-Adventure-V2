@@ -1,0 +1,41 @@
+{
+  "id": "cb_terre_trappeur",
+  "title": {
+    "fr_fr": "La toque du trappeur",
+    "en_us": "Frontier Cap"
+  },
+  "description": {
+    "fr_fr": "Fourrure d'ours, queue de raton et casque de cuir : plus rapide accroupi.",
+    "en_us": "Bear fur, raccoon tail and leather cap: faster while sneaking."
+  },
+  "icon": {
+    "item": "alexsmobs:frontier_cap"
+  },
+  "x": 6,
+  "y": 0.0,
+  "shape": "circle",
+  "size": 1.2,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "alexsmobs:frontier_cap",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 300
+    },
+    {
+      "type": "xp",
+      "points": 25
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_terre_raton"
+    ]
+  }
+}

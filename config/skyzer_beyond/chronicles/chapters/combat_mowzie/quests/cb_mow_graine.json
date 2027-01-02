@@ -1,0 +1,41 @@
+{
+  "id": "cb_mow_graine",
+  "title": {
+    "fr_fr": "La graine gardienne",
+    "en_us": "Guard Seed"
+  },
+  "description": {
+    "fr_fr": "Plante-la dans l'herbe et jette-lui de la viande : en deux jours, un garde végétal.",
+    "en_us": "Plant it in grass and toss it meat: in two days, a plant guard."
+  },
+  "icon": {
+    "item": "mowziesmobs:foliaath_seed"
+  },
+  "x": 4,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "mowziesmobs:foliaath_seed",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_mow_foliaath"
+    ]
+  }
+}

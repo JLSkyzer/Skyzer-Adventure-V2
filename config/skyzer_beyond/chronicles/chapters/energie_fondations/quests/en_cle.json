@@ -1,0 +1,41 @@
+{
+  "id": "en_cle",
+  "title": {
+    "fr_fr": "La clé Voltaic",
+    "en_us": "Voltaic Wrench"
+  },
+  "description": {
+    "fr_fr": "Quatre lingots d'acier. Elle oriente les machines et les démonte proprement.",
+    "en_us": "Four steel ingots. It rotates machines and takes them down cleanly."
+  },
+  "icon": {
+    "item": "voltaic:wrench"
+  },
+  "x": 2,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "voltaic:wrench",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_acier"
+    ]
+  }
+}

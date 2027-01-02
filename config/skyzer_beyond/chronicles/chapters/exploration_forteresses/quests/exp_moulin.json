@@ -1,0 +1,40 @@
+{
+  "id": "exp_moulin",
+  "title": {
+    "fr_fr": "Le moulin noir",
+    "en_us": "Illager Windmill"
+  },
+  "description": {
+    "fr_fr": "Un moulin tenu par des pillards.",
+    "en_us": "A windmill held by raiders."
+  },
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "x": 4,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "visit_structure",
+      "structure": "dungeons_arise:illager_windmill"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "exp_campillager"
+    ]
+  }
+}

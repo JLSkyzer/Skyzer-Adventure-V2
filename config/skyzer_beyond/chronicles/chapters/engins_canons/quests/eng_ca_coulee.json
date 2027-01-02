@@ -1,0 +1,42 @@
+{
+  "id": "eng_ca_coulee",
+  "title": {
+    "fr_fr": "La première coulée",
+    "en_us": "First Casting"
+  },
+  "description": {
+    "fr_fr": "Monte le moule couche par couche, verse la fonte liquide et attends que ça prenne : un comparateur indique le remplissage. Le **fond de canon** sort prêt à l'emploi.",
+    "en_us": "Build the cast layer by layer, pour molten iron and wait: a comparator shows fill level. The **cannon end** comes out ready."
+  },
+  "icon": {
+    "item": "createbigcannons:cast_iron_cannon_end"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "hexagon",
+  "size": 1.5,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:cast_iron_cannon_end",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 1200
+    },
+    {
+      "type": "xp",
+      "points": 80
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_sable",
+      "eng_ca_creuset"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cb_ill_pillard",
+  "title": {
+    "fr_fr": "Les pillards",
+    "en_us": "Pillagers"
+  },
+  "description": {
+    "fr_fr": "Patrouilles et avant-postes. Tuer un capitaine te donne le Mauvais Présage : gare au prochain village.",
+    "en_us": "Patrols and outposts. Killing a captain gives Bad Omen: beware of the next village."
+  },
+  "icon": {
+    "item": "minecraft:crossbow"
+  },
+  "x": 2,
+  "y": 0.0,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "kill",
+      "entity": "minecraft:pillager",
+      "count": 8
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "cb_ill_debut"
+    ]
+  }
+}

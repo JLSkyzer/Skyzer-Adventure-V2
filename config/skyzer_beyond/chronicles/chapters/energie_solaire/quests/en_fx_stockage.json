@@ -1,0 +1,41 @@
+{
+  "id": "en_fx_stockage",
+  "title": {
+    "fr_fr": "Le stock de flux",
+    "en_us": "Flux Storage"
+  },
+  "description": {
+    "fr_fr": "Blocs de flux et vitres : une réserve pour tout le réseau, améliorable deux fois.",
+    "en_us": "Flux blocks and panes: a reserve for the whole network, upgradable twice."
+  },
+  "icon": {
+    "item": "fluxnetworks:basic_flux_storage"
+  },
+  "x": 8,
+  "y": 2.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "fluxnetworks:basic_flux_storage",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "en_fx_coeur"
+    ]
+  }
+}

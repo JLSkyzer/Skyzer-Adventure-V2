@@ -1,0 +1,47 @@
+{
+  "id": "eng_ca_charger",
+  "title": {
+    "fr_fr": "Charger le canon",
+    "en_us": "Loading"
+  },
+  "description": {
+    "fr_fr": "La charge d'abord, le projectile ensuite : le refouloir les pousse, le tire-bourre les retire.",
+    "en_us": "Charge first, shell second: the ram rod pushes them in, the worm pulls them out."
+  },
+  "icon": {
+    "item": "createbigcannons:ram_rod"
+  },
+  "x": 8,
+  "y": 7.5,
+  "shape": "square",
+  "size": 1.0,
+  "objectives": [
+    {
+      "type": "item",
+      "item": "createbigcannons:ram_rod",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "createbigcannons:worm",
+      "count": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "eclats",
+      "cents": 150
+    },
+    {
+      "type": "xp",
+      "points": 10
+    }
+  ],
+  "dependencies": {
+    "mode": "all",
+    "quests": [
+      "eng_ca_affut",
+      "eng_ca_boulet"
+    ]
+  }
+}
