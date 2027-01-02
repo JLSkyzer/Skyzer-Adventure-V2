@@ -9,6 +9,8 @@
 	bells = true
 	#Optimize all shulker box variants (17 colors)
 	shulker_boxes = true
+	#Optimize standing and wall signs (all 11 vanilla wood types). Hanging signs are not affected
+	signs = true
 	#Optimize Quark variant chests (requires Quark to be installed)
 	quark_chests = true
 	#Optimize BetterEnd chests (requires BetterEnd + BCLib)
@@ -17,8 +19,6 @@
 	better_nether_chests = true
 	#Optimize Iron Chests (requires Iron Chests). Crystal chests are excluded
 	iron_chests = true
-	#Optimize standing and wall signs (all 11 vanilla wood types). Hanging signs are not affected
-	signs = true
 	#Optimize chests from Blueprint-based mods (Woodworks, Atmospheric, Environmental, Autumnity, Upgrade Aquatic, Endergetic, etc). Requires Blueprint
 	blueprint_chests = true
 

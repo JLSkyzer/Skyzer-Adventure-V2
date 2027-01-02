@@ -38,7 +38,7 @@
 	#Range: 1 ~ 1000000
 	maxSubseaCableLength = 16384
 	#Ob Sicherungen bei Überlast durchbrennen können
-	fusesCanBlow = true
+	fusesCanBlow = false
 	#Wie viele Ticks eine Überlast andauern muss, bis eine Sicherung durchbrennt (20 Ticks = 1 Sekunde)
 	#Range: 1 ~ 72000
 	overloadTicks = 160
@@ -75,6 +75,10 @@
 	#an Stromquellen Pull, an Verbrauchern Push, an Akkumulatoren je nach Seite.
 	#Mit dem Schraubenschlüssel umgestellte Connectoren werden nicht mehr verändert.
 	autoConnectorMode = true
+	#Geräte (Computer, Server, Funkgeräte, Fernseher ...) holen sich Strom auch selbst aus Stromquellen direkt
+	#daneben (z.B. Creative Energy von Crafts & Additions, Converter von Create Electro Energetics,
+	#Akkumulatoren, Batterien), statt nur zu nehmen, was hineingeschoben wird.
+	devicesDrawFromNeighbours = true
 	#Längste Spannweite zwischen zwei Hochspannungsmasten in Blöcken
 	#(zu einem Connector von Crafts & Additions gilt dessen kürzere Länge)
 	#Range: 4 ~ 256
@@ -87,7 +91,7 @@
 	poleWireLength = 32
 	#Gewitter: Blitze schlagen bevorzugt in Strommasten (Hochspannungsmast, Holzmast) ein und beschädigen sie.
 	#Ein Blitzableiter oben auf dem Mast schützt ihn.
-	mastLightning = true
+	mastLightning = false
 	#Aus wie vielen Blöcken Entfernung ein Mast einen Blitz anzieht
 	#Range: 0 ~ 64
 	mastLightningRadius = 16
@@ -103,7 +107,7 @@
 	#Überlastete Kabel von Crafts & Additions (mehr Strom als das Kabel trägt: Kupfer 256, Gold 1024,
 	#Elektrum 8196 FE/t) werden heiß: sie glühen, sprühen Funken und brennen am Ende durch.
 	#Eine passende Sicherung im Sicherungskasten begrenzt den Strom und verhindert das.
-	wireOverload = true
+	wireOverload = false
 	#So viel Prozent über der Kabelgrenze hält ein Kabel dauerhaft aus
 	#Range: 0 ~ 1000
 	wireOverloadTolerance = 25
@@ -111,7 +115,7 @@
 	#Range: 5 ~ 3600
 	wireBurnSeconds = 60
 	#Ein durchgebranntes Kabel kann darunter ein Feuer entzünden (Kabelbrand)
-	wireFire = true
+	wireFire = false
 	#Verbrauch eines Weidezaungeräts in FE/t
 	#Range: 0 ~ 1000000
 	fenceConsumption = 16
@@ -130,10 +134,10 @@
 	#Spannungsebenen: Hochvolt-Batterie und Transformator-Oberspannung machen ihr Netz zum Hochspannungsnetz.
 	#Niederspannungsgeräte (Lampen, Computer, Sicherungskasten, Niedervolt-Batterie ...) daran bekommen
 	#Überspannung - dazwischen gehört ein Transformator. Aus = alles passt zusammen.
-	voltageLevels = true
+	voltageLevels = false
 	#Bei Überspannung brennt ein Niederspannungsgerät durch (wird abgebaut, das Item fällt heraus).
 	#Aus = es sprüht nur Funken und arbeitet nicht.
-	overvoltageDestroys = true
+	overvoltageDestroys = false
 	#Nach so vielen Sekunden Überspannung brennt ein Gerät durch
 	#Range: 1 ~ 600
 	overvoltageSeconds = 3
@@ -186,7 +190,7 @@
 	#Das Bild wird groesser gerechnet als angezeigt und dann geglaettet (Kantenglaettung).
 	#Hoehere Stufen kosten mehr Rechenzeit auf dem Server (eigene Threads, nicht im Server-Tick)
 	#Range: 0 ~ 3
-	cameraQuality = 3
+	cameraQuality = 1
 	#Grundverbrauch eines Server-Racks in FE/t
 	#Range: 0 ~ 100000
 	rackConsumption = 30
@@ -312,8 +316,8 @@
 	#gasoline, kerosene, naphtha, lpg, ethanol, fuel, crude_oil, heavy_oil, plantoil, creosote)
 	flareStackFuels = ["diesel", "gasoline", "petrol", "kerosene", "naphtha", "lpg", "ethanol", "fuel", "crude_oil", "heavy_oil", "plant_oil", "plantoil", "seed_oil", "creosote", "napalm", "methane", "propane", "butane", "hydrogen", "natural_gas"]
 
-#Wetter "Sturm" (englisch: stormy): selten, Windräder laufen mit 100 % Wind, Spieler werden leicht
-#vom Wind verschoben. Von Hand: /weather stormy [Dauer], /weather clear beendet ihn, /stormy zeigt den Zustand.
+#Wetter "Sturm" (englisch: stormy): selten, Windräder laufen mit 100 % Wind (Spieler werden nicht
+#verschoben). Von Hand: /weather stormy [Dauer], /weather clear beendet ihn, /stormy zeigt den Zustand.
 #Mit der Spielregel doWeatherCycle = false bleibt das Wetter wie es ist (wie Vanilla).
 [storm]
 	#Stürme kommen von selbst
@@ -327,7 +331,4 @@
 	#Längste Dauer eines Sturms in Sekunden
 	#Range: 10 ~ 36000
 	stormMaxSeconds = 360
-	#Wie stark der Sturm Spieler im Freien schiebt (Blöcke/Tick², 0 = gar nicht)
-	#Range: 0.0 ~ 0.2
-	stormPush = 0.015
 

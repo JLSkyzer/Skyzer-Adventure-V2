@@ -6,10 +6,10 @@ log_timing = true
 
 [filter]
 	#Strategy for accelerating JEI ingredient filter build.
-	#  OFF              вЂ” vanilla JEI
-	#  BATCH            вЂ” pack per-item calls into one addAll (~10-15% faster, safe)
-	#  PARALLEL_PREFIX  вЂ” build each search prefix on its own thread (safe)
-	#  PARALLEL_FULL    вЂ” also parallelize tokenization inside each prefix (best)
+	#  OFF              — vanilla JEI
+	#  BATCH            — pack per-item calls into one addAll (~10-15% faster, safe)
+	#  PARALLEL_PREFIX  — build each search prefix on its own thread (safe)
+	#  PARALLEL_FULL    — also parallelize tokenization inside each prefix (best)
 	#Default: PARALLEL_FULL
 	#Allowed Values: OFF, BATCH, PARALLEL_PREFIX, PARALLEL_FULL
 	mode = "PARALLEL_FULL"
@@ -21,7 +21,7 @@ log_timing = true
 	#Empty list = disabled (DEFAULT, recommended).
 	#Try: ["Registering recipes"] only if you've verified your mod set is safe.
 	parallel_phases = []
-	#NOT SUPPORTED on this JEI version вЂ” has no effect.
+	#NOT SUPPORTED on this JEI version — has no effect.
 	#JEI also adds items that no creative tab lists, straight from the registries,
 	#so a parallel walk over the tabs would drop them. Kept so existing configs load.
 	parallel_creative_tabs = false
