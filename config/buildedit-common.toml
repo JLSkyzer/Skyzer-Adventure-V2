@@ -1,0 +1,190 @@
+
+[build]
+	#Default number of schematic blocks placed per server tick.
+	#Range: 1 ~ 100000
+	blocksPerTick = 64
+	#Maximum number of active build jobs allowed at once.
+	#Range: 1 ~ 128
+	maxActiveBuilds = 4
+	#Maximum schematic volume accepted by BuildEdit.
+	#Range: 1 ~ 2000000000
+	maxSchematicSize = 950000000
+	#Use lazy transformed block views and bounded placement batches for large builds.
+	largeBuildStreamingEnabled = true
+	#Heap budget used to decide when BuildEdit must use streaming and disk-backed paths.
+	#Range: 64 ~ 32768
+	largeBuildMemoryBudgetMiB = 512
+	#Hard per-job placement ceiling for very large builds.
+	#Range: 1 ~ 100000
+	largeBuildBlocksPerTick = 4096
+	#Skip air blocks when previewing and placing schematics.
+	ignoreAir = true
+
+[uploads]
+	#Allow players to upload supported BuildEdit files into their own private library.
+	allowClientSchematicUploads = true
+	#Maximum accepted client schematic upload size in MiB.
+	#Range: 1 ~ 512
+	schematicUploadMaxMiB = 64
+
+[placement]
+	#Default BuildEdit execution mode for players without a saved preference. Performance is the safe default; Instant must be selected explicitly.
+	defaultMode = "performance"
+	#Minimum total global block budget while adaptive PERFORMANCE placement is throttled.
+	#Range: 1 ~ 1000000
+	performanceGlobalMinBlocksPerTick = 64
+	#Maximum total global block budget shared fairly by PERFORMANCE operations.
+	#Range: 1 ~ 1000000
+	performanceGlobalMaxBlocksPerTick = 10000
+	#Safety cap for INSTANT operations. Small edits still complete in one tick.
+	#Range: 1 ~ 2000000
+	instantMaxBlocksPerTick = 250000
+	#Default floor height in blocks for the Floor by Floor placement mode. Players can override it per placement.
+	#Range: 1 ~ 64
+	floorByFloorDefaultHeight = 4
+
+[feedback]
+	#Spawn construction particles while blocks are placed.
+	enableParticles = true
+	#Play block placement sounds during construction.
+	enableSounds = true
+	#Play a completion or error sound when a BuildEdit placement finishes, fails, or is cancelled.
+	playCompletionSound = true
+	#Sound event played to the owner when schematic placement completes.
+	completionSound = "minecraft:entity.player.levelup"
+	#Sound event played to the owner when schematic placement fails or is cancelled.
+	errorSound = "minecraft:block.note_block.bass"
+	#Keep a red placement warning visible to the owner while BuildEdit is placing blocks.
+	showPlacementWarning = true
+
+[safety]
+	#Block common WorldEdit commands for a player while their BuildEdit schematic is still placing.
+	blockWorldEditDuringPlacement = true
+	#Save undo snapshots for completed BuildEdit placements.
+	enableUndo = true
+	#Maximum completed placement undo snapshots kept for each player.
+	#Range: 0 ~ 50
+	maxUndoHistoryPerPlayer = 3
+	#Legacy in-memory undo ceiling. Disk-backed scalable undo is not limited by this value.
+	#Range: 0 ~ 5000000
+	maxUndoBlocks = 250000
+	#Minutes before an undo snapshot expires. Set to 0 to disable expiry.
+	#Range: 0 ~ 10080
+	undoExpiresAfterMinutes = 30
+	#Enable bounded, crash-tolerant disk journals for operations that do not safely fit in RAM.
+	scalableUndoEnabled = true
+	#Undo storage mode: AUTO, MEMORY or DISK. AUTO uses persistent disk journals.
+	undoStorageMode = "AUTO"
+	#Total disk quota for BuildEdit undo journals. Zero prevents disk-backed undo.
+	#Range: 0 ~ 1048576
+	undoDiskLimitMiB = 16384
+	#Minutes disk journals and unavailable-build markers are retained. Zero disables expiry.
+	#Range: 0 ~ 525600
+	undoRetentionMinutes = 30
+	#Allow permission level 2 users to undo another player's last BuildEdit placement.
+	allowAdminsUndoOthers = true
+	#When undoing, skip positions that no longer contain the block placed by BuildEdit.
+	skipChangedBlocks = false
+	#Force undo to restore saved blocks even if another player changed them after placement.
+	forceRestoreChangedBlocks = false
+
+[preview]
+	#Maximum number of schematic ghost blocks sent to and rendered by the client preview.
+	#Range: 0 ~ 2000000000
+	maxGhostBlocksRendered = 950000000
+	#Maximum non-air schematic blocks sent for full ghost rendering. Larger schematics use shell or sample preview.
+	#Range: 0 ~ 2000000000
+	previewMaxRenderedBlocks = 950000000
+	#Maximum non-air schematic blocks eligible for exterior shell preview before using voxel sampling.
+	#Range: 0 ~ 2000000000
+	shellPreviewMaxBlocks = 950000000
+	#Only send visible exterior schematic blocks to the client preview.
+	exteriorOnlyPreview = true
+	#Maximum client distance in blocks for rendering the schematic placement volume.
+	#Range: 16 ~ 1024
+	previewMaxRenderDistance = 96
+	#Opacity multiplier for the transparent placement volume.
+	#Range: 0.02 ~ 1.0
+	previewOpacity = 0.25
+	#Always render the full schematic placement bounds while a preview is active.
+	alwaysShowBounds = true
+	#Render preview outline lines through blocks and ghost geometry.
+	previewOutlineThroughWalls = true
+	#Requested preview outline line width in pixels. Driver support may vary.
+	#Range: 1.0 ~ 8.0
+	previewLineWidth = 2.5
+	#Maximum number of ghost blocks tessellated into cached preview sections per render frame. Set to 0 to pause cache construction.
+	#Range: 0 ~ 100000
+	previewBuildBudgetPerTick = 8000
+
+[terrain]
+	#Default procedural terrain width in blocks.
+	#Range: 8 ~ 512
+	width = 64
+	#Default procedural terrain height in blocks.
+	#Range: 6 ~ 384
+	height = 48
+	#Default procedural terrain depth in blocks.
+	#Range: 8 ~ 512
+	depth = 64
+	#Procedural terrain roughness multiplier.
+	#Range: 0.0 ~ 2.0
+	roughness = 0.65
+	#Cave/ravine carving density for generated terrain.
+	#Range: 0.0 ~ 1.0
+	caveDensity = 0.35
+	#Tree density for terrain presets that support vegetation.
+	#Range: 0.0 ~ 0.5
+	treeDensity = 0.035
+	#Y level inside generated terrain where snow starts appearing.
+	#Range: 0 ~ 384
+	snowHeight = 34
+	#Optional comma-separated terrain palette override: top, soil, stone. Example: minecraft:grass_block,minecraft:dirt,minecraft:stone
+	blockPalette = ""
+
+[forest]
+	#Maximum Pos1/Pos2 X/Z surface area scanned by one forest preview.
+	#Range: 1 ~ 16000000
+	maxSurfaceArea = 262144
+	#Maximum generated forest blocks allowed in one preview before confirmation.
+	#Range: 1 ~ 5000000
+	maxGeneratedBlocks = 500000
+
+[collapse]
+	#Maximum collapse world changes requested per tick.
+	#Range: 1 ~ 100000
+	maxBlocksPerTick = 192
+	#Render bounded client-side debris using original block models.
+	keepDebris = true
+	#Drop block items while collapsing. Disabled avoids item-entity storms.
+	dropItems = false
+	#Chance that a removed block has no visual debris representation.
+	#Range: 0.0 ~ 1.0
+	visualDebrisSkipChance = 0.35
+	#Protect chests, machines and all other block entities by default.
+	protectBlockEntities = true
+	#Thickness in blocks of each sequential fracture wave.
+	#Range: 1 ~ 32
+	zoneSize = 4
+	#Pause between neighbouring fracture zones for a chain reaction.
+	#Range: 0 ~ 40
+	zoneDelayTicks = 3
+	#Client cap for composite visual debris chunks.
+	#Range: 0 ~ 2048
+	maxActiveDebris = 192
+	#Client cap for custom dust billboards.
+	#Range: 0 ~ 10000
+	maxDustParticles = 900
+	#Network/render cap for new debris groups per server tick.
+	#Range: 1 ~ 256
+	maxEffectGroupsPerTick = 18
+	#Maximum distance at which collapse effects are synchronized and rendered.
+	#Range: 16 ~ 512
+	effectDistance = 128
+	#Enable subtle distance-scaled camera shake for major impacts.
+	cameraShake = true
+
+[permissions]
+	#Require permission level 2 for all BuildEdit commands.
+	operatorOnly = true
+
