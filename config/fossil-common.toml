@@ -2,8 +2,8 @@
 #Range: 1 ~ 1000000
 fernTickRate = 2
 #Automated config version value. If value is < max some config values might get replaced
-#Range: 1 ~ 1
-version = 1
+#Range: 1 ~ 5
+version = 5
 
 ["Generation Config"]
 	#True if Hell Ships are to generate naturally
@@ -23,11 +23,48 @@ version = 1
 	volcanoBiomeRarity = 7
 
 ["Spawn Config"]
+	#True if Alligator Gars are to spawn naturally in swamps
+	spawnAlligatorGar = true
+	#True if Beluga Sturgeons are to spawn naturally in rivers
+	spawnBelugaSturgeon = true
+	#True if Coelacanths are to spawn naturally in oceans
+	spawnCoelacanth = true
+	#True if Longnose Gars are to spawn naturally in rivers
+	spawnLongnoseGar = true
+	#True if Nautilus are to spawn naturally in oceans
+	spawnNautilus = true
+	#True if Shovelnose Sturgeons are to spawn naturally in rivers
+	spawnShovelnoseSturgeon = true
+	#True if White Sturgeons are to spawn naturally in rivers
+	spawnSturgeon = true
 	#True if Tar Slimes are to spawn naturally in tar pits
 	spawnTarSlimes = true
 	#Tar Slime Spawn Rarity. Higher number = more rare
 	#Range: 1 ~ 100000000
 	tarSlimesSpawnRate = 75
+	#True if Tar Slimes should also spawn in peaceful. They will not attack players in peaceful
+	tarSlimesInPeaceful = true
+	#Alligator Gar Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	alligatorGarSpawnWeight = 4
+	#Beluga Sturgeon Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	belugaSturgeonSpawnWeight = 4
+	#Coelacanth Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	coelacanthSpawnWeight = 3
+	#Longnose Gar Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	longnoseGarSpawnWeight = 4
+	#Nautilus Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	nautilusSpawnWeight = 2
+	#Shovelnose Sturgeon Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	shovelnoseSturgeonSpawnWeight = 4
+	#White Sturgeon Spawn Weight. Higher number = more common
+	#Range: 0 ~ 100000000
+	sturgeonSpawnWeight = 5
 	#True if fish spawned via fish egg item should never despawn
 	fishArePersistent = true
 
@@ -57,7 +94,7 @@ version = 1
 	#Range: 1 ~ 1000000000
 	pregnancyDuration = 10000
 	#True if certain Dinosaurs can break blocks weaker than the set hardness
-	dinosBreakBlocks = true
+	dinosBreakBlocks = false
 	#Minimum hardness that a block needs in order not to break. The default is iron(5). A value of 0.4 would be enough to break leaves and glass but not dirt
 	#Range: 0.0 ~ 100.0
 	blockBreakHardness = 5.0
@@ -82,7 +119,7 @@ version = 1
 	#True if machines require Energy to operate
 	machinesRequireEnergy = false
 	#Max stored Energy machines can have
-	#Range: 1 ~ 1000000
+	#Range: 1 ~ 32767
 	machineMaxEnergy = 1000
 	#Max Energy machines can transfer per tick
 	#Range: 1 ~ 1000000

@@ -1,9 +1,9 @@
-#Effects removed every tick while Cure is active.
-cure_canceled_effects = ["minecraft:poison", "minecraft:wither"]
 #Helmets from any mod that can mount goggles and a battery, as modid:item.
 #Pack helmets opt in with a goggles block and anything tagged fracturepoint:can_have_goggles
 #also works; this list is added on top. Goggles are not drawn on these helmets.
 goggle_helmets = []
+#Effects removed every tick while Cure is active.
+cure_canceled_effects = ["minecraft:poison", "minecraft:wither"]
 #Plates also stop damage that has no attacker, such as falls and explosions without a source.
 #Off keeps plates to hits from an entity or projectile, which is what they are rated against.
 plates_from_all_damage = false
