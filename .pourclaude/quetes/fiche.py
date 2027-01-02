@@ -12,7 +12,7 @@ def chapter(id, order, icon, title, text, quests, grid, prefix, group='technolog
         raise SystemExit(f"{id} : grille et quêtes différentes : {set(spots) ^ {q['id'] for q in quests}}")
     for q in quests:
         col, row = spots[q['id']]
-        q['x'], q['y'] = col * 2, row * 2
+        q['x'], q['y'] = col * 2, row * 2.5
     return {'id': id, 'order': order, 'icon': icon, 'group': group, 'title': title, 'text': text, 'quests': quests}
 
 

@@ -180,37 +180,15 @@ def write(chapters):
     print(f'{len(new)} fichiers écrits')
 
 
-def preview(chapters):
-    from PIL import Image, ImageDraw, ImageFont
-    out = os.path.join(HERE, 'apercu')
-    os.makedirs(out, exist_ok=True)
-    font = ImageFont.truetype('arial.ttf', 11)
-    for c in chapters:
-        cell = 60
-        xs, ys = [q['x'] for q in c['quests']], [q['y'] for q in c['quests']]
-        pos = {q['id']: ((q['x'] - min(xs) + 1) * cell, (q['y'] - min(ys) + 1) * cell) for q in c['quests']}
-        im = Image.new('RGB', (int((max(xs) - min(xs) + 2) * cell), int((max(ys) - min(ys) + 2) * cell)), '#14161c')
-        d = ImageDraw.Draw(im)
-        for q in c['quests']:
-            for a in q['after']:
-                if a in pos:
-                    d.line([pos[a], pos[q['id']]], fill='#6b7280', width=2)
-        for q in c['quests']:
-            x, y = pos[q['id']]
-            r = TIERS[q['tier']][3] * 20
-            d.ellipse([x - r, y - r, x + r, y + r], fill='#1D9E75', outline='#ff7a45', width=2)
-            d.text((x, y + r + 2), q['title'][0][:22], font=font, fill='#e5e7eb', anchor='ma')
-        im.save(os.path.join(out, c['id'] + '.png'))
-        print('aperçu', c['id'], im.size)
-
-
 if __name__ == '__main__':
     chapters, sources = load_sheets()
     problems = check(chapters, sources)
     for p in problems:
         print('ERREUR', p)
     if '--apercu' in sys.argv:
-        preview(chapters)
+        import apercu
+        for p in apercu.run(chapters, TIERS):
+            print('VU', p)
     if problems:
         sys.exit(1)
     if '--check' not in sys.argv:
