@@ -263,7 +263,7 @@
 		# Show furnace settings errors in chat, used for debugging
 		errors = false
 		# Enable or disable version checking and player identification through the web, true = disabled, if your server is using firewall software you might want to disable this
-		web = false
+		web = true
 		# Enable or disable light-updates, furances will no longer emit light, true = disable
 		lightupdates = false
 
@@ -273,5 +273,5 @@
 	[updates.check_updates]
 		# true = check for updates, false = don't check for updates.
 		# Default: true.
-		updates = true
+		updates = false
 
