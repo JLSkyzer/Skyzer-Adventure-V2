@@ -1,0 +1,58 @@
+
+[web]
+	#If false: the mod's screens show the native 'browser unavailable' message (testing).
+	enabled = true
+	#Page scale: size of the pages, 1 = they fill the window.
+	#Range: 0.5 ~ 1.25
+	scale = 1.0
+
+[screens]
+	#False: Minecraft's own title screen, menus, player list and F3.
+	enabled = true
+	#False: still loading and title scene (applied at the next launch).
+	loadingAnimations = true
+	#False: Minecraft's title screen.
+	titleEnabled = true
+	#False: Minecraft's pause menu.
+	pauseEnabled = true
+	#False: Minecraft's look for its options and other menus.
+	menusEnabled = true
+	#False: Minecraft's look for the survival and creative inventory, without the side buttons.
+	inventoryEnabled = true
+	#False: Minecraft's player list.
+	playerListEnabled = true
+	#Direct server button on the title screen.
+	serverButton = true
+	#Name shown on that button.
+	serverName = "Skyzer Adventure"
+	#Server address; empty: hidden button.
+	serverAddress = ""
+	#Title screen links: "<translation key or text>|<https address>".
+	links = []
+	#F3 shown as Skyzer cards.
+	f3Cards = true
+	#A line on screen when a Messenger arrives.
+	messengerArrivals = true
+	#The followed quest, on the left of the screen.
+	followedQuest = true
+	#Skyzer alerts in the top right corner. False: they are still listed on the Alerts screen.
+	toasts = true
+	#Sound of these alerts.
+	toastSounds = true
+	#Chat and game messages shown over a full-window page.
+	pageNotes = true
+	#Red edges and hearts when hurt while a full-window page is open.
+	damageSignal = true
+	#Movement in the pages of this mod.
+	pageAnimations = true
+
+[warehouse]
+	#Volume of the Warehouse robots and blocks (0 to 1). Also in Options, Music & Sounds.
+	#Range: 0.0 ~ 1.0
+	robotVolume = 1.0
+	#Volume of the Warehouse alerts: order ready, robot stuck (0 to 1).
+	#Range: 0.0 ~ 1.0
+	alertVolume = 1.0
+	#False: no message when an order is ready, only the sound.
+	alertMessages = true
+

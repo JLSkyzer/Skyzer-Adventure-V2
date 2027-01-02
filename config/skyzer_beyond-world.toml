@@ -1,0 +1,32 @@
+
+[ruins]
+	#Generates Skyzer Ruins in new chunks.
+	generate = true
+
+[sapGeodes]
+	#Generates Sap geodes; also enables Sap in the Network Terminal recipe and the Sap quest.
+	generate = true
+
+[guardians]
+	#Arena cores awaken the Guardians.
+	enabled = true
+
+[fusion]
+	#Crafting table recipes of the Fusion multiblock.
+	enabled = true
+
+[fauna]
+	#Fauna, mount, companion and mini-bosses: spawns, recipes and Codex collection.
+	#Restart required for natural spawns.
+	enabled = true
+
+[space]
+	#Space (M16): Space Equipment tab, suits read outside the armor slots, recipes, Skyzer system,
+	#lunar fauna and meteors. Restart required.
+	enabled = true
+
+[city]
+	#Frozen City (M17): quarters, bridges, challenges, final boss, Contracts, mobs, storm and Resonance.
+	#Also requires space.enabled.
+	enabled = true
+
