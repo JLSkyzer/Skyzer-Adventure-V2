@@ -1,0 +1,85 @@
+{
+  "rules": [
+    {
+      "tables": [
+        "skyzer_beyond:chests/ruins/*/complex"
+      ],
+      "chance": 0.5,
+      "collections": {
+        "archives_skyzer": 1,
+        "resonance": 1,
+        "reliques_seve_lens": 1,
+        "reliques_breath_pearl": 1,
+        "reliques_wanderer_ring": 1
+      }
+    },
+    {
+      "tables": [
+        "skyzer_beyond:chests/ruins/*/medium"
+      ],
+      "chance": 0.2,
+      "collections": {
+        "resonance": 1,
+        "archives_skyzer": 1
+      }
+    },
+    {
+      "tables": [
+        "skyzer_beyond:chests/moon_outpost"
+      ],
+      "chance": 0.35,
+      "collections": {
+        "rupture": 1,
+        "cartes_du_ciel": 1
+      }
+    },
+    {
+      "tables": [
+        "skyzer_beyond:chests/city_ruin"
+      ],
+      "chance": 0.4,
+      "collections": {
+        "cite_figee": 1
+      }
+    },
+    {
+      "tables": [
+        "minecraft:chests/village/*"
+      ],
+      "chance": 0.08,
+      "collections": {
+        "voix_des_comptoirs": 2,
+        "archives_skyzer": 1
+      }
+    },
+    {
+      "tables": [
+        "minecraft:chests/*",
+        "minecraft:chests/**",
+        "skyzer_beyond:chests/**"
+      ],
+      "chance": 0.08,
+      "collections": {
+        "archives_skyzer": 1,
+        "carnets_des_forges": 1,
+        "herbier_de_seve": 1
+      }
+    },
+    {
+      "tables": [
+        "dungeons_arise:chests/**",
+        "dungeoncrawl:chests/**",
+        "dungeons_enhanced:chests/**",
+        "epic:chests/**"
+      ],
+      "chance": 0.04,
+      "collections": {
+        "archives_skyzer": 3,
+        "resonance": 1,
+        "carnets_des_forges": 2,
+        "herbier_de_seve": 2,
+        "cartes_du_ciel": 2
+      }
+    }
+  ]
+}

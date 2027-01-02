@@ -1,0 +1,82 @@
+{
+  "id": "herbier_de_seve",
+  "title": {
+    "fr_fr": "Herbier de la Sève",
+    "en_us": "Herbarium of the Sap"
+  },
+  "theme": "seve",
+  "own_doubles_only": false,
+  "fragments": [
+    {
+      "title": {
+        "fr_fr": "La pâquerette pure",
+        "en_us": "The pure daisy"
+      },
+      "text": {
+        "fr_fr": "Posée au pied d'une pierre, elle la change à force de patience. Ne la pressez pas.",
+        "en_us": "Set at the foot of a stone, it changes it through patience. Do not rush it."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Les pétales",
+        "en_us": "Petals"
+      },
+      "text": {
+        "fr_fr": "Seize couleurs, et chacune a son humeur. Les enfants les reconnaissent avant les maîtres.",
+        "en_us": "Sixteen colours, each with its own temper. Children know them before the masters do."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Le bassin",
+        "en_us": "The pool"
+      },
+      "text": {
+        "fr_fr": "L'eau qui garde le mana ne déborde jamais. Elle attend qu'on lui demande quelque chose.",
+        "en_us": "Water that holds mana never overflows. It waits to be asked for something."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "La greffe",
+        "en_us": "The graft"
+      },
+      "text": {
+        "fr_fr": "Nous avons noué la Sève à l'axe de cuivre. La plante a hésité trois jours, puis elle a fleuri.",
+        "en_us": "We tied the Sap to the copper shaft. The plant hesitated three days, then bloomed."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Le silence",
+        "en_us": "The silence"
+      },
+      "text": {
+        "fr_fr": "Ce matin, aucune fleur ne s'est ouverte vers l'est. Toutes regardaient le sol.",
+        "en_us": "This morning no flower opened to the east. All of them faced the ground."
+      }
+    }
+  ],
+  "rewards": {
+    "lore_pages": [
+      {
+        "title": {
+          "fr_fr": "La jardinière note",
+          "en_us": "The gardener writes"
+        },
+        "text": {
+          "fr_fr": "La Sève avait senti la fissure avant nous. Nous avions cessé de regarder les fleurs.",
+          "en_us": "The Sap felt the crack before we did. We had stopped watching the flowers."
+        }
+      }
+    ],
+    "title": "ami_des_jardiniers",
+    "plan": {
+      "item": "minecraft:flower_pot",
+      "count": 1
+    },
+    "eclats": 2000,
+    "xp": 80
+  }
+}

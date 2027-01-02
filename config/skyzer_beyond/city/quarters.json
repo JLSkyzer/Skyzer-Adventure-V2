@@ -1,0 +1,112 @@
+{
+  "resonance": [
+    {
+      "type": "loot_table",
+      "table": "skyzer_beyond:gameplay/resonance_bonus"
+    }
+  ],
+  "market": {
+    "first": [
+      {
+        "type": "eclats",
+        "cents": 5000
+      },
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_market"
+      },
+      {
+        "type": "xp",
+        "points": 200
+      }
+    ],
+    "repeat": [
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_market_repeat"
+      },
+      {
+        "type": "eclats",
+        "cents": 1000
+      }
+    ]
+  },
+  "workshop": {
+    "first": [
+      {
+        "type": "eclats",
+        "cents": 5000
+      },
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_workshop"
+      },
+      {
+        "type": "xp",
+        "points": 200
+      }
+    ],
+    "repeat": [
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_workshop_repeat"
+      },
+      {
+        "type": "eclats",
+        "cents": 1000
+      }
+    ]
+  },
+  "observatory": {
+    "first": [
+      {
+        "type": "eclats",
+        "cents": 5000
+      },
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_observatory"
+      },
+      {
+        "type": "xp",
+        "points": 200
+      }
+    ],
+    "repeat": [
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_observatory_repeat"
+      },
+      {
+        "type": "eclats",
+        "cents": 1000
+      }
+    ]
+  },
+  "gardens": {
+    "first": [
+      {
+        "type": "eclats",
+        "cents": 5000
+      },
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_gardens"
+      },
+      {
+        "type": "xp",
+        "points": 200
+      }
+    ],
+    "repeat": [
+      {
+        "type": "loot_table",
+        "table": "skyzer_beyond:gameplay/quarter_gardens_repeat"
+      },
+      {
+        "type": "eclats",
+        "cents": 1000
+      }
+    ]
+  }
+}

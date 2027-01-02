@@ -1,0 +1,82 @@
+{
+  "id": "carnets_des_forges",
+  "title": {
+    "fr_fr": "Carnets des forges",
+    "en_us": "Forge Ledgers"
+  },
+  "theme": "engrenage",
+  "own_doubles_only": false,
+  "fragments": [
+    {
+      "title": {
+        "fr_fr": "Premier tour",
+        "en_us": "First turn"
+      },
+      "text": {
+        "fr_fr": "La roue à eau a tourné toute la nuit. Personne n'a dormi : c'était la première fois que quelque chose travaillait sans nous.",
+        "en_us": "The water wheel turned all night. Nobody slept: it was the first time something worked without us."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "L'andésite",
+        "en_us": "Andesite"
+      },
+      "text": {
+        "fr_fr": "On l'a d'abord prise pour une pierre sans valeur. Mêlée au fer, elle portait nos axes sans se fendre.",
+        "en_us": "We took it for worthless rock. Mixed with iron, it held our shafts without cracking."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Le laiton",
+        "en_us": "Brass"
+      },
+      "text": {
+        "fr_fr": "Avec le laiton sont venus les bras qui choisissent. Le maître de forge a dit qu'il ne reconnaissait plus son atelier.",
+        "en_us": "With brass came arms that choose. The forge master said he no longer knew his own workshop."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "La vapeur",
+        "en_us": "Steam"
+      },
+      "text": {
+        "fr_fr": "Neuf chaudières sous la grande halle. On les entendait depuis le Comptoir du bas.",
+        "en_us": "Nine boilers under the great hall. You could hear them from the lower Counter."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "La dernière commande",
+        "en_us": "Last order"
+      },
+      "text": {
+        "fr_fr": "Mille plaques pour le cœur de la Fusion, à livrer avant l'hiver. J'en ai livré neuf cent douze.",
+        "en_us": "A thousand plates for the Fusion core, due before winter. I delivered nine hundred and twelve."
+      }
+    }
+  ],
+  "rewards": {
+    "lore_pages": [
+      {
+        "title": {
+          "fr_fr": "Ce que les forges savaient",
+          "en_us": "What the forges knew"
+        },
+        "text": {
+          "fr_fr": "Les plaques manquantes n'ont jamais été réclamées. La nuit de la Rupture est venue avant la date.",
+          "en_us": "The missing plates were never claimed. The night of the Rupture came before the date."
+        }
+      }
+    ],
+    "title": "lecteur_de_carnets",
+    "plan": {
+      "item": "minecraft:lantern",
+      "count": 1
+    },
+    "eclats": 2000,
+    "xp": 80
+  }
+}

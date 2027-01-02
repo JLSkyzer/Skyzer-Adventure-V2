@@ -1,0 +1,82 @@
+{
+  "id": "cartes_du_ciel",
+  "title": {
+    "fr_fr": "Cartes du ciel",
+    "en_us": "Sky Charts"
+  },
+  "theme": "etoiles",
+  "own_doubles_only": false,
+  "fragments": [
+    {
+      "title": {
+        "fr_fr": "La Lune",
+        "en_us": "The Moon"
+      },
+      "text": {
+        "fr_fr": "Pas d'air, pas de chaleur, et pourtant nos avant-postes y tenaient des serres sous verre.",
+        "en_us": "No air, no warmth, and still our outposts kept glass gardens there."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Mars",
+        "en_us": "Mars"
+      },
+      "text": {
+        "fr_fr": "Le fer rouge se ramasse à la main. On y envoyait les jeunes apprendre à ne rien gaspiller.",
+        "en_us": "Red iron can be picked up by hand. We sent the young there to learn to waste nothing."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Vénus",
+        "en_us": "Venus"
+      },
+      "text": {
+        "fr_fr": "Quatre cents degrés sous les nuages. Deux tenues fondues avant que la troisième tienne.",
+        "en_us": "Four hundred degrees under the clouds. Two suits melted before the third held."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "L'Anneau",
+        "en_us": "The Ring"
+      },
+      "text": {
+        "fr_fr": "Vue d'ici, la Cité brille plus que son soleil. Nous l'avons bâtie pour qu'on la voie de partout.",
+        "en_us": "From here the City outshines its sun. We built it to be seen from everywhere."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "La carte vide",
+        "en_us": "The empty chart"
+      },
+      "text": {
+        "fr_fr": "J'ai dessiné le ciel d'hier. Il manque une étoile, puis deux. Je ne me suis pas trompé.",
+        "en_us": "I drew yesterday’s sky. One star is missing, then two. I made no mistake."
+      }
+    }
+  ],
+  "rewards": {
+    "lore_pages": [
+      {
+        "title": {
+          "fr_fr": "Au verso",
+          "en_us": "On the back"
+        },
+        "text": {
+          "fr_fr": "Les étoiles ne se sont pas éteintes : on les a clouées. Astréon veille pour qu'elles le restent.",
+          "en_us": "The stars did not go out: they were nailed down. Astreon watches so they stay that way."
+        }
+      }
+    ],
+    "title": "cartographe_du_ciel",
+    "plan": {
+      "item": "minecraft:spyglass",
+      "count": 1
+    },
+    "eclats": 2000,
+    "xp": 80
+  }
+}

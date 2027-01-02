@@ -9,6 +9,7 @@ import glob, hashlib, json, os, re, runpy, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import pack  # noqa: E402
+from titres import TITRES  # noqa: E402
 
 CHRONICLES = os.path.join(pack.ROOT, 'config', 'skyzer_beyond', 'chronicles')
 MANIFEST = os.path.join(HERE, 'genere.json')
@@ -109,6 +110,8 @@ def check(chapters, sources):
                   'biome': pack.registry('biome'), 'dimension': pack.registry('dimension'),
                   'fluid': pack.registry('fluid'), 'structure': structures, 'advancement': advancements,
                   'event': EVENTS, 'item': known}
+    if len(chapters) > 20:
+        errors += [f'{i} : titre posé sur une quête absente' for i in TITRES if i not in quests]
     for c in chapters:
         errors += check_layout(c)
         spots = []
@@ -186,7 +189,8 @@ def documents(chapters):
                  'icon': {'item': q['icon']}, 'x': q['x'], 'y': q['y'], 'shape': shape, 'size': size,
                  'objectives': [goal_json(g) for g in q['goals']],
                  'rewards': [{'type': 'eclats', 'cents': round(cents * 100)}, {'type': 'xp', 'points': xp}]
-                 + [{'type': 'item', 'item': i, 'count': n} for i, n in q['gifts']]}
+                 + [{'type': 'item', 'item': i, 'count': n} for i, n in q['gifts']]
+                 + ([{'type': 'title', 'id': TITRES[q['id']][0]}] if q['id'] in TITRES else [])}
             if q['tier'] == 'r':
                 d['repeatable'], d['repeat_cooldown_seconds'], d['optional'] = True, 86400, True
             if q['sets_act']:
@@ -225,6 +229,12 @@ def write(chapters):
     groups = [g for g in groups if g['id'] not in ids] + GROUPS
     with open(groups_path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(json.dumps(groups, ensure_ascii=False, indent=2) + '\n')
+    titles_path = os.path.join(CHRONICLES, '..', 'titles', 'titles.json')
+    titles = json.load(open(titles_path, encoding='utf-8-sig'))
+    mine = {v[0]: {'id': v[0], 'text': text(v[1:3]), 'color': v[3]} for v in TITRES.values()}
+    titles['titles'] = [x for x in titles['titles'] if x['id'] not in mine] + list(mine.values())
+    with open(titles_path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(json.dumps(titles, ensure_ascii=False, indent=2) + '\n')
     with open(MANIFEST, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(new, f, indent=1, sort_keys=True)
     print(f'{len(new)} fichiers écrits')

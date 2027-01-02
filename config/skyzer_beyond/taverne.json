@@ -1,0 +1,145 @@
+{
+  "entries": [
+    {
+      "id": "pain_auberge",
+      "name": {
+        "fr_fr": "Pain de l'auberge",
+        "en_us": "Inn bread"
+      },
+      "kind": "meal",
+      "priceCents": 150,
+      "nutrition": 5,
+      "saturation": 0.6
+    },
+    {
+      "id": "biere_ambree",
+      "name": {
+        "fr_fr": "Bière ambrée",
+        "en_us": "Amber ale"
+      },
+      "kind": "drink",
+      "priceCents": 350,
+      "nutrition": 1,
+      "saturation": 0.1,
+      "effects": [
+        {
+          "effect": "minecraft:speed",
+          "amplifier": 0,
+          "durationTicks": 600
+        }
+      ]
+    },
+    {
+      "id": "infusion_seve",
+      "name": {
+        "fr_fr": "Infusion de Sève",
+        "en_us": "Sap infusion"
+      },
+      "kind": "drink",
+      "priceCents": 500,
+      "nutrition": 1,
+      "saturation": 0.1,
+      "effects": [
+        {
+          "effect": "minecraft:regeneration",
+          "amplifier": 0,
+          "durationTicks": 400
+        }
+      ]
+    },
+    {
+      "id": "ragout_mineur",
+      "name": {
+        "fr_fr": "Ragoût du mineur",
+        "en_us": "Miner's stew"
+      },
+      "kind": "meal",
+      "priceCents": 400,
+      "nutrition": 10,
+      "saturation": 0.8
+    },
+    {
+      "id": "tourte_equipage",
+      "name": {
+        "fr_fr": "Tourte de l'Équipage",
+        "en_us": "Crew pie"
+      },
+      "kind": "meal",
+      "priceCents": 650,
+      "nutrition": 14,
+      "saturation": 1.0
+    },
+    {
+      "id": "hydromel_veilleur",
+      "name": {
+        "fr_fr": "Hydromel du veilleur",
+        "en_us": "Watcher's mead"
+      },
+      "kind": "drink",
+      "priceCents": 450,
+      "nutrition": 1,
+      "saturation": 0.1,
+      "effects": [
+        {
+          "effect": "minecraft:night_vision",
+          "amplifier": 0,
+          "durationTicks": 1200
+        }
+      ]
+    },
+    {
+      "id": "sirop_plongeur",
+      "name": {
+        "fr_fr": "Sirop du plongeur",
+        "en_us": "Diver's syrup"
+      },
+      "kind": "drink",
+      "priceCents": 450,
+      "nutrition": 1,
+      "saturation": 0.1,
+      "effects": [
+        {
+          "effect": "minecraft:water_breathing",
+          "amplifier": 0,
+          "durationTicks": 1200
+        }
+      ]
+    },
+    {
+      "id": "liqueur_forge",
+      "name": {
+        "fr_fr": "Liqueur de forge",
+        "en_us": "Forge liquor"
+      },
+      "kind": "drink",
+      "priceCents": 600,
+      "nutrition": 1,
+      "saturation": 0.1,
+      "effects": [
+        {
+          "effect": "minecraft:fire_resistance",
+          "amplifier": 0,
+          "durationTicks": 600
+        }
+      ]
+    },
+    {
+      "id": "mousse_lunaire",
+      "name": {
+        "fr_fr": "Mousse lunaire",
+        "en_us": "Moon froth"
+      },
+      "kind": "drink",
+      "priceCents": 400,
+      "nutrition": 1,
+      "saturation": 0.1,
+      "effects": [
+        {
+          "effect": "minecraft:jump_boost",
+          "amplifier": 0,
+          "durationTicks": 900
+        }
+      ]
+    }
+  ]
+}

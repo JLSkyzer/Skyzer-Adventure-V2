@@ -1,0 +1,82 @@
+{
+  "id": "voix_des_comptoirs",
+  "title": {
+    "fr_fr": "Voix des Comptoirs",
+    "en_us": "Voices of the Counters"
+  },
+  "theme": "neutre",
+  "own_doubles_only": false,
+  "fragments": [
+    {
+      "title": {
+        "fr_fr": "La règle",
+        "en_us": "The rule"
+      },
+      "text": {
+        "fr_fr": "Ce qui abonde baisse, ce qui manque monte. Aucun marchand n'a jamais eu à l'expliquer deux fois.",
+        "en_us": "What is plentiful falls, what is scarce rises. No merchant ever had to explain it twice."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "Le messager",
+        "en_us": "The messenger"
+      },
+      "text": {
+        "fr_fr": "Petit, têtu, toujours en retard d'une pluie. On lui pardonnait tout pour le bruit de ses ailes.",
+        "en_us": "Small, stubborn, always one rain late. We forgave it everything for the sound of its wings."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "L'étal",
+        "en_us": "The stall"
+      },
+      "text": {
+        "fr_fr": "J'ai vendu le même seau pendant six ans. Les gens revenaient le racheter, moins cher à chaque fois.",
+        "en_us": "I sold the same bucket for six years. People kept buying it back, cheaper every time."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "L'Éclat",
+        "en_us": "The Shard"
+      },
+      "text": {
+        "fr_fr": "Une monnaie qui tient dans la paume et que personne ne peut fondre. Nous en étions fiers.",
+        "en_us": "A coin that fits in the palm and cannot be melted. We were proud of it."
+      }
+    },
+    {
+      "title": {
+        "fr_fr": "La fermeture",
+        "en_us": "Closing time"
+      },
+      "text": {
+        "fr_fr": "Caisse juste, volets tirés. Demain, livraison de lanternes. Je laisse la clé sous la pierre.",
+        "en_us": "Till balanced, shutters down. Lanterns arrive tomorrow. I leave the key under the stone."
+      }
+    }
+  ],
+  "rewards": {
+    "lore_pages": [
+      {
+        "title": {
+          "fr_fr": "Demain",
+          "en_us": "Tomorrow"
+        },
+        "text": {
+          "fr_fr": "La livraison de lanternes attend toujours. Les Éveillés qui rouvrent les Comptoirs la recevront peut-être.",
+          "en_us": "The lantern delivery is still waiting. The Awakened who reopen the Counters may yet receive it."
+        }
+      }
+    ],
+    "title": "memoire_des_comptoirs",
+    "plan": {
+      "item": "minecraft:bell",
+      "count": 1
+    },
+    "eclats": 2000,
+    "xp": 80
+  }
+}
