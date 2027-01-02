@@ -1,0 +1,96 @@
+{
+  "id": "depart",
+  "name": {
+    "fr_fr": "Kit de départ",
+    "en_us": "Starter kit"
+  },
+  "icon": {
+    "id": "minecraft:bread",
+    "Count": 1
+  },
+  "rewards": [
+    {
+      "type": "item",
+      "item": "minecraft:stone_sword",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:stone_pickaxe",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:stone_axe",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:stone_shovel",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:leather_helmet",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:leather_chestplate",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:leather_leggings",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:leather_boots",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:crafting_table",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:red_bed",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "minecraft:bread",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:cooked_beef",
+      "count": 16
+    },
+    {
+      "type": "item",
+      "item": "minecraft:torch",
+      "count": 32
+    },
+    {
+      "type": "item",
+      "item": "sophisticatedbackpacks:backpack",
+      "count": 1
+    },
+    {
+      "type": "item",
+      "item": "waystones:return_scroll",
+      "count": 2
+    },
+    {
+      "type": "eclats",
+      "cents": 2500
+    }
+  ],
+  "cooldownSeconds": -1,
+  "defaultAllowed": true,
+  "starter": true,
+  "order": 0
+}

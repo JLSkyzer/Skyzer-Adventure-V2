@@ -1,3 +1,6 @@
-# Valeur par défaut des nouveaux mondes : limite de vente par article et par jour.
+# Comptoir sans limite : le marché vivant régule les prix de rachat.
 [shop]
-	dailySellLimit = 64
+	dailySellLimit = 0
+
+[market]
+	floorPercent = 0

@@ -34,19 +34,16 @@ seulement si un contenu a un sens. Les chantiers 2 et 4 auront leurs propres que
 |---|---|
 | Contrats (jour + semaine, difficulté moyenne) | ~310 Éclats/jour : valeurs actuelles **gardées** **[Claude]** |
 | Connexion quotidienne | 1 à 20 Éclats/jour : gardée **[Claude]** |
-| Vente au Comptoir | **100 Éclats/jour au maximum**, tous articles confondus **[Claude]** |
+| Vente au Comptoir | sans limite ; le prix de rachat s'effondre quand on vend beaucoup (3.3) |
 | Quêtes uniques | ~10 000 au total |
 | Quêtes répétables | 2 à 10 Éclats, délai 24 h, ≤ 50 Éclats/jour au total **[Claude]** |
 
-### 3.3 Règles de la vente **[Claude]**
-La limite du mod est **par article** et par jour ; il n'y a pas de plafond global. Donc :
-- peu d'articles rachetés (une quinzaine), chacun avec `market.dailySellLimit` ;
-- la somme sur tous les articles de `sellPrice × limite` reste ≤ 100 Éclats : un script le vérifie ;
-- la limite par défaut du serveur (256) passe à 64 ;
-- un article acheté et revendu rapporte au plus 40 % de son prix d'achat.
-
-Écarté : ajouter au mod un plafond global de vente par joueur. Plus robuste, mais code et tests en plus ;
-à reprendre si le serveur montre des abus.
+### 3.3 Achat et vente : aucune limite **[Killian, 2027-01-02]**
+Aucune limite d'achat ni de vente ; les prix bougent avec le commerce. Cela remplace le plafond de 100 Éclats
+par jour prévu d'abord.
+- Rachat : marché vivant du mod, plancher 0, volume de référence propre à chaque article (15 articles).
+- Achat : le mod 0.2.0 a un prix fixe ; le prix variable est demandé à la session du mod.
+- Un article acheté et revendu rapporte au plus 40 % de son prix d'achat de base.
 
 ### 3.4 Catalogue **[Claude]**
 Catégories : les quatre actuelles (matériaux, magie, technologie, espace) plus agriculture et exploration.
@@ -57,9 +54,9 @@ Catégories : les quatre actuelles (matériaux, magie, technologie, espace) plus
 | 1 | 5 à 30 | composants courants |
 | 2 | 20 à 120 | composants avancés |
 | 3 | 80 à 400 | pièces rares |
-| 4 | 300 à 1 000 | pièces de fin, en quantité très limitée |
+| 4 | 300 à 1 000 | pièces de fin |
 
-Tout article de palier 1 ou plus a une `dailyLimit`. Les objets qui marquent une étape de quête (mécanisme de
+Les objets qui marquent une étape de quête (mécanisme de
 précision, terrasteel…) ne sont **pas en vente** : les quêtes les valident par possession (voir 4.5), les
 acheter sauterait l'étape. Ceux déjà au catalogue en sont retirés. Le simulateur le vérifie.
 

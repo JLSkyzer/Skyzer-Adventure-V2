@@ -1,5 +1,5 @@
 """Source du Comptoir. `python -I catalogue.py --check` contrôle, sans option écrit les fichiers."""
-import glob, json, os, sys, zipfile
+import glob, json, math, os, sys, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SHOP = os.path.join(ROOT, 'config', 'skyzer_beyond', 'shop')
@@ -21,13 +21,14 @@ botania:terrasteel_ingot botania:life_essence ad_astra:desh_ingot ad_astra:desh_
 ad_astra:ostrum_ingot ad_astra:calorite_ingot ad_astra:etrionic_core mekanism:basic_control_circuit
 mekanism:steel_casing immersiveengineering:ingot_steel'''.split())
 
-# Une ligne : objet palier prix [limite_achat_jour] [=rachat/limite_vente] [#id_existant]
-# Prix en Éclats.
+# Une ligne : objet palier prix [=rachat/volume_de_référence] [#id_existant]
+# Prix en Éclats. Aucune limite d'achat ni de vente : le marché vivant fait baisser le rachat.
+# Volume de référence : quantité vendue sur 12 h qui divise le prix de rachat par deux.
 TABLE = {
     'materiaux': '''
-minecraft:iron_ingot 0 2.5 64 =0.2/32 #fer
+minecraft:iron_ingot 0 2.5 =0.2/32 #fer
 minecraft:copper_ingot 0 2 =0.15/40 #cuivre
-minecraft:gold_ingot 0 4 64 =0.4/16
+minecraft:gold_ingot 0 4 =0.4/16
 minecraft:coal 0 1 =0.1/64
 minecraft:redstone 0 1
 minecraft:lapis_lazuli 0 1.5
@@ -52,20 +53,20 @@ minecraft:cherry_log 0 2
 minecraft:bamboo 0 0.5
 minecraft:white_wool 0 2 =0.2/32
 minecraft:flint 0 0.8
-minecraft:obsidian 1 6 64
-minecraft:prismarine_shard 1 5 64
-minecraft:prismarine_crystals 1 6 64
-minecraft:nether_brick 1 5 64
-minecraft:end_stone 1 8 64
-minecraft:amethyst_shard 1 7 64
-minecraft:slime_ball 1 9 32
-create:zinc_ingot 1 5 64
-mekanism:ingot_tin 1 5 64
-mekanism:ingot_osmium 1 7 64
-immersiveengineering:ingot_aluminum 1 7 64
-immersiveengineering:ingot_lead 1 7 64
-immersiveengineering:ingot_silver 1 7 64
-immersiveengineering:ingot_nickel 1 7 64
+minecraft:obsidian 1 6
+minecraft:prismarine_shard 1 5
+minecraft:prismarine_crystals 1 6
+minecraft:nether_brick 1 5
+minecraft:end_stone 1 8
+minecraft:amethyst_shard 1 7
+minecraft:slime_ball 1 9
+create:zinc_ingot 1 5
+mekanism:ingot_tin 1 5
+mekanism:ingot_osmium 1 7
+immersiveengineering:ingot_aluminum 1 7
+immersiveengineering:ingot_lead 1 7
+immersiveengineering:ingot_silver 1 7
+immersiveengineering:ingot_nickel 1 7
 create:limestone 0 0.5
 create:scoria 0 0.6
 ''',
@@ -100,8 +101,8 @@ minecraft:ink_sac 0 1
 minecraft:honeycomb 0 2
 minecraft:cooked_beef 0 3
 minecraft:bread 0 2
-minecraft:golden_carrot 1 6 64
-minecraft:nether_wart 1 8 32
+minecraft:golden_carrot 1 6
+minecraft:nether_wart 1 8
 ''',
     'exploration': '''
 minecraft:torch 0 0.5
@@ -111,26 +112,26 @@ minecraft:scaffolding 0 0.6
 minecraft:arrow 0 0.5
 minecraft:compass 0 8
 minecraft:map 0 5
-minecraft:clock 1 12 8
-minecraft:name_tag 1 25 8
-minecraft:saddle 2 40 2
-minecraft:lead 1 8 8
-minecraft:experience_bottle 2 20 32
-minecraft:spyglass 1 10 4
-minecraft:firework_rocket 0 2 32 #fusee_artifice
-minecraft:ender_pearl 1 12 16 #perle_ender
-minecraft:blaze_rod 1 20 16
-minecraft:ghast_tear 2 30 8
-minecraft:magma_cream 1 10 16
-minecraft:phantom_membrane 1 15 16 #membrane_phantom
+minecraft:clock 1 12
+minecraft:name_tag 1 25
+minecraft:saddle 2 40
+minecraft:lead 1 8
+minecraft:experience_bottle 2 20
+minecraft:spyglass 1 10
+minecraft:firework_rocket 0 2 #fusee_artifice
+minecraft:ender_pearl 1 12 #perle_ender
+minecraft:blaze_rod 1 20
+minecraft:ghast_tear 2 30
+minecraft:magma_cream 1 10
+minecraft:phantom_membrane 1 15 #membrane_phantom
 minecraft:glow_berries 0 1
-minecraft:cobweb 1 6 32
-minecraft:totem_of_undying 4 600 1
-minecraft:heart_of_the_sea 3 200 1
-minecraft:nautilus_shell 2 40 4
-minecraft:turtle_egg 2 30 4
-minecraft:axolotl_bucket 2 40 2
-minecraft:music_disc_cat 2 60 1
+minecraft:cobweb 1 6
+minecraft:totem_of_undying 4 600
+minecraft:heart_of_the_sea 3 200
+minecraft:nautilus_shell 2 40
+minecraft:turtle_egg 2 30
+minecraft:axolotl_bucket 2 40
+minecraft:music_disc_cat 2 60
 minecraft:painting 0 2
 minecraft:item_frame 0 1.5
 minecraft:armor_stand 0 3
@@ -140,17 +141,17 @@ minecraft:red_dye 0 0.5
 minecraft:blue_dye 0 0.5
 minecraft:yellow_dye 0 0.5
 minecraft:green_dye 0 0.8
-waystones:warp_stone 2 60 2
-naturescompass:naturescompass 2 50 1
+waystones:warp_stone 2 60
+naturescompass:naturescompass 2 50
 supplementaries:rope 0 1
 supplementaries:jar 0 3
 ''',
     'magie': '''
-skyzer_beyond:sap_treat 1 12 32 #friandise_de_seve
-botania:fertilizer 1 5 32 #engrais_floral
+skyzer_beyond:sap_treat 1 12 #friandise_de_seve
+botania:fertilizer 1 5 #engrais_floral
 botania:livingrock 0 1.5
 botania:livingwood_log 0 2
-botania:mana_powder 1 6 64
+botania:mana_powder 1 6
 botania:white_mystical_flower 0 2
 botania:red_mystical_flower 0 2
 botania:blue_mystical_flower 0 2
@@ -161,62 +162,62 @@ botania:red_petal 0 0.8
 botania:blue_petal 0 0.8
 botania:yellow_petal 0 0.8
 botania:black_petal 0 0.8
-botania:pixie_dust 2 25 32
-botania:rune_mana 2 40 8
-botania:quartz_mana 1 6 64
-botania:mana_glass 1 5 64
-botania:magnet_ring 3 150 2 #anneau_magnetique
-botania:overgrowth_seed 3 250 4 #graine_abondance
-botania:black_lotus 3 120 4 #lotus_noir
-botania:blacker_lotus 4 450 2 #lotus_tenebreux
-minecraft:golden_apple 3 80 4 #pomme_doree
+botania:pixie_dust 2 25
+botania:rune_mana 2 40
+botania:quartz_mana 1 6
+botania:mana_glass 1 5
+botania:magnet_ring 3 150 #anneau_magnetique
+botania:overgrowth_seed 3 250 #graine_abondance
+botania:black_lotus 3 120 #lotus_noir
+botania:blacker_lotus 4 450 #lotus_tenebreux
+minecraft:golden_apple 3 80 #pomme_doree
 minecraft:glass_bottle 0 0.5
 minecraft:book 0 3
-minecraft:brewing_stand 1 25 4
+minecraft:brewing_stand 1 25
 ''',
     'tech': '''
-create:super_glue 1 15 32 #super_colle
-create:blaze_cake 2 30 16 #gateau_de_blaze
-create:extendo_grip 3 150 4 #poigne_extensible
-create:wand_of_symmetry 4 800 2 #baguette_symetrie
-skyzer_beyond:brass_chitin 2 50 4 #chitine_laiton
-minecraft:netherite_scrap 4 350 2 #debris_netherite
+create:super_glue 1 15 #super_colle
+create:blaze_cake 2 30 #gateau_de_blaze
+create:extendo_grip 3 150 #poigne_extensible
+create:wand_of_symmetry 4 800 #baguette_symetrie
+skyzer_beyond:brass_chitin 2 50 #chitine_laiton
+minecraft:netherite_scrap 4 350 #debris_netherite
 create:shaft 0 0.8
 create:cogwheel 0 1
 create:large_cogwheel 0 1.5
-create:belt_connector 1 5 64
-create:andesite_casing 1 6 64
-create:wrench 1 10 2
-create:goggles 1 10 2
+create:belt_connector 1 5
+create:andesite_casing 1 6
+create:wrench 1 10
+create:goggles 1 10
 create:dough 0 1
 minecraft:rail 0 1
-minecraft:powered_rail 1 6 64
-minecraft:hopper 1 12 16
+minecraft:powered_rail 1 6
+minecraft:hopper 1 12
 minecraft:piston 0 5
-minecraft:observer 1 6 32
+minecraft:observer 1 6
 minecraft:repeater 0 2
 minecraft:comparator 0 4
 minecraft:dispenser 0 5
-minecraft:tnt 1 8 32
+minecraft:tnt 1 8
 minecraft:bucket 0 8
 ''',
     'espace': '''
-ad_astra:ice_shard 1 15 32 #eclat_de_glace
-minecraft:shulker_shell 3 120 4 #carapace_shulker
-minecraft:echo_shard 3 90 4 #eclat_echo
-ad_astra:moon_globe 3 250 2 #globe_lune
-ad_astra:cheese 1 5 64
-ad_astra:moon_sand 1 5 64
-ad_astra:moon_stone 1 5 64
-ad_astra:mars_stone 2 20 64
-ad_astra:venus_stone 2 20 64
-ad_astra:mercury_stone 2 20 64
-ad_astra:glacio_stone 2 20 64
-ad_astra:iron_plating 1 6 64
-ad_astra:steel_plating 2 20 64
-ad_astra:desh_plating 3 80 32
-ad_astra:launch_pad 2 60 4
-ad_astra:space_painting 1 20 2
+ad_astra:ice_shard 1 15 #eclat_de_glace
+minecraft:shulker_shell 3 120 #carapace_shulker
+minecraft:echo_shard 3 90 #eclat_echo
+ad_astra:moon_globe 3 250 #globe_lune
+ad_astra:cheese 1 5
+ad_astra:moon_sand 1 5
+ad_astra:moon_stone 1 5
+ad_astra:mars_stone 2 20
+ad_astra:venus_stone 2 20
+ad_astra:mercury_stone 2 20
+ad_astra:glacio_stone 2 20
+ad_astra:iron_plating 1 6
+ad_astra:steel_plating 2 20
+ad_astra:desh_plating 3 80
+ad_astra:launch_pad 2 60
+ad_astra:space_painting 1 20
 ''',
 }
 
@@ -228,16 +229,16 @@ def parse():
             if not parts:
                 continue
             a = {'item': parts[0], 'category': category, 'tier': int(parts[1]), 'buy': float(parts[2]),
-                 'limit': None, 'sell': None, 'sell_limit': None,
+                 'sell': None, 'volume': None,
                  'id': parts[0].replace(':', '.').replace('/', '.')}
             for p in parts[3:]:
                 if p.startswith('='):
-                    price, lim = p[1:].split('/')
-                    a['sell'], a['sell_limit'] = float(price), int(lim)
+                    price, volume = p[1:].split('/')
+                    a['sell'], a['volume'] = float(price), int(volume)
                 elif p.startswith('#'):
                     a['id'] = p[1:]
                 else:
-                    a['limit'] = int(p)
+                    raise ValueError(line)
             yield a
 
 
@@ -260,17 +261,16 @@ def check(articles):
         low, high = BANDS[a['tier']]
         if not low <= a['buy'] <= high:
             errors.append(f'{n} : prix {a["buy"]} hors du palier {a["tier"]}')
-        if a['tier'] >= 1 and not a['limit']:
-            errors.append(f'{n} : limite journalière manquante')
         if a['sell'] is not None and a['sell'] > 0.4 * a['buy'] + 1e-9:
             errors.append(f'{n} : rachat au-dessus de 40 %')
     sold = [a for a in articles if a['sell'] is not None]
-    total = sum(a['sell'] * a['sell_limit'] for a in sold)
+    # Marché : prix(v) = base * ref / (ref + v), plancher 0 ; le gain croît comme un logarithme.
+    for factor in (1, 100):
+        total = sum(a['sell'] * a['volume'] * math.log(1 + factor) for a in sold)
+        print(f'vente de {factor} x le volume de référence partout : {total:.0f} Éclats par tranche de 12 h')
     if len(sold) > 15:
         errors.append(f'{len(sold)} articles rachetés (15 au plus)')
-    if total > 100:
-        errors.append(f'vente maximale {total:.1f} Éclats/jour (100 au plus)')
-    print(f'{len(articles)} articles, {len(sold)} rachetés, vente maximale {total:.1f} Éclats/jour')
+    print(f'{len(articles)} articles, {len(sold)} rachetés')
     return errors
 
 
@@ -316,9 +316,7 @@ def write(articles):
                  'buyPrice': round(a['buy'] * 100)}
             if a['sell'] is not None:
                 e['sellPrice'] = round(a['sell'] * 100)
-                e['market'] = {'dailySellLimit': a['sell_limit']}
-            if a['limit']:
-                e['dailyLimit'] = a['limit']
+                e['market'] = {'dailySellLimit': 0, 'referenceVolume': a['volume'], 'floorPercent': 0}
             if a['tier']:
                 e['reputation'] = {'order': ORDERS[category], 'tier': a['tier']}
             e['name'] = name(a['item'])
