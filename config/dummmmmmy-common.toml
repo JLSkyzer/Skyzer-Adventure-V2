@@ -30,7 +30,7 @@
 [mobs_damage_numbers]
 	#Show damage taken form
 	#Allowed Values: ALL_ENTITIES, ALL_PLAYERS, LOCAL_PLAYER, NONE
-	damage_mode = "NONE"
+	damage_mode = "ALL_ENTITIES"
 	#Show healing taken for
 	#Allowed Values: ALL_ENTITIES, ALL_PLAYERS, LOCAL_PLAYER, NONE
 	healing_mode = "NONE"
