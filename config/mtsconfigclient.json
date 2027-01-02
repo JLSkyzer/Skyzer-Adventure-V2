@@ -17,16 +17,16 @@
       "comment": "If true, the full-size HUD will render in 3rd-person rather than the half-size HUD."
     },
     "transpHUD_1P": {
-      "value": false,
+      "value": true,
       "comment": "If true, the background textures for the HUD will not be rendered in 1st-person."
     },
     "transpHUD_3P": {
-      "value": false,
-      "comment": "If true, the background textures for the HUD will not be rendered in 1st-person."
+      "value": true,
+      "comment": "If true, the background textures for the HUD will not be rendered in 3rd-person."
     },
     "renderWindows": {
       "value": true,
-      "comment": "Should the glass on windows be rendered on vehicles?"
+      "comment": "Should vehicles display the glass texture on automatically generated windows?"
     },
     "innerWindows": {
       "value": false,
@@ -44,6 +44,22 @@
       "value": true,
       "comment": "If false, beams on lights will not render."
     },
+    "dynamicLights": {
+      "value": true,
+      "comment": "If true, light components marked isDynamicLight light up the world around them, cast shadows and draw a volumetric beam and corona.  If false, they render as regular beams and flares."
+    },
+    "DynL_shadows": {
+      "value": true,
+      "comment": "If true, dynamic lights cast shadows from blocks, vehicles and mobs.  Turn off to save GPU time."
+    },
+    "DynL_MaxLights": {
+      "value": 48,
+      "comment": "How many dynamic lights may light the world at once, 0 to 256, and how many beams and coronas are drawn.  The strongest and closest are kept.  Fewer lights cost less GPU time; raise it on a powerful machine."
+    },
+    "DynL_ShaderFB": {
+      "value": false,
+      "comment": "If true, a shader pack (Iris, Oculus, OptiFine) gets the simple fallback instead of the light pass: dynamic lights raise block light and draw a simple beam cone and flare.  If false, an Iris or Oculus pack gets the full light pass (shadows, beams, coronas) drawn after the pack's final pass, and an OptiFine pack gets regular beams and flares."
+    },
     "brightLights": {
       "value": true,
       "comment": "If false, lights from vehicles and blocks will not make themselves bright and instead will render as if they were part of the model at that same brightness.  Useful if you have shaders and this is causing troubles."
@@ -58,7 +74,15 @@
     },
     "playerTweaks": {
       "value": true,
-      "comment": "If true, player hands will be modified when holding guns, and hands and legs will be modified when riding in vehicles.  Set this to false (and restart the game) if mods cause issues, like two-hand rendering or player model issues.  Automatically set to false if some mods are detected."
+      "comment": "If true, player hands will be modified when holding guns, hands and legs will be modified when riding in vehicles, and rendering.playerAnimations from vehicles and parts will be shown.  Set this to false (and restart the game) if mods cause issues, like two-hand rendering or player model issues.  Automatically set to false if some mods are detected."
+    },
+    "gunCrosshair": {
+      "value": true,
+      "comment": "If false, the aiming crosshair for active guns will not be rendered."
+    },
+    "customInventoryTabs": {
+      "value": true,
+      "comment": "If false, pack-authored creative-inventory side tabs are disabled and every pack item is shown together in the normal pack tab.  Disable this if another mod's creative inventory is incompatible with the side-tab UI."
     },
     "renderingMode": {
       "value": 0,
@@ -76,7 +100,7 @@
     },
     "simpleThrottle": {
       "value": true,
-      "comment": "If true, then vehicles will automatically go into reverse after stopped with the brake rather than staying stopped and waiting for you to shift.  When going in reverse, the opposite is true: the vehicle will shift into forwards when pressing forwards when stopped.  Additionally, the parking brake will automatically be set when leaving the vehicle."
+      "comment": "If true, ground vehicles use simplified driving controls: gas/brake also handle forward and reverse shifting when stopped, the vehicle auto-holds the brake at low speed, and transmissions shift automatically while driving."
     },
     "halfThrottle": {
       "value": false,
@@ -92,7 +116,7 @@
     },
     "useShifter": {
       "value": false,
-      "comment": "Set to true if you are using a physical shifter controller for shifting gears.  Required since IV doesn't know this automatically since a shifter in neutral won't press any buttons."
+      "comment": "Set to true if you are using a real life physical shifter controller for shifting gears.  Required since IV doesn't know this automatically since a shifter in neutral won't press any buttons."
     },
     "heliAutoLevel": {
       "value": false,
@@ -101,6 +125,30 @@
     "mouseYoke": {
       "value": false,
       "comment": "If true, aircraft pitch and roll are controlled by an invisible on-screen mouse yoke.  Cursor center is neutral; window edges are full input."
+    },
+    "arcadeMode": {
+      "value": false,
+      "comment": "If true, arcade-style flight and mouse aiming will be enabled. This allows the mouse cursor to control aircraft/helicopter steering systems."
+    },
+    "showTutorial": {
+      "value": true,
+      "comment": "If true, tutorial and onboarding overlays may be shown.  Set this to false to hide those prompts."
+    },
+    "ShowDfCtrl": {
+      "value": true,
+      "comment": "If true, the message telling you which controls an aircraft defaults to will show every time you get into the pilot seat of an aircraft that sets its own default.  If false, it only shows the first time you fly each aircraft in each mode."
+    },
+    "showHoverTxt": {
+      "value": true,
+      "comment": "If true, hover text helpers may be shown when looking at supported vehicle elements.  Set this to false to hide those prompts."
+    },
+    "IconRange": {
+      "value": 4,
+      "comment": "How far away, in blocks, the part slot icons are drawn while holding a part, scanner, wrench or screwdriver, 0 to 32.  They shrink and fade with distance, and a slot whose icon is not drawn cannot be targeted by the scanner.  0 hides the icons.  This only changes the icons: clicking a slot still follows its hitbox."
+    },
+    "cullingWarn": {
+      "value": true,
+      "comment": "If true, IV will show a one-time startup warning when Entity Culling is detected."
     },
     "classicJystk": {
       "value": false,
@@ -122,6 +170,10 @@
       "value": 0.1,
       "comment": "How many degrees to move control surfaces for every 1 mouse unit change.  Used for mouse yoke controls."
     },
+    "DismountSafteySpeed": {
+      "value": 8.0,
+      "comment": "Speed, in m/s, above which vehicle dismounting requires pressing Shift twice within 3 seconds.  Set to 0 to always prompt, or a very high value to effectively keep classic instant dismounts."
+    },
     "joystickDeadZone": {
       "value": 0.03,
       "comment": "Dead zone for joystick axis.  This is NOT joystick specific."
@@ -133,7 +185,8 @@
     "radioVolume": {
       "value": 1.0,
       "comment": "Volume for radios in the mod.  This is used instead of the game's master volume."
-    }
+    },
+    "arcadeFlightOverrides": {}
   },
   "controls": {
     "keysetID": 16,
@@ -222,7 +275,7 @@
         "keyCode": 72,
         "isMouseButton": false
       },
-      "aircraft.mouseyoke": {
+      "aircraft.arcade": {
         "keyCode": 67,
         "isMouseButton": false
       },
@@ -267,6 +320,70 @@
         "isMouseButton": false
       },
       "aircraft.js_inhibit": {
+        "keyCode": 281,
+        "isMouseButton": false
+      },
+      "airship.turn_r": {
+        "keyCode": 68,
+        "isMouseButton": false
+      },
+      "airship.turn_l": {
+        "keyCode": 65,
+        "isMouseButton": false
+      },
+      "airship.forward": {
+        "keyCode": 87,
+        "isMouseButton": false
+      },
+      "airship.brake": {
+        "keyCode": 83,
+        "isMouseButton": false
+      },
+      "airship.height_u": {
+        "keyCode": 73,
+        "isMouseButton": false
+      },
+      "airship.height_d": {
+        "keyCode": 75,
+        "isMouseButton": false
+      },
+      "airship.park": {
+        "keyCode": 78,
+        "isMouseButton": false
+      },
+      "airship.panel": {
+        "keyCode": 85,
+        "isMouseButton": false
+      },
+      "airship.radio": {
+        "keyCode": 45,
+        "isMouseButton": false
+      },
+      "airship.gun_fire": {
+        "keyCode": 32,
+        "isMouseButton": false
+      },
+      "airship.gun_switch": {
+        "keyCode": 86,
+        "isMouseButton": false
+      },
+      "airship.zoom_i": {
+        "keyCode": 266,
+        "isMouseButton": false
+      },
+      "airship.zoom_o": {
+        "keyCode": 267,
+        "isMouseButton": false
+      },
+      "airship.changeview": {
+        "keyCode": 88,
+        "isMouseButton": false
+      },
+      "airship.camlock": {
+        "keyCode": 342,
+        "isMouseButton": false
+      },
+      "airship.js_inhibit": {
         "keyCode": 281,
         "isMouseButton": false
       },
@@ -482,7 +599,7 @@
         "axisMinTravel": 0.0,
         "axisMaxTravel": 0.0
       },
-      "aircraft.mouseyoke": {
+      "aircraft.arcade": {
         "buttonIndex": 0,
         "invertedAxis": false,
         "axisMinTravel": 0.0,
@@ -621,6 +738,186 @@
         "axisMaxTravel": 0.0
       },
       "aircraft.js_inhibit": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.camlock": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.turn": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.height": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.throttle": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.brake": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.brake_digital": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.gear": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.panel": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.park": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.radio": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.gun_fire": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.gun_switch": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.zoom_i": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.zoom_o": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.changeview": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_ud": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_lr": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_l": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_r": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_u": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_d": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.look_a": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.trim_yaw_r": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.trim_yaw_l": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.trim_pitch_u": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.trim_pitch_d": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.trim_roll_r": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.trim_roll_l": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.reverse": {
+        "buttonIndex": 0,
+        "invertedAxis": false,
+        "axisMinTravel": 0.0,
+        "axisMaxTravel": 0.0
+      },
+      "airship.js_inhibit": {
         "buttonIndex": 0,
         "invertedAxis": false,
         "axisMinTravel": 0.0,

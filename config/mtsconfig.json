@@ -16,6 +16,10 @@
       "value": false,
       "comment": "If true, vehicles can only be picked up in creative mode."
     },
+    "preventBlockBreakingWhileRiding": {
+      "value": false,
+      "comment": "If true, players seated in vehicles or mounted parts cannot break blocks by hand or with held tools."
+    },
     "keyRequiredToStartVehicles": {
       "value": false,
       "comment": "If true, vehicles can only be started if the player has the key in their hand."
@@ -118,11 +122,11 @@
     },
     "engineDimensionBlacklist": {
       "value": [],
-      "comment": "Blacklist of dimension names where engines will be prevented from being started.  Can be used to disable vehicles in specific dimensions.  Think Galacticraft, where you don't want folks flying planes on the moon."
+      "comment": "Dimensions where engines cannot start. Use namespaced IDs such as minecraft:overworld, or legacy dimension names."
     },
     "engineDimensionWhitelist": {
       "value": [],
-      "comment": "Whitelist of dimension names where engines will only be alowed to work.  Overrides the blacklist if this exists."
+      "comment": "Dimensions where engines can start. Use namespaced IDs such as minecraft:overworld, or legacy dimension names. A non-empty whitelist overrides the blacklist."
     },
     "packVehicleScales": {
       "value": {
@@ -185,9 +189,7 @@
       }
     },
     "joinedPlayers": {
-      "value": [
-        "9cc97115-8d4a-4133-b2fb-5c849ff93b8c"
-      ],
+      "value": [],
       "comment": "Listing of players that have joined this world.  Players will be given the manual on their first join."
     }
   },
@@ -201,7 +203,7 @@
       "comment": "Whether or not bullets/bombs will blow up.  This does not disable block breakage, but it will pretty much nerf all block mass-destruction weapons."
     },
     "vehicleBlockBreaking": {
-      "value": true,
+      "value": false,
       "comment": "Whether or not vehicles can break blocks when they run into them or blow up.  If false, vehicles will simply stop when they hit blocks."
     },
     "vehicleDestruction": {
@@ -226,7 +228,7 @@
     },
     "allowExternalDamage": {
       "value": true,
-      "comment": "Whether or not non-IV things can damage vehicles.  This is normally false, as external damage is a hassle for most people, but can be true if you want other mod's guns to be able to attack vehicles in addition to IV's."
+      "comment": "Whether or not non-IV things can damage vehicles, such as other mod's guns / tanks etc. Extends to any damage type, so it can be disabled if other mods weapons kill vehicles too quickly."
     },
     "propellerDamageFactor": {
       "value": 1.0,
@@ -240,13 +242,25 @@
       "value": 1.0,
       "comment": "Factor for damage caused by wheels on vehicles."
     },
+    "blockCrashDamageFactor": {
+      "value": 1.0,
+      "comment": "Factor for damage received by vehicles when they crash into blocks and use crash speed thresholds."
+    },
     "crashDamageFactor": {
       "value": 1.0,
-      "comment": "Factor for damage caused by crashes."
+      "comment": "Factor for damage received by players when their vehicle explodes in a crash."
     },
     "bulletDamageFactor": {
       "value": 1.0,
       "comment": "Factor for damage caused by bullets on vehicles."
+    },
+    "cameraShakeFactor": {
+      "value": 1.0,
+      "comment": "Factor applied to camera shake from nearby bullet explosions.  Set this to 0 to disable explosion camera shake."
+    },
+    "gunCameraShakeFactor": {
+      "value": 0.25,
+      "comment": "Factor applied to camera shake from nearby gunshots.  Set this to 0 to disable gunshot camera shake."
     },
     "wheelDamageMinimumVelocity": {
       "value": 0.2,
@@ -277,17 +291,37 @@
     }
   },
   "fuel": {
-    "comment1": "The following section is used for fuel configs for engines.  Each entry here is a single fuel type for engines.",
-    "comment2": "Inside each entry exist values for the potency of the fluids that can be considered to be that fuel type.",
-    "comment3": "You can make engines take different types of fluids for their fuels by editing these values.  See the in-game handbook for more information.",
-    "comment4": "If you are having troubles getting the name for a particular fluid, run the game with the mods you want and check the 'lastLoadedFluids' list.  This contains all the fluids that were present during the last run of the game.",
-    "comment5": "The first entry in the list is the registered fluid name, while the second entry will be the displayed name.  Only use the first name, as the second name changes based on game language settings.",
+    "_comment": [
+      "The following section is used for fuel configs for engines.",
+      "Each entry here is a single fuel type / fuel category for engines.",
+      "",
+      "Example: Avgas is not a real fluid. It is a category. An engine can use the avgas category for fuel.",
+      "In the avgas category, there is lava and gasoline. This means an avgas-type engine can use lava and gasoline fluids.",
+      "",
+      "You can make engines take different types of fluids for their fuels by editing these values.",
+      "For example, you can add 'creosote' to 'avgas', and now any avgas engine can also use creosote oil for fuel.",
+      "",
+      "The number is the potency of the fuel.",
+      "Higher potency reduces consumption, but does not affect engine power.",
+      "This means a fluid with potency 2.0 lasts twice as long / the engine consumes only half its fuel rate for the same performance.",
+      "",
+      "If you want to add a fluid as fuel but do not know the correct name, run the game with the mods you want and check the 'lastLoadedFluids' list.",
+      "This contains all the fluids that were present during the last run of the game.",
+      "The first entry in the list is the registered fluid name, while the second entry will be the displayed name.",
+      "Only use the first name, as the second name changes based on game language settings!"
+    ],
     "fuels": {
       "diesel": {
         "creosote": 0.7,
+        "fuel_oil": 0.75,
         "diesel": 1.0,
         "lava": 1.0,
         "oil": 0.5,
+        "high_power_biodiesel": 1.1,
+        "naphtha": 0.75,
+        "kerosene": 0.9,
+        "diesel_sulfur": 0.85,
+        "refined_fuel": 1.05,
         "biodiesel": 0.8
       },
       "furnace": {
@@ -301,7 +335,8 @@
       },
       "avgas": {
         "lava": 1.0,
-        "gasoline": 1.0
+        "gasoline": 1.0,
+        "kerosene": 0.95
       },
       "electricity": {
         "lava": 1.0
@@ -309,6 +344,7 @@
       "gasoline": {
         "lava": 1.0,
         "gasoline": 1.0,
+        "bioethanol": 0.85,
         "ethanol": 0.85
       },
       "water": {
