@@ -14,18 +14,41 @@ CHRONICLES = os.path.join(pack.ROOT, 'config', 'skyzer_beyond', 'chronicles')
 MANIFEST = os.path.join(HERE, 'genere.json')
 # importance : (Éclats, XP, forme, taille)
 TIERS = {'p': (2, 10, 'square', 1.0), 'n': (5, 25, 'circle', 1.2), 'g': (20, 80, 'hexagon', 1.5),
-         'f': (100, 300, 'gear', 2.0)}
-GROUPS = [{'id': 'technologie', 'title': {'fr_fr': 'Technologie', 'en_us': 'Technology'}, 'order': 10,
-           'color': '#fb923c'}]
+         'f': (100, 300, 'gear', 2.0), 'r': (5, 20, 'diamond', 1.0)}
+GROUPS = [{'id': i, 'title': {'fr_fr': fr, 'en_us': en}, 'order': o, 'color': col} for i, fr, en, o, col in (
+    ('technologie', 'Technologie', 'Technology', 10, '#fb923c'), ('magie', 'Magie', 'Magic', 20, '#a78bfa'),
+    ('exploration', 'Exploration', 'Exploration', 30, '#38bdf8'), ('combat', 'Combat', 'Combat', 40, '#ef4444'),
+    ('vie', 'Vie', 'Life', 50, '#84cc16'), ('construction', 'Construction', 'Building', 60, '#d6a562'),
+    ('defis', 'Défis', 'Challenges', 70, '#fbbf24'))]
+# forme des objectifs des fiches : type -> (champ de la cible, champ du nombre)
+GOALS = {'item': ('item', 'count'), 'deliver': ('item', 'count'), 'kill': ('entity', 'count'),
+         'place': ('block', 'count'), 'break': ('block', 'count'), 'dimension': ('dimension', None),
+         'biome': ('biome', None), 'structure': ('structure', None), 'advancement': ('advancement', None),
+         'stat': ('stat', 'value'), 'xp': (None, 'level'), 'energy': (None, 'amount'), 'fluid': ('fluid', 'amount'),
+         'event': ('event', 'count'), 'check': (None, None)}
+KINDS = {'dimension': 'visit_dimension', 'biome': 'visit_biome', 'structure': 'visit_structure', 'xp': 'xp_level',
+         'deliver': 'item', 'check': 'checkbox'}
+EVENTS = ('borne_used shop_sold shop_bought contract_done daily_claimed crew_joined domain_created codex_read '
+          'ruin_found ruin_restored mini_boss_defeated guardian_defeated messenger_received stall_opened '
+          'trade_done city_quarter city_boss').split()
 
 
-def load_sheets():
-    chapters, sources = [], set()
+def load_sheets(only=()):
+    """only : noms de fiches ; les autres fiches en cours d'écriture peuvent être cassées sans gêner."""
+    chapters, sources, mine = [], set(), set()
     for path in sorted(glob.glob(os.path.join(HERE, 'fiches', '*.py'))):
-        ns = runpy.run_path(path)
+        name = os.path.basename(path)[:-3]
+        try:
+            ns = runpy.run_path(path)
+        except (Exception, SystemExit):
+            if only and name not in only:
+                continue
+            raise
         chapters += ns['CHAPTERS']
         sources |= set(ns.get('SOURCES', ()))
-    return chapters, sources
+        if name in only:
+            mine |= {c['id'] for c in ns['CHAPTERS']}
+    return chapters, sources, mine
 
 
 def check_layout(c):
@@ -74,7 +97,12 @@ def check(chapters, sources):
             ancestors[i] = out
         return ancestors[i]
 
-    asked = {o[1] for q in quests.values() for o in q['goals'] if o[0] == 'item'}
+    asked = {o[1] for q in quests.values() for o in q['goals'] if o[0] in ('item', 'deliver')}
+    structures, advancements = pack.data_ids()
+    registries = {'entity': pack.registry('entities'), 'block': pack.registry('block'),
+                  'biome': pack.registry('biome'), 'dimension': pack.registry('dimension'),
+                  'fluid': pack.registry('fluid'), 'structure': structures, 'advancement': advancements,
+                  'event': EVENTS, 'item': known}
     for c in chapters:
         errors += check_layout(c)
         spots = []
@@ -94,14 +122,24 @@ def check(chapters, sources):
                 if abs(q['x'] - other['x']) < size and abs(q['y'] - other['y']) < size:
                     errors.append(f"{i} : chevauche {other['id']}")
             spots.append(q)
-            before = {o[1] for a in up(i) for o in quests[a]['goals'] if o[0] == 'item'}
+            if not re.fullmatch(r'[a-z0-9_.:]+', q['icon']) or q['icon'] not in known:
+                errors.append(f"{i} : icône inconnue {q['icon']}")
+            before = {o[1] for a in up(i) for o in quests[a]['goals'] if o[0] in ('item', 'deliver')}
             for goal in q['goals']:
-                if goal[0] != 'item':
+                kind = goal[0]
+                if kind not in GOALS:
+                    errors.append(f'{i} : objectif inconnu {kind}')
+                    continue
+                field, number = GOALS[kind]
+                if number and (len(goal) < 2 or not isinstance(goal[-1], int) or goal[-1] < 1):
+                    errors.append(f'{i} : nombre manquant ({kind})')
+                if field in registries and goal[1] not in registries[field]:
+                    errors.append(f'{i} : {field} inconnu {goal[1]}')
+                    continue
+                if kind not in ('item', 'deliver'):
                     continue
                 item = goal[1]
-                if item not in known:
-                    errors.append(f'{i} : objet inconnu {item}')
-                elif item not in need:
+                if item not in need:
                     errors.append(f'{i} : objet inobtenable {item}')
                 else:
                     for machine in need[item]:
@@ -114,13 +152,15 @@ def check(chapters, sources):
 
 def goal_json(goal):
     kind = goal[0]
-    if kind == 'item':
-        return {'type': 'item', 'item': goal[1], 'count': goal[2] if len(goal) > 2 else 1}
-    if kind == 'check':
-        return {'type': 'checkbox'}
-    if kind == 'advancement':
-        return {'type': 'advancement', 'advancement': goal[1]}
-    raise SystemExit(f'objectif non géré : {kind}')
+    field, number = GOALS[kind]
+    out = {'type': KINDS.get(kind, kind)}
+    if field:
+        out[field] = goal[1]
+    if number:
+        out[number] = goal[-1]
+    if kind == 'deliver':
+        out['consume'] = True
+    return out
 
 
 def text(pair):
@@ -141,6 +181,8 @@ def documents(chapters):
                  'objectives': [goal_json(g) for g in q['goals']],
                  'rewards': [{'type': 'eclats', 'cents': cents * 100}, {'type': 'xp', 'points': xp}]
                  + [{'type': 'item', 'item': i, 'count': n} for i, n in q['gifts']]}
+            if q['tier'] == 'r':
+                d['repeatable'], d['repeat_cooldown_seconds'], d['optional'] = True, 86400, True
             if q['after']:
                 d['dependencies'] = {'mode': 'any' if q['any'] else 'all', 'quests': q['after']}
             docs[f"{base}/quests/{q['id']}.json"] = d
@@ -181,15 +223,23 @@ def write(chapters):
 
 
 if __name__ == '__main__':
-    chapters, sources = load_sheets()
+    only = tuple(a.split('=', 1)[1] for a in sys.argv if a.startswith('--only='))
+    chapters, sources, mine = load_sheets(only)
     problems = check(chapters, sources)
+    if only:
+        chapters = [c for c in chapters if c['id'] in mine]
+        ids = mine | {q['id'] for c in chapters for q in c['quests']}
+        problems = [p for p in problems if p.split(' : ')[0] in ids]
+        print(f"vous : {len(chapters)} chapitres, {sum(len(c['quests']) for c in chapters)} quêtes")
     for p in problems:
         print('ERREUR', p)
-    if '--apercu' in sys.argv:
+    if '--apercu' in sys.argv and not problems:
         import apercu
-        for p in apercu.run(chapters, TIERS):
+        seen = apercu.run(chapters, TIERS, shots='--sans-images' not in sys.argv)
+        for p in seen:
             print('VU', p)
+        problems += seen
     if problems:
         sys.exit(1)
-    if '--check' not in sys.argv:
+    if '--check' not in sys.argv and not only:
         write(chapters)

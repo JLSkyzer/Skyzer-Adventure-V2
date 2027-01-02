@@ -40,6 +40,27 @@ def items():
     return known
 
 
+def registry(name):
+    """Identifiants du dump : entities, block, biome, dimension, fluid."""
+    known = {}
+    for path in glob.glob(os.path.join(ROOT, '.pourclaude', 'dumpcontent', '*', name + '.json')):
+        with open(path, encoding='utf-8') as f:
+            known.update(json.load(f))
+    return known
+
+
+def data_ids():
+    """(structures, progrès) déclarés par les jars."""
+    out = {'worldgen/structure': set(), 'advancements': set()}
+    for jar in jars():
+        with zipfile.ZipFile(jar) as z:
+            for n in z.namelist():
+                m = re.match(r'data/([^/]+)/(worldgen/structure|advancements)/(.+)\.json$', n)
+                if m:
+                    out[m[2]].add(f'{m[1]}:{m[3]}')
+    return out['worldgen/structure'], out['advancements']
+
+
 def _read(z, name):
     return json.loads(z.read(name).decode('utf-8-sig'), strict=False)
 
@@ -131,6 +152,22 @@ def _slots(recipe):
             yield choices
 
 
+_OUTPUTS = ('results', 'result', 'output', 'outputs', 'itemOutput', 'mainOutput', 'item_output')
+
+
+def _anywhere(node):
+    """Tout ingrédient enfoui dans une recette d'un format propre à un mod."""
+    if isinstance(node, list):
+        for x in node:
+            yield from _anywhere(x)
+    elif isinstance(node, dict):
+        if isinstance(node.get('item'), str) or isinstance(node.get('tag'), str):
+            yield node
+        else:
+            for x in node.values():
+                yield from _anywhere(x)
+
+
 def normalize(recipes):
     """[(id, type, sorties, cases, machines)]"""
     for rid, r in recipes.items():
@@ -144,7 +181,9 @@ def normalize(recipes):
         if heat in ('heated', 'superheated'):
             stations.append('create:blaze_burner')
         slots = list(_slots(r))
-        outputs = list(_stacks(r.get('results') or r.get('result') or r.get('output') or []))
+        outputs = list(_stacks(next((r[k] for k in _OUTPUTS if r.get(k)), [])))
+        if not slots and not kind.startswith(('minecraft:', 'create:')):
+            slots = [[n] for k, v in r.items() if k not in _OUTPUTS for n in _anywhere(v)]
         if kind == 'create:sequenced_assembly':
             slots = list(_slots({'ingredient': r['ingredient']}))
             for step in r['sequence']:

@@ -4,7 +4,7 @@ exécutés par Edge sans fenêtre. Mesure les titres coupés et les chevauchemen
 Hypothèse : fenêtre de jeu 960 x 540 en pixels d'interface (1920 x 1080, échelle 2), soit une carte de
 452 x 480. Les icônes sont les textures d'objet brutes : les blocs en 3D ne sont pas reproduits.
 """
-import base64, glob, html, json, os, re, subprocess, tempfile, zipfile
+import base64, glob, html, json, os, re, shutil, subprocess, tempfile, zipfile
 
 import pack
 
@@ -61,7 +61,7 @@ document.getElementById('r').textContent = JSON.stringify(out);
 
 
 def edge(args, path):
-    profile = os.path.join(tempfile.gettempdir(), 'skz_apercu_edge')
+    profile = os.path.join(tempfile.gettempdir(), f'skz_apercu_edge_{os.getpid()}')
     return subprocess.run([EDGE, '--headless=new', '--disable-gpu', '--hide-scrollbars', f'--user-data-dir={profile}',
                            '--virtual-time-budget=3000', *args, 'file:///' + path.replace('\\', '/')],
                           capture_output=True, timeout=90).stdout.decode('utf-8', 'replace')
@@ -98,4 +98,6 @@ def run(chapters, tiers, shots=True):
                 f.write(page(code, c, data, w, h))
             edge([f'--window-size={max(w, 500)},{h + 100}', f'--screenshot={os.path.join(OUT, c["id"] + ".png")}'], path)
         os.remove(path)
+    shutil.rmtree(os.path.join(tempfile.gettempdir(), f'skz_apercu_edge_{os.getpid()}'),
+                  ignore_errors=True)
     return problems

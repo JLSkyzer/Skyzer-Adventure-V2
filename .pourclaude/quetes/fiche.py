@@ -17,10 +17,15 @@ def chapter(id, order, icon, title, text, quests, grid, prefix, group='technolog
 
 
 def quest(id, after, tier, goals, title, text, icon=None, gifts=(), any=False):
-    """tier : p petite, n notable, g palier, f fin de chaîne."""
+    """tier : p petite, n notable, g palier, f fin de chaîne, r répétable (24 h).
+    icon est obligatoire quand le premier objectif ne porte pas sur un objet."""
     if isinstance(goals, str):
         goals = [('item', goals)]
     elif isinstance(goals, tuple):
         goals = [goals]
+    if not icon:
+        if goals[0][0] not in ('item', 'deliver'):
+            raise SystemExit(f'{id} : icon obligatoire')
+        icon = goals[0][1]
     return {'id': id, 'after': after.split() if isinstance(after, str) else after, 'tier': tier, 'goals': goals,
-            'title': title, 'text': text, 'icon': icon or goals[0][1], 'gifts': list(gifts), 'any': any}
+            'title': title, 'text': text, 'icon': icon, 'gifts': list(gifts), 'any': any}
