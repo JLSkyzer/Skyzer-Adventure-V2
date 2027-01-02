@@ -316,7 +316,8 @@ def write(articles):
                  'buyPrice': round(a['buy'] * 100)}
             if a['sell'] is not None:
                 e['sellPrice'] = round(a['sell'] * 100)
-                e['market'] = {'dailySellLimit': 0, 'referenceVolume': a['volume'], 'floorPercent': 0}
+                e['market'] = {'dailySellLimit': 0, 'referenceVolume': a['volume'], 'floorPercent': 0,
+                               'buyReferenceVolume': 1000}
             if a['tier']:
                 e['reputation'] = {'order': ORDERS[category], 'tier': a['tier']}
             e['name'] = name(a['item'])
