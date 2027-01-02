@@ -25,6 +25,8 @@
   "range_increase_per_level": 0.25,
   "cooldown_reduction_per_level": 0.15,
   "siphon_mana_per_level": 5,
+  "melee_damage_per_level": 1.0,
+  "melee_mana_per_level": 20,
   "condenser_tick_interval": 50,
   "recent_spell_expiry_ticks": 1200,
   "creative_mode_bypass_arcane_lock": false,
@@ -42,5 +44,6 @@
   "player_block_damage": true,
   "block_players_allies_damage": true,
   "block_owned_allies_damage": true,
-  "forfeit_chance": 0.2
+  "forfeit_chance": 0.2,
+  "lectern_search_radius": 8
 }

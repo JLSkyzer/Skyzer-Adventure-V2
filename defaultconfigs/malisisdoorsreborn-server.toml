@@ -1,0 +1,483 @@
+
+#Door restrictions
+[doorRestrictions]
+	#Supports exact IDs, namespace, prefix and suffix wildcards.
+	#Example: "malisisdoorsreborn:hbm_*" disables all HBM doors.
+	disabledDoors = []
+
+#Recipe compatibility
+[recipeCompatibility]
+	enableCreateRecipes = true
+	enableImmersiveEngineeringRecipes = true
+
+#Garage door properties
+[garageDoor]
+	#Range: 10 ~ 32
+	maximumHeight = 10
+	#Range: 10 ~ 32
+	maximumConnectedWidth = 10
+
+#Vertical blast door properties
+[verticalBlastDoor]
+	#Range: 10 ~ 32
+	maximumConnectedWidth = 10
+
+#Door hardness and blast resistance
+[doorStrength]
+
+	[doorStrength.wooden_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.wood_sliding_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.wood_accordion_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 2.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.wooden_french_sliding_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 2.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.shoji_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 2.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.saloon_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.camo_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.copper_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.iron_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 5.0
+
+	[doorStrength.curtain]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 0.4
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 0.4
+
+	[doorStrength.timber_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.security_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 10.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 15.0
+
+	[doorStrength.tavern_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.airlock_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.iron_sliding_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.jail_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 7.5
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.jail_swing_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 7.5
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.dungeon_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 7.5
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.laboratory_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 6.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.factory_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 6.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.bostwick_gate]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.reinforced_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 25.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 250.0
+
+	[doorStrength.metal_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 7.5
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 15.0
+
+	[doorStrength.office_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 6.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.hi_tech_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 10.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 25.0
+
+	[doorStrength.bunker_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 25.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 250.0
+
+	[doorStrength.forcefield_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 2.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.carriage_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.medieval_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.large_wooden_double_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.large_copper_double_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 7.5
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 200.0
+
+	[doorStrength.large_iron_double_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 10.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 200.0
+
+	[doorStrength.large_rusty_double_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 10.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 200.0
+
+	[doorStrength.garage_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.wooden_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.wood_sliding_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.camo_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.copper_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 3.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.iron_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 5.0
+
+	[doorStrength.iron_sliding_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.airlock_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 5.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 6.0
+
+	[doorStrength.sliding_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 6.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.dungeon_trapdoor]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 7.5
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 10.0
+
+	[doorStrength.rusty_hatch]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 10.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 200.0
+
+	[doorStrength.swinging_fence_gate]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 2.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3.0
+
+	[doorStrength.hbm_cargo_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 15.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 100.0
+
+	[doorStrength.hbm_qe_sliding_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 15.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 100.0
+
+	[doorStrength.hbm_fire_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 30.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1000.0
+
+	[doorStrength.hbm_water_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 40.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1000.0
+
+	[doorStrength.hbm_sliding_seal_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 25.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 250.0
+
+	[doorStrength.hbm_vehicle_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 30.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1000.0
+
+	[doorStrength.hbm_round_airlock_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 40.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1000.0
+
+	[doorStrength.hbm_qe_containment_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 60.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1500.0
+
+	[doorStrength.hbm_sliding_blast_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 60.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1500.0
+
+	[doorStrength.hbm_vertical_blast_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 60.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 1500.0
+
+	[doorStrength.hbm_secure_access_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 75.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 2000.0
+
+	[doorStrength.hbm_vault_door]
+		#Hardness (mining time).
+		#Range: 0.1 ~ 1000.0
+		hardness = 100.0
+		#Resistance to explosions.
+		#Range: 0.0 ~ 10000.0
+		blastResistance = 3000.0
+

@@ -1,6 +1,1010 @@
-# Comptoir sans limite : le marché vivant régule les prix de rachat.
-[shop]
-	dailySellLimit = 0
+
+[core]
+	#Interval between two batched journal writes (ms).
+	#Range: 100 ~ 60000
+	journalFlushMillis = 1000
+	#If DimThread is installed, sets the dimthread_active rule to false: the mod is
+	#not compatible with dimensions running on separate threads (the server may stop).
+	disableDimThread = true
+
+[actionlog]
+	#Action log (blocks, containers, explosions, deaths, staff commands). Read at startup.
+	enabled = true
+	#Days kept; older files are purged at startup and once a day.
+	#Range: 1 ~ 3650
+	retentionDays = 30
+	#Seconds between two writes (on a separate thread).
+	#Range: 1 ~ 60
+	flushIntervalSeconds = 2
+	#Number of actions that triggers an early write.
+	#Range: 16 ~ 65536
+	maxBatch = 2048
+	#Maximum radius of /skz lookup r:.
+	#Range: 1 ~ 1000
+	lookupMaxRadius = 100
+	#Period used by /skz lookup without t: (e.g. 12h, 3d).
+	lookupDefaultTime = "3d"
+	#Most recent results returned by a search.
+	#Range: 10 ~ 10000
+	maxResults = 1000
+	#Range: 3 ~ 50
+	pageSize = 10
+	#Commands logged whoever runs them (without the /).
+	staffCommands = ["gamemode", "give", "tp", "teleport", "kill", "effect", "enchant", "xp", "experience", "op", "deop", "ban", "ban-ip", "pardon", "pardon-ip", "kick", "whitelist", "clear", "fill", "setblock", "summon", "time", "weather", "gamerule", "rank", "eco", "skz", "sceau", "mute", "unmute", "tempban", "unban", "warn", "freeze", "invsee", "ecsee", "vanish", "god", "fly", "heal", "feed", "setspawn", "setwarp", "delwarp", "broadcast", "sudo", "spyprivate", "alts", "realname", "reports"]
+	#Log every command typed by a staff member.
+	logAllCommandsOfStaff = true
+
+[sceau]
+	#If false: the Sceau never applies.
+	enabled = true
+	#AUTO: offline-mode dedicated server only. ALWAYS: also in online mode and for guests of a LAN world.
+	#Allowed Values: AUTO, ALWAYS
+	mode = "AUTO"
+	#Login without a password (same IP) for this many hours; 0 = never.
+	#Range: 0 ~ 720
+	sessionHours = 12
+	#Accounts an IP address can register; 0 = unlimited.
+	#Range: 0 ~ 1000
+	maxAccountsPerIp = 3
+	#Password failures before a lockout, per IP and per account.
+	#Range: 1 ~ 20
+	maxAttempts = 5
+	#Logins an IP address can leave waiting for a password at the same time.
+	#Range: 1 ~ 1000
+	maxPendingPerIp = 6
+	#Successive lockout durations of an IP (minutes).
+	lockMinutes = [1, 5, 30]
+	#Hours without a failure after which the lockout level is forgotten.
+	#Range: 1 ~ 720
+	lockResetHours = 24
+	#Maximum time to authenticate.
+	#Range: 15 ~ 600
+	loginTimeoutSeconds = 60
+	#PBKDF2 iterations required for new accounts (minimum 210,000).
+	#Range: 210000 ~ 10000000
+	iterations = 210000
+	#Minimum password length (checked by the client).
+	#Range: 4 ~ 64
+	minPasswordLength = 6
+
+[economy]
+	#If false: the economy is inactive.
+	enabled = true
+	#Starting balance (cents).
+	#Range: 0 ~ 99999999999999
+	startingCents = 0
+	#Tax on /pay (percent), destroyed.
+	#Range: 0.0 ~ 100.0
+	payTaxPercent = 0.0
+	#Days the money journal is kept on disk (0: forever). Old files are removed at startup.
+	#Range: 0 ~ 36500
+	journalDays = 365
+	#Smallest transfer between players (cents).
+	#Range: 1 ~ 99999999999999
+	minPayCents = 100
+	#Delay between two transfers of the same player (seconds, 0: none).
+	#Range: 0 ~ 3600
+	payDelaySeconds = 2
+
+	[economy.values]
+		#Value in cents of coin_10c
+		#Range: 1 ~ 99999999999999
+		coin_10c = 10
+		#Value in cents of coin_50c
+		#Range: 1 ~ 99999999999999
+		coin_50c = 50
+		#Value in cents of coin_1
+		#Range: 1 ~ 99999999999999
+		coin_1 = 100
+		#Value in cents of coin_5
+		#Range: 1 ~ 99999999999999
+		coin_5 = 500
+		#Value in cents of coin_10
+		#Range: 1 ~ 99999999999999
+		coin_10 = 1000
+		#Value in cents of coin_50
+		#Range: 1 ~ 99999999999999
+		coin_50 = 5000
+		#Value in cents of bill_100
+		#Range: 1 ~ 99999999999999
+		bill_100 = 10000
+		#Value in cents of bill_500
+		#Range: 1 ~ 99999999999999
+		bill_500 = 50000
+		#Value in cents of bill_1000
+		#Range: 1 ~ 99999999999999
+		bill_1000 = 100000
+
+[essentials]
+	#If false: all essentials commands are inactive.
+	enabled = true
+
+	[essentials.teleport]
+		#Seconds to stand still before a teleport.
+		#Range: 0 ~ 60
+		warmupSeconds = 3
+		#Distance (blocks) beyond which moving cancels the teleport.
+		#Range: 0.0 ~ 10.0
+		moveTolerance = 0.5
+		#Cooldown per command, in seconds: "command=seconds".
+		cooldowns = ["home=5", "spawn=5", "warp=5", "tpa=30", "tpahere=30", "back=10", "rtp=300"]
+
+	[essentials.tpa]
+		#Lifetime of a teleport request.
+		#Range: 5 ~ 3600
+		expireSeconds = 60
+
+	[essentials.rtp]
+		#Minimum radius (at least 200: never inside the protected spawn).
+		#Range: 200 ~ 1000000
+		minRadius = 500
+		#Range: 300 ~ 1000000
+		maxRadius = 5000
+		dimensions = ["minecraft:overworld"]
+		#Attempts before giving up.
+		#Range: 1 ~ 200
+		attempts = 16
+
+	[essentials.combat]
+		#Fights between players block teleports and escaping by logging out.
+		enabled = true
+		#Seconds a player stays in combat after a hit given or received.
+		#Range: 1 ~ 600
+		seconds = 15
+		#Seconds the body stays in the world when a player logs out in combat (0: leaves at once).
+		#Range: 0 ~ 600
+		logoutSeconds = 60
+
+	[essentials.afk]
+		#Minutes without moving before a player is shown as away in the player list (0: never).
+		#Range: 0 ~ 600
+		minutes = 5
+
+	[essentials.kits]
+		#Kit given on first login (empty: none).
+		starterKit = "depart"
+
+	[essentials.sanctions]
+		#A /ban also bans the IP address.
+		banIpByDefault = false
+
+	[essentials.mute]
+		#Commands a muted player cannot use.
+		blockedCommands = ["msg", "tell", "w", "r", "me", "mail", "say", "trade"]
+
+[messenger]
+	#Enables Messengers and their terminals.
+	enabled = true
+	#Time base of flights: game time (ticks). It is FROZEN while the server is stopped: a
+	#maintenance stop delivers nothing at once and duplicates nothing (informative setting, cannot be changed).
+	timeBase = "game_time"
+	#Speed of a Messenger, in blocks per second.
+	#Range: 0.5 ~ 1000.0
+	speedBlocksPerSecond = 8.0
+	#Maximum duration of a leg (outbound or return), in seconds, excluding the cross-dimension extra.
+	#Range: 5 ~ 86400
+	maxLegSeconds = 300
+	#Fixed shipping fee, in cents.
+	#Range: 0 ~ 100000000
+	feeFixedCents = 100
+	#Shipping fee per 100 blocks, in cents.
+	#Range: 0 ~ 100000000
+	feeCentsPer100Blocks = 10
+	#Extra duration of a leg between two dimensions, in seconds.
+	#Range: 0 ~ 86400
+	interDimExtraSeconds = 60
+	#Extra fee between two dimensions, in cents.
+	#Range: 0 ~ 100000000
+	interDimFeeCents = 500
+	#Overrides per pair of dimensions, lines 'dimA|dimB|seconds|cents' (unordered pair).
+	interDimPairs = []
+	#Item stacks a Messenger carries in one trip (base cargo).
+	#Range: 1 ~ 54
+	baseCargoStacks = 9
+	#Orders or shipments waiting per terminal.
+	#Range: 1 ~ 256
+	maxQueuePerTerminal = 16
+	#Time allowed to place a dismantled terminal again (game time, in seconds). After that,
+	#queued trips are refunded and pending deliveries go to the Post Relay.
+	#Range: 0 ~ 604800
+	removedTerminalGraceSeconds = 600
+	#Flight simulation interval, in ticks.
+	#Range: 5 ~ 200
+	stepIntervalTicks = 20
+	#Radius (blocks) around a player within which flight paths are sent to them for display.
+	#Range: 32 ~ 1024
+	trackRadiusBlocks = 160
+	#Speed multiplier of the Speed upgrades, tiers 1 to 3.
+	speedMultipliers = [1.5, 2.0, 3.0]
+	#Stacks per trip of the Cargo upgrades, tiers 1 to 3.
+	cargoStacks = [18, 27, 36]
+	#Maximum number of Messengers of a terminal with the Swarm upgrades.
+	#Range: 1 ~ 16
+	swarmMaxMessengers = 4
+	#Share of the cross-dimension penalty kept with the Dimensional Jump, in percent.
+	#Range: 0 ~ 100
+	dimJumpPercent = 50
+	#Energy buffer of an automatic terminal, in FE.
+	#Range: 0 ~ 100000000
+	autoEnergyCapacity = 100000
+	#Maximum energy received per tick, in FE.
+	#Range: 1 ~ 100000000
+	autoEnergyMaxReceive = 1000
+	#Energy used per trip of an automatic terminal, in FE.
+	#Range: 0 ~ 100000000
+	autoEnergyPerTrip = 2000
+	#Interval of the automatic terminal logic, in ticks.
+	#Range: 5 ~ 200
+	autoStepTicks = 20
 
 [market]
-	floorPercent = 0
+	#Enables the living market: the Counter's BUYBACK prices drop with the volume sold.
+	enabled = true
+	#Width of the sliding volume window, in market hours.
+	#Range: 1 ~ 168
+	windowHours = 12
+	#Volume sold within the window that halves the buyback price.
+	#Range: 1 ~ 1000000000
+	referenceVolume = 1000
+	#Maximum price recovery per market hour, in percent of the base price.
+	#Range: 1 ~ 100
+	recoveryPercentPerHour = 10
+	#Floor of the buyback price, in percent of the base price.
+	#Range: 0 ~ 100
+	floorPercent = 30
+	#Length of a market hour, in ticks. Lower it only for testing.
+	#Range: 20 ~ 72000
+	marketHourTicks = 72000
+	#Interval of the pass that advances states and records history, in ticks.
+	#Range: 20 ~ 72000
+	snapshotIntervalTicks = 1200
+
+[schem]
+	#If false: no .schem structure is placed.
+	enabled = true
+	#Block placed instead of a block missing from the game (mod not installed).
+	fallbackBlock = "minecraft:stone"
+	#Placement budget per server tick, in milliseconds.
+	#Range: 1 ~ 45
+	ticksBudgetMillis = 20
+	#Maximum blocks placed per server tick.
+	#Range: 100 ~ 1000000
+	maxBlocksPerTick = 20000
+
+[shop]
+	#Enables the Skyzer Counter.
+	enabled = true
+	#Articles per page in the Counter's list.
+	#Range: 4 ~ 48
+	pageSize = 12
+	#Maximum lines in a cart.
+	#Range: 1 ~ 256
+	maxCartLines = 32
+	#Orders kept per player in the history.
+	#Range: 10 ~ 500
+	ordersHistory = 50
+	#Share of a limited stock that comes back every day (percent, 0: never). Overridden by market.restockPerDay of an article.
+	#Range: 0 ~ 100
+	dailyRestockPercent = 20
+	#Share of what players sell that goes back into the limited stock of the same article (percent).
+	#Range: 0 ~ 100
+	salesReturnPercent = 50
+	#Items a player may sell per article and per day (0: no limit). Overridden by market.dailySellLimit of an article.
+	#Range: 0 ~ 1000000
+	dailySellLimit = 256
+
+[spawn]
+	#False: the mod's spawn is neither chosen nor placed.
+	enabled = true
+	#Centre of the site search.
+	#Range: -10000000 ~ 10000000
+	centerX = 0
+	#Range: -10000000 ~ 10000000
+	centerZ = 0
+	#Name of the spawn .schem.
+	schem = "spawn_seuil_des_eveilles"
+	#Search radius (blocks).
+	#Range: 16 ~ 5000
+	searchRadius = 512
+	#Largest height gap (10% - 90% quantiles) under the footprint.
+	#Range: 0 ~ 100
+	maxRelief = 12
+	#Width of the ring blending into the terrain.
+	#Range: 0 ~ 64
+	ringWidth = 24
+	#Margin of the protected zone around the footprint.
+	#Range: 0 ~ 128
+	zoneMargin = 32
+	#Width of the Pantheon wall (blocks).
+	#Range: 3 ~ 15
+	pantheonWidth = 7
+
+[taverne]
+	#Longest tavern effect (ticks).
+	#Range: 20 ~ 6000
+	tavernMaxEffectTicks = 1200
+	#Price of a precise hint on the Rumour Board (cents).
+	#Range: 0 ~ 1000000
+	rumorPreciseCost = 500
+	#Registers the demo event skyzer_beyond:demo_event (for tests only: players see it on the Pylon).
+	demoEvent = false
+	#Plays ambient music in the tavern.
+	tavernMusic = true
+
+[chronicles]
+	#Chronicles. If false: the system is inert, no data is erased.
+	enabled = true
+	#Delay between two checks of visit objectives (ticks)
+	#Range: 5 ~ 200
+	visit_check_interval_ticks = 20
+	#Delay between two checks of possession, XP and advancement objectives (ticks)
+	#Range: 5 ~ 200
+	possession_check_interval_ticks = 20
+	#Give the Chronicles book on first join
+	give_starter_book = true
+	#Entering one of these dimensions unlocks the given Act for the whole team.
+	#Format: dimension=act or modid:*=act
+	act_dimensions = ["minecraft:the_nether=2", "ad_astra:*=3", "skyzer_beyond:*=3"]
+
+[contracts]
+	#Contracts and Orders. If false: no more draws, progress or rerolls; nothing is erased.
+	enabled = true
+	#Renewal time (HH:mm)
+	reset_time = "06:00"
+	#Day of the weekly renewal (MONDAY to SUNDAY)
+	weekly_reset_day = "MONDAY"
+	#Time zone (e.g. Europe/Paris); empty = the server's
+	timezone = ""
+	#Free rerolls per day
+	#Range: 0 ~ 10
+	free_rerolls_per_day = 1
+	#Prices of the day's paid rerolls, in cents, separated by commas; the last one repeats
+	reroll_prices = "500,1000,2000,4000"
+	#Daily contracts per Order
+	#Range: 0 ~ 3
+	daily_per_order = 1
+	#Weekly contracts per Order
+	#Range: 0 ~ 3
+	weekly_per_order = 1
+	#Chance that a weekly hunt targets a boss
+	#Range: 0.0 ~ 1.0
+	boss_weekly_chance = 0.25
+	#Delay between two checks of exploration contracts (ticks)
+	#Range: 5 ~ 200
+	explore_check_interval_ticks = 20
+	#Delay between two emissions of cosmetic particles (ticks)
+	#Range: 5 ~ 100
+	cosmetic_interval_ticks = 10
+	#Reminder of an unfinished delivery, this many minutes before the renewal (0: none)
+	#Range: 0 ~ 1440
+	reminder_minutes = 30
+
+[exchange]
+	#Enables exchanges between players (trade, Stalls, buy orders).
+	enabled = true
+	#Maximum price of a lot or a unit, in cents.
+	#Range: 1 ~ 1000000000
+	maxUnitPriceCents = 1000000000
+
+	[exchange.trade]
+		#Maximum distance in blocks for a trade; -1 = anywhere.
+		#Range: -1 ~ 30000000
+		maxDistance = -1
+		#Allows trading across two dimensions.
+		crossDimension = true
+		#Range: 5 ~ 600
+		requestSeconds = 60
+		#Slots offered per player.
+		#Range: 1 ~ 12
+		slots = 12
+		#Delay after a change before a player can confirm, in ticks.
+		#Range: 0 ~ 600
+		relockTicks = 60
+
+	[exchange.stall]
+		#Range: 1 ~ 12
+		maxOffers = 12
+		#Range: 1 ~ 2304
+		maxLotSize = 576
+		#Range: 1 ~ 64
+		maxLotsPerPurchase = 64
+		#Range: 1 ~ 64
+		nameMaxLength = 32
+		#What a Stall may spend per day buying from visitors, in cents, until its owner changes it (0: no limit).
+		#Range: 0 ~ 1000000000000
+		dailyBudgetCents = 100000
+
+	[exchange.orders]
+		#Range: 1 ~ 365
+		expiryDays = 7
+		#Range: 1 ~ 100
+		maxPerPlayer = 10
+		#Range: 1 ~ 1000000
+		maxQuantity = 100000
+
+	[exchange.directory]
+		#Range: 1 ~ 20
+		pageSize = 20
+		#Range: 1 ~ 30000000
+		maxRadius = 10000
+
+[postal]
+	#Enables the Post Relay (block, /mail). System deliveries always arrive.
+	enabled = true
+	#Number of mails beyond which player messages are refused.
+	#Range: 1 ~ 1000
+	capacity = 100
+	#Range: 1 ~ 1024
+	messageMaxLength = 256
+	#Delay in seconds between two messages from a player to the same recipient.
+	#Range: 0 ~ 3600
+	messageDelaySeconds = 10
+	#Unread messages a player can leave in the mailbox of the same recipient.
+	#Range: 1 ~ 1000
+	maxUnreadPerSender = 5
+	#Range: 20 ~ 12000
+	notifyIntervalTicks = 100
+
+[vigie]
+	#Enables the Watchtower (reads the Warehouse stock). If false: placed Watchtowers stay, with no reading or signal.
+	enabled = true
+	#Stock reading interval of a new Watchtower, in ticks.
+	#Range: 1 ~ 1200
+	defaultIntervalTicks = 20
+	#Minimum reading interval, in ticks.
+	#Range: 1 ~ 1200
+	minIntervalTicks = 5
+	#Maximum number of conditions per Watchtower.
+	#Range: 1 ~ 16
+	maxConditions = 8
+
+[codex]
+	#Skyzer Codex. If false: no more fragments in chests, reading refused; nothing is erased.
+	enabled = true
+	#True: reading a new fragment consumes the item; an already read one stays.
+	consume_on_read = true
+	#Delay between two searches of the Resonance Compass (ticks)
+	#Range: 20 ~ 72000
+	compass_cooldown_ticks = 100
+
+	[codex.daily]
+		#Daily login reward. If false: no more claims or reminders; nothing is erased (once enabled again, the days it was off count as missed).
+		enabled = true
+		#Time of the day change (HH:mm)
+		reset_time = "06:00"
+		#Time zone (e.g. Europe/Paris); empty = the server's
+		timezone = ""
+		#Reminder on login when the reward is waiting
+		reminder_on_login = true
+
+[screens]
+	#If false: the server sends nothing to the out-of-game screens.
+	enabled = true
+	#The server provides the Skyzer card of F3 (balance, contracts, Messengers, reputation).
+	debugSummary = true
+	#Every player sees the server load in the player list (TPS, and each world with Ctrl). If false: staff only.
+	showServerLoad = true
+
+[sentinels]
+	#Health multiplier of Sentinels created from now on.
+	#Range: 0.1 ~ 10.0
+	healthMultiplier = 1.0
+	#Damage multiplier of Sentinels created from now on.
+	#Range: 0.0 ~ 10.0
+	damageMultiplier = 1.0
+
+[ruins]
+	#Real days without a visit before the Sentinels of a Ruin come back (0: never).
+	#Range: 0 ~ 365
+	wakeDays = 7
+
+[guardian]
+	#Arenas awaken their Guardian (in addition to the guardians.enabled switch of skyzer_beyond-world.toml).
+	enabled = true
+	#Minimum share of the effective health to deal to receive the loot.
+	#Range: 0.0 ~ 0.5
+	minDamageShare = 0.02
+	#Range: 0.0 ~ 2.0
+	hpPerExtraPlayer = 0.6
+	#Range: 0.0 ~ 1.0
+	damagePerExtraPlayer = 0.2
+	#Range: 1 ~ 32
+	maxScalePlayers = 8
+	#Radius of the arena around its core.
+	#Range: 8 ~ 64
+	arenaRadius = 24
+	#Blocks around the core that players can neither break nor build on (0: none). The rest of the Ruin can always be mined.
+	#Range: 0 ~ 32
+	protectedRadius = 16
+	#After this long without a player, the Guardian withdraws (full health at the next awakening).
+	#Range: 20 ~ 72000
+	resetAfterEmptyTicks = 1200
+	#Rearm delay after a victory, in game ticks.
+	#Range: 0 ~ 1728000
+	rearmDelayTicks = 36000
+	#Search radius of the Resonance Compass.
+	#Range: 8 ~ 256
+	compassSearchRadiusChunks = 100
+	#Chance, per participant, to receive the Guardian's relic.
+	#Range: 0.0 ~ 1.0
+	relicChance = 0.25
+
+	[guardian.seve]
+		#Range: 1.0 ~ 1024.0
+		maxHealth = 300.0
+		#Range: 0.0 ~ 100.0
+		attackDamage = 8.0
+		#Range: 0.0 ~ 30.0
+		armor = 6.0
+		#Range: 0.05 ~ 1.0
+		speed = 0.25
+
+	[guardian.engrenage]
+		#Range: 1.0 ~ 1024.0
+		maxHealth = 500.0
+		#Range: 0.0 ~ 100.0
+		attackDamage = 12.0
+		#Range: 0.0 ~ 30.0
+		armor = 12.0
+		#Range: 0.05 ~ 1.0
+		speed = 0.22
+
+	[guardian.etoiles]
+		#Range: 1.0 ~ 1024.0
+		maxHealth = 800.0
+		#Range: 0.0 ~ 100.0
+		attackDamage = 16.0
+		#Range: 0.0 ~ 30.0
+		armor = 16.0
+		#Range: 0.05 ~ 1.0
+		speed = 0.28
+
+[fusion]
+	#Mana held by a mana port.
+	#Range: 1000 ~ 100000000
+	manaCapacity = 1000000
+	#FE held by an energy port.
+	#Range: 1000 ~ 100000000
+	energyCapacity = 2000000
+	#FE accepted per tick and per port.
+	#Range: 1 ~ 100000000
+	energyInput = 20000
+	#Create stress of the kinetic port, per RPM.
+	#Range: 0.0 ~ 1024.0
+	kineticStressImpact = 16.0
+
+[relic]
+	#Turns off the effect of all relics without unequipping them.
+	enabled = true
+
+	[relic.sap_talisman]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 2.0
+		heal = 1.0
+
+	[relic.gear_bracer]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 0.5
+		bonus = 0.2
+
+	[relic.broken_astrolabe]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.25 ~ 1.0
+		factor = 0.5
+
+	[relic.echo_crown]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 8.0
+		health = 4.0
+
+	[relic.bramble_thorn]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 0.3
+		share = 0.15
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 6.0
+		max = 3.0
+
+	[relic.rogue_core]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 0.5
+		resistance = 0.3
+
+	[relic.herald_plume]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 0.2
+		bonus = 0.1
+
+	[relic.seve_lens]
+		enabled = true
+
+	[relic.breath_pearl]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.25 ~ 1.0
+		factor = 0.5
+
+	[relic.wanderer_ring]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 0.5
+		bonus = 0.15
+
+	[relic.fusion_ring]
+		enabled = true
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 4.0
+		armor = 2.0
+		#The maximum of the range is the cap.
+		#Range: 0.0 ~ 2.0
+		toughness = 1.0
+
+[fauna]
+	#Natural spawning of the fauna (in addition to the fauna.enabled switch of skyzer_beyond-world.toml).
+	enabled = true
+	#Regrowth of the Sap Grazer's fleece.
+	#Range: 20 ~ 1728000
+	sap_grazer_regrowTicks = 6000
+	#Average interval (± 20%) between two molts of the Brass Beetle.
+	#Range: 20 ~ 1728000
+	brass_beetle_shedTicks = 12000
+	#Delay before a Star Moth's dust can be collected again.
+	#Range: 20 ~ 1728000
+	star_moth_dustCooldownTicks = 6000
+
+	[fauna.sap_grazer]
+		enabled = true
+		#Share of spawn attempts accepted.
+		#Range: 0.0 ~ 1.0
+		spawnChance = 1.0
+
+	[fauna.brass_beetle]
+		enabled = true
+		#Share of spawn attempts accepted.
+		#Range: 0.0 ~ 1.0
+		spawnChance = 1.0
+
+	[fauna.star_moth]
+		enabled = true
+		#Share of spawn attempts accepted.
+		#Range: 0.0 ~ 1.0
+		spawnChance = 1.0
+
+	[fauna.rupture_wraith]
+		enabled = true
+		#Share of spawn attempts accepted.
+		#Range: 0.0 ~ 1.0
+		spawnChance = 1.0
+
+	[fauna.crystal_prowler]
+		enabled = true
+		#Share of spawn attempts accepted.
+		#Range: 0.0 ~ 1.0
+		spawnChance = 1.0
+
+	[fauna.cog_mite]
+		enabled = true
+		#Share of spawn attempts accepted.
+		#Range: 0.0 ~ 1.0
+		spawnChance = 1.0
+
+[companions]
+	#Natural spawning of the Glider and the Gleaner (in addition to fauna.enabled of skyzer_beyond-world.toml).
+	enabled = true
+	#Range: 0.0 ~ 1.0
+	glider_tameChance = 0.25
+	#Blocks per tick.
+	#Range: 0.1 ~ 1.5
+	glider_glideSpeed = 0.5
+	#Gliding descent, blocks per tick (minimum 0.04: below that the server kicks the rider).
+	#Range: 0.04 ~ 0.5
+	glider_sinkRate = 0.06
+	#Range: 1 ~ 20
+	glider_maxFlaps = 5
+	#Ticks on the ground to recover one wing flap.
+	#Range: 1 ~ 1200
+	glider_flapRecoveryTicks = 60
+	#Pickup radius of the Gleaner around its owner.
+	#Range: 1 ~ 16
+	gleaner_pickupRadius = 6
+	#Range: 4 ~ 64
+	gleaner_maxOwnerDistance = 24
+
+[miniboss]
+	#Mini-boss spawning (in addition to fauna.enabled of skyzer_beyond-world.toml).
+	enabled = true
+	#Range: 20 ~ 72000
+	checkIntervalTicks = 600
+	#Range: 0 ~ 20
+	maxActive = 3
+	#Range: 0 ~ 100000
+	minDistanceFromSpawn = 512
+	#Delay after a spawn near a player.
+	#Range: 0 ~ 1728000
+	playerCooldownTicks = 24000
+	announce = true
+	#0: the whole dimension.
+	#Range: 0 ~ 100000
+	announceRadius = 256
+	#After this long without a player within 128 blocks, the mini-boss leaves.
+	#Range: 100 ~ 1728000
+	despawnAfterEmptyTicks = 6000
+	#Range: 200 ~ 1728000
+	maxLifetimeTicks = 48000
+	#Relic chance per participant.
+	#Range: 0.0 ~ 1.0
+	relicChance = 0.1
+	#Chance per check and per player, at night in forests.
+	#Range: 0.0 ~ 1.0
+	rupture_bramble_chance = 0.02
+	#Chance per check and per player, in mountains or badlands.
+	#Range: 0.0 ~ 1.0
+	rogue_automaton_chance = 0.015
+	#Chance that a restored Ruin attracts the Herald.
+	#Range: 0.0 ~ 1.0
+	rupture_herald_chanceAfterRuin = 0.35
+
+[space]
+
+	[space.equipment]
+		#Ticks between two millibuckets of oxygen.
+		#Range: 1 ~ 200
+		oxygen_interval_ticks = 12
+		#Range: 0 ~ 1000
+		distributor_recharge_mb_per_second = 5
+		#Range: 0 ~ 1000
+		fusion_transfer_mb_per_second = 10
+
+	[space.parachute]
+		#Range: 1.0 ~ 64.0
+		deploy_fall = 4.0
+		#Range: 0.05 ~ 2.0
+		max_fall_speed = 0.3
+
+	[space.propulsor]
+		#Range: 1000 ~ 10000000
+		energy_capacity = 100000
+		#Range: 1 ~ 10000
+		energy_per_tick = 40
+		#Range: 0.1 ~ 2.0
+		max_vertical_speed = 0.5
+		#Range: 0.1 ~ 2.0
+		max_horizontal_speed = 0.6
+
+	[space.fusion_suit]
+		mobility_enabled = true
+		#If false, glide and boosts lock after PvP damage.
+		mobility_in_pvp = false
+		#Range: 0 ~ 2400
+		combat_lock_ticks = 100
+		#Range: 0.02 ~ 1.0
+		glide_fall_speed = 0.12
+		#Range: 0.1 ~ 2.0
+		glide_max_speed = 0.6
+		#Range: 0.0 ~ 2.0
+		boost_vertical = 0.8
+		#Range: 0.0 ~ 2.0
+		boost_horizontal = 0.5
+		#Range: 5 ~ 1200
+		boost_cooldown_ticks = 40
+		#Range: 1 ~ 10
+		boosts_per_airtime = 2
+
+	[space.meteor_shower]
+		enabled = true
+		#Range: 1200 ~ 1728000
+		min_interval_ticks = 72000
+		#Range: 1200 ~ 1728000
+		max_interval_ticks = 144000
+		#Range: 200 ~ 72000
+		duration_ticks = 6000
+		#Range: 0 ~ 12000
+		warning_ticks = 1200
+		#Range: 16 ~ 256
+		radius = 96
+		#Range: 1 ~ 60
+		meteors_per_minute = 6
+		#Range: 0 ~ 4
+		crater_radius = 2
+		#Range: 1 ~ 16
+		fusionite_min = 1
+		#Range: 1 ~ 16
+		fusionite_max = 3
+
+[city]
+	#Below this height, a player in the City dies and their corpse returns to an island.
+	#Range: -64 ~ 200
+	void_kill_y = 20
+	#Range: 0 ~ 10080
+	quarter_cooldown_minutes = 60
+	#Range: 1 ~ 1440
+	lamps_lit_minutes = 30
+	#The altar requires the four quarters to be completed.
+	require_quarters = true
+	#Range: 200 ~ 72000
+	altar_rearm_ticks = 2400
+	#Real hours before a player receives the full loot of the final boss again (reduced loot meanwhile, 0: always full).
+	#Range: 0 ~ 720
+	boss_full_loot_hours = 24
+	#Range: 16 ~ 128
+	altar_empty_radius = 40
+	#Range: 200 ~ 72000
+	altar_reset_after_empty_ticks = 1200
+	#Workshop waves: size of the first one, extra per wave, number of waves.
+	#Range: 1 ~ 12
+	wave_first_size = 3
+	#Range: 0 ~ 8
+	wave_size_step = 2
+	#Range: 1 ~ 6
+	wave_count = 3
+	#Range: 1 ~ 10
+	riddle_attempts = 3
+
+	[city.frost_storm]
+		enabled = true
+		#Range: 1200 ~ 1728000
+		min_interval_ticks = 144000
+		#Range: 1200 ~ 1728000
+		max_interval_ticks = 288000
+		#Range: 200 ~ 72000
+		duration_ticks = 12000
+		#Range: 20 ~ 12000
+		warning_ticks = 1200
+		#Range: 8 ~ 128
+		fog_distance = 24
+		#Range: 1 ~ 10
+		echo_multiplier = 4
+		#Range: 0.0 ~ 10.0
+		cold_damage_level1 = 1.0
+		#Range: 10 ~ 400
+		effect_interval_ticks = 40
+
+	[city.resonance]
+		enabled = true
+		#Range: 1200 ~ 1728000
+		min_interval_ticks = 216000
+		#Range: 1200 ~ 1728000
+		max_interval_ticks = 432000
+		#Range: 200 ~ 72000
+		duration_ticks = 6000
+
+[crew]
+	#Crews. If false: FTB Teams when present, otherwise everyone plays alone. Nothing is erased.
+	enabled = true
+	#Price to found a Crew (cents, destroyed).
+	#Range: 0 ~ 99999999999999
+	foundCents = 50000
+	#Maximum size. A member's skyzer_beyond.crew.max_members permission can raise it.
+	#Range: 1 ~ 100
+	maxMembers = 8
+	#Lifetime of an invitation or an application.
+	#Range: 1 ~ 90
+	inviteDays = 7
+	#Days without a login from the Captain before a Second can take command.
+	#Range: 1 ~ 3650
+	captainAbsentDays = 30
+	#Days between two changes of name or tag.
+	#Range: 0 ~ 365
+	renameDays = 7
+	#Daily withdrawal cap of a rank until the Captain changes it (cents, -1: no limit).
+	#Range: -1 ~ 99999999999999
+	defaultWithdrawCents = 100000
+	#Maximum number of alliances.
+	#Range: 0 ~ 50
+	maxAllies = 5
+	#Words forbidden in names and tags (case and accents are ignored).
+	forbiddenWords = ["admin", "staff", "modo", "moderateur", "skyzer", "console"]
+
+	[crew.contract]
+		#Weekly Crew contract.
+		enabled = true
+		#A member counts as active if they logged in within this number of days.
+		#Range: 1 ~ 60
+		activeDays = 7
+		#Share of the objective a member must do to earn the reputation (0.05 = 5%).
+		#Range: 0.0 ~ 1.0
+		minShare = 0.05
+		#Quantity and bonus added per active member beyond the first (0.75 = +75%).
+		#Range: 0.0 ~ 2.0
+		perMember = 0.75
+		#Price of the one change of contract allowed per week, taken from the Crew vault (cents, -1: no change).
+		#Range: -1 ~ 99999999999999
+		changeCents = 10000
+
+[domain]
+	#Domains. If false: they can no longer be created or expanded, but existing ones stay protected.
+	enabled = true
+	#Price of the first chunk bought beyond the core (cents, destroyed).
+	#Range: 0 ~ 99999999999999
+	chunkBaseCents = 10000
+	#Increase per chunk already bought: price(n) = base × (1 + step × n).
+	#Range: 0.0 ~ 10.0
+	chunkStep = 0.05
+	#Share of the price refunded when a chunk is released.
+	#Range: 0.0 ~ 1.0
+	refundShare = 0.5
+	#Maximum chunks for a player, cores included. skyzer_beyond.domain.max_chunks can raise it.
+	#Range: 9 ~ 10000
+	playerChunks = 64
+	#Maximum chunks for a Crew, cores included.
+	#Range: 9 ~ 10000
+	crewChunks = 256
+	#Maximum Domains for a player, outposts included. skyzer_beyond.domain.max_domains can raise it.
+	#Range: 0 ~ 100
+	playerDomains = 1
+	#Maximum Domains for a Crew: one main Domain, the others are outposts.
+	#Range: 0 ~ 100
+	crewDomains = 3
+	#Free chunks to leave between two Domains that are not allied.
+	#Range: 0 ~ 32
+	distance = 2
+	#Dimensions where no Domain can be created.
+	forbiddenDimensions = []
+	#Days granted to the extra Domains a disbanded Crew leaves to its Captain.
+	#Range: 1 ~ 365
+	orphanDays = 7
+	#Days during which a Domain released by the staff can be restored.
+	#Range: 1 ~ 365
+	backupDays = 30
+	#Weekly upkeep of bought chunks. Always off in singleplayer. Time only counts while the server is running.
+	upkeep = true
+	#Upkeep of one bought chunk, per week (cents, destroyed). The core is free.
+	#Range: 0 ~ 99999999999999
+	upkeepCents = 500
+	#Days without any member logging in before a Domain is released, core included. 0: never.
+	#Range: 0 ~ 3650
+	inactiveDays = 0
+	#Multiplies the Shard price of the Beacon upgrades.
+	#Range: 0.0 ~ 100.0
+	upgradeFactor = 1.0
+	#Anchor: minutes during which chunks stay loaded after the last member leaves.
+	#Range: 0 ~ 10080
+	anchorMinutes = 30
+	#Anchor: maximum chunks kept loaded across the whole server.
+	#Range: 0 ~ 10000
+	anchorTotal = 512
+	#Maximum Plots per Domain.
+	#Range: 0 ~ 512
+	maxPlots = 64
+
+[warehouse]
+	#Enables the Warehouse: robots, Hub and rack interactions.
+	enabled = true
+	#Energy stored by a Garage (FE).
+	#Range: > 1000
+	garageCapacity = 1000000
+	#Energy a Garage accepts per tick (FE).
+	#Range: > 1
+	garageMaxReceive = 10000
+	#Energy to roll one block (FE).
+	#Range: 0 ~ 1000000
+	energyPerBlock = 20
+	#Energy to raise or lower the mast by one block (FE).
+	#Range: 0 ~ 1000000
+	energyPerMastLevel = 20
+	#Energy to take or put an item (FE).
+	#Range: 0 ~ 1000000
+	energyPerGesture = 100
+	#Without energy, robots never stop: every move takes this many times longer.
+	#Range: 1.0 ~ 20.0
+	slowFactor = 4.0
+	#Radius (blocks) around a player within which robots are sent to them for display.
+	#Range: 16 ~ 512
+	trackRadiusBlocks = 96
+	#Time during which only the player who asked can take the items from the Hub or the Deposit Terminal, in seconds.
+	#Range: 0 ~ 86400
+	hubPickupSeconds = 300
+	#Items left untouched in a Hub for this many seconds go back to the racks. 0: never.
+	#Range: 0 ~ 86400
+	hubTidySeconds = 1200
+	#A robot whose delivery is blocked (cut rail, full Hub) brings the items back to the racks after this many seconds.
+	#Range: 10 ~ 86400
+	blockedDeliverySeconds = 120
+

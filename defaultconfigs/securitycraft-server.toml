@@ -23,10 +23,6 @@ inventoryScannerRange = 3
 maxAlarmRange = 100
 #Allows to claim blocks that do not have an owner by rightclicking them with the Universal Owner Changer.
 allowBlockClaim = false
-#Should reinforced blocks' textures be slightly darker than their vanilla counterparts? Servers can force this setting on clients if the server config "force_reinforced_block_tint" is set to true.
-reinforced_block_tint = true
-#Set this to true if you want to force the setting of reinforced_block_tint for players.
-force_reinforced_block_tint = false
 #Display owner face on retinal scanner?
 retinalScannerFace = true
 #Set this to true to enable every player on a scoreboard team (or FTB Teams party) to own the blocks of every other player on the same team.
@@ -102,6 +98,11 @@ allow_breaking_non_owned_blocks = false
 #This only applies when "allow_breaking_non_owned_blocks" and "vanilla_tool_block_breaking" are set to true.
 #Range: 0.0 ~ 1.7976931348623157E308
 non_owned_breaking_slowdown = 1.0
+#How much slower it should be to break a block that is owned by the player breaking it.
+#The value is calculated as the normal block breaking speed divided by the owned block breaking slowdown. Example: A value of 2.0 means it takes twice as long to break the block.
+#This only applies when "vanilla_tool_block_breaking" is set to true.
+#Range: 0.0 ~ 1.7976931348623157E308
+owned_breaking_slowdown = 1.0
 #Add entities to this list that the Sentry currently does not attack, but that you want the Sentry to attack. The denylist takes priority over the allowlist.
 sentry_attackable_entities_allowlist = []
 #Add entities to this list that the Sentry currently attacks, but that you want the Sentry to NOT attack. The denylist takes priority over the allowlist.

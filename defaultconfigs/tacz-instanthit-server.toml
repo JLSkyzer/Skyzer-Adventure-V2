@@ -1,0 +1,19 @@
+
+#TaCZ Instant Hit Configuration
+[general]
+	#Enable instant raycast bullets. Set to false to use normal TaCZ projectile bullets.
+	enabled = true
+	#Maximum raycast distance in blocks. 0 = use bullet's natural max range (lifeSecond * speed).
+	#Range: 0 ~ 1024
+	maxRaycastDistance = 0
+	#If true, explosive projectiles (rockets, grenades) keep normal projectile behavior.
+	skipExplosive = true
+	#Enable glowing tracer lines for instant hit bullets.
+	enableTracers = true
+	#Chance (0.0 to 1.0) that a tracer will spawn when shooting. 1.0 = every shot, 0.5 = 50% chance.
+	#Range: 0.0 ~ 1.0
+	tracerChance = 1.0
+	#Damage multiplier for instant hit bullets. Default 0.5 means half damage.
+	#Range: 0.0 ~ 100.0
+	damageMultiplier = 0.5
+

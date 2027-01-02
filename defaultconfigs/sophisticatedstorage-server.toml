@@ -1,8 +1,14 @@
 
 #Server Settings
 [server]
+	#Mod IDs matched against the registry namespace of the resolved planks used for generic wood storage variants. Only affects automatically discovered generic woods.
+	#Disabled woods still work as crafting ingredients, but produce the recipe's default storage variant. Existing storages keep their wood appearance.
+	genericWoodStorageModIds = []
+	#If true, only woods from listed mods get generic storage variants. If false, woods from listed mods are blocked and all other compatible woods are enabled.
+	#An empty allow list disables all generic wood variants; an empty block list enables all compatible generic woods.
+	genericWoodStorageModIdsIsAllowList = false
 	#Limit of maximum number of upgrades of type per storage in format of "StorageType|UpgradeRegistryName[or UpgradeGroup]|MaxNumber"
-	maxUpgradesPerStorage = ["limited_barrel|furnace_upgrades|1", "limited_barrel|jukebox_upgrades|1", "barrel|furnace_upgrades|1", "barrel|jukebox_upgrades|1", "barrel|stack_upgrades|2", "shulker_box|furnace_upgrades|1", "shulker_box|jukebox_upgrades|1", "shulker_box|stack_upgrades|2", "chest|furnace_upgrades|1", "chest|jukebox_upgrades|1", "chest|stack_upgrades|2"]
+	maxUpgradesPerStorage = ["barrel|jukebox_upgrades|1", "barrel|furnace_upgrades|1", "barrel|stack_upgrades|2", "limited_barrel|furnace_upgrades|1", "limited_barrel|jukebox_upgrades|1", "chest|jukebox_upgrades|1", "chest|furnace_upgrades|1", "chest|stack_upgrades|2", "shulker_box|jukebox_upgrades|1", "shulker_box|furnace_upgrades|1", "shulker_box|stack_upgrades|2"]
 	#Threshold of number of item entities dropped from chest / barrel above which break is canceled (unless shift key is pressed) and message is displayed explaining to player many drops and packing tape use
 	#Range: 0 ~ 1000
 	tooManyItemEntityDrops = 200
@@ -333,6 +339,60 @@
 		#Range: 1 ~ 180
 		inventorySlotCount = 132
 		#Number of upgrade slots in the storage
+		#Range: 0 ~ 10
+		upgradeSlotCount = 5
+
+	#Wood Tank Settings
+	[server.WoodTank]
+		#Fluid capacity in mB per tank block; tank height and stack upgrades multiply this capacity
+		#Range: > 1
+		capacity = 8000
+		#Number of upgrade slots in the tank
+		#Range: 0 ~ 10
+		upgradeSlotCount = 1
+
+	#Copper Tank Settings
+	[server.CopperTank]
+		#Fluid capacity in mB per tank block; tank height and stack upgrades multiply this capacity
+		#Range: > 1
+		capacity = 12000
+		#Number of upgrade slots in the tank
+		#Range: 0 ~ 10
+		upgradeSlotCount = 1
+
+	#Iron Tank Settings
+	[server.IronTank]
+		#Fluid capacity in mB per tank block; tank height and stack upgrades multiply this capacity
+		#Range: > 1
+		capacity = 16000
+		#Number of upgrade slots in the tank
+		#Range: 0 ~ 10
+		upgradeSlotCount = 2
+
+	#Gold Tank Settings
+	[server.GoldTank]
+		#Fluid capacity in mB per tank block; tank height and stack upgrades multiply this capacity
+		#Range: > 1
+		capacity = 32000
+		#Number of upgrade slots in the tank
+		#Range: 0 ~ 10
+		upgradeSlotCount = 3
+
+	#Diamond Tank Settings
+	[server.DiamondTank]
+		#Fluid capacity in mB per tank block; tank height and stack upgrades multiply this capacity
+		#Range: > 1
+		capacity = 64000
+		#Number of upgrade slots in the tank
+		#Range: 0 ~ 10
+		upgradeSlotCount = 4
+
+	#Netherite Tank Settings
+	[server.NetheriteTank]
+		#Fluid capacity in mB per tank block; tank height and stack upgrades multiply this capacity
+		#Range: > 1
+		capacity = 128000
+		#Number of upgrade slots in the tank
 		#Range: 0 ~ 10
 		upgradeSlotCount = 5
 

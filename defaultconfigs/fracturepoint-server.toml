@@ -1,0 +1,1846 @@
+#Let players paint their own patches in game. Painted patches name who drew them for moderation.
+#Off stops the editor opening and the server taking new drawings, and draws already painted
+#patches blank.
+custom_patches = true
+
+#Armor values of each piece of gear, a section per kit. -1 keeps the value the piece's pack
+#gives it, named in each comment; anything else replaces it. Changes apply to worn gear straight away.
+[armor]
+
+	[armor.balaclava]
+		#Balaclava (Eye Slit): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		balaclava_eye_slit_armor = -1
+		#Balaclava (Eye Slit): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		balaclava_eye_slit_toughness = -1.0
+		#Balaclava (Eye Slit): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		balaclava_eye_slit_knockback_resistance = -1.0
+		#Balaclava (Eyes & Mouth): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		balaclava_eyes_mouth_armor = -1
+		#Balaclava (Eyes & Mouth): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		balaclava_eyes_mouth_toughness = -1.0
+		#Balaclava (Eyes & Mouth): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		balaclava_eyes_mouth_knockback_resistance = -1.0
+		#Balaclava (Open Face): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		balaclava_open_face_armor = -1
+		#Balaclava (Open Face): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		balaclava_open_face_toughness = -1.0
+		#Balaclava (Open Face): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		balaclava_open_face_knockback_resistance = -1.0
+
+	[armor.beta7]
+		#Beta 7 Boots: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		beta7_boots_armor = -1
+		#Beta 7 Boots: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_boots_toughness = -1.0
+		#Beta 7 Boots: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_boots_knockback_resistance = -1.0
+		#Beta 7 Boots (Ash): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		beta7_boots_ash_armor = -1
+		#Beta 7 Boots (Ash): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_boots_ash_toughness = -1.0
+		#Beta 7 Boots (Ash): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_boots_ash_knockback_resistance = -1.0
+		#Beta 7 Boots (Slate): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		beta7_boots_slate_armor = -1
+		#Beta 7 Boots (Slate): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_boots_slate_toughness = -1.0
+		#Beta 7 Boots (Slate): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_boots_slate_knockback_resistance = -1.0
+		#Beta 7 Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		beta7_chestplate_armor = -1
+		#Beta 7 Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_chestplate_toughness = -1.0
+		#Beta 7 Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_chestplate_knockback_resistance = -1.0
+		#Beta 7 Chestplate (Ash): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		beta7_chestplate_ash_armor = -1
+		#Beta 7 Chestplate (Ash): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_chestplate_ash_toughness = -1.0
+		#Beta 7 Chestplate (Ash): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_chestplate_ash_knockback_resistance = -1.0
+		#Beta 7 Chestplate (Slate): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		beta7_chestplate_slate_armor = -1
+		#Beta 7 Chestplate (Slate): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_chestplate_slate_toughness = -1.0
+		#Beta 7 Chestplate (Slate): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_chestplate_slate_knockback_resistance = -1.0
+		#Beta 7 Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		beta7_leggings_armor = -1
+		#Beta 7 Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_leggings_toughness = -1.0
+		#Beta 7 Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_leggings_knockback_resistance = -1.0
+		#Beta 7 Leggings (Ash): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		beta7_leggings_ash_armor = -1
+		#Beta 7 Leggings (Ash): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_leggings_ash_toughness = -1.0
+		#Beta 7 Leggings (Ash): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_leggings_ash_knockback_resistance = -1.0
+		#Beta 7 Leggings (Slate): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		beta7_leggings_slate_armor = -1
+		#Beta 7 Leggings (Slate): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_leggings_slate_toughness = -1.0
+		#Beta 7 Leggings (Slate): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_leggings_slate_knockback_resistance = -1.0
+		#Beta 7 NVG Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		beta7_nvg_helmet_armor = -1
+		#Beta 7 NVG Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_nvg_helmet_toughness = -1.0
+		#Beta 7 NVG Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_nvg_helmet_knockback_resistance = -1.0
+		#Beta 7 NVG Helmet (Ash): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		beta7_nvg_helmet_ash_armor = -1
+		#Beta 7 NVG Helmet (Ash): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_nvg_helmet_ash_toughness = -1.0
+		#Beta 7 NVG Helmet (Ash): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_nvg_helmet_ash_knockback_resistance = -1.0
+		#Beta 7 NVG Helmet (Slate): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		beta7_nvg_helmet_slate_armor = -1
+		#Beta 7 NVG Helmet (Slate): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_nvg_helmet_slate_toughness = -1.0
+		#Beta 7 NVG Helmet (Slate): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_nvg_helmet_slate_knockback_resistance = -1.0
+		#Beta 7 Shoulderpads: armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		beta7_shoulderpads_armor = -1
+		#Beta 7 Shoulderpads: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_shoulderpads_toughness = -1.0
+		#Beta 7 Shoulderpads: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_shoulderpads_knockback_resistance = -1.0
+		#Beta 7 Shoulderpads (Ash): armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		beta7_shoulderpads_ash_armor = -1
+		#Beta 7 Shoulderpads (Ash): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_shoulderpads_ash_toughness = -1.0
+		#Beta 7 Shoulderpads (Ash): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_shoulderpads_ash_knockback_resistance = -1.0
+		#Beta 7 Shoulderpads (Slate): armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		beta7_shoulderpads_slate_armor = -1
+		#Beta 7 Shoulderpads (Slate): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_shoulderpads_slate_toughness = -1.0
+		#Beta 7 Shoulderpads (Slate): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_shoulderpads_slate_knockback_resistance = -1.0
+		#Beta 7 Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		beta7_uniform_armor = -1
+		#Beta 7 Uniform: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		beta7_uniform_toughness = -1.0
+		#Beta 7 Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		beta7_uniform_knockback_resistance = -1.0
+
+	[armor.fsb]
+		#FSB Boots: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		fsb_boots_armor = -1
+		#FSB Boots: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_boots_toughness = -1.0
+		#FSB Boots: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_boots_knockback_resistance = -1.0
+		#FSB Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		fsb_leggings_armor = -1
+		#FSB Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_leggings_toughness = -1.0
+		#FSB Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_leggings_knockback_resistance = -1.0
+		#FSB Machine Gunner Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		fsb_machine_gunner_chestplate_armor = -1
+		#FSB Machine Gunner Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_machine_gunner_chestplate_toughness = -1.0
+		#FSB Machine Gunner Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_machine_gunner_chestplate_knockback_resistance = -1.0
+		#FSB Machine Gunner Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		fsb_machine_gunner_helmet_armor = -1
+		#FSB Machine Gunner Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_machine_gunner_helmet_toughness = -1.0
+		#FSB Machine Gunner Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_machine_gunner_helmet_knockback_resistance = -1.0
+		#FSB Panama: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		fsb_panama_armor = -1
+		#FSB Panama: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_panama_toughness = -1.0
+		#FSB Panama: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_panama_knockback_resistance = -1.0
+		#FSB Soldier Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		fsb_soldier_chestplate_armor = -1
+		#FSB Soldier Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_soldier_chestplate_toughness = -1.0
+		#FSB Soldier Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_soldier_chestplate_knockback_resistance = -1.0
+		#FSB Soldier Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		fsb_soldier_helmet_armor = -1
+		#FSB Soldier Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_soldier_helmet_toughness = -1.0
+		#FSB Soldier Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_soldier_helmet_knockback_resistance = -1.0
+		#FSB Squad Leader Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		fsb_squad_leader_chestplate_armor = -1
+		#FSB Squad Leader Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_squad_leader_chestplate_toughness = -1.0
+		#FSB Squad Leader Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_squad_leader_chestplate_knockback_resistance = -1.0
+		#FSB Squad Leader Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		fsb_squad_leader_helmet_armor = -1
+		#FSB Squad Leader Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_squad_leader_helmet_toughness = -1.0
+		#FSB Squad Leader Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_squad_leader_helmet_knockback_resistance = -1.0
+		#FSB Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		fsb_uniform_armor = -1
+		#FSB Uniform: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_uniform_toughness = -1.0
+		#FSB Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_uniform_knockback_resistance = -1.0
+		#FSB VKPO Cap: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		fsb_vkpo_cap_armor = -1
+		#FSB VKPO Cap: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		fsb_vkpo_cap_toughness = -1.0
+		#FSB VKPO Cap: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		fsb_vkpo_cap_knockback_resistance = -1.0
+
+	[armor.ghillie]
+		#Ghillie Balaclava (Acacia): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_acacia_armor = -1
+		#Ghillie Balaclava (Acacia): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_acacia_toughness = -1.0
+		#Ghillie Balaclava (Acacia): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_acacia_knockback_resistance = -1.0
+		#Ghillie Balaclava (Birch): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_birch_armor = -1
+		#Ghillie Balaclava (Birch): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_birch_toughness = -1.0
+		#Ghillie Balaclava (Birch): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_birch_knockback_resistance = -1.0
+		#Ghillie Balaclava (Dark Oak): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_dark_oak_armor = -1
+		#Ghillie Balaclava (Dark Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_dark_oak_toughness = -1.0
+		#Ghillie Balaclava (Dark Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_dark_oak_knockback_resistance = -1.0
+		#Ghillie Balaclava (Jungle): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_jungle_armor = -1
+		#Ghillie Balaclava (Jungle): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_jungle_toughness = -1.0
+		#Ghillie Balaclava (Jungle): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_jungle_knockback_resistance = -1.0
+		#Ghillie Balaclava (Mangrove): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_mangrove_armor = -1
+		#Ghillie Balaclava (Mangrove): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_mangrove_toughness = -1.0
+		#Ghillie Balaclava (Mangrove): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_mangrove_knockback_resistance = -1.0
+		#Ghillie Balaclava (Oak): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_oak_armor = -1
+		#Ghillie Balaclava (Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_oak_toughness = -1.0
+		#Ghillie Balaclava (Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_oak_knockback_resistance = -1.0
+		#Ghillie Balaclava (Snow): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_snow_armor = -1
+		#Ghillie Balaclava (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_snow_toughness = -1.0
+		#Ghillie Balaclava (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_snow_knockback_resistance = -1.0
+		#Ghillie Balaclava (Spruce): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_balaclava_spruce_armor = -1
+		#Ghillie Balaclava (Spruce): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_balaclava_spruce_toughness = -1.0
+		#Ghillie Balaclava (Spruce): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_balaclava_spruce_knockback_resistance = -1.0
+		#Ghillie Boots (Acacia): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_acacia_armor = -1
+		#Ghillie Boots (Acacia): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_acacia_toughness = -1.0
+		#Ghillie Boots (Acacia): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_acacia_knockback_resistance = -1.0
+		#Ghillie Boots (Birch): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_birch_armor = -1
+		#Ghillie Boots (Birch): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_birch_toughness = -1.0
+		#Ghillie Boots (Birch): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_birch_knockback_resistance = -1.0
+		#Ghillie Boots (Dark Oak): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_dark_oak_armor = -1
+		#Ghillie Boots (Dark Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_dark_oak_toughness = -1.0
+		#Ghillie Boots (Dark Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_dark_oak_knockback_resistance = -1.0
+		#Ghillie Boots (Jungle): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_jungle_armor = -1
+		#Ghillie Boots (Jungle): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_jungle_toughness = -1.0
+		#Ghillie Boots (Jungle): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_jungle_knockback_resistance = -1.0
+		#Ghillie Boots (Mangrove): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_mangrove_armor = -1
+		#Ghillie Boots (Mangrove): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_mangrove_toughness = -1.0
+		#Ghillie Boots (Mangrove): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_mangrove_knockback_resistance = -1.0
+		#Ghillie Boots (Oak): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_oak_armor = -1
+		#Ghillie Boots (Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_oak_toughness = -1.0
+		#Ghillie Boots (Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_oak_knockback_resistance = -1.0
+		#Ghillie Boots (Snow): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_snow_armor = -1
+		#Ghillie Boots (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_snow_toughness = -1.0
+		#Ghillie Boots (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_snow_knockback_resistance = -1.0
+		#Ghillie Boots (Spruce): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_boots_spruce_armor = -1
+		#Ghillie Boots (Spruce): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_boots_spruce_toughness = -1.0
+		#Ghillie Boots (Spruce): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_boots_spruce_knockback_resistance = -1.0
+		#Ghillie Chestplate (Acacia): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_acacia_armor = -1
+		#Ghillie Chestplate (Acacia): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_acacia_toughness = -1.0
+		#Ghillie Chestplate (Acacia): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_acacia_knockback_resistance = -1.0
+		#Ghillie Chestplate (Birch): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_birch_armor = -1
+		#Ghillie Chestplate (Birch): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_birch_toughness = -1.0
+		#Ghillie Chestplate (Birch): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_birch_knockback_resistance = -1.0
+		#Ghillie Chestplate (Dark Oak): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_dark_oak_armor = -1
+		#Ghillie Chestplate (Dark Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_dark_oak_toughness = -1.0
+		#Ghillie Chestplate (Dark Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_dark_oak_knockback_resistance = -1.0
+		#Ghillie Chestplate (Jungle): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_jungle_armor = -1
+		#Ghillie Chestplate (Jungle): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_jungle_toughness = -1.0
+		#Ghillie Chestplate (Jungle): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_jungle_knockback_resistance = -1.0
+		#Ghillie Chestplate (Mangrove): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_mangrove_armor = -1
+		#Ghillie Chestplate (Mangrove): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_mangrove_toughness = -1.0
+		#Ghillie Chestplate (Mangrove): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_mangrove_knockback_resistance = -1.0
+		#Ghillie Chestplate (Oak): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_oak_armor = -1
+		#Ghillie Chestplate (Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_oak_toughness = -1.0
+		#Ghillie Chestplate (Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_oak_knockback_resistance = -1.0
+		#Ghillie Chestplate (Snow): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_snow_armor = -1
+		#Ghillie Chestplate (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_snow_toughness = -1.0
+		#Ghillie Chestplate (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_snow_knockback_resistance = -1.0
+		#Ghillie Chestplate (Spruce): armor points. -1 keeps the pack's 7.
+		#Range: -1 ~ 30
+		ghillie_chestplate_spruce_armor = -1
+		#Ghillie Chestplate (Spruce): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_chestplate_spruce_toughness = -1.0
+		#Ghillie Chestplate (Spruce): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_chestplate_spruce_knockback_resistance = -1.0
+		#Ghillie Helmet (Acacia): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_acacia_armor = -1
+		#Ghillie Helmet (Acacia): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_acacia_toughness = -1.0
+		#Ghillie Helmet (Acacia): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_acacia_knockback_resistance = -1.0
+		#Ghillie Helmet (Birch): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_birch_armor = -1
+		#Ghillie Helmet (Birch): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_birch_toughness = -1.0
+		#Ghillie Helmet (Birch): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_birch_knockback_resistance = -1.0
+		#Ghillie Helmet (Dark Oak): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_dark_oak_armor = -1
+		#Ghillie Helmet (Dark Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_dark_oak_toughness = -1.0
+		#Ghillie Helmet (Dark Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_dark_oak_knockback_resistance = -1.0
+		#Ghillie Helmet (Jungle): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_jungle_armor = -1
+		#Ghillie Helmet (Jungle): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_jungle_toughness = -1.0
+		#Ghillie Helmet (Jungle): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_jungle_knockback_resistance = -1.0
+		#Ghillie Helmet (Mangrove): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_mangrove_armor = -1
+		#Ghillie Helmet (Mangrove): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_mangrove_toughness = -1.0
+		#Ghillie Helmet (Mangrove): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_mangrove_knockback_resistance = -1.0
+		#Ghillie Helmet (Oak): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_oak_armor = -1
+		#Ghillie Helmet (Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_oak_toughness = -1.0
+		#Ghillie Helmet (Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_oak_knockback_resistance = -1.0
+		#Ghillie Helmet (Snow): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_snow_armor = -1
+		#Ghillie Helmet (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_snow_toughness = -1.0
+		#Ghillie Helmet (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_snow_knockback_resistance = -1.0
+		#Ghillie Helmet (Spruce): armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ghillie_helmet_spruce_armor = -1
+		#Ghillie Helmet (Spruce): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_helmet_spruce_toughness = -1.0
+		#Ghillie Helmet (Spruce): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_helmet_spruce_knockback_resistance = -1.0
+		#Ghillie Leggings (Acacia): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_acacia_armor = -1
+		#Ghillie Leggings (Acacia): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_acacia_toughness = -1.0
+		#Ghillie Leggings (Acacia): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_acacia_knockback_resistance = -1.0
+		#Ghillie Leggings (Birch): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_birch_armor = -1
+		#Ghillie Leggings (Birch): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_birch_toughness = -1.0
+		#Ghillie Leggings (Birch): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_birch_knockback_resistance = -1.0
+		#Ghillie Leggings (Dark Oak): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_dark_oak_armor = -1
+		#Ghillie Leggings (Dark Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_dark_oak_toughness = -1.0
+		#Ghillie Leggings (Dark Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_dark_oak_knockback_resistance = -1.0
+		#Ghillie Leggings (Jungle): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_jungle_armor = -1
+		#Ghillie Leggings (Jungle): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_jungle_toughness = -1.0
+		#Ghillie Leggings (Jungle): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_jungle_knockback_resistance = -1.0
+		#Ghillie Leggings (Mangrove): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_mangrove_armor = -1
+		#Ghillie Leggings (Mangrove): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_mangrove_toughness = -1.0
+		#Ghillie Leggings (Mangrove): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_mangrove_knockback_resistance = -1.0
+		#Ghillie Leggings (Oak): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_oak_armor = -1
+		#Ghillie Leggings (Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_oak_toughness = -1.0
+		#Ghillie Leggings (Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_oak_knockback_resistance = -1.0
+		#Ghillie Leggings (Snow): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_snow_armor = -1
+		#Ghillie Leggings (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_snow_toughness = -1.0
+		#Ghillie Leggings (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_snow_knockback_resistance = -1.0
+		#Ghillie Leggings (Spruce): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		ghillie_leggings_spruce_armor = -1
+		#Ghillie Leggings (Spruce): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_leggings_spruce_toughness = -1.0
+		#Ghillie Leggings (Spruce): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_leggings_spruce_knockback_resistance = -1.0
+		#Ghillie Uniform (Acacia): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_acacia_armor = -1
+		#Ghillie Uniform (Acacia): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_acacia_toughness = -1.0
+		#Ghillie Uniform (Acacia): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_acacia_knockback_resistance = -1.0
+		#Ghillie Uniform (Birch): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_birch_armor = -1
+		#Ghillie Uniform (Birch): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_birch_toughness = -1.0
+		#Ghillie Uniform (Birch): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_birch_knockback_resistance = -1.0
+		#Ghillie Uniform (Dark Oak): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_dark_oak_armor = -1
+		#Ghillie Uniform (Dark Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_dark_oak_toughness = -1.0
+		#Ghillie Uniform (Dark Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_dark_oak_knockback_resistance = -1.0
+		#Ghillie Uniform (Jungle): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_jungle_armor = -1
+		#Ghillie Uniform (Jungle): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_jungle_toughness = -1.0
+		#Ghillie Uniform (Jungle): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_jungle_knockback_resistance = -1.0
+		#Ghillie Uniform (Mangrove): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_mangrove_armor = -1
+		#Ghillie Uniform (Mangrove): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_mangrove_toughness = -1.0
+		#Ghillie Uniform (Mangrove): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_mangrove_knockback_resistance = -1.0
+		#Ghillie Uniform (Oak): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_oak_armor = -1
+		#Ghillie Uniform (Oak): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_oak_toughness = -1.0
+		#Ghillie Uniform (Oak): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_oak_knockback_resistance = -1.0
+		#Ghillie Uniform (Snow): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_snow_armor = -1
+		#Ghillie Uniform (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_snow_toughness = -1.0
+		#Ghillie Uniform (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_snow_knockback_resistance = -1.0
+		#Ghillie Uniform (Spruce): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ghillie_uniform_spruce_armor = -1
+		#Ghillie Uniform (Spruce): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ghillie_uniform_spruce_toughness = -1.0
+		#Ghillie Uniform (Spruce): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ghillie_uniform_spruce_knockback_resistance = -1.0
+
+	[armor.insurgency]
+		#Insurgency Commander Boots: armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		insurgency_commander_boots_armor = -1
+		#Insurgency Commander Boots: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_commander_boots_toughness = -1.0
+		#Insurgency Commander Boots: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_commander_boots_knockback_resistance = -1.0
+		#Insurgency Commander Chestplate: armor points. -1 keeps the pack's 10.
+		#Range: -1 ~ 30
+		insurgency_commander_chestplate_armor = -1
+		#Insurgency Commander Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_commander_chestplate_toughness = -1.0
+		#Insurgency Commander Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_commander_chestplate_knockback_resistance = -1.0
+		#Insurgency Commander Helmet: armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		insurgency_commander_helmet_armor = -1
+		#Insurgency Commander Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_commander_helmet_toughness = -1.0
+		#Insurgency Commander Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_commander_helmet_knockback_resistance = -1.0
+		#Insurgency Commander Leggings: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		insurgency_commander_leggings_armor = -1
+		#Insurgency Commander Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_commander_leggings_toughness = -1.0
+		#Insurgency Commander Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_commander_leggings_knockback_resistance = -1.0
+		#Insurgency Commander Shoulderpads: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		insurgency_commander_shoulderpads_armor = -1
+		#Insurgency Commander Shoulderpads: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_commander_shoulderpads_toughness = -1.0
+		#Insurgency Commander Shoulderpads: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_commander_shoulderpads_knockback_resistance = -1.0
+		#Insurgency Commander Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		insurgency_commander_uniform_armor = -1
+		#Insurgency Commander Uniform: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_commander_uniform_toughness = -1.0
+		#Insurgency Commander Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_commander_uniform_knockback_resistance = -1.0
+		#Insurgency Shturmovik Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		insurgency_shturmovik_backpack_armor = -1
+		#Insurgency Shturmovik Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		insurgency_shturmovik_backpack_toughness = -1.0
+		#Insurgency Shturmovik Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		insurgency_shturmovik_backpack_knockback_resistance = -1.0
+		#Insurgency Shturmovik Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		insurgency_shturmovik_chestplate_armor = -1
+		#Insurgency Shturmovik Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_shturmovik_chestplate_toughness = -1.0
+		#Insurgency Shturmovik Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_shturmovik_chestplate_knockback_resistance = -1.0
+		#Insurgency Shturmovik Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		insurgency_shturmovik_helmet_armor = -1
+		#Insurgency Shturmovik Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		insurgency_shturmovik_helmet_toughness = -1.0
+		#Insurgency Shturmovik Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		insurgency_shturmovik_helmet_knockback_resistance = -1.0
+
+	[armor.iz]
+		#IZ Backpack (Desert): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_backpack_desert_armor = -1
+		#IZ Backpack (Desert): armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		iz_backpack_desert_toughness = -1.0
+		#IZ Backpack (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		iz_backpack_desert_knockback_resistance = -1.0
+		#IZ Backpack (Forest): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_backpack_forest_armor = -1
+		#IZ Backpack (Forest): armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		iz_backpack_forest_toughness = -1.0
+		#IZ Backpack (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		iz_backpack_forest_knockback_resistance = -1.0
+		#IZ Backpack (Ops): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_backpack_ops_armor = -1
+		#IZ Backpack (Ops): armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		iz_backpack_ops_toughness = -1.0
+		#IZ Backpack (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		iz_backpack_ops_knockback_resistance = -1.0
+		#IZ Backpack (Snow): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_backpack_snow_armor = -1
+		#IZ Backpack (Snow): armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		iz_backpack_snow_toughness = -1.0
+		#IZ Backpack (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		iz_backpack_snow_knockback_resistance = -1.0
+		#IZ Backpack (Urban): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_backpack_urban_armor = -1
+		#IZ Backpack (Urban): armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		iz_backpack_urban_toughness = -1.0
+		#IZ Backpack (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		iz_backpack_urban_knockback_resistance = -1.0
+		#IZ Balaclava: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_balaclava_armor = -1
+		#IZ Balaclava: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_balaclava_toughness = -1.0
+		#IZ Balaclava: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_balaclava_knockback_resistance = -1.0
+		#IZ Boots (Desert): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_boots_desert_armor = -1
+		#IZ Boots (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_boots_desert_toughness = -1.0
+		#IZ Boots (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_boots_desert_knockback_resistance = -1.0
+		#IZ Boots (Forest): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_boots_forest_armor = -1
+		#IZ Boots (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_boots_forest_toughness = -1.0
+		#IZ Boots (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_boots_forest_knockback_resistance = -1.0
+		#IZ Boots (Ops): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_boots_ops_armor = -1
+		#IZ Boots (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_boots_ops_toughness = -1.0
+		#IZ Boots (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_boots_ops_knockback_resistance = -1.0
+		#IZ Boots (Snow): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_boots_snow_armor = -1
+		#IZ Boots (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_boots_snow_toughness = -1.0
+		#IZ Boots (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_boots_snow_knockback_resistance = -1.0
+		#IZ Boots (Urban): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_boots_urban_armor = -1
+		#IZ Boots (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_boots_urban_toughness = -1.0
+		#IZ Boots (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_boots_urban_knockback_resistance = -1.0
+		#IZ Chestplate (Desert): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_chestplate_desert_armor = -1
+		#IZ Chestplate (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_chestplate_desert_toughness = -1.0
+		#IZ Chestplate (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_chestplate_desert_knockback_resistance = -1.0
+		#IZ Chestplate (Forest): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_chestplate_forest_armor = -1
+		#IZ Chestplate (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_chestplate_forest_toughness = -1.0
+		#IZ Chestplate (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_chestplate_forest_knockback_resistance = -1.0
+		#IZ Chestplate (Ops): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_chestplate_ops_armor = -1
+		#IZ Chestplate (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_chestplate_ops_toughness = -1.0
+		#IZ Chestplate (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_chestplate_ops_knockback_resistance = -1.0
+		#IZ Chestplate (Snow): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_chestplate_snow_armor = -1
+		#IZ Chestplate (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_chestplate_snow_toughness = -1.0
+		#IZ Chestplate (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_chestplate_snow_knockback_resistance = -1.0
+		#IZ Chestplate (Urban): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_chestplate_urban_armor = -1
+		#IZ Chestplate (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_chestplate_urban_toughness = -1.0
+		#IZ Chestplate (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_chestplate_urban_knockback_resistance = -1.0
+		#IZ Helmet (Desert): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_helmet_desert_armor = -1
+		#IZ Helmet (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_helmet_desert_toughness = -1.0
+		#IZ Helmet (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_helmet_desert_knockback_resistance = -1.0
+		#IZ Helmet (Forest): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_helmet_forest_armor = -1
+		#IZ Helmet (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_helmet_forest_toughness = -1.0
+		#IZ Helmet (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_helmet_forest_knockback_resistance = -1.0
+		#IZ Helmet (Ops): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_helmet_ops_armor = -1
+		#IZ Helmet (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_helmet_ops_toughness = -1.0
+		#IZ Helmet (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_helmet_ops_knockback_resistance = -1.0
+		#IZ Helmet (Snow): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_helmet_snow_armor = -1
+		#IZ Helmet (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_helmet_snow_toughness = -1.0
+		#IZ Helmet (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_helmet_snow_knockback_resistance = -1.0
+		#IZ Helmet (Urban): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_helmet_urban_armor = -1
+		#IZ Helmet (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_helmet_urban_toughness = -1.0
+		#IZ Helmet (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_helmet_urban_knockback_resistance = -1.0
+		#IZ Leggings (Desert): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		iz_leggings_desert_armor = -1
+		#IZ Leggings (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_leggings_desert_toughness = -1.0
+		#IZ Leggings (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_leggings_desert_knockback_resistance = -1.0
+		#IZ Leggings (Forest): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		iz_leggings_forest_armor = -1
+		#IZ Leggings (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_leggings_forest_toughness = -1.0
+		#IZ Leggings (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_leggings_forest_knockback_resistance = -1.0
+		#IZ Leggings (Ops): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		iz_leggings_ops_armor = -1
+		#IZ Leggings (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_leggings_ops_toughness = -1.0
+		#IZ Leggings (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_leggings_ops_knockback_resistance = -1.0
+		#IZ Leggings (Snow): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		iz_leggings_snow_armor = -1
+		#IZ Leggings (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_leggings_snow_toughness = -1.0
+		#IZ Leggings (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_leggings_snow_knockback_resistance = -1.0
+		#IZ Leggings (Urban): armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		iz_leggings_urban_armor = -1
+		#IZ Leggings (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_leggings_urban_toughness = -1.0
+		#IZ Leggings (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_leggings_urban_knockback_resistance = -1.0
+		#IZ Machine Gunner Chestplate (Desert): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_machine_gunner_chestplate_desert_armor = -1
+		#IZ Machine Gunner Chestplate (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_chestplate_desert_toughness = -1.0
+		#IZ Machine Gunner Chestplate (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_chestplate_desert_knockback_resistance = -1.0
+		#IZ Machine Gunner Chestplate (Forest): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_machine_gunner_chestplate_forest_armor = -1
+		#IZ Machine Gunner Chestplate (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_chestplate_forest_toughness = -1.0
+		#IZ Machine Gunner Chestplate (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_chestplate_forest_knockback_resistance = -1.0
+		#IZ Machine Gunner Chestplate (Ops): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_machine_gunner_chestplate_ops_armor = -1
+		#IZ Machine Gunner Chestplate (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_chestplate_ops_toughness = -1.0
+		#IZ Machine Gunner Chestplate (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_chestplate_ops_knockback_resistance = -1.0
+		#IZ Machine Gunner Chestplate (Snow): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_machine_gunner_chestplate_snow_armor = -1
+		#IZ Machine Gunner Chestplate (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_chestplate_snow_toughness = -1.0
+		#IZ Machine Gunner Chestplate (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_chestplate_snow_knockback_resistance = -1.0
+		#IZ Machine Gunner Chestplate (Urban): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		iz_machine_gunner_chestplate_urban_armor = -1
+		#IZ Machine Gunner Chestplate (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_chestplate_urban_toughness = -1.0
+		#IZ Machine Gunner Chestplate (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_chestplate_urban_knockback_resistance = -1.0
+		#IZ Machine Gunner Helmet (Desert): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_machine_gunner_helmet_desert_armor = -1
+		#IZ Machine Gunner Helmet (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_helmet_desert_toughness = -1.0
+		#IZ Machine Gunner Helmet (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_helmet_desert_knockback_resistance = -1.0
+		#IZ Machine Gunner Helmet (Forest): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_machine_gunner_helmet_forest_armor = -1
+		#IZ Machine Gunner Helmet (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_helmet_forest_toughness = -1.0
+		#IZ Machine Gunner Helmet (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_helmet_forest_knockback_resistance = -1.0
+		#IZ Machine Gunner Helmet (Ops): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_machine_gunner_helmet_ops_armor = -1
+		#IZ Machine Gunner Helmet (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_helmet_ops_toughness = -1.0
+		#IZ Machine Gunner Helmet (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_helmet_ops_knockback_resistance = -1.0
+		#IZ Machine Gunner Helmet (Snow): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_machine_gunner_helmet_snow_armor = -1
+		#IZ Machine Gunner Helmet (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_helmet_snow_toughness = -1.0
+		#IZ Machine Gunner Helmet (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_helmet_snow_knockback_resistance = -1.0
+		#IZ Machine Gunner Helmet (Urban): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		iz_machine_gunner_helmet_urban_armor = -1
+		#IZ Machine Gunner Helmet (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_machine_gunner_helmet_urban_toughness = -1.0
+		#IZ Machine Gunner Helmet (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_machine_gunner_helmet_urban_knockback_resistance = -1.0
+		#IZ Uniform (Desert): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_uniform_desert_armor = -1
+		#IZ Uniform (Desert): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_uniform_desert_toughness = -1.0
+		#IZ Uniform (Desert): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_uniform_desert_knockback_resistance = -1.0
+		#IZ Uniform (Forest): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_uniform_forest_armor = -1
+		#IZ Uniform (Forest): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_uniform_forest_toughness = -1.0
+		#IZ Uniform (Forest): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_uniform_forest_knockback_resistance = -1.0
+		#IZ Uniform (Ops): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_uniform_ops_armor = -1
+		#IZ Uniform (Ops): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_uniform_ops_toughness = -1.0
+		#IZ Uniform (Ops): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_uniform_ops_knockback_resistance = -1.0
+		#IZ Uniform (Snow): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_uniform_snow_armor = -1
+		#IZ Uniform (Snow): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_uniform_snow_toughness = -1.0
+		#IZ Uniform (Snow): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_uniform_snow_knockback_resistance = -1.0
+		#IZ Uniform (Urban): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		iz_uniform_urban_armor = -1
+		#IZ Uniform (Urban): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		iz_uniform_urban_toughness = -1.0
+		#IZ Uniform (Urban): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		iz_uniform_urban_knockback_resistance = -1.0
+
+	[armor.killa]
+		#Killa Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		killa_chestplate_armor = -1
+		#Killa Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		killa_chestplate_toughness = -1.0
+		#Killa Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		killa_chestplate_knockback_resistance = -1.0
+		#Killa Helmet: armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		killa_helmet_armor = -1
+		#Killa Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		killa_helmet_toughness = -1.0
+		#Killa Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		killa_helmet_knockback_resistance = -1.0
+
+	[armor.nato]
+		#NATO Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		nato_helmet_armor = -1
+		#NATO Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_helmet_toughness = -1.0
+		#NATO Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_helmet_knockback_resistance = -1.0
+		#NATO Helmet (Woodland): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		nato_helmet_woodland_armor = -1
+		#NATO Helmet (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_helmet_woodland_toughness = -1.0
+		#NATO Helmet (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_helmet_woodland_knockback_resistance = -1.0
+		#NATO Machine Gunner Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_mg_chestplate_armor = -1
+		#NATO Machine Gunner Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_mg_chestplate_toughness = -1.0
+		#NATO Machine Gunner Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_mg_chestplate_knockback_resistance = -1.0
+		#NATO Machine Gunner Chestplate (Woodland): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_mg_chestplate_woodland_armor = -1
+		#NATO Machine Gunner Chestplate (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_mg_chestplate_woodland_toughness = -1.0
+		#NATO Machine Gunner Chestplate (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_mg_chestplate_woodland_knockback_resistance = -1.0
+		#NATO Shoulderpads: armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		nato_shoulderpads_armor = -1
+		#NATO Shoulderpads: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_shoulderpads_toughness = -1.0
+		#NATO Shoulderpads: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_shoulderpads_knockback_resistance = -1.0
+		#NATO Shoulderpads (Woodland): armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		nato_shoulderpads_woodland_armor = -1
+		#NATO Shoulderpads (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_shoulderpads_woodland_toughness = -1.0
+		#NATO Shoulderpads (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_shoulderpads_woodland_knockback_resistance = -1.0
+		#NATO Shturmovik V2 Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_shturmovik2_chestplate_armor = -1
+		#NATO Shturmovik V2 Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_shturmovik2_chestplate_toughness = -1.0
+		#NATO Shturmovik V2 Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_shturmovik2_chestplate_knockback_resistance = -1.0
+		#NATO Shturmovik V2 Chestplate (Woodland): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_shturmovik2_chestplate_woodland_armor = -1
+		#NATO Shturmovik V2 Chestplate (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_shturmovik2_chestplate_woodland_toughness = -1.0
+		#NATO Shturmovik V2 Chestplate (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_shturmovik2_chestplate_woodland_knockback_resistance = -1.0
+		#NATO Shturmovik Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_shturmovik_chestplate_armor = -1
+		#NATO Shturmovik Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_shturmovik_chestplate_toughness = -1.0
+		#NATO Shturmovik Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_shturmovik_chestplate_knockback_resistance = -1.0
+		#NATO Shturmovik Chestplate (Woodland): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_shturmovik_chestplate_woodland_armor = -1
+		#NATO Shturmovik Chestplate (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_shturmovik_chestplate_woodland_toughness = -1.0
+		#NATO Shturmovik Chestplate (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_shturmovik_chestplate_woodland_knockback_resistance = -1.0
+		#NATO Squad Leader Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		nato_sqad_leader_backpack_armor = -1
+		#NATO Squad Leader Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		nato_sqad_leader_backpack_toughness = -1.0
+		#NATO Squad Leader Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		nato_sqad_leader_backpack_knockback_resistance = -1.0
+		#NATO Squad Leader Backpack (Woodland): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		nato_sqad_leader_backpack_woodland_armor = -1
+		#NATO Squad Leader Backpack (Woodland): armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		nato_sqad_leader_backpack_woodland_toughness = -1.0
+		#NATO Squad Leader Backpack (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		nato_sqad_leader_backpack_woodland_knockback_resistance = -1.0
+		#NATO Squad Leader Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_sqad_leader_chestplate_armor = -1
+		#NATO Squad Leader Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_sqad_leader_chestplate_toughness = -1.0
+		#NATO Squad Leader Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_sqad_leader_chestplate_knockback_resistance = -1.0
+		#NATO Squad Leader Chestplate (Woodland): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_sqad_leader_chestplate_woodland_armor = -1
+		#NATO Squad Leader Chestplate (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_sqad_leader_chestplate_woodland_toughness = -1.0
+		#NATO Squad Leader Chestplate (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_sqad_leader_chestplate_woodland_knockback_resistance = -1.0
+		#NATO Squad Leader Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		nato_sqad_leader_helmet_armor = -1
+		#NATO Squad Leader Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_sqad_leader_helmet_toughness = -1.0
+		#NATO Squad Leader Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_sqad_leader_helmet_knockback_resistance = -1.0
+		#NATO Squad Leader Helmet (Woodland): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		nato_sqad_leader_helmet_woodland_armor = -1
+		#NATO Squad Leader Helmet (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_sqad_leader_helmet_woodland_toughness = -1.0
+		#NATO Squad Leader Helmet (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_sqad_leader_helmet_woodland_knockback_resistance = -1.0
+		#NATO Ukrainian Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_ukr_chestplate_armor = -1
+		#NATO Ukrainian Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_ukr_chestplate_toughness = -1.0
+		#NATO Ukrainian Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_ukr_chestplate_knockback_resistance = -1.0
+		#NATO Ukrainian Chestplate (Woodland): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		nato_ukr_chestplate_woodland_armor = -1
+		#NATO Ukrainian Chestplate (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_ukr_chestplate_woodland_toughness = -1.0
+		#NATO Ukrainian Chestplate (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_ukr_chestplate_woodland_knockback_resistance = -1.0
+		#NATO Ukrainian Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		nato_ukr_helmet_armor = -1
+		#NATO Ukrainian Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_ukr_helmet_toughness = -1.0
+		#NATO Ukrainian Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_ukr_helmet_knockback_resistance = -1.0
+		#NATO Ukrainian Helmet (Woodland): armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		nato_ukr_helmet_woodland_armor = -1
+		#NATO Ukrainian Helmet (Woodland): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		nato_ukr_helmet_woodland_toughness = -1.0
+		#NATO Ukrainian Helmet (Woodland): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		nato_ukr_helmet_woodland_knockback_resistance = -1.0
+
+	[armor.other]
+		#Rys-T Helmet (Black): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		rys_t_black_helmet_armor = -1
+		#Rys-T Helmet (Black): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		rys_t_black_helmet_toughness = -1.0
+		#Rys-T Helmet (Black): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		rys_t_black_helmet_knockback_resistance = -1.0
+		#Rys-T Helmet (Camo): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		rys_t_camo_helmet_armor = -1
+		#Rys-T Helmet (Camo): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		rys_t_camo_helmet_toughness = -1.0
+		#Rys-T Helmet (Camo): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		rys_t_camo_helmet_knockback_resistance = -1.0
+		#Rys-T Helmet (Olive): armor points. -1 keeps the pack's 5.
+		#Range: -1 ~ 30
+		rys_t_olive_helmet_armor = -1
+		#Rys-T Helmet (Olive): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		rys_t_olive_helmet_toughness = -1.0
+		#Rys-T Helmet (Olive): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		rys_t_olive_helmet_knockback_resistance = -1.0
+
+	[armor.ratnik]
+		#6Sh72 Assault Pack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_6sh72_armor = -1
+		#6Sh72 Assault Pack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		ratnik_6sh72_toughness = -1.0
+		#6Sh72 Assault Pack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		ratnik_6sh72_knockback_resistance = -1.0
+		#Ratnik Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_backpack_armor = -1
+		#Ratnik Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		ratnik_backpack_toughness = -1.0
+		#Ratnik Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		ratnik_backpack_knockback_resistance = -1.0
+		#Ratnik Boots: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		ratnik_boots_armor = -1
+		#Ratnik Boots: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_boots_toughness = -1.0
+		#Ratnik Boots: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_boots_knockback_resistance = -1.0
+		#Ratnik Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		ratnik_chestplate_armor = -1
+		#Ratnik Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_chestplate_toughness = -1.0
+		#Ratnik Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_chestplate_knockback_resistance = -1.0
+		#Ratnik Chestplate (Variant): armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		ratnik_chestplate_variant_armor = -1
+		#Ratnik Chestplate (Variant): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_chestplate_variant_toughness = -1.0
+		#Ratnik Chestplate (Variant): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_chestplate_variant_knockback_resistance = -1.0
+		#Ratnik Crew Helmet: armor points. -1 keeps the pack's 2.
+		#Range: -1 ~ 30
+		ratnik_crew_helmet_armor = -1
+		#Ratnik Crew Helmet: armor toughness. -1 keeps the pack's 1.
+		#Range: -1.0 ~ 20.0
+		ratnik_crew_helmet_toughness = -1.0
+		#Ratnik Crew Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.05.
+		#Range: -1.0 ~ 1.0
+		ratnik_crew_helmet_knockback_resistance = -1.0
+		#Ratnik Crew Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_crew_uniform_armor = -1
+		#Ratnik Crew Uniform: armor toughness. -1 keeps the pack's 1.
+		#Range: -1.0 ~ 20.0
+		ratnik_crew_uniform_toughness = -1.0
+		#Ratnik Crew Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		ratnik_crew_uniform_knockback_resistance = -1.0
+		#Ratnik Crew Uniform (Camo): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_crew_uniform_camo_armor = -1
+		#Ratnik Crew Uniform (Camo): armor toughness. -1 keeps the pack's 1.
+		#Range: -1.0 ~ 20.0
+		ratnik_crew_uniform_camo_toughness = -1.0
+		#Ratnik Crew Uniform (Camo): knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		ratnik_crew_uniform_camo_knockback_resistance = -1.0
+		#Ratnik Crew Vest: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		ratnik_crew_vest_armor = -1
+		#Ratnik Crew Vest: armor toughness. -1 keeps the pack's 2.
+		#Range: -1.0 ~ 20.0
+		ratnik_crew_vest_toughness = -1.0
+		#Ratnik Crew Vest: knockback resistance, 1 is full. -1 keeps the pack's 0.05.
+		#Range: -1.0 ~ 1.0
+		ratnik_crew_vest_knockback_resistance = -1.0
+		#Ratnik Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		ratnik_helmet_armor = -1
+		#Ratnik Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_helmet_toughness = -1.0
+		#Ratnik Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_helmet_knockback_resistance = -1.0
+		#Ratnik Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		ratnik_leggings_armor = -1
+		#Ratnik Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_leggings_toughness = -1.0
+		#Ratnik Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_leggings_knockback_resistance = -1.0
+		#PMK-4: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_pmk-4_armor = -1
+		#PMK-4: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_pmk-4_toughness = -1.0
+		#PMK-4: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_pmk-4_knockback_resistance = -1.0
+		#Ratnik Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_uniform_armor = -1
+		#Ratnik Uniform: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_uniform_toughness = -1.0
+		#Ratnik Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_uniform_knockback_resistance = -1.0
+		#Ratnik Uniform (Variant): armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		ratnik_uniform_variant_armor = -1
+		#Ratnik Uniform (Variant): armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ratnik_uniform_variant_toughness = -1.0
+		#Ratnik Uniform (Variant): knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ratnik_uniform_variant_knockback_resistance = -1.0
+
+	[armor.russian]
+		#Machine Gunner RU Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		mashinegunner_ru_chestplate_armor = -1
+		#Machine Gunner RU Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		mashinegunner_ru_chestplate_toughness = -1.0
+		#Machine Gunner RU Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		mashinegunner_ru_chestplate_knockback_resistance = -1.0
+		#Razvetchik Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		razvetchik_chestplate_armor = -1
+		#Razvetchik Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		razvetchik_chestplate_toughness = -1.0
+		#Razvetchik Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		razvetchik_chestplate_knockback_resistance = -1.0
+		#RU Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		ru_helmet_armor = -1
+		#RU Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ru_helmet_toughness = -1.0
+		#RU Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ru_helmet_knockback_resistance = -1.0
+		#RU Shoulderpads: armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		ru_shoulderpads_armor = -1
+		#RU Shoulderpads: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		ru_shoulderpads_toughness = -1.0
+		#RU Shoulderpads: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		ru_shoulderpads_knockback_resistance = -1.0
+		#Shturmovik RU Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		shturmovik_ru_backpack_armor = -1
+		#Shturmovik RU Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		shturmovik_ru_backpack_toughness = -1.0
+		#Shturmovik RU Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		shturmovik_ru_backpack_knockback_resistance = -1.0
+		#Shturmovik RU Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		shturmovik_ru_chestplate_armor = -1
+		#Shturmovik RU Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		shturmovik_ru_chestplate_toughness = -1.0
+		#Shturmovik RU Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		shturmovik_ru_chestplate_knockback_resistance = -1.0
+		#Shturmovik V2 Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		shturmovikv2_chestplate_armor = -1
+		#Shturmovik V2 Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		shturmovikv2_chestplate_toughness = -1.0
+		#Shturmovik V2 Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		shturmovikv2_chestplate_knockback_resistance = -1.0
+		#Squad Leader RU Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		squad_lider_ru_backpack_armor = -1
+		#Squad Leader RU Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		squad_lider_ru_backpack_toughness = -1.0
+		#Squad Leader RU Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		squad_lider_ru_backpack_knockback_resistance = -1.0
+		#Squad Leader RU Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		squad_lider_ru_chestplate_armor = -1
+		#Squad Leader RU Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		squad_lider_ru_chestplate_toughness = -1.0
+		#Squad Leader RU Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		squad_lider_ru_chestplate_knockback_resistance = -1.0
+
+	[armor.soviet]
+		#Soviet Boots: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		soviet_boots_armor = -1
+		#Soviet Boots: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_boots_toughness = -1.0
+		#Soviet Boots: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_boots_knockback_resistance = -1.0
+		#Soviet Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		soviet_leggings_armor = -1
+		#Soviet Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_leggings_toughness = -1.0
+		#Soviet Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_leggings_knockback_resistance = -1.0
+		#Soviet Officer Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		soviet_officer_chestplate_armor = -1
+		#Soviet Officer Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_officer_chestplate_toughness = -1.0
+		#Soviet Officer Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_officer_chestplate_knockback_resistance = -1.0
+		#Soviet Officer Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		soviet_officer_helmet_armor = -1
+		#Soviet Officer Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_officer_helmet_toughness = -1.0
+		#Soviet Officer Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_officer_helmet_knockback_resistance = -1.0
+		#Soviet Soldier Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		soviet_soldier_backpack_armor = -1
+		#Soviet Soldier Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		soviet_soldier_backpack_toughness = -1.0
+		#Soviet Soldier Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		soviet_soldier_backpack_knockback_resistance = -1.0
+		#Soviet Soldier Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		soviet_soldier_chestplate_armor = -1
+		#Soviet Soldier Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_soldier_chestplate_toughness = -1.0
+		#Soviet Soldier Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_soldier_chestplate_knockback_resistance = -1.0
+		#Soviet Soldier Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		soviet_soldier_helmet_armor = -1
+		#Soviet Soldier Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_soldier_helmet_toughness = -1.0
+		#Soviet Soldier Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_soldier_helmet_knockback_resistance = -1.0
+		#Soviet Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		soviet_uniform_armor = -1
+		#Soviet Uniform: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		soviet_uniform_toughness = -1.0
+		#Soviet Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		soviet_uniform_knockback_resistance = -1.0
+
+	[armor.sso]
+		#SSO Boots: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		sso_boots_armor = -1
+		#SSO Boots: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_boots_toughness = -1.0
+		#SSO Boots: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_boots_knockback_resistance = -1.0
+		#SSO Machine Gunner Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		sso_machine_gunner_backpack_armor = -1
+		#SSO Machine Gunner Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		sso_machine_gunner_backpack_toughness = -1.0
+		#SSO Machine Gunner Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		sso_machine_gunner_backpack_knockback_resistance = -1.0
+		#SSO Machine Gunner Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		sso_machine_gunner_chestplate_armor = -1
+		#SSO Machine Gunner Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_machine_gunner_chestplate_toughness = -1.0
+		#SSO Machine Gunner Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_machine_gunner_chestplate_knockback_resistance = -1.0
+		#SSO Machine Gunner Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		sso_machine_gunner_helmet_armor = -1
+		#SSO Machine Gunner Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_machine_gunner_helmet_toughness = -1.0
+		#SSO Machine Gunner Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_machine_gunner_helmet_knockback_resistance = -1.0
+		#SSO Machine Gunner Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		sso_machine_gunner_leggings_armor = -1
+		#SSO Machine Gunner Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_machine_gunner_leggings_toughness = -1.0
+		#SSO Machine Gunner Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_machine_gunner_leggings_knockback_resistance = -1.0
+		#SSO Shoulderpads: armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		sso_shoulderpads_armor = -1
+		#SSO Shoulderpads: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_shoulderpads_toughness = -1.0
+		#SSO Shoulderpads: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_shoulderpads_knockback_resistance = -1.0
+		#SSO Soldier Backpack: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		sso_soldier_backpack_armor = -1
+		#SSO Soldier Backpack: armor toughness. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 20.0
+		sso_soldier_backpack_toughness = -1.0
+		#SSO Soldier Backpack: knockback resistance, 1 is full. -1 keeps the pack's 0.
+		#Range: -1.0 ~ 1.0
+		sso_soldier_backpack_knockback_resistance = -1.0
+		#SSO Soldier Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		sso_soldier_chestplate_armor = -1
+		#SSO Soldier Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_soldier_chestplate_toughness = -1.0
+		#SSO Soldier Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_soldier_chestplate_knockback_resistance = -1.0
+		#SSO Soldier Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		sso_soldier_helmet_armor = -1
+		#SSO Soldier Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_soldier_helmet_toughness = -1.0
+		#SSO Soldier Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_soldier_helmet_knockback_resistance = -1.0
+		#SSO Soldier Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		sso_soldier_leggings_armor = -1
+		#SSO Soldier Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_soldier_leggings_toughness = -1.0
+		#SSO Soldier Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_soldier_leggings_knockback_resistance = -1.0
+		#SSO Squad Leader Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		sso_squad_leader_chestplate_armor = -1
+		#SSO Squad Leader Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_squad_leader_chestplate_toughness = -1.0
+		#SSO Squad Leader Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_squad_leader_chestplate_knockback_resistance = -1.0
+		#SSO Squad Leader Helmet: armor points. -1 keeps the pack's 3.
+		#Range: -1 ~ 30
+		sso_squad_leader_helmet_armor = -1
+		#SSO Squad Leader Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_squad_leader_helmet_toughness = -1.0
+		#SSO Squad Leader Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_squad_leader_helmet_knockback_resistance = -1.0
+		#SSO Squad Leader Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		sso_squad_leader_leggings_armor = -1
+		#SSO Squad Leader Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_squad_leader_leggings_toughness = -1.0
+		#SSO Squad Leader Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_squad_leader_leggings_knockback_resistance = -1.0
+		#SSO Uniform: armor points. -1 keeps the pack's 1.
+		#Range: -1 ~ 30
+		sso_uniform_armor = -1
+		#SSO Uniform: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		sso_uniform_toughness = -1.0
+		#SSO Uniform: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		sso_uniform_knockback_resistance = -1.0
+
+	[armor.tagilla]
+		#Tagilla Chestplate: armor points. -1 keeps the pack's 8.
+		#Range: -1 ~ 30
+		tagilla_chestplate_armor = -1
+		#Tagilla Chestplate: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		tagilla_chestplate_toughness = -1.0
+		#Tagilla Chestplate: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		tagilla_chestplate_knockback_resistance = -1.0
+		#Tagilla Helmet: armor points. -1 keeps the pack's 4.
+		#Range: -1 ~ 30
+		tagilla_helmet_armor = -1
+		#Tagilla Helmet: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		tagilla_helmet_toughness = -1.0
+		#Tagilla Helmet: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		tagilla_helmet_knockback_resistance = -1.0
+		#Tagilla Leggings: armor points. -1 keeps the pack's 6.
+		#Range: -1 ~ 30
+		tagilla_leggings_armor = -1
+		#Tagilla Leggings: armor toughness. -1 keeps the pack's 3.
+		#Range: -1.0 ~ 20.0
+		tagilla_leggings_toughness = -1.0
+		#Tagilla Leggings: knockback resistance, 1 is full. -1 keeps the pack's 0.1.
+		#Range: -1.0 ~ 1.0
+		tagilla_leggings_knockback_resistance = -1.0
+

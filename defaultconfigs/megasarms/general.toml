@@ -19,6 +19,8 @@ enableWieldingPenalty = true
 enableBlock = true
 #If false, weapons can block but cannot parry.
 enableParry = true
+#If false, polearm weapons will not have the 20% reduced damage penalty when attacking at close range.
+enablePolearmPenalty = true
 #If false, no hammers are required for forging.
 enableHammerRequirement = true
 
